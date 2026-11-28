@@ -43,10 +43,6 @@
     "platform": "icims",
     "token": "careers-brookings.icims.com"
   },
-  "Brown University": {
-    "platform": "workday",
-    "token": "brown.wd5.myworkdayjobs.com|brown|staff-careers-brown"
-  },
   "CUNY (cuny.jobs)": {
     "platform": "cuny_rss",
     "token": "https://cuny.jobs/jobs/feed/rss/"
@@ -123,6 +119,10 @@
     "platform": "greenhouse",
     "token": "donorschoose"
   },
+  "DrivenData": {
+    "platform": "workable",
+    "token": "drivendata"
+  },
   "Duolingo": {
     "platform": "greenhouse",
     "token": "duolingo"
@@ -130,10 +130,6 @@
   "EdReports": {
     "platform": "greenhouse",
     "token": "edreports"
-  },
-  "Education Analytics": {
-    "platform": "links",
-    "token": "https://www.edanalytics.org/careers"
   },
   "Education Northwest": {
     "platform": "trakstar",
@@ -234,6 +230,10 @@
   "Northwell Health": {
     "platform": "oracle",
     "token": "eppr.fa.us2.oraclecloud.com|CX_2"
+  },
+  "Open Up Resources": {
+    "platform": "workable",
+    "token": "open-up-resources"
   },
   "Overdeck Family Foundation": {
     "platform": "adp",
