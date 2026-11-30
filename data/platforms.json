@@ -131,6 +131,10 @@
     "platform": "greenhouse",
     "token": "edreports"
   },
+  "Education Analytics": {
+    "platform": "links",
+    "token": "https://www.edanalytics.org/careers"
+  },
   "Education Northwest": {
     "platform": "trakstar",
     "token": "educationnorthwest"

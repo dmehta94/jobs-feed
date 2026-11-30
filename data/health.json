@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T14:20:39+00:00",
+  "generated_at": "2026-11-30T03:36:00+00:00",
   "sources": [
     {
       "org": "Zearn",
@@ -20,7 +20,7 @@
       "token": "https://newclassrooms.org/careers/",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 0,
+      "total": 2,
       "relevant": 0
     },
     {
@@ -108,7 +108,7 @@
       "token": "careers.curriculumassociates.com|curriculumassociates.com",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 61,
+      "total": 60,
       "relevant": 0
     },
     {
@@ -251,7 +251,7 @@
       "token": "teachinglab",
       "found_by": "cached",
       "status": "ok",
-      "total": 2,
+      "total": 3,
       "relevant": 0
     },
     {
@@ -328,8 +328,8 @@
       "token": "coursera",
       "found_by": "cached",
       "status": "ok",
-      "total": 34,
-      "relevant": 1
+      "total": 35,
+      "relevant": 2
     },
     {
       "org": "Brilliant",
@@ -383,8 +383,8 @@
       "token": "hccz.fa.em3.oraclecloud.com|CX_2",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 199,
-      "relevant": 3
+      "total": 192,
+      "relevant": 2
     },
     {
       "org": "College Board",
@@ -427,8 +427,8 @@
       "token": "americaninstitutesforresearch",
       "found_by": "cached",
       "status": "ok",
-      "total": 10,
-      "relevant": 7
+      "total": 9,
+      "relevant": 6
     },
     {
       "org": "RAND",
@@ -505,8 +505,8 @@
       "token": "egpy.fa.us2.oraclecloud.com|JoinAbt",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 14,
-      "relevant": 2
+      "total": 7,
+      "relevant": 0
     },
     {
       "org": "Education Development Center",
@@ -525,10 +525,10 @@
       "tier": 2,
       "platform": "links",
       "token": "https://www.edanalytics.org/careers",
-      "found_by": "cached",
-      "status": "empty: guessed board had no postings",
-      "total": 0,
-      "relevant": 0
+      "found_by": "posting links on https://www.edanalytics.org/careers",
+      "status": "ok",
+      "total": 1,
+      "relevant": 1
     },
     {
       "org": "Learning Policy Institute",
@@ -1078,7 +1078,7 @@
       "token": "HarvardUniversity",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 367,
+      "total": 368,
       "relevant": 3
     },
     {
@@ -1098,7 +1098,7 @@
       "tier": 2,
       "platform": "workday",
       "token": "brown.wd5.myworkdayjobs.com|brown|staff-careers-brown",
-      "found_by": "cached",
+      "found_by": "linked page http://www.brown.edu/careers",
       "status": "fetch failed: HTTP 429",
       "total": 0,
       "relevant": 0,
@@ -1242,7 +1242,7 @@
       "tier": 2,
       "platform": "workable",
       "token": "open-up-resources",
-      "found_by": "careers page",
+      "found_by": "cached",
       "status": "ok",
       "total": 2,
       "relevant": 0
@@ -1310,8 +1310,8 @@
       "token": "eppr.fa.us2.oraclecloud.com|CX_2",
       "found_by": "cached",
       "status": "ok",
-      "total": 272,
-      "relevant": 3
+      "total": 271,
+      "relevant": 2
     },
     {
       "org": "NewYork-Presbyterian",
@@ -1365,7 +1365,7 @@
       "token": "all",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 1772,
+      "total": 1743,
       "relevant": 12
     },
     {
@@ -1376,7 +1376,7 @@
       "token": "https://cuny.jobs/jobs/feed/rss/",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 380,
+      "total": 375,
       "relevant": 24
     },
     {
@@ -1650,7 +1650,7 @@
       "tier": 2,
       "platform": null,
       "token": null,
-      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x739b1562f6b0>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
+      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x726d43475580>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
       "status": "no supported platform found",
       "total": 0,
       "relevant": 0
@@ -1696,7 +1696,7 @@
       "token": "careers-pnnl.icims.com",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 54,
+      "total": 52,
       "relevant": 7
     },
     {
@@ -1745,7 +1745,7 @@
       "category": "Discovered",
       "status": "ok",
       "total": 120,
-      "relevant": 23
+      "relevant": 22
     },
     {
       "org": "HigherEdJobs",
