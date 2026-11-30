@@ -1,0 +1,1188 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <!-- Load Jquery first -->
+    <script defer
+            src="https://code.jquery.com/jquery-3.4.0.min.js"
+            integrity="sha256-BJeo0qm959uMBGb65z40ejJYGSgR7REI4+CW1fNKwOg="
+            crossorigin="anonymous"></script>
+    <!-- <script defer src="https://cdnjs.cloudflare.com/ajax/libs/semantic-ui/2.4.1/semantic.min.js"></script>-->
+
+    <script defer
+            src="https://cdn.jsdelivr.net/combine/npm/semantic-ui@2.4.2/dist/components/accordion.min.js,npm/semantic-ui@2.4.2/dist/components/dimmer.min.js,npm/semantic-ui@2.4.2/dist/components/api.min.js,npm/semantic-ui@2.4.2/dist/components/checkbox.min.js,npm/semantic-ui@2.4.2/dist/components/dropdown.min.js,npm/semantic-ui@2.4.2/dist/components/form.min.js,npm/semantic-ui@2.4.2/dist/components/modal.min.js,npm/semantic-ui@2.4.2/dist/components/progress.min.js,npm/semantic-ui@2.4.2/dist/components/rating.min.js,npm/semantic-ui@2.4.2/dist/components/search.min.js,npm/semantic-ui@2.4.2/dist/components/sidebar.min.js,npm/semantic-ui@2.4.2/dist/components/site.min.js,npm/semantic-ui@2.4.2/dist/components/tab.min.js,npm/semantic-ui@2.4.2/dist/components/visibility.min.js,npm/semantic-ui@2.4.2/dist/components/transition.min.js"></script>
+
+    <!-- Google Tag Manager
+    <script>(function (w, d, s, l, i) {
+        w[l] = w[l] || [];
+        w[l].push({
+            'gtm.start':
+                new Date().getTime(), event: 'gtm.js'
+        });
+        var f = d.getElementsByTagName(s)[0],
+            j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : '';
+        j.async = true;
+        j.src =
+            'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+        f.parentNode.insertBefore(j, f);
+    })(window, document, 'script', 'dataLayer', 'GTM-P26SV22');</script>
+    End Google Tag Manager -->
+
+
+    <!-- Plausible analytics -->
+    <script defer data-domain="techjobsforgood.com"
+            src="https://plausible.io/js/script.outbound-links.tagged-events.js"></script>
+
+    <!-- / Plausible -->
+
+    <!-- Standard Meta -->
+    <meta charset="utf-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+
+    <!--Favicon
+    <link rel="icon"
+          type="image/x-icon"
+          href="/static/jobs/favicon.ico">-->
+
+    <link rel="icon" href="/static/jobs/svG.svg" type="image/svg+xml">
+
+    
+    <!-- HTML Meta Tags -->
+    <title>AI Tooling Software Engineer - Data Platform, Autonomy at Zipline | Tech Jobs for Good</title>
+
+    <!-- Google / Search Engine Tags -->
+    <meta itemprop="name" content="AI Tooling Software Engineer - Data Platform, Autonomy at Zipline">
+    
+        <meta name="description"
+              content="
+About Zipline
+Zipline is the world&rsquo;s largest and most experienced drone delivery service. We are on a mission to serve all humans equally by ensuring access to food, medicine and essential g…">
+    
+    
+        <meta itemprop="image" content="https://techjobsforgood-prod.s3.amazonaws.com/company_profile_photos/805607f3-7864-4fee-80c9-9c7a8a8b56d4-20191201-033207.png">
+    
+
+    <!-- Facebook Meta Tags -->
+    <meta property="og:url" content="https://techjobsforgood.com/jobs/37898/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="AI Tooling Software Engineer - Data Platform, Autonomy at Zipline">
+    
+        <meta name="og:description"
+              content="
+About Zipline
+Zipline is the world&rsquo;s largest and most experienced drone delivery service. We are on a mission to serve all humans equally by ensuring access to food, medicine and essential g…">
+    
+    
+        <meta property="og:image" content="https://techjobsforgood-prod.s3.amazonaws.com/company_profile_photos/805607f3-7864-4fee-80c9-9c7a8a8b56d4-20191201-033207.png">
+    
+
+    <!-- Twitter Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="AI Tooling Software Engineer - Data Platform, Autonomy at Zipline">
+    
+        <meta name="twitter:description"
+              content="
+About Zipline
+Zipline is the world&rsquo;s largest and most experienced drone delivery service. We are on a mission to serve all humans equally by ensuring access to food, medicine and essential g…">
+    
+    
+        <meta name="twitter:image" content="https://techjobsforgood-prod.s3.amazonaws.com/company_profile_photos/805607f3-7864-4fee-80c9-9c7a8a8b56d4-20191201-033207.png">
+    
+
+    <!-- Meta Tags Generated via http://heymeta.com -->
+
+    
+        <link rel="canonical" href="https://techjobsforgood.com/jobs/37898/"/>
+    
+
+    <!-- Google Enriched Job Posting Info - SEO -->
+    <script type="application/ld+json">
+    {"@context": "http://schema.org/", "@type": "JobPosting", "datePosted": "2026-11-12", "description": "<div>\r\n<h3>About Zipline</h3>\r\n<p>Zipline is the world&rsquo;s largest and most experienced drone delivery service. We are on a mission to serve all humans equally by ensuring access to food, medicine and essential goods anytime, anywhere. We design, build, and operate the world&rsquo;s largest autonomous logistics system, delivering critical supplies quickly and reliably. Today, Zipline operates on four continents, makes a delivery somewhere in the world every 30 seconds, and has completed millions of deliveries to date, including blood, vaccines, medical supplies, food, and retail products.&nbsp;</p>\r\n<p>Our customers include the world&rsquo;s largest and most prominent healthcare systems, governments, retailers, restaurants and global businesses who rely on us to save lives, reduce emissions, increase economic opportunity, and provide delivery from point A to point B as fast as possible. The drone is only 15% of what we&rsquo;ve built to enable seamless, reliable, global operations.</p>\r\n<p>Our system strengthens supply chains, reduces congestion, and gives people time back. With more than 140 million commercial autonomous miles safely flown, Zipline is redefining access to healthcare, consumer products, and food across the globe.</p>\r\n<p>We operate at a global scale and are looking for practical problem solvers who thrive on real-world challenges and rapid growth. Our team is motivated by building systems that have a direct, meaningful impact on people&rsquo;s lives and by scaling the future of logistics. We are seeking people who sculpt from first principles, enjoy facing adversity, and can do the impossible at record breaking speeds.</p>\r\n</div>\r\n<div>\r\n<p>&nbsp;</p>\r\n<h2><strong>About You and The Role&nbsp;</strong></h2>\r\n<p>As an AI tooling engineer on the Autonomy team, you will build and scale the systems that help our teams visualize, annotate, debug, and extract signals from vehicles making real-world deliveries every day. These tools sit near the top of the data funnel and power the feedback loop that improves model and hardware performance and the customer experience. We are looking for an experienced software generalist or someone with exceptional depth in frontend or backend systems.</p>\r\n<h2><strong>What You'll Do</strong></h2>\r\n<ul>\r\n<li>Build sophisticated, multimodal data triage and visualization interfaces for Zipline&rsquo;s data pipelines so teams can investigate critical autonomy problems.</li>\r\n<li>Build scalable backend APIs and real-time data pipelines for querying, filtering, and aggregating large datasets.</li>\r\n<li>Design database schemas, indexes, and query strategies that keep search and analysis fast at scale.</li>\r\n<li>Partner with autonomy, service, maintenance, and operations teams to improve workflows and build tools for development, troubleshooting, and fleet health.</li>\r\n</ul>\r\n<h2>What You&rsquo;ll Bring</h2>\r\n<ul>\r\n<li>Experience building data-heavy web applications and improving performance with large datasets.</li>\r\n<li>Understanding of database query optimization and complex JSON or nested data structures.</li>\r\n<li>Experience designing backend APIs with frameworks such as Django, Flask, or FastAPI.</li>\r\n<li>Working knowledge of cloud databases such as AWS RDS or DocumentDB.</li>\r\n</ul>\r\n<p><strong>Nice to Have</strong></p>\r\n<ul>\r\n<li>Experience with React, WebGL, or Three.js.</li>\r\n<li>Experience with platform engineering, API gateways, service meshes, or developer platforms.</li>\r\n<li>Background in security engineering, application security, site reliability engineering, or incident response.</li>\r\n<li>Experience establishing technical standards or governance in a fast-moving engineering organization.</li>\r\n<li>Experience with internal tools, data systems, or AI-enabled applications.</li>\r\n<li>Experience building systems for real-world operations, logistics, autonomous systems, or other high-reliability services.</li>\r\n</ul>\r\n<h2><strong>What Else You Need To Know<br /></strong></h2>\r\n<p>The starting cash range for this role is $180,000 - $250,000. Please note that this is a target, starting cash range for a candidate who meets the minimum qualifications for this role. The final cash pay for this role will depend on a variety of factors, including a specific candidate's experience, qualifications, skills, working location, and projected impact. The total compensation package for this role may also include: equity compensation; overtime pay; discretionary annual or performance bonuses; sales incentives; benefits such as medical, dental and vision insurance; paid time off; and more.</p>\r\n<p>Zipline is an equal opportunity employer and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws or our own sensibilities.</p>\r\n<p>We value diversity at Zipline and welcome applications from those who are traditionally underrepresented in tech. If you like the sound of this position but are not sure if you are the perfect fit, please apply!</p>\r\n<p>&nbsp;</p>\r\n</div>\r\n<div>\r\n<h3 class=\"p1\"><strong>Voluntary Self-Identification</strong></h3>\r\n<p class=\"p2\">For government reporting purposes, we ask candidates to respond to the below self-identification survey. Completion of the form is entirely voluntary. Whatever your decision, it will not be considered in the hiring process or thereafter. Any information that you do provide will be recorded and maintained in a confidential file.</p>\r\n<p class=\"p2\">As set forth in Zipline &rsquo;s Equal Employment Opportunity policy, we do not discriminate on the basis of any protected group status under any applicable law.</p>\r\n</div>", "hiringOrganization": {"@type": "Organization", "name": "Zipline", "sameAs": "http://www.flyzipline.com/"}, "title": "AI Tooling Software Engineer - Data Platform, Autonomy", "employmentType": "FULL_TIME", "validThrough": "2026-12-12", "jobLocationType": "TELECOMMUTE", "applicantLocationRequirements": {"@type": "Country", "name": "USA"}}
+    </script>
+
+    <script type='text/javascript'
+            src='https://platform-api.sharethis.com/js/sharethis.js#property=5b93121491dd5500119062f1&product=inline-share-buttons'
+            async='async'></script>
+
+
+
+    
+        <link rel="canonical" href="https://techjobsforgood.com/jobs/37898/"/>
+    
+
+    <!-- Site Properties -->
+    
+
+    <!--Custom Styles-->
+    <style>
+        body {
+            background-color: #F2F4F4;
+        }
+
+        .overview {
+            background-color: #ffffff;
+            padding: 8px 15px 8px 15px;
+        }
+
+        .values {
+            padding: 0px 6px 0px 6px;
+        }
+
+        .posted {
+            padding: 8px 15px 8px 15px;
+        }
+
+        .impact-areas {
+            padding: 0px 6px 0px 6px;
+        }
+
+        .tech-stack {
+            padding: 0px 6px 0px 6px;
+        }
+
+        .sidebar {
+            padding: 80px 20px 40px 20px;
+        }
+
+        /* Save Job CSS" */
+        #save-job {
+            text-align: right;
+            float: right;
+            background-color: #FFFFFF;
+            color: #1D252C;
+            border: 2px solid #1D252C;
+            width: 120px;
+        }
+
+        /* Save Job Hover" */
+        #save-job:hover {
+            text-align: right;
+            float: right;
+            background-color: #D0D0CE;
+            color: #1D252C;
+            border: 2px solid #1D252C;
+            width: 120px;
+        }
+
+        @media only screen and (max-width: 1432px) {
+            .sidebar {
+                display: none;
+            }
+        }
+
+        
+        
+
+    </style>
+
+    <!-- Scripts to load last -->
+    <link rel="preload"
+          href="https://cdn.jsdelivr.net/combine/npm/semantic-ui@2.4.2/dist/components/container.min.css,npm/semantic-ui@2.4.2/dist/components/button.min.css,npm/semantic-ui@2.4.2/dist/components/card.min.css"
+          as="style" onload="this.onload=null;this.rel='stylesheet'"
+          media="handheld"/>
+
+    <noscript>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/semantic-ui@2.4.2/dist/semantic.min.css">
+    </noscript>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/semantic-ui@2.4.2/dist/semantic.min.css" media="screen"/>
+
+    <!-- Twitter universal website tag code
+    <script>
+        !function (e, t, n, s, u, a) {
+            e.twq || (s = e.twq = function () {
+                s.exe ? s.exe.apply(s, arguments) : s.queue.push(arguments);
+            }, s.version = '1.1', s.queue = [], u = t.createElement(n), u.async = !0, u.src = '//static.ads-twitter.com/uwt.js',
+                a = t.getElementsByTagName(n)[0], a.parentNode.insertBefore(u, a))
+        }(window, document, 'script');
+        // Insert Twitter Pixel ID and Standard Event data below
+        twq('init', 'o8j0b');
+        twq('track', 'PageView');
+    </script>
+    End Twitter universal website tag code -->
+
+    <!-- Tech Jobs for Good Branding Settings -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/jobs/TJFG_branding.css">
+
+    <script defer src="/static/jobs/js/base.js"></script>
+    
+    <script src="/static/js/job_posting.js"></script>
+    <script src="/static/js/my_applications.js"></script>
+
+</head>
+
+<body>
+
+<!-- Google Tag Manager (noscript)
+<noscript>
+    <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P26SV22"
+            height="0" width="0" style="display:none;visibility:hidden"></iframe>
+</noscript>
+ End Google Tag Manager (noscript) -->
+
+<div class="ui secondary container menu">
+    <a href="/" class="ui item" style="padding: 0px 0px 0px 0px;">
+        <img src="/static/jobs/Tech_Jobs_for_Good_Logo_Light_RGB.png" alt="Tech Jobs for Good Logo"
+             class="ui small image">
+    </a>
+    
+        <div class="ui dropdown item" id="job-seeker-header-menu">
+            For Job Seekers
+            <i class="dropdown icon"></i>
+            <div class="menu">
+                <a href="/jobs/" class="item">Browse Jobs</a>
+                <a href="/companies/" class="item">Browse Organizations</a>
+                <a href="/accounts/signup/" class="item">Get Matched to Companies</a>
+                <a href="/impact-areas/" class="item">About our Impact Areas</a>
+            </div>
+        </div>
+        <div class="ui dropdown item" id="employer-header-menu">
+            For Employers
+            <i class="dropdown icon"></i>
+            <div class="menu">
+                <a href="/jobs/new/" class="item" id="click-post-job-menu">Post a Job</a>
+                <a href="/jobs/companies/create" class="item">Create Employer Profile</a>
+                <a href="/pricing/" class="item">Pricing</a>
+            </div>
+        </div>
+        <div class="ui dropdown item" id="community-header-menu">
+            Community
+            <i class="dropdown icon"></i>
+            <div class="menu">
+                <a href="/events/" class="item">Events</a>
+                <a href="/blog/" class="item">Blog</a>
+                <a href="https://subscribe.page/s/937d3fc580" class="item">Subscribe to Newsletter</a>
+            </div>
+        </div>
+    
+
+
+    <div class="right menu">
+        <div class="item" id="login-header-menu">
+            
+                <a href="/accounts/login">Log In</a>
+            
+        </div>
+
+        
+
+        <div class="item">
+            
+                <a href="/pricing/" class="ui button" id="click-post-job-header">
+                    Post a Job
+                </a>
+            
+        </div>
+
+        <div class="ui dropdown right icon item">
+            <i class="bars icon"></i>
+            <div class="menu">
+                
+                    <div class="job-seeker-bars header" style="color: #0047BB;">
+                        For Job Seekers
+                    </div>
+                    <a href="/" class="job-seeker-bars item">Find a Job</a>
+                    <a href="/companies/" class="job-seeker-bars item">Browse Organizations</a>
+                    <a href="/users/profile/edit/" class="job-seeker-bars item">Get Matched to Companies</a>
+                    <a href="/impact-areas/" class="job-seeker-bars item">About our Impact Areas</a>
+
+                    <div class="job-seeker-bars divider"></div>
+
+
+                    <div class="employer-bars header" style="color: #0047BB;">
+                        For Employers
+                    </div>
+                    <a href="/jobs/new/" class="employer-bars item" id="click-post-job-burger-menu">Post a Job</a>
+                    <a href="/jobs/companies/create" class="employer-bars item">Create Employer Profile</a>
+                    <a href="/pricing/" class="employer-bars item">Pricing</a>
+
+                    <div class="employer-bars divider"></div>
+                
+
+                
+
+                
+
+
+                <div class="community-bars header" style="color: #0047BB;">
+                    Community
+                </div>
+                <a href="/events/" class="community-bars item">Events</a>
+                <a href="/blog/" class="community-bars item">Blog</a>
+
+                <div class="community-bars divider"></div>
+
+                <div class="header" style="color: #0047BB;">
+                    Account
+                </div>
+
+                
+                    <a href="/accounts/signup/" class="item">Create Account</a>
+                    <a href="/accounts/login/" class="item">Log In</a>
+                
+            </div>
+        </div>
+    </div>
+</div>
+
+<div></div>
+
+<!--Load content here-->
+
+    
+
+    <!--Container-->
+    <div class="ui container">
+
+        
+
+        
+
+        <div class="ui segments overview"
+             >
+            <!--Container for job description-->
+            <div class="ui description">
+                <div class="content">
+
+                    <h1 id="enter-email" itemprop="title">AI Tooling Software Engineer - Data Platform, Autonomy
+                        
+                            <button id="save-job" class="ui large right aligned button plausible-event-name=Save+Job"
+                                    onclick="location.href='/accounts/signup/?add_saved_job=37898';"
+                                    style="float:right;">
+                                <i class="heart outline icon"></i>Save
+                            </button>
+                        
+                    </h1>
+                    
+                        <div class="ui accordion">
+                            <div class="title">
+                                <button id="apply-modal" 
+                                        onClick="this.style.visibility= 'hidden';window.location.href='#enter-email';"
+                                        class="positive large fluid ui button  plausible-event-name=Apply+to+Job">Apply
+                                </button>
+                            </div>
+                            <div class="content">
+                                <p class="transition hidden">
+                                <div class="ui message">
+                                    <div class="header">
+                                        To apply for this job please <a href="/accounts/signup">sign in</a> or
+                                        enter your email below.
+                                    </div>
+                                </div>
+                                <div class="ui form">
+                                    <form method="POST" class="JobApplicationInterest">
+                                        <input type="hidden" name="csrfmiddlewaretoken" value="OtWmSTaP3vuum7TNqS12BLdTZDYdlPTZmQSo676HfxTj6bSSXQzTS3tPQDctwkLY">
+                                        <div class="fieldWrapper field required">
+                                            
+                                            <label for="id_email">Email:</label>
+                                            <input type="email" name="email" maxlength="254" required id="id_email">
+                                        </div>
+                                        <button id="apply-for-job" name="job_interest_form" type="submit"
+                                                
+                                                class="positive large fluid ui button plausible-event-name=Apply+to+Job">
+                                            Apply
+                                            for
+                                            job
+                                        </button>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    
+                    <p class="lh-copy">
+                        
+                            <a href="/companies/zipline?ref=jp-37898"
+                               itemprop="company_name" class="link dim near-black fw5 company-link">
+                                Zipline</a>
+                        
+                        ·
+                        <span itemprop="jobLocation">South San Francisco, CA</span>
+                    </p>
+
+                    
+                        <div class="ui violet label" style="margin-top: 4px;">Software Engineering</div>
+                    
+
+                    
+                        
+                            <div class="ui label"
+                                 style="background-color: #0047BB;color: #F1F1F1;margin-top: 4px;">Health &amp; Well-Being</div>
+                        
+                            <div class="ui label"
+                                 style="background-color: #0047BB;color: #F1F1F1;margin-top: 4px;">Global Peace &amp; Safety</div>
+                        
+                            <div class="ui label"
+                                 style="background-color: #0047BB;color: #F1F1F1;margin-top: 4px;">Climate Change</div>
+                        
+                    
+
+                    
+
+                    
+
+                    <span itemprop="datePosted" class="f6">Posted 2 weeks ago</span>
+
+                    
+                        <p></p>
+                        <div>
+                            
+                                <div class="ui basic blue label" style="margin-top: 4px;">Security</div>
+                            
+                                <div class="ui basic blue label" style="margin-top: 4px;">React</div>
+                            
+                                <div class="ui basic blue label" style="margin-top: 4px;">Django</div>
+                            
+                                <div class="ui basic blue label" style="margin-top: 4px;">Flask</div>
+                            
+                                <div class="ui basic blue label" style="margin-top: 4px;">ExpressJS</div>
+                            
+                        </div>
+                    
+
+                    <!--Report an Issue-->
+                    <div id="mobile-report-breaks" style="display: none;">
+                        <br><br>
+                    </div>
+                    <div style="display: flex; justify-content: flex-end; gap: 1em; margin-top: 0.5em;">
+                        <a href="https://forms.gle/EQYq2ujq2JGMZnEbA" target="_blank" id="report-an-issue"
+                           style="float: right;padding-right: 20px;margin-top: -20px;"><u>Report an Issue</u></a>
+
+                        
+                    </div>
+
+                    
+
+                    
+
+
+                    <div class="ui divider"></div>
+
+                    <div class="w-100 w-60-l db pl5-l">
+                        
+
+                        <div itemprop="description" class="f5 lh-copy">
+                            
+                                <div>
+<h3>About Zipline</h3>
+<p>Zipline is the world&rsquo;s largest and most experienced drone delivery service. We are on a mission to serve all humans equally by ensuring access to food, medicine and essential goods anytime, anywhere. We design, build, and operate the world&rsquo;s largest autonomous logistics system, delivering critical supplies quickly and reliably. Today, Zipline operates on four continents, makes a delivery somewhere in the world every 30 seconds, and has completed millions of deliveries to date, including blood, vaccines, medical supplies, food, and retail products.&nbsp;</p>
+<p>Our customers include the world&rsquo;s largest and most prominent healthcare systems, governments, retailers, restaurants and global businesses who rely on us to save lives, reduce emissions, increase economic opportunity, and provide delivery from point A to point B as fast as possible. The drone is only 15% of what we&rsquo;ve built to enable seamless, reliable, global operations.</p>
+<p>Our system strengthens supply chains, reduces congestion, and gives people time back. With more than 140 million commercial autonomous miles safely flown, Zipline is redefining access to healthcare, consumer products, and food across the globe.</p>
+<p>We operate at a global scale and are looking for practical problem solvers who thrive on real-world challenges and rapid growth. Our team is motivated by building systems that have a direct, meaningful impact on people&rsquo;s lives and by scaling the future of logistics. We are seeking people who sculpt from first principles, enjoy facing adversity, and can do the impossible at record breaking speeds.</p>
+</div>
+<div>
+<p>&nbsp;</p>
+<h2><strong>About You and The Role&nbsp;</strong></h2>
+<p>As an AI tooling engineer on the Autonomy team, you will build and scale the systems that help our teams visualize, annotate, debug, and extract signals from vehicles making real-world deliveries every day. These tools sit near the top of the data funnel and power the feedback loop that improves model and hardware performance and the customer experience. We are looking for an experienced software generalist or someone with exceptional depth in frontend or backend systems.</p>
+<h2><strong>What You'll Do</strong></h2>
+<ul>
+<li>Build sophisticated, multimodal data triage and visualization interfaces for Zipline&rsquo;s data pipelines so teams can investigate critical autonomy problems.</li>
+<li>Build scalable backend APIs and real-time data pipelines for querying, filtering, and aggregating large datasets.</li>
+<li>Design database schemas, indexes, and query strategies that keep search and analysis fast at scale.</li>
+<li>Partner with autonomy, service, maintenance, and operations teams to improve workflows and build tools for development, troubleshooting, and fleet health.</li>
+</ul>
+<h2>What You&rsquo;ll Bring</h2>
+<ul>
+<li>Experience building data-heavy web applications and improving performance with large datasets.</li>
+<li>Understanding of database query optimization and complex JSON or nested data structures.</li>
+<li>Experience designing backend APIs with frameworks such as Django, Flask, or FastAPI.</li>
+<li>Working knowledge of cloud databases such as AWS RDS or DocumentDB.</li>
+</ul>
+<p><strong>Nice to Have</strong></p>
+<ul>
+<li>Experience with React, WebGL, or Three.js.</li>
+<li>Experience with platform engineering, API gateways, service meshes, or developer platforms.</li>
+<li>Background in security engineering, application security, site reliability engineering, or incident response.</li>
+<li>Experience establishing technical standards or governance in a fast-moving engineering organization.</li>
+<li>Experience with internal tools, data systems, or AI-enabled applications.</li>
+<li>Experience building systems for real-world operations, logistics, autonomous systems, or other high-reliability services.</li>
+</ul>
+<h2><strong>What Else You Need To Know<br /></strong></h2>
+<p>The starting cash range for this role is $180,000 - $250,000. Please note that this is a target, starting cash range for a candidate who meets the minimum qualifications for this role. The final cash pay for this role will depend on a variety of factors, including a specific candidate's experience, qualifications, skills, working location, and projected impact. The total compensation package for this role may also include: equity compensation; overtime pay; discretionary annual or performance bonuses; sales incentives; benefits such as medical, dental and vision insurance; paid time off; and more.</p>
+<p>Zipline is an equal opportunity employer and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws or our own sensibilities.</p>
+<p>We value diversity at Zipline and welcome applications from those who are traditionally underrepresented in tech. If you like the sound of this position but are not sure if you are the perfect fit, please apply!</p>
+<p>&nbsp;</p>
+</div>
+<div>
+<h3 class="p1"><strong>Voluntary Self-Identification</strong></h3>
+<p class="p2">For government reporting purposes, we ask candidates to respond to the below self-identification survey. Completion of the form is entirely voluntary. Whatever your decision, it will not be considered in the hiring process or thereafter. Any information that you do provide will be recorded and maintained in a confidential file.</p>
+<p class="p2">As set forth in Zipline &rsquo;s Equal Employment Opportunity policy, we do not discriminate on the basis of any protected group status under any applicable law.</p>
+</div>
+                            
+                            <!--
+                                <div class="ui accordion">
+                                    <div class="title">
+                                        <button id="apply-modal" onClick="this.style.visibility= 'hidden';"
+                                                class="positive large fluid ui button">Apply
+                                        </button>
+                                    </div>
+                                    <div class="content">
+                                        <p class="transition hidden">
+                                        <div class="ui message">
+                                            <div class="header">
+                                                To apply for this job please <a href="/accounts/signup">sign in</a> or
+                                                enter your email below.
+                                            </div>
+                                        </div>
+                                        <div class="ui form">
+                                            <form method="POST" class="JobApplicationInterest">
+                                                <input type="hidden" name="csrfmiddlewaretoken" value="OtWmSTaP3vuum7TNqS12BLdTZDYdlPTZmQSo676HfxTj6bSSXQzTS3tPQDctwkLY">
+                                                <div class="fieldWrapper field required">
+                                                    
+                                                    <label for="id_email">Email:</label>
+                                                    <input type="email" name="email" maxlength="254" required id="id_email">
+                                                </div>
+                                                <button id="apply-for-job" name="job_interest_form" type="submit"
+                                                        class="positive large fluid ui button">Apply
+                                                    for
+                                                    job
+                                                </button>
+                                            </form>
+                                        </div>
+                                    </div>
+                                </div>
+                            -->
+                        </div>
+                    </div>
+                    <!--<button itemprop="apply later" class="orange large fluid ui button">Apply later</button>
+                    <button itemprop="send to a friend" class="blue large fluid ui button">Send to a friend</button>-->
+                </div>
+
+                <!---->
+
+                <!---->
+            </div>
+        </div>
+
+        
+            <div class="ui relaxed divided list">
+                <h3>Related Jobs</h3>
+                <div class="item">
+                    <div class="content">
+                        <a href="/jobs/37895?ref=rel-37898" class="header">Embedded Software Engineer, Validation
+                            - Zipline</a>
+                        <div class="description">South San Francisco, CA - Posted 2 weeks ago</div>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="content">
+                        <a href="/jobs/37896?ref=rel-37898" class="header">Director of Software Engineering, Marketplace
+                            - Zipline</a>
+                        <div class="description">South San Francisco, CA - Posted 2 weeks ago</div>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="content">
+                        <a href="/jobs/37897?ref=rel-37898" class="header">Director of Cybersecurity
+                            - Zipline</a>
+                        <div class="description">South San Francisco, CA - Posted 2 weeks ago</div>
+                    </div>
+                </div>
+            </div>
+
+        
+
+        
+            
+
+            
+                <a href="https://techjobsforgood.com/city/san-francisco-ca/">View more
+                    open tech jobs in San Francisco, CA</a>  <br>
+            
+                <a href="https://techjobsforgood.com/city/south-san-francisco-ca/">View more
+                    open tech jobs in South San Francisco, CA</a>  <br>
+            
+
+            
+
+            
+                <div class="ui attached teal message" style="z-index: -1;">
+                    <div class="header"> Be the first to see new AI Tooling Software Engineer - Data Platform, Autonomy jobs</div>
+                    <p> Save this search to get an email when new jobs match this search.</p>
+                    <a class="ui white button" name="create-alert" id="save-search"
+                       href="/accounts/signup/?add_search_term=AI Tooling Software Engineer - Data Platform, Autonomy">
+                        <i class="bell outline icon"></i>
+                        Create Email Alert
+                    </a>
+                </div>
+            
+        
+
+        <div class="ui hidden divider">
+        </div>
+
+        <div class="ui centered item">
+            <script async data-uid="1c13270b52"
+                    src="https://tech-jobs-for-good.ck.page/1c13270b52/index.js"></script>
+        </div>
+
+    </div>
+
+
+    <input type="hidden" name="csrfmiddlewaretoken" value="OtWmSTaP3vuum7TNqS12BLdTZDYdlPTZmQSo676HfxTj6bSSXQzTS3tPQDctwkLY">
+    <script type="text/javascript">
+        document.addEventListener("DOMContentLoaded", function () {
+            var csrftoken = jQuery("[name=csrfmiddlewaretoken]").val();
+            $.ajaxSetup({
+                beforeSend: function (xhr, settings) {
+                    if (!this.crossDomain) {
+                        xhr.setRequestHeader("X-CSRFToken", csrftoken);
+                    }
+                }
+            });
+
+            $("#apply-for-job").on("click", function (event) {
+                console.log("applied");
+
+                $.ajax({
+                    'type': 'POST',
+                    'url': '/jobs/37898/',
+                    'contentType': 'application/JSON',
+                    'data': {'job_id': 37898},
+                    'async': true
+                }).always(function () {
+                    console.log("always");
+                }).done(function () {
+                    console.log("done");
+                }).fail(function () {
+                    console.log("fail");
+                })
+                
+                    window.open('https://www.zipline.com/open-roles/8196248003', target = '_blank');
+                
+            });
+
+            // Save Job Toggle
+            $("#save-job").on("click", function (event) {
+
+                var saveButton = document.getElementById('save-job');
+
+                if (saveButton.innerText == "Save") {
+                    saveButton.innerText = '';
+                    saveButton.innerHTML = '<i class="heart icon" style="color: #FF595A;"></i>Saved';
+                    //saveButton.children[0].className = 'heart icon';
+                    //saveButton.innerText = 'Job Saved';
+
+                    $.ajax({
+                        'type': 'POST',
+                        'url': '/jobs/save-job-webhook/37898/',
+                        'contentType': 'application/JSON',
+                        'data': jQuery.param({
+                            job_id: 37898
+                        }),
+                        'async': true
+                    }).always(function () {
+                        console.log("always");
+                    }).done(function () {
+                        console.log("done");
+                    }).fail(function () {
+                        console.log("fail");
+                    });
+                    console.log("job saved");
+                } else {
+                    saveButton.innerText = '';
+                    saveButton.innerHTML = '<i class="heart outline icon"></i>Save';
+                    //saveButton.children[0].className = 'heart outline icon';
+                    //saveButton.innerText = 'Save Job';
+                    $.ajax({
+                        'type': 'POST',
+                        'url': '/jobs/save-job-webhook/37898/',
+                        'contentType': 'application/JSON',
+                        'data': jQuery.param({
+                            job_id: 37898
+                        }),
+                        'async': true
+                    }).always(function () {
+                        console.log("always");
+                    }).done(function () {
+                        console.log("done");
+                    }).fail(function () {
+                        console.log("fail");
+                    });
+                    console.log("job unsaved");
+                }
+
+            })
+            ;
+        })
+        ;
+    </script>
+
+    <style>
+
+        /* Apply for Job CSS" */
+        #apply-for-job {
+            background-color: #97D700;
+            color: #1D252C;
+            width: 120px;
+            float: right;
+        }
+
+        /* Apply for Job Hover" */
+        #apply-for-job:hover {
+            background-color: #7EBE00;
+            color: #1D252C;
+            width: 120px;
+            float: right;
+        }
+
+        /* Apply Modal CSS" */
+        #apply-modal {
+            background-color: #97D700;
+            color: #1D252C;
+            width: 120px;
+            float: right;
+        }
+
+        /* Apply Modal Hover" */
+        #apply-modal:hover {
+            background-color: #7EBE00;
+            color: #1D252C;
+            width: 120px;
+            float: right;
+        }
+
+        @media only screen and (min-width: 0px) and (max-width: 520px) {
+            /* put your css styles in here */
+            /* Save Job CSS" */
+            #save-job {
+                color: #1D252C;
+                margin-bottom: 0px;
+                position: fixed;
+                text-align: center;
+                height: 67px;
+                width: 50vw;
+                left: 50vw;
+                right: 0%;
+                bottom: 0px;
+            }
+
+            #save-job:hover {
+                color: #1D252C;
+                margin-bottom: 0px;
+                position: fixed;
+                text-align: center;
+                height: 67px;
+                width: 50vw;
+                left: 50vw;
+                right: 0%;
+                bottom: 0px;
+            }
+
+            #apply-for-job {
+                margin-bottom: 0px;
+                position: fixed;
+                text-align: center;
+                height: 67px;
+                width: 50vw;
+                left: 0%;
+                right: 0%;
+                bottom: 0px;
+            }
+
+            #apply-for-job:hover {
+                background-color: #7EBE00;
+                color: #1D252C;
+                margin-bottom: 0px;
+                position: fixed;
+                text-align: center;
+                height: 67px;
+                width: 50vw;
+                left: 0%;
+                right: 0%;
+                bottom: 0px;
+            }
+
+            /* Apply Modal CSS" */
+            #apply-modal {
+                background-color: #97D700;
+                color: #1D252C;
+                margin-bottom: 0px;
+                position: fixed;
+                text-align: center;
+                height: 67px;
+                width: 50vw;
+                left: 0%;
+                right: 0%;
+                bottom: 0px;
+            }
+
+            /* Apply Modal Hover" */
+            #apply-modal:hover {
+                background-color: #7EBE00;
+                color: #1D252C;
+                margin-bottom: 0px;
+                position: fixed;
+                text-align: center;
+                height: 67px;
+                width: 50vw;
+                left: 0%;
+                right: 0%;
+                bottom: 0px;
+            }
+
+            /* Report an Issue breaks on mobile */
+            #mobile-report-breaks {
+                display: block;
+            }
+
+        }
+    </style>
+
+
+
+<!--Container for footer-->
+<div class="ui inverted vertical footer segment" style="background: #1D252C;">
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            $('.menu .item').tab();
+            $('.ui.accordion').accordion();
+            $('.ui.dropdown').dropdown();
+            $('.message .close')
+                .on('click', function () {
+                    $(this)
+                        .closest('.message')
+                        .transition('fade')
+                    ;
+                })
+            ;
+        });
+    </script>
+    <div class="ui center aligned container">
+        <br>
+        <div class="ui stackable inverted divided grid">
+            <div class="three wide column">
+                <h4 class="ui inverted header">For Job Seekers</h4>
+                <div class="ui inverted link list">
+                    <a href="/" class="item">Find a Job</a>
+                    <a href="/users/profile/edit/" class="item">Get Matched to Companies</a>
+                    <a href="/companies/" class="item">Browse Organizations</a>
+                    <a href="https://techjobsforgood.com/remote-jobs/" class="item">Find a Remote Tech Job</a>
+                    <a href="https://techjobsforgood.com/impact-areas/" class="item">Our Impact Areas</a>
+                </div>
+            </div>
+            <div class="three wide column">
+                <h4 class="ui inverted header">For Companies</h4>
+                <div class="ui inverted link list">
+                    <a href="/jobs/new/" class="item" id="click-post-job-footer-link">Post a Job</a>
+                    <a href="/jobs/companies/create/" class="item">Create Company Profile</a>
+                    <a href="/users/search/" class="item">Search Candidate Database</a>
+                    <a href="/pricing/" class="item">Pricing</a>
+                    <!-- <a href="/blog/" class="item">Community Blog</a>-->
+                </div>
+            </div>
+            <div class="three wide column">
+                <h4 class="ui inverted header">Connect with Us</h4>
+                <div class="ui inverted link list">
+                    <a href="/about/" class="item">About Us</a>
+                    <a href="/events/" class="item">Upcoming Events</a>
+                    <a href="/blog/" class="item">Community Blog</a>
+                    <a href="https://www.linkedin.com/company/tech-jobs-for-good/" target="_blank"
+                       class="item" rel="noopener">LinkedIn</a>
+                    <a href="https://bsky.app/profile/techjobsforgood.bsky.social" target="_blank"
+                       class="item">Bluesky</a>
+                </div>
+            </div>
+            <div class="seven wide column">
+                <h4 class="ui inverted header">About Tech Jobs for Good</h4>
+                <p style="font-size: 1em;">Tech Jobs for Good helps mission-driven companies hire the best tech talent
+                    in the United States.</p>
+                <div class="ui large green buttons">
+                    <button onclick="window.location.href='/jobs/'" class="ui button"
+                            id="click-find-a-job-footer-button">Find a
+                        Job
+                    </button>
+                    <div class="or" style="z-index:0;"></div>
+                    <button onclick="window.location.href='/jobs/new/'" class="ui button"
+                            id="click-post-job-footer-button">Post a Job
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="ui inverted section divider"></div>
+        <a href="/" class="ui item">
+            <img src="/static/jobs/TJFG%20Logo_Stacked_DarkMode_RGB%201%20-%20no%20border.png"
+                 class="ui centered small image"
+                 alt="Tech Jobs for Good Logo">
+        </a>
+        <div class="ui horizontal inverted small divided link list">
+            <a class="item" href="/cdn-cgi/l/email-protection#aedddbdedec1dcdaeedacbcdc6c4c1ccddc8c1dcc9c1c1ca80cdc1c3">Contact Us</a>
+            <a class="item"
+               href="https://app.termly.io/document/terms-of-use-for-saas/01597699-ff1e-43b8-b193-eb4fff26f271"
+               target="_blank" rel="noopener">Terms and Conditions</a>
+            <a class="item" href="https://app.termly.io/document/privacy-policy/03839c01-7246-4617-9cc6-a300c34546fb"
+               target="_blank" rel="noopener">Privacy Policy</a>
+        </div>
+    </div>
+</div>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a62c131718c1c96f',t:'MTc5NjA2NTAxMg=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a62c131718c1c96f',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+<footer>
+
+    <!-- CSS -->
+    <style>
+        body {
+            background-color: #F2F4F4;
+        }
+
+        #click-find-a-job-footer-button {
+            background-color: #97D700;
+            color: #1D252C;
+            border-radius: 100px;
+        }
+
+        #click-find-a-job-footer-button:hover {
+            background-color: #7EBE00;
+            border-radius: 100px;
+        }
+
+        #click-post-job-footer-button {
+            background-color: #97D700;
+            color: #1D252C;
+            border-radius: 100px;
+        }
+
+        #click-post-job-footer-button:hover {
+            background-color: #7EBE00;
+            border-radius: 100px;
+        }
+
+        #click-post-job-header {
+            background-color: #97D700;
+            color: #1D252C;
+            border-radius: 100px;
+        }
+
+        #click-post-job-header:hover {
+            background-color: #7EBE00;
+            border-radius: 100px;
+        }
+    </style>
+
+
+    <!-- Non critical scripts-->
+
+    <!-- Start of Async Drift Code - don't run on mobile -->
+    <script defer>
+        function isMobile() {
+            return /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
+        }
+
+        if (!isMobile()) {
+//place script you don't want to run on mobile here
+            "use strict";
+
+            <!-- HelpScout -->
+            !function (e, t, n) {
+                function a() {
+                    var e = t.getElementsByTagName("script")[0], n = t.createElement("script");
+                    n.type = "text/javascript", n.async = !0, n.src = "https://beacon-v2.helpscout.net", e.parentNode.insertBefore(n, e)
+                }
+
+                if (e.Beacon = n = function (t, n, a) {
+                    e.Beacon.readyQueue.push({method: t, options: n, data: a})
+                }, n.readyQueue = [], "complete" === t.readyState) return a();
+                e.attachEvent ? e.attachEvent("onload", a) : e.addEventListener("load", a, !1)
+            }(window, document, window.Beacon || function () {
+            });
+            window.Beacon('init', '8596340c-3e4e-46ba-a7e3-56e56b18c538');
+
+        }
+    </script>
+    <!-- End of Async Drift Code -->
+
+
+    <!--Convertkit ten seconds on page only anonymous users-->
+    
+        <script defer data-uid="d8b9006888" src="https://tech-jobs-for-good.ck.page/d8b9006888/index.js"></script>
+    
+
+    <style>
+        @media only screen and (min-width: 990px) {
+            /* Logged out */
+            .community-bars {
+                display: none !important;
+            }
+
+            .job-seeker-bars {
+                display: none !important;
+            }
+
+            .employer-bars {
+                display: none !important;
+            }
+
+            /* Logged in - Job Seeker */
+            .jobs-bars {
+                display: none !important;
+            }
+
+            .profile-bars {
+                display: none !important;
+            }
+
+            /* Logged in - Employer */
+            .job-postings-bars {
+                display: none !important;
+            }
+
+            .candidates-bars {
+                display: none !important;
+            }
+
+            .employer-profile-bars {
+                display: none !important;
+            }
+
+        }
+
+        @media only screen and (min-width: 778px) and (max-width: 990px) {
+            /* Logged out */
+            #community-header-menu {
+                display: none;
+            }
+
+            .job-seeker-bars {
+                display: none !important;
+            }
+
+            .employer-bars {
+                display: none !important;
+            }
+
+            /* Logged in - Job Seeker */
+            #job-seeker-community-header-menu {
+                display: none;
+            }
+
+            .jobs-bars {
+                display: none !important;
+            }
+
+            .profile-bars {
+                display: none !important;
+            }
+
+            /* Logged in - Employer */
+            #employer-profile-header-menu {
+                display: none;
+            }
+
+            .job-postings-bars {
+                display: none !important;
+            }
+
+            .candidates-bars {
+                display: none !important;
+            }
+        }
+
+        @media only screen and (min-width: 440px) and (max-width: 778px) {
+            /* Logged out */
+            #community-header-menu {
+                display: none;
+            }
+
+            #job-seeker-header-menu {
+                display: none;
+            }
+
+            #employer-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Job Seeker */
+            #job-seeker-community-header-menu {
+                display: none;
+            }
+
+            #job-seeker-jobs-header-menu {
+                display: none;
+            }
+
+            #job-seeker-profile-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Employer */
+            #employer-profile-header-menu {
+                display: none;
+            }
+
+            #employer-job-postings-header-menu {
+                display: none;
+            }
+
+            #employer-candidates-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Premium Job Seeker */
+            #premium-menu-text {
+                display: none;
+            }
+
+            #premium-gem-header {
+                display: none;
+            }
+        }
+
+        @media only screen and (max-width: 440px) {
+            /* Logged out */
+            #community-header-menu {
+                display: none;
+            }
+
+            #job-seeker-header-menu {
+                display: none;
+            }
+
+            #employer-header-menu {
+                display: none;
+            }
+
+            #login-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Job Seeker */
+            #job-seeker-community-header-menu {
+                display: none;
+            }
+
+            #job-seeker-jobs-header-menu {
+                display: none;
+            }
+
+            #job-seeker-profile-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Employer */
+            #employer-profile-header-menu {
+                display: none;
+            }
+
+            #employer-job-postings-header-menu {
+                display: none;
+            }
+
+            #employer-candidates-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Premium Job Seeker */
+            #premium-menu-text {
+                display: none;
+            }
+
+            #premium-gem-header {
+                display: none;
+            }
+        }
+    </style>
+    <!--CSS Styles -->
+</footer>
+</html>

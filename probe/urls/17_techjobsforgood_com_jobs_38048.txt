@@ -1,0 +1,1192 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <!-- Load Jquery first -->
+    <script defer
+            src="https://code.jquery.com/jquery-3.4.0.min.js"
+            integrity="sha256-BJeo0qm959uMBGb65z40ejJYGSgR7REI4+CW1fNKwOg="
+            crossorigin="anonymous"></script>
+    <!-- <script defer src="https://cdnjs.cloudflare.com/ajax/libs/semantic-ui/2.4.1/semantic.min.js"></script>-->
+
+    <script defer
+            src="https://cdn.jsdelivr.net/combine/npm/semantic-ui@2.4.2/dist/components/accordion.min.js,npm/semantic-ui@2.4.2/dist/components/dimmer.min.js,npm/semantic-ui@2.4.2/dist/components/api.min.js,npm/semantic-ui@2.4.2/dist/components/checkbox.min.js,npm/semantic-ui@2.4.2/dist/components/dropdown.min.js,npm/semantic-ui@2.4.2/dist/components/form.min.js,npm/semantic-ui@2.4.2/dist/components/modal.min.js,npm/semantic-ui@2.4.2/dist/components/progress.min.js,npm/semantic-ui@2.4.2/dist/components/rating.min.js,npm/semantic-ui@2.4.2/dist/components/search.min.js,npm/semantic-ui@2.4.2/dist/components/sidebar.min.js,npm/semantic-ui@2.4.2/dist/components/site.min.js,npm/semantic-ui@2.4.2/dist/components/tab.min.js,npm/semantic-ui@2.4.2/dist/components/visibility.min.js,npm/semantic-ui@2.4.2/dist/components/transition.min.js"></script>
+
+    <!-- Google Tag Manager
+    <script>(function (w, d, s, l, i) {
+        w[l] = w[l] || [];
+        w[l].push({
+            'gtm.start':
+                new Date().getTime(), event: 'gtm.js'
+        });
+        var f = d.getElementsByTagName(s)[0],
+            j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : '';
+        j.async = true;
+        j.src =
+            'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+        f.parentNode.insertBefore(j, f);
+    })(window, document, 'script', 'dataLayer', 'GTM-P26SV22');</script>
+    End Google Tag Manager -->
+
+
+    <!-- Plausible analytics -->
+    <script defer data-domain="techjobsforgood.com"
+            src="https://plausible.io/js/script.outbound-links.tagged-events.js"></script>
+
+    <!-- / Plausible -->
+
+    <!-- Standard Meta -->
+    <meta charset="utf-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+
+    <!--Favicon
+    <link rel="icon"
+          type="image/x-icon"
+          href="/static/jobs/favicon.ico">-->
+
+    <link rel="icon" href="/static/jobs/svG.svg" type="image/svg+xml">
+
+    
+    <!-- HTML Meta Tags -->
+    <title>Lead Data Scientist, Forecasting at Guild | Tech Jobs for Good</title>
+
+    <!-- Google / Search Engine Tags -->
+    <meta itemprop="name" content="Lead Data Scientist, Forecasting at Guild">
+    
+        <meta name="description"
+              content="
+To thrive as a company and meet our impact goals, we must cultivate a culture of high-performance. You can read about our culture principles here.
+We know managers are often the single-largest dri…">
+    
+    
+        <meta itemprop="image" content="https://techjobsforgood-prod.s3.amazonaws.com/company_profile_photos/2a8587af-d384-44dd-9825-406e8915cf4b-20200626-220253.jpg">
+    
+
+    <!-- Facebook Meta Tags -->
+    <meta property="og:url" content="https://techjobsforgood.com/jobs/38048/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Lead Data Scientist, Forecasting at Guild">
+    
+        <meta name="og:description"
+              content="
+To thrive as a company and meet our impact goals, we must cultivate a culture of high-performance. You can read about our culture principles here.
+We know managers are often the single-largest dri…">
+    
+    
+        <meta property="og:image" content="https://techjobsforgood-prod.s3.amazonaws.com/company_profile_photos/2a8587af-d384-44dd-9825-406e8915cf4b-20200626-220253.jpg">
+    
+
+    <!-- Twitter Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Lead Data Scientist, Forecasting at Guild">
+    
+        <meta name="twitter:description"
+              content="
+To thrive as a company and meet our impact goals, we must cultivate a culture of high-performance. You can read about our culture principles here.
+We know managers are often the single-largest dri…">
+    
+    
+        <meta name="twitter:image" content="https://techjobsforgood-prod.s3.amazonaws.com/company_profile_photos/2a8587af-d384-44dd-9825-406e8915cf4b-20200626-220253.jpg">
+    
+
+    <!-- Meta Tags Generated via http://heymeta.com -->
+
+    
+        <link rel="canonical" href="https://techjobsforgood.com/jobs/38048/"/>
+    
+
+    <!-- Google Enriched Job Posting Info - SEO -->
+    <script type="application/ld+json">
+    {"@context": "http://schema.org/", "@type": "JobPosting", "datePosted": "2026-11-18", "description": "<div class=\"content-intro\">\r\n<p>To thrive as a company and meet our impact goals, we must cultivate a culture of high-performance. You can read about our culture principles <a href=\"https://guild.com/careers\" target=\"_blank\" rel=\"noopener\">here</a>.</p>\r\n<p>We know managers are often the single-largest driver of employee satisfaction and growth, and our talent is our biggest asset. Because of that, we&rsquo;ve identified consistent expectations for all of <a href=\"https://guild.com/careers/people-manager-expectations\">Guild&rsquo;s people managers</a> &mdash;&nbsp;helping you know what to expect from your experience here.</p>\r\n<p>If you are an Internal Candidate, please apply via our <a href=\"https://guild.com/internal_job_board\">Internal Job Board</a>.&nbsp;</p>\r\n<p>----</p>\r\n</div>\r\n<p>Guild is hiring a <strong>Lead Data Scientist, Forecasting</strong>&nbsp;to scale the impact of our Forecasting and Financial Analytics team. You'll own and improve critical components of our most complex and most important forecasting model &mdash; working inside a modern, modular forecasting system and experimentation framework to drive step-change improvements in how well we forecast clients' education benefit program.</p>\r\n<p>As a <strong>Lead Data Scientist, Forecasting</strong>, you will:</p>\r\n<ul>\r\n<li>Develop and improve the usage-based forecasting models for critical components of clients' education benefit with Guild, using advanced statistical and machine learning techniques.</li>\r\n<li>Raise forecast accuracy and shorten the monthly refresh cycle, using a backtesting and experimentation framework to test methodological changes with rigor. Build tooling and process to catch correctable model issues.</li>\r\n<li>Transfer modeling logic out of individual heads into well-structured, documented, tested code, building redundancy on a business-critical forecast.</li>\r\n<li>Partner cross-functionally with Analytics, Data Science, Data Engineering, Product, and Technology teams to improve the data, systems, and infrastructure the forecast depends on.</li>\r\n<li>Mentor and guide junior team members, fostering a culture of continuous learning and innovation.</li>\r\n<li>Produce insights, analyses, and recommendations to help internal stakeholders understand forecast drivers and the impact on client and internal business metrics.</li>\r\n</ul>\r\n<p>You are a strong fit for this role if you have:</p>\r\n<ul>\r\n<li>5+ years of total experience in analytics, data science, forecasting, or financial planning &amp; analysis.</li>\r\n<li>Strong experience with SQL and experience transforming and structuring large datasets into reusable formats.</li>\r\n<li>Proficiency in Python and/or R, with depth across time-series and machine learning forecasting methods and sound judgment about the tradeoffs among accuracy, interpretability, and stability.</li>\r\n<li>Experience operationalizing models &mdash; backtesting, validation, monitoring, drift detection, retraining &mdash; ideally on a platform such as Databricks with experiment tracking (e.g., MLflow).</li>\r\n<li>A track record of getting productive quickly in an existing codebase and improving it collaboratively.</li>\r\n<li>Experience with Looker, Tableau, Omni, or similar data visualization tool.</li>\r\n<li>Fluency with AI-assisted development tools such as Cursor, Claude Code, or similar coding agents.</li>\r\n<li>The ability to translate forecasts, including their uncertainty, into clear recommendations for non-technical stakeholders.</li>\r\n</ul>\r\n<p><em>We are committed to equal pay for equal work and believe in compensation transparency. All salary ranges are standardized nationwide and will not vary by region. This role offers a competitive total compensation package, including a base salary of $140,000 - $200,000 and stock options. Compensation offered will be based on a combination of factors such as experience, competencies, and internal equity.</em><br /><br /><strong>Posting Date</strong>: 10/26/26<br /><strong>*This role will stay open for a minimum of 3 days.</strong><br /><br /></p>\r\n<div class=\"content-conclusion\">\r\n<p>Guild partners with the country&rsquo;s most innovative employers, including Chipotle, Target, Walgreens, JPMorgan Chase, Hilton, Spectrum, PepsiCo, Tyson, and more, to build the talent needed for today and a resilient workforce for tomorrow. Guild helps employers identify, develop, and mobilize internal talent, enabling workers to gain skills for in-demand roles and companies to stay agile.&nbsp;</p>\r\n<p>By connecting employees to real-world learning, coaching, and career support, and providing companies with actionable talent insights, Guild transforms all talent into high-impact contributors and positions companies for long-term, sustainable growth. For more information, visit <a href=\"https://www.guild.com/\">https://www.guild.com</a>.</p>\r\n<p>Guild is a female-founded, certified B Corp. The company has been recognized by Fortune&rsquo;s Change the World list (2021, 2025), the Forbes Cloud 100 (2020&ndash;2025), Great Place to Work (2022&ndash;2025), CNBC&rsquo;s Disruptor 50 (2021&ndash;2024), TIME&rsquo;s 100 Most Influential Companies (2022), Inc.&rsquo;s Best-Led Companies (2021), Fast Company&rsquo;s World Changing Ideas (2020), and B Lab&rsquo;s Best for the World (2019), among many others.</p>\r\n<p>Guild is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. If you have a disability or special need that requires accommodation, please let your recruiter know. We currently offer the following benefits:</p>\r\n<ul>\r\n<li>Access to low-cost, high-quality health care options through Collective Health and Kaiser (due to coverage limitations, Kaiser is currently only available in CA &amp; CO)</li>\r\n<li>Access to a 401k to help save for the future</li>\r\n<li>Vacation policy to rest and recharge</li>\r\n<li>8 days of fully-paid sick leave, to take the time to heal and or recover</li>\r\n<li>Family-friendly benefits, including 12 weeks of parental leave for non-birthing parents and 18-20 weeks for birthing parents; 2-week ramp-up period for when employees return from a leave of 6 weeks or more; as well as employer-paid short-term and long-term disability, employer-sponsored life insurance, fertility and caregiving benefits.</li>\r\n<li>Well-rounded wellness benefits including free and low cost mental health resources and financial wellbeing support services</li>\r\n<li>Education benefits and tuition assistance to help your future development and growth</li>\r\n</ul>\r\n<p>Our home and headquarters in Denver, but some of our roles allow for remote work, allowing us to reach the best talent across the US. <strong>Please refer to the job location referenced below the job posting title to determine location.</strong> Roles based outside of our Denver office can sit in any of the following 32 states: AZ, CA, CO, CT, FL, GA, ID, IL, IN, KS, MA, MD, ME, MI, MN, MO, NC, NH, NJ, NV, NY, OH, OK, OR, PA, SC, TN, TX, UT, VA, WA, WI and Washington D.C. State locations and specifics are subject to change as our hiring requirements shift.&nbsp;<br /><br /></p>\r\n<h2><strong>PRIVACY NOTICE</strong></h2>\r\n<p>I understand that I am applying for employment with Guild and am being asked to provide information in connection with my application. I further understand that Guild gathers this information through a third-party service provider and that Guild may use other service providers to assist in the application process. Guild may share my information with such third-party service providers in connection with my application and for the start of employment.</p>\r\n<p>I understand and agree to Guild's use of my information in accordance with Guild's <a href=\"https://guild.com/privacy-policy\">Privacy Policy</a> and, for applicants that are residents of the State of California, <a class=\"c-link\" href=\"https://www.guild.com/california-applicant-privacy-notice/\" target=\"_blank\" rel=\"noopener\" data-stringify-link=\"https://www.guild.com/california-applicant-privacy-notice/\" data-sk=\"tooltip_parent\">Guild's Applicant Privacy Notice</a> and <a href=\"https://www.guild.com/california-applicant-privacy-notice/#ca-privacy-rights\">California Notice at Collection</a>.</p>\r\n</div>", "hiringOrganization": {"@type": "Organization", "name": "Guild", "sameAs": "https://www.guild.com/"}, "title": "Lead Data Scientist, Forecasting", "employmentType": "FULL_TIME", "validThrough": "2026-12-18", "baseSalary": {"@type": "MonetaryAmount", "currency": "USD", "value": {"@type": "QuantitativeValue", "minValue": 140000, "maxValue": 200000, "unitText": "YEAR"}}, "jobLocationType": "TELECOMMUTE", "applicantLocationRequirements": {"@type": "Country", "name": "USA"}}
+    </script>
+
+    <script type='text/javascript'
+            src='https://platform-api.sharethis.com/js/sharethis.js#property=5b93121491dd5500119062f1&product=inline-share-buttons'
+            async='async'></script>
+
+
+
+    
+        <link rel="canonical" href="https://techjobsforgood.com/jobs/38048/"/>
+    
+
+    <!-- Site Properties -->
+    
+
+    <!--Custom Styles-->
+    <style>
+        body {
+            background-color: #F2F4F4;
+        }
+
+        .overview {
+            background-color: #ffffff;
+            padding: 8px 15px 8px 15px;
+        }
+
+        .values {
+            padding: 0px 6px 0px 6px;
+        }
+
+        .posted {
+            padding: 8px 15px 8px 15px;
+        }
+
+        .impact-areas {
+            padding: 0px 6px 0px 6px;
+        }
+
+        .tech-stack {
+            padding: 0px 6px 0px 6px;
+        }
+
+        .sidebar {
+            padding: 80px 20px 40px 20px;
+        }
+
+        /* Save Job CSS" */
+        #save-job {
+            text-align: right;
+            float: right;
+            background-color: #FFFFFF;
+            color: #1D252C;
+            border: 2px solid #1D252C;
+            width: 120px;
+        }
+
+        /* Save Job Hover" */
+        #save-job:hover {
+            text-align: right;
+            float: right;
+            background-color: #D0D0CE;
+            color: #1D252C;
+            border: 2px solid #1D252C;
+            width: 120px;
+        }
+
+        @media only screen and (max-width: 1432px) {
+            .sidebar {
+                display: none;
+            }
+        }
+
+        
+        
+
+    </style>
+
+    <!-- Scripts to load last -->
+    <link rel="preload"
+          href="https://cdn.jsdelivr.net/combine/npm/semantic-ui@2.4.2/dist/components/container.min.css,npm/semantic-ui@2.4.2/dist/components/button.min.css,npm/semantic-ui@2.4.2/dist/components/card.min.css"
+          as="style" onload="this.onload=null;this.rel='stylesheet'"
+          media="handheld"/>
+
+    <noscript>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/semantic-ui@2.4.2/dist/semantic.min.css">
+    </noscript>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/semantic-ui@2.4.2/dist/semantic.min.css" media="screen"/>
+
+    <!-- Twitter universal website tag code
+    <script>
+        !function (e, t, n, s, u, a) {
+            e.twq || (s = e.twq = function () {
+                s.exe ? s.exe.apply(s, arguments) : s.queue.push(arguments);
+            }, s.version = '1.1', s.queue = [], u = t.createElement(n), u.async = !0, u.src = '//static.ads-twitter.com/uwt.js',
+                a = t.getElementsByTagName(n)[0], a.parentNode.insertBefore(u, a))
+        }(window, document, 'script');
+        // Insert Twitter Pixel ID and Standard Event data below
+        twq('init', 'o8j0b');
+        twq('track', 'PageView');
+    </script>
+    End Twitter universal website tag code -->
+
+    <!-- Tech Jobs for Good Branding Settings -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/jobs/TJFG_branding.css">
+
+    <script defer src="/static/jobs/js/base.js"></script>
+    
+    <script src="/static/js/job_posting.js"></script>
+    <script src="/static/js/my_applications.js"></script>
+
+</head>
+
+<body>
+
+<!-- Google Tag Manager (noscript)
+<noscript>
+    <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P26SV22"
+            height="0" width="0" style="display:none;visibility:hidden"></iframe>
+</noscript>
+ End Google Tag Manager (noscript) -->
+
+<div class="ui secondary container menu">
+    <a href="/" class="ui item" style="padding: 0px 0px 0px 0px;">
+        <img src="/static/jobs/Tech_Jobs_for_Good_Logo_Light_RGB.png" alt="Tech Jobs for Good Logo"
+             class="ui small image">
+    </a>
+    
+        <div class="ui dropdown item" id="job-seeker-header-menu">
+            For Job Seekers
+            <i class="dropdown icon"></i>
+            <div class="menu">
+                <a href="/jobs/" class="item">Browse Jobs</a>
+                <a href="/companies/" class="item">Browse Organizations</a>
+                <a href="/accounts/signup/" class="item">Get Matched to Companies</a>
+                <a href="/impact-areas/" class="item">About our Impact Areas</a>
+            </div>
+        </div>
+        <div class="ui dropdown item" id="employer-header-menu">
+            For Employers
+            <i class="dropdown icon"></i>
+            <div class="menu">
+                <a href="/jobs/new/" class="item" id="click-post-job-menu">Post a Job</a>
+                <a href="/jobs/companies/create" class="item">Create Employer Profile</a>
+                <a href="/pricing/" class="item">Pricing</a>
+            </div>
+        </div>
+        <div class="ui dropdown item" id="community-header-menu">
+            Community
+            <i class="dropdown icon"></i>
+            <div class="menu">
+                <a href="/events/" class="item">Events</a>
+                <a href="/blog/" class="item">Blog</a>
+                <a href="https://subscribe.page/s/937d3fc580" class="item">Subscribe to Newsletter</a>
+            </div>
+        </div>
+    
+
+
+    <div class="right menu">
+        <div class="item" id="login-header-menu">
+            
+                <a href="/accounts/login">Log In</a>
+            
+        </div>
+
+        
+
+        <div class="item">
+            
+                <a href="/pricing/" class="ui button" id="click-post-job-header">
+                    Post a Job
+                </a>
+            
+        </div>
+
+        <div class="ui dropdown right icon item">
+            <i class="bars icon"></i>
+            <div class="menu">
+                
+                    <div class="job-seeker-bars header" style="color: #0047BB;">
+                        For Job Seekers
+                    </div>
+                    <a href="/" class="job-seeker-bars item">Find a Job</a>
+                    <a href="/companies/" class="job-seeker-bars item">Browse Organizations</a>
+                    <a href="/users/profile/edit/" class="job-seeker-bars item">Get Matched to Companies</a>
+                    <a href="/impact-areas/" class="job-seeker-bars item">About our Impact Areas</a>
+
+                    <div class="job-seeker-bars divider"></div>
+
+
+                    <div class="employer-bars header" style="color: #0047BB;">
+                        For Employers
+                    </div>
+                    <a href="/jobs/new/" class="employer-bars item" id="click-post-job-burger-menu">Post a Job</a>
+                    <a href="/jobs/companies/create" class="employer-bars item">Create Employer Profile</a>
+                    <a href="/pricing/" class="employer-bars item">Pricing</a>
+
+                    <div class="employer-bars divider"></div>
+                
+
+                
+
+                
+
+
+                <div class="community-bars header" style="color: #0047BB;">
+                    Community
+                </div>
+                <a href="/events/" class="community-bars item">Events</a>
+                <a href="/blog/" class="community-bars item">Blog</a>
+
+                <div class="community-bars divider"></div>
+
+                <div class="header" style="color: #0047BB;">
+                    Account
+                </div>
+
+                
+                    <a href="/accounts/signup/" class="item">Create Account</a>
+                    <a href="/accounts/login/" class="item">Log In</a>
+                
+            </div>
+        </div>
+    </div>
+</div>
+
+<div></div>
+
+<!--Load content here-->
+
+    
+
+    <!--Container-->
+    <div class="ui container">
+
+        
+
+        
+
+        <div class="ui segments overview"
+             >
+            <!--Container for job description-->
+            <div class="ui description">
+                <div class="content">
+
+                    <h1 id="enter-email" itemprop="title">Lead Data Scientist, Forecasting
+                        
+                            <button id="save-job" class="ui large right aligned button plausible-event-name=Save+Job"
+                                    onclick="location.href='/accounts/signup/?add_saved_job=38048';"
+                                    style="float:right;">
+                                <i class="heart outline icon"></i>Save
+                            </button>
+                        
+                    </h1>
+                    
+                        <div class="ui accordion">
+                            <div class="title">
+                                <button id="apply-modal" 
+                                        onClick="this.style.visibility= 'hidden';window.location.href='#enter-email';"
+                                        class="positive large fluid ui button  plausible-event-name=Apply+to+Job">Apply
+                                </button>
+                            </div>
+                            <div class="content">
+                                <p class="transition hidden">
+                                <div class="ui message">
+                                    <div class="header">
+                                        To apply for this job please <a href="/accounts/signup">sign in</a> or
+                                        enter your email below.
+                                    </div>
+                                </div>
+                                <div class="ui form">
+                                    <form method="POST" class="JobApplicationInterest">
+                                        <input type="hidden" name="csrfmiddlewaretoken" value="4ganTxlAeLNBh89CeXgOcGtfXwFaq7zlCD6p7LhsqNcq1c8HLVOFtYJbOwTqBCrk">
+                                        <div class="fieldWrapper field required">
+                                            
+                                            <label for="id_email">Email:</label>
+                                            <input type="email" name="email" maxlength="254" required id="id_email">
+                                        </div>
+                                        <button id="apply-for-job" name="job_interest_form" type="submit"
+                                                
+                                                class="positive large fluid ui button plausible-event-name=Apply+to+Job">
+                                            Apply
+                                            for
+                                            job
+                                        </button>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    
+                    <p class="lh-copy">
+                        
+                            <a href="/companies/guild-education?ref=jp-38048"
+                               itemprop="company_name" class="link dim near-black fw5 company-link">
+                                Guild</a>
+                        
+                        ·
+                        <span itemprop="jobLocation">Denver, CO</span>
+                    </p>
+
+                    
+                        <div class="ui violet label" style="margin-top: 4px;">Data + Analytics</div>
+                    
+
+                    
+                        
+                            <div class="ui label"
+                                 style="background-color: #0047BB;color: #F1F1F1;margin-top: 4px;">Education</div>
+                        
+                            <div class="ui label"
+                                 style="background-color: #0047BB;color: #F1F1F1;margin-top: 4px;">Poverty Alleviation &amp; Economic Development</div>
+                        
+                    
+
+                    
+                        <div class="ui green basic label" style="margin-top: 4px;">
+                            $140,000 -
+                            $200,000
+                            
+                                Per Year
+                            
+                        </div>
+                    
+
+                    
+
+                    <span itemprop="datePosted" class="f6">Posted 2 weeks ago</span>
+
+                    
+                        <p></p>
+                        <div>
+                            
+                                <div class="ui basic blue label" style="margin-top: 4px;">Tableau</div>
+                            
+                                <div class="ui basic blue label" style="margin-top: 4px;">Data Science</div>
+                            
+                                <div class="ui basic blue label" style="margin-top: 4px;">Python</div>
+                            
+                                <div class="ui basic blue label" style="margin-top: 4px;">SQL</div>
+                            
+                                <div class="ui basic blue label" style="margin-top: 4px;">Machine Learning</div>
+                            
+                        </div>
+                    
+
+                    <!--Report an Issue-->
+                    <div id="mobile-report-breaks" style="display: none;">
+                        <br><br>
+                    </div>
+                    <div style="display: flex; justify-content: flex-end; gap: 1em; margin-top: 0.5em;">
+                        <a href="https://forms.gle/EQYq2ujq2JGMZnEbA" target="_blank" id="report-an-issue"
+                           style="float: right;padding-right: 20px;margin-top: -20px;"><u>Report an Issue</u></a>
+
+                        
+                    </div>
+
+                    
+
+                    
+
+
+                    <div class="ui divider"></div>
+
+                    <div class="w-100 w-60-l db pl5-l">
+                        
+
+                        <div itemprop="description" class="f5 lh-copy">
+                            
+                                <div class="content-intro">
+<p>To thrive as a company and meet our impact goals, we must cultivate a culture of high-performance. You can read about our culture principles <a href="https://guild.com/careers" target="_blank" rel="noopener">here</a>.</p>
+<p>We know managers are often the single-largest driver of employee satisfaction and growth, and our talent is our biggest asset. Because of that, we&rsquo;ve identified consistent expectations for all of <a href="https://guild.com/careers/people-manager-expectations">Guild&rsquo;s people managers</a> &mdash;&nbsp;helping you know what to expect from your experience here.</p>
+<p>If you are an Internal Candidate, please apply via our <a href="https://guild.com/internal_job_board">Internal Job Board</a>.&nbsp;</p>
+<p>----</p>
+</div>
+<p>Guild is hiring a <strong>Lead Data Scientist, Forecasting</strong>&nbsp;to scale the impact of our Forecasting and Financial Analytics team. You'll own and improve critical components of our most complex and most important forecasting model &mdash; working inside a modern, modular forecasting system and experimentation framework to drive step-change improvements in how well we forecast clients' education benefit program.</p>
+<p>As a <strong>Lead Data Scientist, Forecasting</strong>, you will:</p>
+<ul>
+<li>Develop and improve the usage-based forecasting models for critical components of clients' education benefit with Guild, using advanced statistical and machine learning techniques.</li>
+<li>Raise forecast accuracy and shorten the monthly refresh cycle, using a backtesting and experimentation framework to test methodological changes with rigor. Build tooling and process to catch correctable model issues.</li>
+<li>Transfer modeling logic out of individual heads into well-structured, documented, tested code, building redundancy on a business-critical forecast.</li>
+<li>Partner cross-functionally with Analytics, Data Science, Data Engineering, Product, and Technology teams to improve the data, systems, and infrastructure the forecast depends on.</li>
+<li>Mentor and guide junior team members, fostering a culture of continuous learning and innovation.</li>
+<li>Produce insights, analyses, and recommendations to help internal stakeholders understand forecast drivers and the impact on client and internal business metrics.</li>
+</ul>
+<p>You are a strong fit for this role if you have:</p>
+<ul>
+<li>5+ years of total experience in analytics, data science, forecasting, or financial planning &amp; analysis.</li>
+<li>Strong experience with SQL and experience transforming and structuring large datasets into reusable formats.</li>
+<li>Proficiency in Python and/or R, with depth across time-series and machine learning forecasting methods and sound judgment about the tradeoffs among accuracy, interpretability, and stability.</li>
+<li>Experience operationalizing models &mdash; backtesting, validation, monitoring, drift detection, retraining &mdash; ideally on a platform such as Databricks with experiment tracking (e.g., MLflow).</li>
+<li>A track record of getting productive quickly in an existing codebase and improving it collaboratively.</li>
+<li>Experience with Looker, Tableau, Omni, or similar data visualization tool.</li>
+<li>Fluency with AI-assisted development tools such as Cursor, Claude Code, or similar coding agents.</li>
+<li>The ability to translate forecasts, including their uncertainty, into clear recommendations for non-technical stakeholders.</li>
+</ul>
+<p><em>We are committed to equal pay for equal work and believe in compensation transparency. All salary ranges are standardized nationwide and will not vary by region. This role offers a competitive total compensation package, including a base salary of $140,000 - $200,000 and stock options. Compensation offered will be based on a combination of factors such as experience, competencies, and internal equity.</em><br /><br /><strong>Posting Date</strong>: 10/26/26<br /><strong>*This role will stay open for a minimum of 3 days.</strong><br /><br /></p>
+<div class="content-conclusion">
+<p>Guild partners with the country&rsquo;s most innovative employers, including Chipotle, Target, Walgreens, JPMorgan Chase, Hilton, Spectrum, PepsiCo, Tyson, and more, to build the talent needed for today and a resilient workforce for tomorrow. Guild helps employers identify, develop, and mobilize internal talent, enabling workers to gain skills for in-demand roles and companies to stay agile.&nbsp;</p>
+<p>By connecting employees to real-world learning, coaching, and career support, and providing companies with actionable talent insights, Guild transforms all talent into high-impact contributors and positions companies for long-term, sustainable growth. For more information, visit <a href="https://www.guild.com/">https://www.guild.com</a>.</p>
+<p>Guild is a female-founded, certified B Corp. The company has been recognized by Fortune&rsquo;s Change the World list (2021, 2025), the Forbes Cloud 100 (2020&ndash;2025), Great Place to Work (2022&ndash;2025), CNBC&rsquo;s Disruptor 50 (2021&ndash;2024), TIME&rsquo;s 100 Most Influential Companies (2022), Inc.&rsquo;s Best-Led Companies (2021), Fast Company&rsquo;s World Changing Ideas (2020), and B Lab&rsquo;s Best for the World (2019), among many others.</p>
+<p>Guild is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. If you have a disability or special need that requires accommodation, please let your recruiter know. We currently offer the following benefits:</p>
+<ul>
+<li>Access to low-cost, high-quality health care options through Collective Health and Kaiser (due to coverage limitations, Kaiser is currently only available in CA &amp; CO)</li>
+<li>Access to a 401k to help save for the future</li>
+<li>Vacation policy to rest and recharge</li>
+<li>8 days of fully-paid sick leave, to take the time to heal and or recover</li>
+<li>Family-friendly benefits, including 12 weeks of parental leave for non-birthing parents and 18-20 weeks for birthing parents; 2-week ramp-up period for when employees return from a leave of 6 weeks or more; as well as employer-paid short-term and long-term disability, employer-sponsored life insurance, fertility and caregiving benefits.</li>
+<li>Well-rounded wellness benefits including free and low cost mental health resources and financial wellbeing support services</li>
+<li>Education benefits and tuition assistance to help your future development and growth</li>
+</ul>
+<p>Our home and headquarters in Denver, but some of our roles allow for remote work, allowing us to reach the best talent across the US. <strong>Please refer to the job location referenced below the job posting title to determine location.</strong> Roles based outside of our Denver office can sit in any of the following 32 states: AZ, CA, CO, CT, FL, GA, ID, IL, IN, KS, MA, MD, ME, MI, MN, MO, NC, NH, NJ, NV, NY, OH, OK, OR, PA, SC, TN, TX, UT, VA, WA, WI and Washington D.C. State locations and specifics are subject to change as our hiring requirements shift.&nbsp;<br /><br /></p>
+<h2><strong>PRIVACY NOTICE</strong></h2>
+<p>I understand that I am applying for employment with Guild and am being asked to provide information in connection with my application. I further understand that Guild gathers this information through a third-party service provider and that Guild may use other service providers to assist in the application process. Guild may share my information with such third-party service providers in connection with my application and for the start of employment.</p>
+<p>I understand and agree to Guild's use of my information in accordance with Guild's <a href="https://guild.com/privacy-policy">Privacy Policy</a> and, for applicants that are residents of the State of California, <a class="c-link" href="https://www.guild.com/california-applicant-privacy-notice/" target="_blank" rel="noopener" data-stringify-link="https://www.guild.com/california-applicant-privacy-notice/" data-sk="tooltip_parent">Guild's Applicant Privacy Notice</a> and <a href="https://www.guild.com/california-applicant-privacy-notice/#ca-privacy-rights">California Notice at Collection</a>.</p>
+</div>
+                            
+                            <!--
+                                <div class="ui accordion">
+                                    <div class="title">
+                                        <button id="apply-modal" onClick="this.style.visibility= 'hidden';"
+                                                class="positive large fluid ui button">Apply
+                                        </button>
+                                    </div>
+                                    <div class="content">
+                                        <p class="transition hidden">
+                                        <div class="ui message">
+                                            <div class="header">
+                                                To apply for this job please <a href="/accounts/signup">sign in</a> or
+                                                enter your email below.
+                                            </div>
+                                        </div>
+                                        <div class="ui form">
+                                            <form method="POST" class="JobApplicationInterest">
+                                                <input type="hidden" name="csrfmiddlewaretoken" value="4ganTxlAeLNBh89CeXgOcGtfXwFaq7zlCD6p7LhsqNcq1c8HLVOFtYJbOwTqBCrk">
+                                                <div class="fieldWrapper field required">
+                                                    
+                                                    <label for="id_email">Email:</label>
+                                                    <input type="email" name="email" maxlength="254" required id="id_email">
+                                                </div>
+                                                <button id="apply-for-job" name="job_interest_form" type="submit"
+                                                        class="positive large fluid ui button">Apply
+                                                    for
+                                                    job
+                                                </button>
+                                            </form>
+                                        </div>
+                                    </div>
+                                </div>
+                            -->
+                        </div>
+                    </div>
+                    <!--<button itemprop="apply later" class="orange large fluid ui button">Apply later</button>
+                    <button itemprop="send to a friend" class="blue large fluid ui button">Send to a friend</button>-->
+                </div>
+
+                <!---->
+
+                <!---->
+            </div>
+        </div>
+
+        
+            <div class="ui relaxed divided list">
+                <h3>Related Jobs</h3>
+                <div class="item">
+                    <div class="content">
+                        <a href="/jobs/37365?ref=rel-38048" class="header">Strada Education Foundation Internship: Clear Outcomes and Data Science Intern
+                            - Strada Education Foundation</a>
+                        <div class="description">Washington, DC - Posted 1 month ago</div>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="content">
+                        <a href="/jobs/36741?ref=rel-38048" class="header">Senior Researcher
+                            - Strada Education Foundation</a>
+                        <div class="description">Washington, DC - Posted 1 month ago</div>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="content">
+                        <a href="/jobs/36817?ref=rel-38048" class="header">Director, Data &amp; Democracy Research Initiative
+                            - The University of Chicago</a>
+                        <div class="description">Chicago, IL - Posted 1 month ago</div>
+                    </div>
+                </div>
+            </div>
+
+        
+
+        
+            
+
+            
+                <a href="https://techjobsforgood.com/city/denver-co/">View more
+                    open tech jobs in Denver, CO</a>  <br>
+            
+
+            
+
+            
+                <div class="ui attached teal message" style="z-index: -1;">
+                    <div class="header"> Be the first to see new Lead Data Scientist, Forecasting jobs</div>
+                    <p> Save this search to get an email when new jobs match this search.</p>
+                    <a class="ui white button" name="create-alert" id="save-search"
+                       href="/accounts/signup/?add_search_term=Lead Data Scientist, Forecasting">
+                        <i class="bell outline icon"></i>
+                        Create Email Alert
+                    </a>
+                </div>
+            
+        
+
+        <div class="ui hidden divider">
+        </div>
+
+        <div class="ui centered item">
+            <script async data-uid="1c13270b52"
+                    src="https://tech-jobs-for-good.ck.page/1c13270b52/index.js"></script>
+        </div>
+
+    </div>
+
+
+    <input type="hidden" name="csrfmiddlewaretoken" value="4ganTxlAeLNBh89CeXgOcGtfXwFaq7zlCD6p7LhsqNcq1c8HLVOFtYJbOwTqBCrk">
+    <script type="text/javascript">
+        document.addEventListener("DOMContentLoaded", function () {
+            var csrftoken = jQuery("[name=csrfmiddlewaretoken]").val();
+            $.ajaxSetup({
+                beforeSend: function (xhr, settings) {
+                    if (!this.crossDomain) {
+                        xhr.setRequestHeader("X-CSRFToken", csrftoken);
+                    }
+                }
+            });
+
+            $("#apply-for-job").on("click", function (event) {
+                console.log("applied");
+
+                $.ajax({
+                    'type': 'POST',
+                    'url': '/jobs/38048/',
+                    'contentType': 'application/JSON',
+                    'data': {'job_id': 38048},
+                    'async': true
+                }).always(function () {
+                    console.log("always");
+                }).done(function () {
+                    console.log("done");
+                }).fail(function () {
+                    console.log("fail");
+                })
+                
+                    window.open('https://guild.com/open-positions-at-guild?gh_jid=8095504&gh_src=TechJobsforGood', target = '_blank');
+                
+            });
+
+            // Save Job Toggle
+            $("#save-job").on("click", function (event) {
+
+                var saveButton = document.getElementById('save-job');
+
+                if (saveButton.innerText == "Save") {
+                    saveButton.innerText = '';
+                    saveButton.innerHTML = '<i class="heart icon" style="color: #FF595A;"></i>Saved';
+                    //saveButton.children[0].className = 'heart icon';
+                    //saveButton.innerText = 'Job Saved';
+
+                    $.ajax({
+                        'type': 'POST',
+                        'url': '/jobs/save-job-webhook/38048/',
+                        'contentType': 'application/JSON',
+                        'data': jQuery.param({
+                            job_id: 38048
+                        }),
+                        'async': true
+                    }).always(function () {
+                        console.log("always");
+                    }).done(function () {
+                        console.log("done");
+                    }).fail(function () {
+                        console.log("fail");
+                    });
+                    console.log("job saved");
+                } else {
+                    saveButton.innerText = '';
+                    saveButton.innerHTML = '<i class="heart outline icon"></i>Save';
+                    //saveButton.children[0].className = 'heart outline icon';
+                    //saveButton.innerText = 'Save Job';
+                    $.ajax({
+                        'type': 'POST',
+                        'url': '/jobs/save-job-webhook/38048/',
+                        'contentType': 'application/JSON',
+                        'data': jQuery.param({
+                            job_id: 38048
+                        }),
+                        'async': true
+                    }).always(function () {
+                        console.log("always");
+                    }).done(function () {
+                        console.log("done");
+                    }).fail(function () {
+                        console.log("fail");
+                    });
+                    console.log("job unsaved");
+                }
+
+            })
+            ;
+        })
+        ;
+    </script>
+
+    <style>
+
+        /* Apply for Job CSS" */
+        #apply-for-job {
+            background-color: #97D700;
+            color: #1D252C;
+            width: 120px;
+            float: right;
+        }
+
+        /* Apply for Job Hover" */
+        #apply-for-job:hover {
+            background-color: #7EBE00;
+            color: #1D252C;
+            width: 120px;
+            float: right;
+        }
+
+        /* Apply Modal CSS" */
+        #apply-modal {
+            background-color: #97D700;
+            color: #1D252C;
+            width: 120px;
+            float: right;
+        }
+
+        /* Apply Modal Hover" */
+        #apply-modal:hover {
+            background-color: #7EBE00;
+            color: #1D252C;
+            width: 120px;
+            float: right;
+        }
+
+        @media only screen and (min-width: 0px) and (max-width: 520px) {
+            /* put your css styles in here */
+            /* Save Job CSS" */
+            #save-job {
+                color: #1D252C;
+                margin-bottom: 0px;
+                position: fixed;
+                text-align: center;
+                height: 67px;
+                width: 50vw;
+                left: 50vw;
+                right: 0%;
+                bottom: 0px;
+            }
+
+            #save-job:hover {
+                color: #1D252C;
+                margin-bottom: 0px;
+                position: fixed;
+                text-align: center;
+                height: 67px;
+                width: 50vw;
+                left: 50vw;
+                right: 0%;
+                bottom: 0px;
+            }
+
+            #apply-for-job {
+                margin-bottom: 0px;
+                position: fixed;
+                text-align: center;
+                height: 67px;
+                width: 50vw;
+                left: 0%;
+                right: 0%;
+                bottom: 0px;
+            }
+
+            #apply-for-job:hover {
+                background-color: #7EBE00;
+                color: #1D252C;
+                margin-bottom: 0px;
+                position: fixed;
+                text-align: center;
+                height: 67px;
+                width: 50vw;
+                left: 0%;
+                right: 0%;
+                bottom: 0px;
+            }
+
+            /* Apply Modal CSS" */
+            #apply-modal {
+                background-color: #97D700;
+                color: #1D252C;
+                margin-bottom: 0px;
+                position: fixed;
+                text-align: center;
+                height: 67px;
+                width: 50vw;
+                left: 0%;
+                right: 0%;
+                bottom: 0px;
+            }
+
+            /* Apply Modal Hover" */
+            #apply-modal:hover {
+                background-color: #7EBE00;
+                color: #1D252C;
+                margin-bottom: 0px;
+                position: fixed;
+                text-align: center;
+                height: 67px;
+                width: 50vw;
+                left: 0%;
+                right: 0%;
+                bottom: 0px;
+            }
+
+            /* Report an Issue breaks on mobile */
+            #mobile-report-breaks {
+                display: block;
+            }
+
+        }
+    </style>
+
+
+
+<!--Container for footer-->
+<div class="ui inverted vertical footer segment" style="background: #1D252C;">
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            $('.menu .item').tab();
+            $('.ui.accordion').accordion();
+            $('.ui.dropdown').dropdown();
+            $('.message .close')
+                .on('click', function () {
+                    $(this)
+                        .closest('.message')
+                        .transition('fade')
+                    ;
+                })
+            ;
+        });
+    </script>
+    <div class="ui center aligned container">
+        <br>
+        <div class="ui stackable inverted divided grid">
+            <div class="three wide column">
+                <h4 class="ui inverted header">For Job Seekers</h4>
+                <div class="ui inverted link list">
+                    <a href="/" class="item">Find a Job</a>
+                    <a href="/users/profile/edit/" class="item">Get Matched to Companies</a>
+                    <a href="/companies/" class="item">Browse Organizations</a>
+                    <a href="https://techjobsforgood.com/remote-jobs/" class="item">Find a Remote Tech Job</a>
+                    <a href="https://techjobsforgood.com/impact-areas/" class="item">Our Impact Areas</a>
+                </div>
+            </div>
+            <div class="three wide column">
+                <h4 class="ui inverted header">For Companies</h4>
+                <div class="ui inverted link list">
+                    <a href="/jobs/new/" class="item" id="click-post-job-footer-link">Post a Job</a>
+                    <a href="/jobs/companies/create/" class="item">Create Company Profile</a>
+                    <a href="/users/search/" class="item">Search Candidate Database</a>
+                    <a href="/pricing/" class="item">Pricing</a>
+                    <!-- <a href="/blog/" class="item">Community Blog</a>-->
+                </div>
+            </div>
+            <div class="three wide column">
+                <h4 class="ui inverted header">Connect with Us</h4>
+                <div class="ui inverted link list">
+                    <a href="/about/" class="item">About Us</a>
+                    <a href="/events/" class="item">Upcoming Events</a>
+                    <a href="/blog/" class="item">Community Blog</a>
+                    <a href="https://www.linkedin.com/company/tech-jobs-for-good/" target="_blank"
+                       class="item" rel="noopener">LinkedIn</a>
+                    <a href="https://bsky.app/profile/techjobsforgood.bsky.social" target="_blank"
+                       class="item">Bluesky</a>
+                </div>
+            </div>
+            <div class="seven wide column">
+                <h4 class="ui inverted header">About Tech Jobs for Good</h4>
+                <p style="font-size: 1em;">Tech Jobs for Good helps mission-driven companies hire the best tech talent
+                    in the United States.</p>
+                <div class="ui large green buttons">
+                    <button onclick="window.location.href='/jobs/'" class="ui button"
+                            id="click-find-a-job-footer-button">Find a
+                        Job
+                    </button>
+                    <div class="or" style="z-index:0;"></div>
+                    <button onclick="window.location.href='/jobs/new/'" class="ui button"
+                            id="click-post-job-footer-button">Post a Job
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="ui inverted section divider"></div>
+        <a href="/" class="ui item">
+            <img src="/static/jobs/TJFG%20Logo_Stacked_DarkMode_RGB%201%20-%20no%20border.png"
+                 class="ui centered small image"
+                 alt="Tech Jobs for Good Logo">
+        </a>
+        <div class="ui horizontal inverted small divided link list">
+            <a class="item" href="/cdn-cgi/l/email-protection#a5d6d0d5d5cad7d1e5d1c0c6cdcfcac7d6c3cad7c2cacac18bc6cac8">Contact Us</a>
+            <a class="item"
+               href="https://app.termly.io/document/terms-of-use-for-saas/01597699-ff1e-43b8-b193-eb4fff26f271"
+               target="_blank" rel="noopener">Terms and Conditions</a>
+            <a class="item" href="https://app.termly.io/document/privacy-policy/03839c01-7246-4617-9cc6-a300c34546fb"
+               target="_blank" rel="noopener">Privacy Policy</a>
+        </div>
+    </div>
+</div>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a62c131a1e5ec96f',t:'MTc5NjA2NTAxMg=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a62c131a1e5ec96f',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+<footer>
+
+    <!-- CSS -->
+    <style>
+        body {
+            background-color: #F2F4F4;
+        }
+
+        #click-find-a-job-footer-button {
+            background-color: #97D700;
+            color: #1D252C;
+            border-radius: 100px;
+        }
+
+        #click-find-a-job-footer-button:hover {
+            background-color: #7EBE00;
+            border-radius: 100px;
+        }
+
+        #click-post-job-footer-button {
+            background-color: #97D700;
+            color: #1D252C;
+            border-radius: 100px;
+        }
+
+        #click-post-job-footer-button:hover {
+            background-color: #7EBE00;
+            border-radius: 100px;
+        }
+
+        #click-post-job-header {
+            background-color: #97D700;
+            color: #1D252C;
+            border-radius: 100px;
+        }
+
+        #click-post-job-header:hover {
+            background-color: #7EBE00;
+            border-radius: 100px;
+        }
+    </style>
+
+
+    <!-- Non critical scripts-->
+
+    <!-- Start of Async Drift Code - don't run on mobile -->
+    <script defer>
+        function isMobile() {
+            return /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
+        }
+
+        if (!isMobile()) {
+//place script you don't want to run on mobile here
+            "use strict";
+
+            <!-- HelpScout -->
+            !function (e, t, n) {
+                function a() {
+                    var e = t.getElementsByTagName("script")[0], n = t.createElement("script");
+                    n.type = "text/javascript", n.async = !0, n.src = "https://beacon-v2.helpscout.net", e.parentNode.insertBefore(n, e)
+                }
+
+                if (e.Beacon = n = function (t, n, a) {
+                    e.Beacon.readyQueue.push({method: t, options: n, data: a})
+                }, n.readyQueue = [], "complete" === t.readyState) return a();
+                e.attachEvent ? e.attachEvent("onload", a) : e.addEventListener("load", a, !1)
+            }(window, document, window.Beacon || function () {
+            });
+            window.Beacon('init', '8596340c-3e4e-46ba-a7e3-56e56b18c538');
+
+        }
+    </script>
+    <!-- End of Async Drift Code -->
+
+
+    <!--Convertkit ten seconds on page only anonymous users-->
+    
+        <script defer data-uid="d8b9006888" src="https://tech-jobs-for-good.ck.page/d8b9006888/index.js"></script>
+    
+
+    <style>
+        @media only screen and (min-width: 990px) {
+            /* Logged out */
+            .community-bars {
+                display: none !important;
+            }
+
+            .job-seeker-bars {
+                display: none !important;
+            }
+
+            .employer-bars {
+                display: none !important;
+            }
+
+            /* Logged in - Job Seeker */
+            .jobs-bars {
+                display: none !important;
+            }
+
+            .profile-bars {
+                display: none !important;
+            }
+
+            /* Logged in - Employer */
+            .job-postings-bars {
+                display: none !important;
+            }
+
+            .candidates-bars {
+                display: none !important;
+            }
+
+            .employer-profile-bars {
+                display: none !important;
+            }
+
+        }
+
+        @media only screen and (min-width: 778px) and (max-width: 990px) {
+            /* Logged out */
+            #community-header-menu {
+                display: none;
+            }
+
+            .job-seeker-bars {
+                display: none !important;
+            }
+
+            .employer-bars {
+                display: none !important;
+            }
+
+            /* Logged in - Job Seeker */
+            #job-seeker-community-header-menu {
+                display: none;
+            }
+
+            .jobs-bars {
+                display: none !important;
+            }
+
+            .profile-bars {
+                display: none !important;
+            }
+
+            /* Logged in - Employer */
+            #employer-profile-header-menu {
+                display: none;
+            }
+
+            .job-postings-bars {
+                display: none !important;
+            }
+
+            .candidates-bars {
+                display: none !important;
+            }
+        }
+
+        @media only screen and (min-width: 440px) and (max-width: 778px) {
+            /* Logged out */
+            #community-header-menu {
+                display: none;
+            }
+
+            #job-seeker-header-menu {
+                display: none;
+            }
+
+            #employer-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Job Seeker */
+            #job-seeker-community-header-menu {
+                display: none;
+            }
+
+            #job-seeker-jobs-header-menu {
+                display: none;
+            }
+
+            #job-seeker-profile-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Employer */
+            #employer-profile-header-menu {
+                display: none;
+            }
+
+            #employer-job-postings-header-menu {
+                display: none;
+            }
+
+            #employer-candidates-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Premium Job Seeker */
+            #premium-menu-text {
+                display: none;
+            }
+
+            #premium-gem-header {
+                display: none;
+            }
+        }
+
+        @media only screen and (max-width: 440px) {
+            /* Logged out */
+            #community-header-menu {
+                display: none;
+            }
+
+            #job-seeker-header-menu {
+                display: none;
+            }
+
+            #employer-header-menu {
+                display: none;
+            }
+
+            #login-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Job Seeker */
+            #job-seeker-community-header-menu {
+                display: none;
+            }
+
+            #job-seeker-jobs-header-menu {
+                display: none;
+            }
+
+            #job-seeker-profile-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Employer */
+            #employer-profile-header-menu {
+                display: none;
+            }
+
+            #employer-job-postings-header-menu {
+                display: none;
+            }
+
+            #employer-candidates-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Premium Job Seeker */
+            #premium-menu-text {
+                display: none;
+            }
+
+            #premium-gem-header {
+                display: none;
+            }
+        }
+    </style>
+    <!--CSS Styles -->
+</footer>
+</html>

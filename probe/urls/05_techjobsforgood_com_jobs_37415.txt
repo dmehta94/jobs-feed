@@ -1,0 +1,1424 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <!-- Load Jquery first -->
+    <script defer
+            src="https://code.jquery.com/jquery-3.4.0.min.js"
+            integrity="sha256-BJeo0qm959uMBGb65z40ejJYGSgR7REI4+CW1fNKwOg="
+            crossorigin="anonymous"></script>
+    <!-- <script defer src="https://cdnjs.cloudflare.com/ajax/libs/semantic-ui/2.4.1/semantic.min.js"></script>-->
+
+    <script defer
+            src="https://cdn.jsdelivr.net/combine/npm/semantic-ui@2.4.2/dist/components/accordion.min.js,npm/semantic-ui@2.4.2/dist/components/dimmer.min.js,npm/semantic-ui@2.4.2/dist/components/api.min.js,npm/semantic-ui@2.4.2/dist/components/checkbox.min.js,npm/semantic-ui@2.4.2/dist/components/dropdown.min.js,npm/semantic-ui@2.4.2/dist/components/form.min.js,npm/semantic-ui@2.4.2/dist/components/modal.min.js,npm/semantic-ui@2.4.2/dist/components/progress.min.js,npm/semantic-ui@2.4.2/dist/components/rating.min.js,npm/semantic-ui@2.4.2/dist/components/search.min.js,npm/semantic-ui@2.4.2/dist/components/sidebar.min.js,npm/semantic-ui@2.4.2/dist/components/site.min.js,npm/semantic-ui@2.4.2/dist/components/tab.min.js,npm/semantic-ui@2.4.2/dist/components/visibility.min.js,npm/semantic-ui@2.4.2/dist/components/transition.min.js"></script>
+
+    <!-- Google Tag Manager
+    <script>(function (w, d, s, l, i) {
+        w[l] = w[l] || [];
+        w[l].push({
+            'gtm.start':
+                new Date().getTime(), event: 'gtm.js'
+        });
+        var f = d.getElementsByTagName(s)[0],
+            j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : '';
+        j.async = true;
+        j.src =
+            'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+        f.parentNode.insertBefore(j, f);
+    })(window, document, 'script', 'dataLayer', 'GTM-P26SV22');</script>
+    End Google Tag Manager -->
+
+
+    <!-- Plausible analytics -->
+    <script defer data-domain="techjobsforgood.com"
+            src="https://plausible.io/js/script.outbound-links.tagged-events.js"></script>
+
+    <!-- / Plausible -->
+
+    <!-- Standard Meta -->
+    <meta charset="utf-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+
+    <!--Favicon
+    <link rel="icon"
+          type="image/x-icon"
+          href="/static/jobs/favicon.ico">-->
+
+    <link rel="icon" href="/static/jobs/svG.svg" type="image/svg+xml">
+
+    
+    <!-- HTML Meta Tags -->
+    <title>Digital Communications Strategist at ACLU of the District of Columbia | Tech Jobs for Good</title>
+
+    <!-- Google / Search Engine Tags -->
+    <meta itemprop="name" content="Digital Communications Strategist at ACLU of the District of Columbia">
+    
+        <meta name="description"
+              content="
+
+
+About the Job
+
+
+
+
+
+
+The American Civil Liberties Union Foundation of the District of Columbia (ACLU-DC) seeks applicants for the full-time position of Digital Communications Strategist. …">
+    
+    
+        <meta itemprop="image" content="https://techjobsforgood-prod.s3.amazonaws.com/company_profile_photos/f3ea2ad0-c9f2-41e1-9c3d-316e4d21a761-20260921-161635.orgsize600">
+    
+
+    <!-- Facebook Meta Tags -->
+    <meta property="og:url" content="https://techjobsforgood.com/jobs/37415/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Digital Communications Strategist at ACLU of the District of Columbia">
+    
+        <meta name="og:description"
+              content="
+
+
+About the Job
+
+
+
+
+
+
+The American Civil Liberties Union Foundation of the District of Columbia (ACLU-DC) seeks applicants for the full-time position of Digital Communications Strategist. …">
+    
+    
+        <meta property="og:image" content="https://techjobsforgood-prod.s3.amazonaws.com/company_profile_photos/f3ea2ad0-c9f2-41e1-9c3d-316e4d21a761-20260921-161635.orgsize600">
+    
+
+    <!-- Twitter Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Digital Communications Strategist at ACLU of the District of Columbia">
+    
+        <meta name="twitter:description"
+              content="
+
+
+About the Job
+
+
+
+
+
+
+The American Civil Liberties Union Foundation of the District of Columbia (ACLU-DC) seeks applicants for the full-time position of Digital Communications Strategist. …">
+    
+    
+        <meta name="twitter:image" content="https://techjobsforgood-prod.s3.amazonaws.com/company_profile_photos/f3ea2ad0-c9f2-41e1-9c3d-316e4d21a761-20260921-161635.orgsize600">
+    
+
+    <!-- Meta Tags Generated via http://heymeta.com -->
+
+    
+        <link rel="canonical" href="https://techjobsforgood.com/jobs/37415/"/>
+    
+
+    <!-- Google Enriched Job Posting Info - SEO -->
+    <script type="application/ld+json">
+    {"@context": "http://schema.org/", "@type": "JobPosting", "datePosted": "2026-11-02", "description": "<div class=\"flexible-block--heading block--grid mb-8\">\r\n<div class=\"w-full block-container--common\">\r\n<div class=\"flex flex-col\">\r\n<h2 class=\"heading-atom heading-4 sm:heading-3 text-offblack dark:text-white\">About the Job</h2>\r\n</div>\r\n</div>\r\n</div>\r\n<div class=\"flexible-block--text block--grid mb-8\">\r\n<div class=\"block-container--common\">\r\n<div class=\"text-atom text-formatted\">\r\n<p>The American Civil Liberties Union Foundation of the District of Columbia (ACLU-DC) seeks applicants for the full-time position of <strong>Digital Communications Strategist</strong>. This hybrid role is based in Washington, DC.</p>\r\n<p>The Digital Communications Strategist leads ACLU-D.C.&rsquo;s digital ecosystem and engagement strategy. This position owns the organization&rsquo;s website, email, SMS, CRM, analytics, and digital engagement infrastructure, ensuring supporters can easily find information, access resources, and deepen their involvement with the organization. The role uses data, technology, accessibility best practices, and user-centered design to create meaningful digital experiences that strengthen supporter relationships and advance organizational goals.</p>\r\n<p>The ACLU-DC operates as a hybrid workplace. Residency in Washington, D.C., Maryland, or Virginia is a condition of employment. This is a full-time position, and occasional evening or weekend work may be required.</p>\r\n<p>The deadline for applying is 11:59pm Eastern time on Sunday, Nov. 22, 2026. Priority review will be given to applications received by Nov. 15, 2026.; <strong>Due to the pace of the search, candidates are strongly encouraged to apply as soon as possible. Applications may close before the posted deadline based on the volume of submissions received.</strong></p>\r\n<p>&nbsp;</p>\r\n</div>\r\n</div>\r\n</div>\r\n<div class=\"flexible-block--heading block--grid mb-8\">\r\n<div class=\"w-full block-container--common\">\r\n<div class=\"flex flex-col\">\r\n<h2 class=\"heading-atom heading-4 sm:heading-3 text-offblack dark:text-white\">What You&rsquo;ll Do</h2>\r\n</div>\r\n</div>\r\n</div>\r\n<div class=\"flexible-block--text block--grid mb-8\">\r\n<div class=\"block-container--common\">\r\n<div class=\"text-atom text-formatted\">\r\n<p>As a member of ACLU-D.C.&rsquo;s Communications Department and reporting to the Strategic Communications Director, the Digital Communications Strategist will design and execute the organization&rsquo;s digital presence, outreach, and advocacy.</p>\r\n</div>\r\n</div>\r\n</div>\r\n<div class=\"flexible-block--heading block--grid mb-8\">\r\n<div class=\"w-full block-container--common\">\r\n<div class=\"flex flex-col\">\r\n<h3 class=\"heading-atom heading-5 sm:heading-4 text-offblack dark:text-white\">Your Day-to-Day</h3>\r\n</div>\r\n</div>\r\n</div>\r\n<div class=\"flexible-block--text block--grid mb-8\">\r\n<div class=\"block-container--common\">\r\n<div class=\"text-atom text-formatted\">\r\n<p><strong>Digital Engagement &amp; Communications</strong></p>\r\n<ul>\r\n<li>Develop and execute digital audience engagement tactics across email, SMS, website, and other digital platforms.</li>\r\n<li>Contribute to and maintain a detailed content calendar and publishing cadence for digital content related to emails, website, and SMS messages.</li>\r\n<li>Design supporter engagement journeys that move audiences from awareness to action and sustained involvement.</li>\r\n<li>Write, edit, and distribute digital content, including email communications, action alerts, blog posts and web content, and internal program communications.</li>\r\n<li>Stay current on organizational activities to proactively identify story opportunities and keep the organization&rsquo;s public presence active and relevant.</li>\r\n<li>Ensure brand consistency across all materials and platforms.</li>\r\n<li>Advise leadership on digital public messaging.</li>\r\n<li>Contribute to events by participating in planning and providing on-site event support as needed.</li>\r\n</ul>\r\n<p><strong>Website Strategy &amp; User Experience</strong></p>\r\n<ul>\r\n<li>Develop, implement, and manage ACLU-D.C.&rsquo;s website strategy, content production, user experience, accessibility, and ongoing optimization.</li>\r\n<li>Use content management systems to maintain website content, including resources, reports, publications, and advocacy materials.</li>\r\n<li>Analyze website performance analytics and user behavior to improve engagement, navigation, and accessibility.</li>\r\n<li>Ensure all web content reflects organizational priorities, brand standards, and best practices.</li>\r\n</ul>\r\n<p><strong>Every Action and Digital Strategy</strong></p>\r\n<ul>\r\n<li>Serve as the Communications team&rsquo;s primary EveryAction strategist, which includes developing, tracking, and implementing engagement tactics.</li>\r\n<li>Create HTML emails, forms, action alerts, and related digital communications materials.</li>\r\n<li>Develop audience segmentation strategies and reporting frameworks that support organizational goals.</li>\r\n<li>Monitor and analyze digital performance metrics, developing recommendations to improve engagement, retention, and conversion.</li>\r\n<li>Create dashboards and reports that measure digital communications performance and inform strategic decision-making.</li>\r\n</ul>\r\n<p><strong>Collaboration &amp; Project Management</strong></p>\r\n<ul>\r\n<li>Project manage digital projects and coordinate implementation across communications, legal, advocacy policy, and development teams.</li>\r\n<li>Collaborate with national and affiliate ACLU staff, coalition partners, and vendors to advance shared communications objectives.</li>\r\n<li>Serve as back-up support for social media management and content creation.</li>\r\n<li>Exercise independent judgment in managing competing priorities, project timelines, and resource allocation.</li>\r\n<li>Stay current on digital communications trends, accessibility standards, digital tools, and emerging technologies.</li>\r\n<li>Other duties as assigned.</li>\r\n</ul>\r\n</div>\r\n</div>\r\n</div>\r\n<div class=\"flexible-block--heading block--grid mb-8\">\r\n<div class=\"w-full block-container--common\">\r\n<div class=\"flex flex-col\">\r\n<p class=\"heading-atom heading-4 sm:heading-3 text-offblack dark:text-white\">&nbsp;</p>\r\n<h2 class=\"heading-atom heading-4 sm:heading-3 text-offblack dark:text-white\">Future ACLU-D.C. Team Members Will</h2>\r\n</div>\r\n</div>\r\n</div>\r\n<div class=\"flexible-block--text block--grid mb-8\">\r\n<div class=\"block-container--common\">\r\n<div class=\"text-atom text-formatted\">\r\n<ul>\r\n<li>Be committed to advancing the priorities and mission of the ACLU-D.C.</li>\r\n<li>Center and embed the principles of equity, inclusion, and belonging in their work by demonstrating commitment to diversity with an approach that respects and values multiple perspectives.</li>\r\n<li>Be committed to work collaboratively and respectfully toward resolving obstacles and conflicts.</li>\r\n</ul>\r\n</div>\r\n</div>\r\n</div>\r\n<div class=\"flexible-block--heading block--grid mb-8\">\r\n<div class=\"w-full block-container--common\">\r\n<div class=\"flex flex-col\">\r\n<p class=\"heading-atom heading-4 sm:heading-3 text-offblack dark:text-white\">&nbsp;</p>\r\n<h2 class=\"heading-atom heading-4 sm:heading-3 text-offblack dark:text-white\">What You&rsquo;ll Bring</h2>\r\n</div>\r\n</div>\r\n</div>\r\n<div class=\"flexible-block--text block--grid mb-8\">\r\n<div class=\"block-container--common\">\r\n<div class=\"text-atom text-formatted\">\r\n<p><strong>Required Qualifications</strong></p>\r\n<ul>\r\n<li>3+ years of experience in digital strategy, digital communications, digital marketing, and/or digital audience engagement.</li>\r\n<li>A portfolio or writing samples demonstrating strong writing and editing across at least three formats (e.g., email newsletter, website content, SMS materials).</li>\r\n<li>Experience managing WordPress websites and content management systems.</li>\r\n<li>Experience with UX/UI, user experience optimization, or digital experience strategy.</li>\r\n<li>Advanced experience with EveryAction or comparable CRM platforms.</li>\r\n<li>Experience with email marketing, SMS programs, audience segmentation, and supporter stewardship strategies.</li>\r\n<li>Strong analytical skills and experience using digital analytics tools and dashboards.</li>\r\n<li>Working knowledge of HTML and CSS.</li>\r\n<li>Demonstrated success managing complex projects and coordinating cross-functional stakeholders.</li>\r\n<li>Excellent writing, editing, and organizational skills.</li>\r\n</ul>\r\n<p><strong>Desired Qualifications</strong></p>\r\n<ul>\r\n<li>Experience with WCAG accessibility standards and digital accessibility best practices.</li>\r\n<li>Experience with A/B testing, conversion optimization, and digital measurement frameworks.</li>\r\n<li>Experience working within advocacy, nonprofit, or mission-driven organizations.</li>\r\n</ul>\r\n<p><strong>Required Competencies</strong></p>\r\n<ul>\r\n<li>Strategic thinking</li>\r\n<li>Data-driven decision making</li>\r\n<li>Project management</li>\r\n<li>Technical curiosity and continuous learning</li>\r\n<li>Attention to detail</li>\r\n<li>Collaboration and relationship building</li>\r\n<li>Commitment to civil liberties and civil rights</li>\r\n</ul>\r\n</div>\r\n</div>\r\n</div>\r\n<div class=\"flexible-block--heading block--grid mb-8\">\r\n<div class=\"w-full block-container--common\">\r\n<div class=\"flex flex-col\">\r\n<p class=\"heading-atom heading-4 sm:heading-3 text-offblack dark:text-white\">&nbsp;</p>\r\n<h2 class=\"heading-atom heading-4 sm:heading-3 text-offblack dark:text-white\">Compensation Package</h2>\r\n</div>\r\n</div>\r\n</div>\r\n<div class=\"flexible-block--text block--grid mb-8\">\r\n<div class=\"block-container--common\">\r\n<div class=\"text-atom text-formatted\">\r\n<p>We know that great people make a great organization. We value our people and know that what we offer as part of a complete compensation package is essential to not just their work, but also to their overall well-being.</p>\r\n<p>The annual salary range for this position is <strong>$85,000 &ndash; $104,999</strong>, depending on experience and qualifications.</p>\r\n<p>In addition to salary, ACLU-D.C. offers a broad range of benefits, including:</p>\r\n<ul>\r\n<li>Time away to focus on the things that matter with generous paid time-off and leave policies, including a 90-day paid sabbatical after five years of service</li>\r\n<li>Focus on well-being with employer paid comprehensive healthcare benefits for the employees and family members (including medical, dental and vision coverage)</li>\r\n<li>Plan for retirement with 401k plan and employer match</li>\r\n<li>Reduce student loan debt with employer funded student loan repayment assistance</li>\r\n<li>Grow professionally with annual professional development funds and internal professional development programs</li>\r\n</ul>\r\n</div>\r\n</div>\r\n</div>\r\n<div class=\"flexible-block--heading block--grid mb-8\">\r\n<div class=\"w-full block-container--common\">\r\n<div class=\"flex flex-col\">\r\n<p class=\"heading-atom heading-4 sm:heading-3 text-offblack dark:text-white\">&nbsp;</p>\r\n<h2 class=\"heading-atom heading-4 sm:heading-3 text-offblack dark:text-white\">How to Apply</h2>\r\n</div>\r\n</div>\r\n</div>\r\n<div class=\"flexible-block--text block--grid mb-8\">\r\n<div class=\"block-container--common\">\r\n<div class=\"text-atom text-formatted\">\r\n<p>To complete the application, you will need to upload:</p>\r\n<ul>\r\n<li>A resume that lists relevant experience and education.</li>\r\n<li>A one-page cover letter explaining your interest in and qualifications for the position.</li>\r\n<li>A digital portfolio or three digital writing samples.</li>\r\n</ul>\r\n<p>Applications without all of the above will not be considered. <a href=\"https://acludc.bamboohr.com/careers/62\">Please apply here</a>.</p>\r\n</div>\r\n</div>\r\n</div>\r\n<div class=\"flexible-block--heading block--grid mb-8\">\r\n<div class=\"w-full block-container--common\">\r\n<div class=\"flex flex-col\">\r\n<p class=\"heading-atom heading-4 sm:heading-3 text-offblack dark:text-white\">&nbsp;</p>\r\n<h2 class=\"heading-atom heading-4 sm:heading-3 text-offblack dark:text-white\">Hiring Process</h2>\r\n</div>\r\n</div>\r\n</div>\r\n<div class=\"flexible-block--text block--grid mb-8\">\r\n<div class=\"block-container--common\">\r\n<div class=\"text-atom text-formatted\">\r\n<p>The hiring process may consist of:</p>\r\n<ul>\r\n<li>Skills assessment relevant to the role and/or phone screen</li>\r\n<li>Interview(s) with members of the Communications Department and wider organization</li>\r\n<li>Final-stage interviews with organizational leadership</li>\r\n<li>Reference checks</li>\r\n</ul>\r\n<p>If you have a disability and need accommodation regarding any part of the application process, please contact <a class=\"TypographyPresentation_31345133_root LinkThemeablePresentation_450120641_root Surface_311631053_color--selected-text Surface_311631053_color-hover--selected-text-hover Surface_311631053_color-active--selected-text-hover HighlightSol_1625403506_highlightSol HighlightSol_1625403506_buildingBlock HighlightSol_1625403506_highlightSol HighlightSol_1625403506_core HighlightSol_1625403506_buildingBlock\" href=\"mailto:operations@acludc.org\" target=\"_blank\" rel=\"noreferrer noopener\">operations@acludc.org</a>.</p>\r\n</div>\r\n</div>\r\n</div>\r\n<div class=\"flexible-block--heading block--grid mb-8\">\r\n<div class=\"w-full block-container--common\">\r\n<div class=\"flex flex-col\">\r\n<p class=\"heading-atom heading-4 sm:heading-3 text-offblack dark:text-white\">&nbsp;</p>\r\n<h2 class=\"heading-atom heading-4 sm:heading-3 text-offblack dark:text-white\">Why the ACLU-D.C.</h2>\r\n</div>\r\n</div>\r\n</div>\r\n<div class=\"flexible-block--text block--grid mb-8\">\r\n<div class=\"block-container--common\">\r\n<div class=\"text-atom text-formatted\">\r\n<p>At ACLU-D.C., we envision a just and free D.C. where all people live without systemic governmental oppression and can exercise their power to protect and expand civil rights, civil liberties, and human dignity.</p>\r\n<p>For 65 years, ACLU-D.C. has worked to defend and preserve the individual rights and liberties guaranteed by the Constitution, Bill of Rights, and D.C. law. Whether it&rsquo;s reforming our criminal justice system, achieving full equality for the LGBTQ+ community, defending the rights of immigrant communities, representing federal workers, or seeking to achieve full voting rights for D.C. residents through D.C. Statehood, ACLU-D.C. takes up the toughest civil liberties cases and issues to defend all those who visit, live in, and work in D.C.</p>\r\n<p>ACLU-D.C. is an affiliate of the national ACLU, one of the nation&rsquo;s foremost defenders of civil liberties and civil rights with 54 affiliates across the country including Puerto Rico.</p>\r\n</div>\r\n</div>\r\n</div>\r\n<div class=\"flexible-block--heading block--grid mb-8\">\r\n<div class=\"w-full block-container--common\">\r\n<div class=\"flex flex-col\">\r\n<p class=\"heading-atom heading-4 sm:heading-3 text-offblack dark:text-white\">&nbsp;</p>\r\n<h2 class=\"heading-atom heading-4 sm:heading-3 text-offblack dark:text-white\">Classification</h2>\r\n</div>\r\n</div>\r\n</div>\r\n<div class=\"flexible-block--text block--grid mb-8\">\r\n<div class=\"block-container--common\">\r\n<div class=\"text-atom text-formatted\">\r\n<p>ACLU-D.C. recognizes a staff bargaining unit, ACLU-DC Staff United, affiliated with the Washington Baltimore News Guild. This position is full-time, exempt, and is a part of the ACLU-D.C.&rsquo;s bargaining unit.</p>\r\n</div>\r\n</div>\r\n</div>\r\n<div class=\"flexible-block--heading block--grid mb-8\">\r\n<div class=\"w-full block-container--common\">\r\n<div class=\"flex flex-col\">\r\n<p class=\"heading-atom heading-4 sm:heading-3 text-offblack dark:text-white\">&nbsp;</p>\r\n<h2 class=\"heading-atom heading-4 sm:heading-3 text-offblack dark:text-white\">Our Commitment to Accessibility, Equity, Diversity and Inclusion</h2>\r\n</div>\r\n</div>\r\n</div>\r\n<div class=\"flexible-block--text block--grid mb-8\">\r\n<div class=\"block-container--common\">\r\n<div class=\"text-atom text-formatted\">\r\n<p>The ACLU-D.C. is an Equal Employment Opportunity Employer. We are committed to maximizing our team&rsquo;s diversity and want to involve all those who can contribute to our inclusive culture. We support all qualified individuals within our workforce without regard to race, color, gender, sexual orientation, gender identity and expression, age, national origin, marital status, citizenship, disability, veteran status, and any other characteristic protected by applicable law. We are committed to supporting persons with disabilities in their work and encourage their request for reasonable job accommodations.</p>\r\n<p><em>Research shows members of systematically marginalized groups tend to only apply if they meet 100% match for the role. If you are passionate about the priorities and mission of ACLU-D.C. and believe that you could excel in this role, we encourage you to apply.</em></p>\r\n</div>\r\n</div>\r\n</div>", "hiringOrganization": {"@type": "Organization", "name": "ACLU of the District of Columbia", "sameAs": "https://acludc.org"}, "title": "Digital Communications Strategist", "employmentType": "FULL_TIME", "validThrough": "2026-12-02", "baseSalary": {"@type": "MonetaryAmount", "currency": "USD", "value": {"@type": "QuantitativeValue", "minValue": 85000, "maxValue": 104999, "unitText": "YEAR"}}, "jobLocationType": "TELECOMMUTE", "applicantLocationRequirements": {"@type": "Country", "name": "USA"}}
+    </script>
+
+    <script type='text/javascript'
+            src='https://platform-api.sharethis.com/js/sharethis.js#property=5b93121491dd5500119062f1&product=inline-share-buttons'
+            async='async'></script>
+
+
+
+    
+        <link rel="canonical" href="https://techjobsforgood.com/jobs/37415/"/>
+    
+
+    <!-- Site Properties -->
+    
+
+    <!--Custom Styles-->
+    <style>
+        body {
+            background-color: #F2F4F4;
+        }
+
+        .overview {
+            background-color: #ffffff;
+            padding: 8px 15px 8px 15px;
+        }
+
+        .values {
+            padding: 0px 6px 0px 6px;
+        }
+
+        .posted {
+            padding: 8px 15px 8px 15px;
+        }
+
+        .impact-areas {
+            padding: 0px 6px 0px 6px;
+        }
+
+        .tech-stack {
+            padding: 0px 6px 0px 6px;
+        }
+
+        .sidebar {
+            padding: 80px 20px 40px 20px;
+        }
+
+        /* Save Job CSS" */
+        #save-job {
+            text-align: right;
+            float: right;
+            background-color: #FFFFFF;
+            color: #1D252C;
+            border: 2px solid #1D252C;
+            width: 120px;
+        }
+
+        /* Save Job Hover" */
+        #save-job:hover {
+            text-align: right;
+            float: right;
+            background-color: #D0D0CE;
+            color: #1D252C;
+            border: 2px solid #1D252C;
+            width: 120px;
+        }
+
+        @media only screen and (max-width: 1432px) {
+            .sidebar {
+                display: none;
+            }
+        }
+
+        
+        
+
+    </style>
+
+    <!-- Scripts to load last -->
+    <link rel="preload"
+          href="https://cdn.jsdelivr.net/combine/npm/semantic-ui@2.4.2/dist/components/container.min.css,npm/semantic-ui@2.4.2/dist/components/button.min.css,npm/semantic-ui@2.4.2/dist/components/card.min.css"
+          as="style" onload="this.onload=null;this.rel='stylesheet'"
+          media="handheld"/>
+
+    <noscript>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/semantic-ui@2.4.2/dist/semantic.min.css">
+    </noscript>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/semantic-ui@2.4.2/dist/semantic.min.css" media="screen"/>
+
+    <!-- Twitter universal website tag code
+    <script>
+        !function (e, t, n, s, u, a) {
+            e.twq || (s = e.twq = function () {
+                s.exe ? s.exe.apply(s, arguments) : s.queue.push(arguments);
+            }, s.version = '1.1', s.queue = [], u = t.createElement(n), u.async = !0, u.src = '//static.ads-twitter.com/uwt.js',
+                a = t.getElementsByTagName(n)[0], a.parentNode.insertBefore(u, a))
+        }(window, document, 'script');
+        // Insert Twitter Pixel ID and Standard Event data below
+        twq('init', 'o8j0b');
+        twq('track', 'PageView');
+    </script>
+    End Twitter universal website tag code -->
+
+    <!-- Tech Jobs for Good Branding Settings -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/jobs/TJFG_branding.css">
+
+    <script defer src="/static/jobs/js/base.js"></script>
+    
+    <script src="/static/js/job_posting.js"></script>
+    <script src="/static/js/my_applications.js"></script>
+
+</head>
+
+<body>
+
+<!-- Google Tag Manager (noscript)
+<noscript>
+    <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P26SV22"
+            height="0" width="0" style="display:none;visibility:hidden"></iframe>
+</noscript>
+ End Google Tag Manager (noscript) -->
+
+<div class="ui secondary container menu">
+    <a href="/" class="ui item" style="padding: 0px 0px 0px 0px;">
+        <img src="/static/jobs/Tech_Jobs_for_Good_Logo_Light_RGB.png" alt="Tech Jobs for Good Logo"
+             class="ui small image">
+    </a>
+    
+        <div class="ui dropdown item" id="job-seeker-header-menu">
+            For Job Seekers
+            <i class="dropdown icon"></i>
+            <div class="menu">
+                <a href="/jobs/" class="item">Browse Jobs</a>
+                <a href="/companies/" class="item">Browse Organizations</a>
+                <a href="/accounts/signup/" class="item">Get Matched to Companies</a>
+                <a href="/impact-areas/" class="item">About our Impact Areas</a>
+            </div>
+        </div>
+        <div class="ui dropdown item" id="employer-header-menu">
+            For Employers
+            <i class="dropdown icon"></i>
+            <div class="menu">
+                <a href="/jobs/new/" class="item" id="click-post-job-menu">Post a Job</a>
+                <a href="/jobs/companies/create" class="item">Create Employer Profile</a>
+                <a href="/pricing/" class="item">Pricing</a>
+            </div>
+        </div>
+        <div class="ui dropdown item" id="community-header-menu">
+            Community
+            <i class="dropdown icon"></i>
+            <div class="menu">
+                <a href="/events/" class="item">Events</a>
+                <a href="/blog/" class="item">Blog</a>
+                <a href="https://subscribe.page/s/937d3fc580" class="item">Subscribe to Newsletter</a>
+            </div>
+        </div>
+    
+
+
+    <div class="right menu">
+        <div class="item" id="login-header-menu">
+            
+                <a href="/accounts/login">Log In</a>
+            
+        </div>
+
+        
+
+        <div class="item">
+            
+                <a href="/pricing/" class="ui button" id="click-post-job-header">
+                    Post a Job
+                </a>
+            
+        </div>
+
+        <div class="ui dropdown right icon item">
+            <i class="bars icon"></i>
+            <div class="menu">
+                
+                    <div class="job-seeker-bars header" style="color: #0047BB;">
+                        For Job Seekers
+                    </div>
+                    <a href="/" class="job-seeker-bars item">Find a Job</a>
+                    <a href="/companies/" class="job-seeker-bars item">Browse Organizations</a>
+                    <a href="/users/profile/edit/" class="job-seeker-bars item">Get Matched to Companies</a>
+                    <a href="/impact-areas/" class="job-seeker-bars item">About our Impact Areas</a>
+
+                    <div class="job-seeker-bars divider"></div>
+
+
+                    <div class="employer-bars header" style="color: #0047BB;">
+                        For Employers
+                    </div>
+                    <a href="/jobs/new/" class="employer-bars item" id="click-post-job-burger-menu">Post a Job</a>
+                    <a href="/jobs/companies/create" class="employer-bars item">Create Employer Profile</a>
+                    <a href="/pricing/" class="employer-bars item">Pricing</a>
+
+                    <div class="employer-bars divider"></div>
+                
+
+                
+
+                
+
+
+                <div class="community-bars header" style="color: #0047BB;">
+                    Community
+                </div>
+                <a href="/events/" class="community-bars item">Events</a>
+                <a href="/blog/" class="community-bars item">Blog</a>
+
+                <div class="community-bars divider"></div>
+
+                <div class="header" style="color: #0047BB;">
+                    Account
+                </div>
+
+                
+                    <a href="/accounts/signup/" class="item">Create Account</a>
+                    <a href="/accounts/login/" class="item">Log In</a>
+                
+            </div>
+        </div>
+    </div>
+</div>
+
+<div></div>
+
+<!--Load content here-->
+
+    
+
+    <!--Container-->
+    <div class="ui container">
+
+        
+
+        
+
+        <div class="ui segments overview"
+             >
+            <!--Container for job description-->
+            <div class="ui description">
+                <div class="content">
+
+                    <h1 id="enter-email" itemprop="title">Digital Communications Strategist
+                        
+                            <button id="save-job" class="ui large right aligned button plausible-event-name=Save+Job"
+                                    onclick="location.href='/accounts/signup/?add_saved_job=37415';"
+                                    style="float:right;">
+                                <i class="heart outline icon"></i>Save
+                            </button>
+                        
+                    </h1>
+                    
+                        <div class="ui accordion">
+                            <div class="title">
+                                <button id="apply-modal" 
+                                        onClick="this.style.visibility= 'hidden';window.location.href='#enter-email';"
+                                        class="positive large fluid ui button  plausible-event-name=Apply+to+Job">Apply
+                                </button>
+                            </div>
+                            <div class="content">
+                                <p class="transition hidden">
+                                <div class="ui message">
+                                    <div class="header">
+                                        To apply for this job please <a href="/accounts/signup">sign in</a> or
+                                        enter your email below.
+                                    </div>
+                                </div>
+                                <div class="ui form">
+                                    <form method="POST" class="JobApplicationInterest">
+                                        <input type="hidden" name="csrfmiddlewaretoken" value="s2m6GRRojh63qRgXEKyn7BzTzQruvBh60pi8U5NgvjvSaVf2bI6eoTPPqQFKG695">
+                                        <div class="fieldWrapper field required">
+                                            
+                                            <label for="id_email">Email:</label>
+                                            <input type="email" name="email" maxlength="254" required id="id_email">
+                                        </div>
+                                        <button id="apply-for-job" name="job_interest_form" type="submit"
+                                                
+                                                class="positive large fluid ui button plausible-event-name=Apply+to+Job">
+                                            Apply
+                                            for
+                                            job
+                                        </button>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    
+                    <p class="lh-copy">
+                        
+                            <a href="/companies/aclu-of-the-district-of-columbia?ref=jp-37415"
+                               itemprop="company_name" class="link dim near-black fw5 company-link">
+                                ACLU of the District of Columbia</a>
+                        
+                        ·
+                        <span itemprop="jobLocation">Washington, DC</span>
+                    </p>
+
+                    
+                        <div class="ui violet label" style="margin-top: 4px;">Information Technology</div>
+                    
+
+                    
+                        
+                    
+
+                    
+                        <div class="ui green basic label" style="margin-top: 4px;">
+                            $85,000 -
+                            $104,999
+                            
+                                Per Year
+                            
+                        </div>
+                    
+
+                    
+
+                    <span itemprop="datePosted" class="f6">Posted 4 weeks ago</span>
+
+                    
+                        <p></p>
+                        <div>
+                            
+                                <div class="ui basic blue label" style="margin-top: 4px;">Excel</div>
+                            
+                                <div class="ui basic blue label" style="margin-top: 4px;">Wordpress</div>
+                            
+                                <div class="ui basic blue label" style="margin-top: 4px;">HTML</div>
+                            
+                                <div class="ui basic blue label" style="margin-top: 4px;">User Experience Design (UX)</div>
+                            
+                                <div class="ui basic blue label" style="margin-top: 4px;">Project Management</div>
+                            
+                                <div class="ui basic blue label" style="margin-top: 4px;">CSS</div>
+                            
+                                <div class="ui basic blue label" style="margin-top: 4px;">ExpressJS</div>
+                            
+                        </div>
+                    
+
+                    <!--Report an Issue-->
+                    <div id="mobile-report-breaks" style="display: none;">
+                        <br><br>
+                    </div>
+                    <div style="display: flex; justify-content: flex-end; gap: 1em; margin-top: 0.5em;">
+                        <a href="https://forms.gle/EQYq2ujq2JGMZnEbA" target="_blank" id="report-an-issue"
+                           style="float: right;padding-right: 20px;margin-top: -20px;"><u>Report an Issue</u></a>
+
+                        
+                    </div>
+
+                    
+
+                    
+
+
+                    <div class="ui divider"></div>
+
+                    <div class="w-100 w-60-l db pl5-l">
+                        
+
+                        <div itemprop="description" class="f5 lh-copy">
+                            
+                                <div class="flexible-block--heading block--grid mb-8">
+<div class="w-full block-container--common">
+<div class="flex flex-col">
+<h2 class="heading-atom heading-4 sm:heading-3 text-offblack dark:text-white">About the Job</h2>
+</div>
+</div>
+</div>
+<div class="flexible-block--text block--grid mb-8">
+<div class="block-container--common">
+<div class="text-atom text-formatted">
+<p>The American Civil Liberties Union Foundation of the District of Columbia (ACLU-DC) seeks applicants for the full-time position of <strong>Digital Communications Strategist</strong>. This hybrid role is based in Washington, DC.</p>
+<p>The Digital Communications Strategist leads ACLU-D.C.&rsquo;s digital ecosystem and engagement strategy. This position owns the organization&rsquo;s website, email, SMS, CRM, analytics, and digital engagement infrastructure, ensuring supporters can easily find information, access resources, and deepen their involvement with the organization. The role uses data, technology, accessibility best practices, and user-centered design to create meaningful digital experiences that strengthen supporter relationships and advance organizational goals.</p>
+<p>The ACLU-DC operates as a hybrid workplace. Residency in Washington, D.C., Maryland, or Virginia is a condition of employment. This is a full-time position, and occasional evening or weekend work may be required.</p>
+<p>The deadline for applying is 11:59pm Eastern time on Sunday, Nov. 22, 2026. Priority review will be given to applications received by Nov. 15, 2026.; <strong>Due to the pace of the search, candidates are strongly encouraged to apply as soon as possible. Applications may close before the posted deadline based on the volume of submissions received.</strong></p>
+<p>&nbsp;</p>
+</div>
+</div>
+</div>
+<div class="flexible-block--heading block--grid mb-8">
+<div class="w-full block-container--common">
+<div class="flex flex-col">
+<h2 class="heading-atom heading-4 sm:heading-3 text-offblack dark:text-white">What You&rsquo;ll Do</h2>
+</div>
+</div>
+</div>
+<div class="flexible-block--text block--grid mb-8">
+<div class="block-container--common">
+<div class="text-atom text-formatted">
+<p>As a member of ACLU-D.C.&rsquo;s Communications Department and reporting to the Strategic Communications Director, the Digital Communications Strategist will design and execute the organization&rsquo;s digital presence, outreach, and advocacy.</p>
+</div>
+</div>
+</div>
+<div class="flexible-block--heading block--grid mb-8">
+<div class="w-full block-container--common">
+<div class="flex flex-col">
+<h3 class="heading-atom heading-5 sm:heading-4 text-offblack dark:text-white">Your Day-to-Day</h3>
+</div>
+</div>
+</div>
+<div class="flexible-block--text block--grid mb-8">
+<div class="block-container--common">
+<div class="text-atom text-formatted">
+<p><strong>Digital Engagement &amp; Communications</strong></p>
+<ul>
+<li>Develop and execute digital audience engagement tactics across email, SMS, website, and other digital platforms.</li>
+<li>Contribute to and maintain a detailed content calendar and publishing cadence for digital content related to emails, website, and SMS messages.</li>
+<li>Design supporter engagement journeys that move audiences from awareness to action and sustained involvement.</li>
+<li>Write, edit, and distribute digital content, including email communications, action alerts, blog posts and web content, and internal program communications.</li>
+<li>Stay current on organizational activities to proactively identify story opportunities and keep the organization&rsquo;s public presence active and relevant.</li>
+<li>Ensure brand consistency across all materials and platforms.</li>
+<li>Advise leadership on digital public messaging.</li>
+<li>Contribute to events by participating in planning and providing on-site event support as needed.</li>
+</ul>
+<p><strong>Website Strategy &amp; User Experience</strong></p>
+<ul>
+<li>Develop, implement, and manage ACLU-D.C.&rsquo;s website strategy, content production, user experience, accessibility, and ongoing optimization.</li>
+<li>Use content management systems to maintain website content, including resources, reports, publications, and advocacy materials.</li>
+<li>Analyze website performance analytics and user behavior to improve engagement, navigation, and accessibility.</li>
+<li>Ensure all web content reflects organizational priorities, brand standards, and best practices.</li>
+</ul>
+<p><strong>Every Action and Digital Strategy</strong></p>
+<ul>
+<li>Serve as the Communications team&rsquo;s primary EveryAction strategist, which includes developing, tracking, and implementing engagement tactics.</li>
+<li>Create HTML emails, forms, action alerts, and related digital communications materials.</li>
+<li>Develop audience segmentation strategies and reporting frameworks that support organizational goals.</li>
+<li>Monitor and analyze digital performance metrics, developing recommendations to improve engagement, retention, and conversion.</li>
+<li>Create dashboards and reports that measure digital communications performance and inform strategic decision-making.</li>
+</ul>
+<p><strong>Collaboration &amp; Project Management</strong></p>
+<ul>
+<li>Project manage digital projects and coordinate implementation across communications, legal, advocacy policy, and development teams.</li>
+<li>Collaborate with national and affiliate ACLU staff, coalition partners, and vendors to advance shared communications objectives.</li>
+<li>Serve as back-up support for social media management and content creation.</li>
+<li>Exercise independent judgment in managing competing priorities, project timelines, and resource allocation.</li>
+<li>Stay current on digital communications trends, accessibility standards, digital tools, and emerging technologies.</li>
+<li>Other duties as assigned.</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="flexible-block--heading block--grid mb-8">
+<div class="w-full block-container--common">
+<div class="flex flex-col">
+<p class="heading-atom heading-4 sm:heading-3 text-offblack dark:text-white">&nbsp;</p>
+<h2 class="heading-atom heading-4 sm:heading-3 text-offblack dark:text-white">Future ACLU-D.C. Team Members Will</h2>
+</div>
+</div>
+</div>
+<div class="flexible-block--text block--grid mb-8">
+<div class="block-container--common">
+<div class="text-atom text-formatted">
+<ul>
+<li>Be committed to advancing the priorities and mission of the ACLU-D.C.</li>
+<li>Center and embed the principles of equity, inclusion, and belonging in their work by demonstrating commitment to diversity with an approach that respects and values multiple perspectives.</li>
+<li>Be committed to work collaboratively and respectfully toward resolving obstacles and conflicts.</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="flexible-block--heading block--grid mb-8">
+<div class="w-full block-container--common">
+<div class="flex flex-col">
+<p class="heading-atom heading-4 sm:heading-3 text-offblack dark:text-white">&nbsp;</p>
+<h2 class="heading-atom heading-4 sm:heading-3 text-offblack dark:text-white">What You&rsquo;ll Bring</h2>
+</div>
+</div>
+</div>
+<div class="flexible-block--text block--grid mb-8">
+<div class="block-container--common">
+<div class="text-atom text-formatted">
+<p><strong>Required Qualifications</strong></p>
+<ul>
+<li>3+ years of experience in digital strategy, digital communications, digital marketing, and/or digital audience engagement.</li>
+<li>A portfolio or writing samples demonstrating strong writing and editing across at least three formats (e.g., email newsletter, website content, SMS materials).</li>
+<li>Experience managing WordPress websites and content management systems.</li>
+<li>Experience with UX/UI, user experience optimization, or digital experience strategy.</li>
+<li>Advanced experience with EveryAction or comparable CRM platforms.</li>
+<li>Experience with email marketing, SMS programs, audience segmentation, and supporter stewardship strategies.</li>
+<li>Strong analytical skills and experience using digital analytics tools and dashboards.</li>
+<li>Working knowledge of HTML and CSS.</li>
+<li>Demonstrated success managing complex projects and coordinating cross-functional stakeholders.</li>
+<li>Excellent writing, editing, and organizational skills.</li>
+</ul>
+<p><strong>Desired Qualifications</strong></p>
+<ul>
+<li>Experience with WCAG accessibility standards and digital accessibility best practices.</li>
+<li>Experience with A/B testing, conversion optimization, and digital measurement frameworks.</li>
+<li>Experience working within advocacy, nonprofit, or mission-driven organizations.</li>
+</ul>
+<p><strong>Required Competencies</strong></p>
+<ul>
+<li>Strategic thinking</li>
+<li>Data-driven decision making</li>
+<li>Project management</li>
+<li>Technical curiosity and continuous learning</li>
+<li>Attention to detail</li>
+<li>Collaboration and relationship building</li>
+<li>Commitment to civil liberties and civil rights</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="flexible-block--heading block--grid mb-8">
+<div class="w-full block-container--common">
+<div class="flex flex-col">
+<p class="heading-atom heading-4 sm:heading-3 text-offblack dark:text-white">&nbsp;</p>
+<h2 class="heading-atom heading-4 sm:heading-3 text-offblack dark:text-white">Compensation Package</h2>
+</div>
+</div>
+</div>
+<div class="flexible-block--text block--grid mb-8">
+<div class="block-container--common">
+<div class="text-atom text-formatted">
+<p>We know that great people make a great organization. We value our people and know that what we offer as part of a complete compensation package is essential to not just their work, but also to their overall well-being.</p>
+<p>The annual salary range for this position is <strong>$85,000 &ndash; $104,999</strong>, depending on experience and qualifications.</p>
+<p>In addition to salary, ACLU-D.C. offers a broad range of benefits, including:</p>
+<ul>
+<li>Time away to focus on the things that matter with generous paid time-off and leave policies, including a 90-day paid sabbatical after five years of service</li>
+<li>Focus on well-being with employer paid comprehensive healthcare benefits for the employees and family members (including medical, dental and vision coverage)</li>
+<li>Plan for retirement with 401k plan and employer match</li>
+<li>Reduce student loan debt with employer funded student loan repayment assistance</li>
+<li>Grow professionally with annual professional development funds and internal professional development programs</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="flexible-block--heading block--grid mb-8">
+<div class="w-full block-container--common">
+<div class="flex flex-col">
+<p class="heading-atom heading-4 sm:heading-3 text-offblack dark:text-white">&nbsp;</p>
+<h2 class="heading-atom heading-4 sm:heading-3 text-offblack dark:text-white">How to Apply</h2>
+</div>
+</div>
+</div>
+<div class="flexible-block--text block--grid mb-8">
+<div class="block-container--common">
+<div class="text-atom text-formatted">
+<p>To complete the application, you will need to upload:</p>
+<ul>
+<li>A resume that lists relevant experience and education.</li>
+<li>A one-page cover letter explaining your interest in and qualifications for the position.</li>
+<li>A digital portfolio or three digital writing samples.</li>
+</ul>
+<p>Applications without all of the above will not be considered. <a href="https://acludc.bamboohr.com/careers/62">Please apply here</a>.</p>
+</div>
+</div>
+</div>
+<div class="flexible-block--heading block--grid mb-8">
+<div class="w-full block-container--common">
+<div class="flex flex-col">
+<p class="heading-atom heading-4 sm:heading-3 text-offblack dark:text-white">&nbsp;</p>
+<h2 class="heading-atom heading-4 sm:heading-3 text-offblack dark:text-white">Hiring Process</h2>
+</div>
+</div>
+</div>
+<div class="flexible-block--text block--grid mb-8">
+<div class="block-container--common">
+<div class="text-atom text-formatted">
+<p>The hiring process may consist of:</p>
+<ul>
+<li>Skills assessment relevant to the role and/or phone screen</li>
+<li>Interview(s) with members of the Communications Department and wider organization</li>
+<li>Final-stage interviews with organizational leadership</li>
+<li>Reference checks</li>
+</ul>
+<p>If you have a disability and need accommodation regarding any part of the application process, please contact <a class="TypographyPresentation_31345133_root LinkThemeablePresentation_450120641_root Surface_311631053_color--selected-text Surface_311631053_color-hover--selected-text-hover Surface_311631053_color-active--selected-text-hover HighlightSol_1625403506_highlightSol HighlightSol_1625403506_buildingBlock HighlightSol_1625403506_highlightSol HighlightSol_1625403506_core HighlightSol_1625403506_buildingBlock" href="/cdn-cgi/l/email-protection#c5aab5a0b7a4b1acaaabb685a4a6a9b0a1a6ebaab7a2" target="_blank" rel="noreferrer noopener"><span class="__cf_email__" data-cfemail="95fae5f0e7f4e1fcfafbe6d5f4f6f9e0f1f6bbfae7f2">[email&#160;protected]</span></a>.</p>
+</div>
+</div>
+</div>
+<div class="flexible-block--heading block--grid mb-8">
+<div class="w-full block-container--common">
+<div class="flex flex-col">
+<p class="heading-atom heading-4 sm:heading-3 text-offblack dark:text-white">&nbsp;</p>
+<h2 class="heading-atom heading-4 sm:heading-3 text-offblack dark:text-white">Why the ACLU-D.C.</h2>
+</div>
+</div>
+</div>
+<div class="flexible-block--text block--grid mb-8">
+<div class="block-container--common">
+<div class="text-atom text-formatted">
+<p>At ACLU-D.C., we envision a just and free D.C. where all people live without systemic governmental oppression and can exercise their power to protect and expand civil rights, civil liberties, and human dignity.</p>
+<p>For 65 years, ACLU-D.C. has worked to defend and preserve the individual rights and liberties guaranteed by the Constitution, Bill of Rights, and D.C. law. Whether it&rsquo;s reforming our criminal justice system, achieving full equality for the LGBTQ+ community, defending the rights of immigrant communities, representing federal workers, or seeking to achieve full voting rights for D.C. residents through D.C. Statehood, ACLU-D.C. takes up the toughest civil liberties cases and issues to defend all those who visit, live in, and work in D.C.</p>
+<p>ACLU-D.C. is an affiliate of the national ACLU, one of the nation&rsquo;s foremost defenders of civil liberties and civil rights with 54 affiliates across the country including Puerto Rico.</p>
+</div>
+</div>
+</div>
+<div class="flexible-block--heading block--grid mb-8">
+<div class="w-full block-container--common">
+<div class="flex flex-col">
+<p class="heading-atom heading-4 sm:heading-3 text-offblack dark:text-white">&nbsp;</p>
+<h2 class="heading-atom heading-4 sm:heading-3 text-offblack dark:text-white">Classification</h2>
+</div>
+</div>
+</div>
+<div class="flexible-block--text block--grid mb-8">
+<div class="block-container--common">
+<div class="text-atom text-formatted">
+<p>ACLU-D.C. recognizes a staff bargaining unit, ACLU-DC Staff United, affiliated with the Washington Baltimore News Guild. This position is full-time, exempt, and is a part of the ACLU-D.C.&rsquo;s bargaining unit.</p>
+</div>
+</div>
+</div>
+<div class="flexible-block--heading block--grid mb-8">
+<div class="w-full block-container--common">
+<div class="flex flex-col">
+<p class="heading-atom heading-4 sm:heading-3 text-offblack dark:text-white">&nbsp;</p>
+<h2 class="heading-atom heading-4 sm:heading-3 text-offblack dark:text-white">Our Commitment to Accessibility, Equity, Diversity and Inclusion</h2>
+</div>
+</div>
+</div>
+<div class="flexible-block--text block--grid mb-8">
+<div class="block-container--common">
+<div class="text-atom text-formatted">
+<p>The ACLU-D.C. is an Equal Employment Opportunity Employer. We are committed to maximizing our team&rsquo;s diversity and want to involve all those who can contribute to our inclusive culture. We support all qualified individuals within our workforce without regard to race, color, gender, sexual orientation, gender identity and expression, age, national origin, marital status, citizenship, disability, veteran status, and any other characteristic protected by applicable law. We are committed to supporting persons with disabilities in their work and encourage their request for reasonable job accommodations.</p>
+<p><em>Research shows members of systematically marginalized groups tend to only apply if they meet 100% match for the role. If you are passionate about the priorities and mission of ACLU-D.C. and believe that you could excel in this role, we encourage you to apply.</em></p>
+</div>
+</div>
+</div>
+                            
+                            <!--
+                                <div class="ui accordion">
+                                    <div class="title">
+                                        <button id="apply-modal" onClick="this.style.visibility= 'hidden';"
+                                                class="positive large fluid ui button">Apply
+                                        </button>
+                                    </div>
+                                    <div class="content">
+                                        <p class="transition hidden">
+                                        <div class="ui message">
+                                            <div class="header">
+                                                To apply for this job please <a href="/accounts/signup">sign in</a> or
+                                                enter your email below.
+                                            </div>
+                                        </div>
+                                        <div class="ui form">
+                                            <form method="POST" class="JobApplicationInterest">
+                                                <input type="hidden" name="csrfmiddlewaretoken" value="s2m6GRRojh63qRgXEKyn7BzTzQruvBh60pi8U5NgvjvSaVf2bI6eoTPPqQFKG695">
+                                                <div class="fieldWrapper field required">
+                                                    
+                                                    <label for="id_email">Email:</label>
+                                                    <input type="email" name="email" maxlength="254" required id="id_email">
+                                                </div>
+                                                <button id="apply-for-job" name="job_interest_form" type="submit"
+                                                        class="positive large fluid ui button">Apply
+                                                    for
+                                                    job
+                                                </button>
+                                            </form>
+                                        </div>
+                                    </div>
+                                </div>
+                            -->
+                        </div>
+                    </div>
+                    <!--<button itemprop="apply later" class="orange large fluid ui button">Apply later</button>
+                    <button itemprop="send to a friend" class="blue large fluid ui button">Send to a friend</button>-->
+                </div>
+
+                <!---->
+
+                <!---->
+            </div>
+        </div>
+
+        
+            <div class="ui relaxed divided list">
+                <h3>Related Jobs</h3>
+                <div class="item">
+                    <div class="content">
+                        <a href="/jobs/36672?ref=rel-37415" class="header">Systems Engineer
+                            - National Public Radio, Inc.</a>
+                        <div class="description">Washington, DC - Posted 1 month ago</div>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="content">
+                        <a href="/jobs/37482?ref=rel-37415" class="header">IT Operations Specialist
+                            - Equip</a>
+                        <div class="description">Remote (US) - Posted 4 weeks ago</div>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="content">
+                        <a href="/jobs/36709?ref=rel-37415" class="header">Cyber Security Engineer (Application Security)
+                            - TherapyNotes</a>
+                        <div class="description">Remote - Posted 1 month ago</div>
+                    </div>
+                </div>
+            </div>
+
+        
+
+        
+            
+
+            
+                <a href="https://techjobsforgood.com/city/washington-dc/">View more
+                    open tech jobs in Washington, DC</a>  <br>
+            
+
+            
+
+            
+                <div class="ui attached teal message" style="z-index: -1;">
+                    <div class="header"> Be the first to see new Digital Communications Strategist jobs</div>
+                    <p> Save this search to get an email when new jobs match this search.</p>
+                    <a class="ui white button" name="create-alert" id="save-search"
+                       href="/accounts/signup/?add_search_term=Digital Communications Strategist">
+                        <i class="bell outline icon"></i>
+                        Create Email Alert
+                    </a>
+                </div>
+            
+        
+
+        <div class="ui hidden divider">
+        </div>
+
+        <div class="ui centered item">
+            <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script async data-uid="1c13270b52"
+                    src="https://tech-jobs-for-good.ck.page/1c13270b52/index.js"></script>
+        </div>
+
+    </div>
+
+
+    <input type="hidden" name="csrfmiddlewaretoken" value="s2m6GRRojh63qRgXEKyn7BzTzQruvBh60pi8U5NgvjvSaVf2bI6eoTPPqQFKG695">
+    <script type="text/javascript">
+        document.addEventListener("DOMContentLoaded", function () {
+            var csrftoken = jQuery("[name=csrfmiddlewaretoken]").val();
+            $.ajaxSetup({
+                beforeSend: function (xhr, settings) {
+                    if (!this.crossDomain) {
+                        xhr.setRequestHeader("X-CSRFToken", csrftoken);
+                    }
+                }
+            });
+
+            $("#apply-for-job").on("click", function (event) {
+                console.log("applied");
+
+                $.ajax({
+                    'type': 'POST',
+                    'url': '/jobs/37415/',
+                    'contentType': 'application/JSON',
+                    'data': {'job_id': 37415},
+                    'async': true
+                }).always(function () {
+                    console.log("always");
+                }).done(function () {
+                    console.log("done");
+                }).fail(function () {
+                    console.log("fail");
+                })
+                
+                    window.open('https://www.acludc.org/jobs/digital-communications-strategist-2/', target = '_blank');
+                
+            });
+
+            // Save Job Toggle
+            $("#save-job").on("click", function (event) {
+
+                var saveButton = document.getElementById('save-job');
+
+                if (saveButton.innerText == "Save") {
+                    saveButton.innerText = '';
+                    saveButton.innerHTML = '<i class="heart icon" style="color: #FF595A;"></i>Saved';
+                    //saveButton.children[0].className = 'heart icon';
+                    //saveButton.innerText = 'Job Saved';
+
+                    $.ajax({
+                        'type': 'POST',
+                        'url': '/jobs/save-job-webhook/37415/',
+                        'contentType': 'application/JSON',
+                        'data': jQuery.param({
+                            job_id: 37415
+                        }),
+                        'async': true
+                    }).always(function () {
+                        console.log("always");
+                    }).done(function () {
+                        console.log("done");
+                    }).fail(function () {
+                        console.log("fail");
+                    });
+                    console.log("job saved");
+                } else {
+                    saveButton.innerText = '';
+                    saveButton.innerHTML = '<i class="heart outline icon"></i>Save';
+                    //saveButton.children[0].className = 'heart outline icon';
+                    //saveButton.innerText = 'Save Job';
+                    $.ajax({
+                        'type': 'POST',
+                        'url': '/jobs/save-job-webhook/37415/',
+                        'contentType': 'application/JSON',
+                        'data': jQuery.param({
+                            job_id: 37415
+                        }),
+                        'async': true
+                    }).always(function () {
+                        console.log("always");
+                    }).done(function () {
+                        console.log("done");
+                    }).fail(function () {
+                        console.log("fail");
+                    });
+                    console.log("job unsaved");
+                }
+
+            })
+            ;
+        })
+        ;
+    </script>
+
+    <style>
+
+        /* Apply for Job CSS" */
+        #apply-for-job {
+            background-color: #97D700;
+            color: #1D252C;
+            width: 120px;
+            float: right;
+        }
+
+        /* Apply for Job Hover" */
+        #apply-for-job:hover {
+            background-color: #7EBE00;
+            color: #1D252C;
+            width: 120px;
+            float: right;
+        }
+
+        /* Apply Modal CSS" */
+        #apply-modal {
+            background-color: #97D700;
+            color: #1D252C;
+            width: 120px;
+            float: right;
+        }
+
+        /* Apply Modal Hover" */
+        #apply-modal:hover {
+            background-color: #7EBE00;
+            color: #1D252C;
+            width: 120px;
+            float: right;
+        }
+
+        @media only screen and (min-width: 0px) and (max-width: 520px) {
+            /* put your css styles in here */
+            /* Save Job CSS" */
+            #save-job {
+                color: #1D252C;
+                margin-bottom: 0px;
+                position: fixed;
+                text-align: center;
+                height: 67px;
+                width: 50vw;
+                left: 50vw;
+                right: 0%;
+                bottom: 0px;
+            }
+
+            #save-job:hover {
+                color: #1D252C;
+                margin-bottom: 0px;
+                position: fixed;
+                text-align: center;
+                height: 67px;
+                width: 50vw;
+                left: 50vw;
+                right: 0%;
+                bottom: 0px;
+            }
+
+            #apply-for-job {
+                margin-bottom: 0px;
+                position: fixed;
+                text-align: center;
+                height: 67px;
+                width: 50vw;
+                left: 0%;
+                right: 0%;
+                bottom: 0px;
+            }
+
+            #apply-for-job:hover {
+                background-color: #7EBE00;
+                color: #1D252C;
+                margin-bottom: 0px;
+                position: fixed;
+                text-align: center;
+                height: 67px;
+                width: 50vw;
+                left: 0%;
+                right: 0%;
+                bottom: 0px;
+            }
+
+            /* Apply Modal CSS" */
+            #apply-modal {
+                background-color: #97D700;
+                color: #1D252C;
+                margin-bottom: 0px;
+                position: fixed;
+                text-align: center;
+                height: 67px;
+                width: 50vw;
+                left: 0%;
+                right: 0%;
+                bottom: 0px;
+            }
+
+            /* Apply Modal Hover" */
+            #apply-modal:hover {
+                background-color: #7EBE00;
+                color: #1D252C;
+                margin-bottom: 0px;
+                position: fixed;
+                text-align: center;
+                height: 67px;
+                width: 50vw;
+                left: 0%;
+                right: 0%;
+                bottom: 0px;
+            }
+
+            /* Report an Issue breaks on mobile */
+            #mobile-report-breaks {
+                display: block;
+            }
+
+        }
+    </style>
+
+
+
+<!--Container for footer-->
+<div class="ui inverted vertical footer segment" style="background: #1D252C;">
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            $('.menu .item').tab();
+            $('.ui.accordion').accordion();
+            $('.ui.dropdown').dropdown();
+            $('.message .close')
+                .on('click', function () {
+                    $(this)
+                        .closest('.message')
+                        .transition('fade')
+                    ;
+                })
+            ;
+        });
+    </script>
+    <div class="ui center aligned container">
+        <br>
+        <div class="ui stackable inverted divided grid">
+            <div class="three wide column">
+                <h4 class="ui inverted header">For Job Seekers</h4>
+                <div class="ui inverted link list">
+                    <a href="/" class="item">Find a Job</a>
+                    <a href="/users/profile/edit/" class="item">Get Matched to Companies</a>
+                    <a href="/companies/" class="item">Browse Organizations</a>
+                    <a href="https://techjobsforgood.com/remote-jobs/" class="item">Find a Remote Tech Job</a>
+                    <a href="https://techjobsforgood.com/impact-areas/" class="item">Our Impact Areas</a>
+                </div>
+            </div>
+            <div class="three wide column">
+                <h4 class="ui inverted header">For Companies</h4>
+                <div class="ui inverted link list">
+                    <a href="/jobs/new/" class="item" id="click-post-job-footer-link">Post a Job</a>
+                    <a href="/jobs/companies/create/" class="item">Create Company Profile</a>
+                    <a href="/users/search/" class="item">Search Candidate Database</a>
+                    <a href="/pricing/" class="item">Pricing</a>
+                    <!-- <a href="/blog/" class="item">Community Blog</a>-->
+                </div>
+            </div>
+            <div class="three wide column">
+                <h4 class="ui inverted header">Connect with Us</h4>
+                <div class="ui inverted link list">
+                    <a href="/about/" class="item">About Us</a>
+                    <a href="/events/" class="item">Upcoming Events</a>
+                    <a href="/blog/" class="item">Community Blog</a>
+                    <a href="https://www.linkedin.com/company/tech-jobs-for-good/" target="_blank"
+                       class="item" rel="noopener">LinkedIn</a>
+                    <a href="https://bsky.app/profile/techjobsforgood.bsky.social" target="_blank"
+                       class="item">Bluesky</a>
+                </div>
+            </div>
+            <div class="seven wide column">
+                <h4 class="ui inverted header">About Tech Jobs for Good</h4>
+                <p style="font-size: 1em;">Tech Jobs for Good helps mission-driven companies hire the best tech talent
+                    in the United States.</p>
+                <div class="ui large green buttons">
+                    <button onclick="window.location.href='/jobs/'" class="ui button"
+                            id="click-find-a-job-footer-button">Find a
+                        Job
+                    </button>
+                    <div class="or" style="z-index:0;"></div>
+                    <button onclick="window.location.href='/jobs/new/'" class="ui button"
+                            id="click-post-job-footer-button">Post a Job
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="ui inverted section divider"></div>
+        <a href="/" class="ui item">
+            <img src="/static/jobs/TJFG%20Logo_Stacked_DarkMode_RGB%201%20-%20no%20border.png"
+                 class="ui centered small image"
+                 alt="Tech Jobs for Good Logo">
+        </a>
+        <div class="ui horizontal inverted small divided link list">
+            <a class="item" href="/cdn-cgi/l/email-protection#96e5e3e6e6f9e4e2d6e2f3f5fefcf9f4e5f0f9e4f1f9f9f2b8f5f9fb">Contact Us</a>
+            <a class="item"
+               href="https://app.termly.io/document/terms-of-use-for-saas/01597699-ff1e-43b8-b193-eb4fff26f271"
+               target="_blank" rel="noopener">Terms and Conditions</a>
+            <a class="item" href="https://app.termly.io/document/privacy-policy/03839c01-7246-4617-9cc6-a300c34546fb"
+               target="_blank" rel="noopener">Privacy Policy</a>
+        </div>
+    </div>
+</div>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a62c13125845c96f',t:'MTc5NjA2NTAxMQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a62c13125845c96f',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+<footer>
+
+    <!-- CSS -->
+    <style>
+        body {
+            background-color: #F2F4F4;
+        }
+
+        #click-find-a-job-footer-button {
+            background-color: #97D700;
+            color: #1D252C;
+            border-radius: 100px;
+        }
+
+        #click-find-a-job-footer-button:hover {
+            background-color: #7EBE00;
+            border-radius: 100px;
+        }
+
+        #click-post-job-footer-button {
+            background-color: #97D700;
+            color: #1D252C;
+            border-radius: 100px;
+        }
+
+        #click-post-job-footer-button:hover {
+            background-color: #7EBE00;
+            border-radius: 100px;
+        }
+
+        #click-post-job-header {
+            background-color: #97D700;
+            color: #1D252C;
+            border-radius: 100px;
+        }
+
+        #click-post-job-header:hover {
+            background-color: #7EBE00;
+            border-radius: 100px;
+        }
+    </style>
+
+
+    <!-- Non critical scripts-->
+
+    <!-- Start of Async Drift Code - don't run on mobile -->
+    <script defer>
+        function isMobile() {
+            return /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
+        }
+
+        if (!isMobile()) {
+//place script you don't want to run on mobile here
+            "use strict";
+
+            <!-- HelpScout -->
+            !function (e, t, n) {
+                function a() {
+                    var e = t.getElementsByTagName("script")[0], n = t.createElement("script");
+                    n.type = "text/javascript", n.async = !0, n.src = "https://beacon-v2.helpscout.net", e.parentNode.insertBefore(n, e)
+                }
+
+                if (e.Beacon = n = function (t, n, a) {
+                    e.Beacon.readyQueue.push({method: t, options: n, data: a})
+                }, n.readyQueue = [], "complete" === t.readyState) return a();
+                e.attachEvent ? e.attachEvent("onload", a) : e.addEventListener("load", a, !1)
+            }(window, document, window.Beacon || function () {
+            });
+            window.Beacon('init', '8596340c-3e4e-46ba-a7e3-56e56b18c538');
+
+        }
+    </script>
+    <!-- End of Async Drift Code -->
+
+
+    <!--Convertkit ten seconds on page only anonymous users-->
+    
+        <script defer data-uid="d8b9006888" src="https://tech-jobs-for-good.ck.page/d8b9006888/index.js"></script>
+    
+
+    <style>
+        @media only screen and (min-width: 990px) {
+            /* Logged out */
+            .community-bars {
+                display: none !important;
+            }
+
+            .job-seeker-bars {
+                display: none !important;
+            }
+
+            .employer-bars {
+                display: none !important;
+            }
+
+            /* Logged in - Job Seeker */
+            .jobs-bars {
+                display: none !important;
+            }
+
+            .profile-bars {
+                display: none !important;
+            }
+
+            /* Logged in - Employer */
+            .job-postings-bars {
+                display: none !important;
+            }
+
+            .candidates-bars {
+                display: none !important;
+            }
+
+            .employer-profile-bars {
+                display: none !important;
+            }
+
+        }
+
+        @media only screen and (min-width: 778px) and (max-width: 990px) {
+            /* Logged out */
+            #community-header-menu {
+                display: none;
+            }
+
+            .job-seeker-bars {
+                display: none !important;
+            }
+
+            .employer-bars {
+                display: none !important;
+            }
+
+            /* Logged in - Job Seeker */
+            #job-seeker-community-header-menu {
+                display: none;
+            }
+
+            .jobs-bars {
+                display: none !important;
+            }
+
+            .profile-bars {
+                display: none !important;
+            }
+
+            /* Logged in - Employer */
+            #employer-profile-header-menu {
+                display: none;
+            }
+
+            .job-postings-bars {
+                display: none !important;
+            }
+
+            .candidates-bars {
+                display: none !important;
+            }
+        }
+
+        @media only screen and (min-width: 440px) and (max-width: 778px) {
+            /* Logged out */
+            #community-header-menu {
+                display: none;
+            }
+
+            #job-seeker-header-menu {
+                display: none;
+            }
+
+            #employer-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Job Seeker */
+            #job-seeker-community-header-menu {
+                display: none;
+            }
+
+            #job-seeker-jobs-header-menu {
+                display: none;
+            }
+
+            #job-seeker-profile-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Employer */
+            #employer-profile-header-menu {
+                display: none;
+            }
+
+            #employer-job-postings-header-menu {
+                display: none;
+            }
+
+            #employer-candidates-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Premium Job Seeker */
+            #premium-menu-text {
+                display: none;
+            }
+
+            #premium-gem-header {
+                display: none;
+            }
+        }
+
+        @media only screen and (max-width: 440px) {
+            /* Logged out */
+            #community-header-menu {
+                display: none;
+            }
+
+            #job-seeker-header-menu {
+                display: none;
+            }
+
+            #employer-header-menu {
+                display: none;
+            }
+
+            #login-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Job Seeker */
+            #job-seeker-community-header-menu {
+                display: none;
+            }
+
+            #job-seeker-jobs-header-menu {
+                display: none;
+            }
+
+            #job-seeker-profile-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Employer */
+            #employer-profile-header-menu {
+                display: none;
+            }
+
+            #employer-job-postings-header-menu {
+                display: none;
+            }
+
+            #employer-candidates-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Premium Job Seeker */
+            #premium-menu-text {
+                display: none;
+            }
+
+            #premium-gem-header {
+                display: none;
+            }
+        }
+    </style>
+    <!--CSS Styles -->
+</footer>
+</html>

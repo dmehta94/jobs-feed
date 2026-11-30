@@ -1,0 +1,1220 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <!-- Load Jquery first -->
+    <script defer
+            src="https://code.jquery.com/jquery-3.4.0.min.js"
+            integrity="sha256-BJeo0qm959uMBGb65z40ejJYGSgR7REI4+CW1fNKwOg="
+            crossorigin="anonymous"></script>
+    <!-- <script defer src="https://cdnjs.cloudflare.com/ajax/libs/semantic-ui/2.4.1/semantic.min.js"></script>-->
+
+    <script defer
+            src="https://cdn.jsdelivr.net/combine/npm/semantic-ui@2.4.2/dist/components/accordion.min.js,npm/semantic-ui@2.4.2/dist/components/dimmer.min.js,npm/semantic-ui@2.4.2/dist/components/api.min.js,npm/semantic-ui@2.4.2/dist/components/checkbox.min.js,npm/semantic-ui@2.4.2/dist/components/dropdown.min.js,npm/semantic-ui@2.4.2/dist/components/form.min.js,npm/semantic-ui@2.4.2/dist/components/modal.min.js,npm/semantic-ui@2.4.2/dist/components/progress.min.js,npm/semantic-ui@2.4.2/dist/components/rating.min.js,npm/semantic-ui@2.4.2/dist/components/search.min.js,npm/semantic-ui@2.4.2/dist/components/sidebar.min.js,npm/semantic-ui@2.4.2/dist/components/site.min.js,npm/semantic-ui@2.4.2/dist/components/tab.min.js,npm/semantic-ui@2.4.2/dist/components/visibility.min.js,npm/semantic-ui@2.4.2/dist/components/transition.min.js"></script>
+
+    <!-- Google Tag Manager
+    <script>(function (w, d, s, l, i) {
+        w[l] = w[l] || [];
+        w[l].push({
+            'gtm.start':
+                new Date().getTime(), event: 'gtm.js'
+        });
+        var f = d.getElementsByTagName(s)[0],
+            j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : '';
+        j.async = true;
+        j.src =
+            'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+        f.parentNode.insertBefore(j, f);
+    })(window, document, 'script', 'dataLayer', 'GTM-P26SV22');</script>
+    End Google Tag Manager -->
+
+
+    <!-- Plausible analytics -->
+    <script defer data-domain="techjobsforgood.com"
+            src="https://plausible.io/js/script.outbound-links.tagged-events.js"></script>
+
+    <!-- / Plausible -->
+
+    <!-- Standard Meta -->
+    <meta charset="utf-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+
+    <!--Favicon
+    <link rel="icon"
+          type="image/x-icon"
+          href="/static/jobs/favicon.ico">-->
+
+    <link rel="icon" href="/static/jobs/svG.svg" type="image/svg+xml">
+
+    
+    <!-- HTML Meta Tags -->
+    <title>Office of Children and Families (OCF) - Data Service Coordinator at City of Philadelphia | Tech Jobs for Good</title>
+
+    <!-- Google / Search Engine Tags -->
+    <meta itemprop="name" content="Office of Children and Families (OCF) - Data Service Coordinator at City of Philadelphia">
+    
+        <meta name="description"
+              content="Company Description
+A best-in-class city that attracts best-in-class talent, Philadelphia is an incredible place to build a career. From our thriving arts scene and rich history to our culture of pas…">
+    
+    
+        <meta itemprop="image" content="https://techjobsforgood-prod.s3.amazonaws.com/company_profile_photos/1728aad6-0b41-4666-aca6-19bacc82fb3e-20260801-025418.govsize600">
+    
+
+    <!-- Facebook Meta Tags -->
+    <meta property="og:url" content="https://techjobsforgood.com/jobs/38231/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Office of Children and Families (OCF) - Data Service Coordinator at City of Philadelphia">
+    
+        <meta name="og:description"
+              content="Company Description
+A best-in-class city that attracts best-in-class talent, Philadelphia is an incredible place to build a career. From our thriving arts scene and rich history to our culture of pas…">
+    
+    
+        <meta property="og:image" content="https://techjobsforgood-prod.s3.amazonaws.com/company_profile_photos/1728aad6-0b41-4666-aca6-19bacc82fb3e-20260801-025418.govsize600">
+    
+
+    <!-- Twitter Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Office of Children and Families (OCF) - Data Service Coordinator at City of Philadelphia">
+    
+        <meta name="twitter:description"
+              content="Company Description
+A best-in-class city that attracts best-in-class talent, Philadelphia is an incredible place to build a career. From our thriving arts scene and rich history to our culture of pas…">
+    
+    
+        <meta name="twitter:image" content="https://techjobsforgood-prod.s3.amazonaws.com/company_profile_photos/1728aad6-0b41-4666-aca6-19bacc82fb3e-20260801-025418.govsize600">
+    
+
+    <!-- Meta Tags Generated via http://heymeta.com -->
+
+    
+        <link rel="canonical" href="https://techjobsforgood.com/jobs/38231/"/>
+    
+
+    <!-- Google Enriched Job Posting Info - SEO -->
+    <script type="application/ld+json">
+    {"@context": "http://schema.org/", "@type": "JobPosting", "datePosted": "2026-11-25", "description": "<p><strong>Company Description</strong></p>\n<p>A best-in-class city that attracts best-in-class talent, Philadelphia is an incredible place to build a career. From our thriving arts scene and rich history to our culture of passion and grit, there are countless reasons to love living and working here. With a workforce of over 30,000 people, and more than 1,000 different job categories, the City of Philadelphia offers boundless opportunities to make an impact.</p>\n<p>As an employer, the City of Philadelphia values inclusion, integrity, innovation, empowerment, and hard work above all else. We offer a vibrant work environment, comprehensive health care and benefits, and the experience you need to grow and excel. If you\u2019re interested in working with a passionate team of people who care about the future of Philadelphia, start here.</p>\n<p><strong>What we offer</strong></p>\n<ul>\n<li><strong>Impact</strong> - The work you do here matters to millions.</li>\n<li><strong>Growth</strong> - Philadelphia is growing, why not grow with it?</li>\n<li><strong>Diversity &amp; Inclusion</strong> - Find a career in a place where everyone belongs.</li>\n<li><strong>Benefits</strong> - We care about your well-being.</li>\n</ul>\n<p><strong>Agency Description</strong></p>\n<p>The Office of Children and Families (OCF) aligns the City\u2019s policies, resources, and services for children and families. Our priorities are: Safe children, Strong families, Supported schools and communities.</p>\n<p>The following departments and programs are part of the Office of Children and Families: Department of Human Services (DHS), Out-of-School Time, Career Connected Learning PHL, and PHLpreK.</p>\n<p>The Philadelphia Department of Human Services (DHS) is the county child welfare and juvenile justice agency with a workforce of over 1,500 employees, serving approximately 10,000 children per year with an array of supportive services. With a budget of over 900 million dollars, DHS\u2019 mission is to serve Philadelphia\u2019s children, youth, families, and communities by building on their strengths and advancing safe and supportive environments.</p>\n<p>The Division of Performance Management and Technology supports the core missions of OCF and DHS in the following ways:</p>\n<ul>\n<li>Evaluating service quality and consistency, identifying needed improvements, and tracking these improvements over time;</li>\n<li>Building a world class data and information technology infrastructure;</li>\n<li>Developing and maintaining integrated information systems and data analytics so that practitioners can easily access and utilize quality and accurate data in their day-to-day decisions;</li>\n<li>Strengthening how the child welfare system utilizes data to make informed decisions about the children and families we serve; and</li>\n<li>Conducting short- and long-term research to evaluate the effectiveness of programs and system-wide initiatives to continually inform child welfare policy and practice.</li>\n</ul>\n\n<p><strong>Job Description</strong></p>\n<p>The Data Services Coordinator is responsible for coordinating projects involving the collection, analysis, interpretation, and reporting of large volumes of quantitative and qualitative data. The Data Services Coordinator will also support evaluation and data-related activities associated with inquiries from the Office of the Youth Ombudsperson (OYO) and PMT Service Concerns, including data wrangling, structured review of inquiry materials, review of Service Concern reports and supporting documentation, and development of analytic summaries to support timely, accurate evaluation responses, in alignment with PMT processes for service concerns and system oversight.</p>\n<p>The Data Services Coordinator will work collaboratively with internal teams, stakeholders, leadership, and external partners to monitor project progress, identify issues, support informed decision-making, and ensure projects are delivered effectively and in accordance with established requirements.</p>\n<p>In addition, the Data Services Coordinator will support evaluation, monitoring, and data collection activities related to DHS contracted residential providers including compliance monitoring, fidelity to policy and practice standards, and data collection associated with youth safety, rights, and service quality. This position will require periodic local travel, including quarterly on-site visits to the Philadelphia Juvenile Justice Services Center (PJJSC) and other DHS contracted facilities to support evaluation and monitoring activities. This role supports project planning and execution while ensuring that project activities align with defined scopes, organizational policies, regulatory requirements, and applicable standards.</p>\n<p><strong>Essential Functions</strong></p>\n<ol>\n<li>Support data collection, monitoring, and evaluation activities related to PJJSC operations, including review of incident data, policy-aligned monitoring tools, and structured documentation, and conduct best practice research to inform tool updates, workflow improvements, and practical guidance materials used in internal oversight work.</li>\n<li>Assist with qualitative and quantitative data collection efforts related to youth experiences, staff practices, and program conditions, including surveys, observations, and document reviews as assigned, in coordination with PMT team members and site stakeholders to support strong working relationships and effective data collection.</li>\n<li>Contribute to preparation of data summaries, monitoring outputs, and evaluation materials used to inform PMT leadership, DHS leadership, and external oversight entities as appropriate.</li>\n<li>Support continuous quality improvement efforts by identifying data gaps, trends, and implementation challenges related to PJJSC compliance and service quality.</li>\n<li>Support evaluation-related review of Office of the Youth Ombudsperson (OYO) inquiries and Service Concerns by organizing, reviewing, and synthesizing relevant qualitative and quantitative data, including incident documentation, timelines, program records, and Service Concern reports.</li>\n<li>Assist with data cleaning, validation and data management activities related to OYO inquiries and Service Concerns, ensuring data accuracy, version control, and alignment with PMT data standards.</li>\n<li>Support structured review processes which include preparation of analytic summaries, data tables, and documentation to inform PMT leadership review.</li>\n<li>Coordinate with PMT staff to track Service Concern-related data, themes, and trends over time to support continuous quality improvement and system learning.</li>\n</ol>\n<p><strong>Required Competencies, Knowledge, Skills, and Abilities</strong></p>\n<ul>\n<li>Data Collection, Analysis &amp; Reporting: Collect, organize, validate, and maintain large quantitative and qualitative datasets from multiple sources. Analyze data to identify trends, patterns, gaps, risks, and opportunities.</li>\n<li>Report Writing: Ability to produce accurate, concise, well-structured reports for diverse audiences.</li>\n<li>Knowledge of Microsoft Office Suite, including data analysis tools like Excel and/or open-source tools, Tableau or other data visualization software. Proficiency in producing high-quality written products using Microsoft Word (or similar), including editing for clarity, structure, tone, and audience.</li>\n<li>Attention to Detail: Ability to identify discrepancies, maintain data integrity, and ensure accuracy.</li>\n<li>Regulatory &amp; Policy Awareness: Ability to understand and apply applicable policies, procedures, standards, and regulations.</li>\n<li>Problem Solving: Ability to identify issues, evaluate alternatives, and develop practical solutions.</li>\n<li>Stakeholder Engagement: Ability to work effectively with diverse teams, stakeholders, and leadership. Serve as a central point of coordination among project teams, management, stakeholders, and external partners. Communicate project status, findings, risks, and recommendations clearly and professionally. Adapt written and verbal communication to technical and non-technical audiences. Facilitate information sharing and collaboration across departments and project teams. Build effective working relationships with stakeholders at varying levels of the organization.</li>\n<li>Project Coordination &amp; Management: Ability to coordinate timelines, deliverables, resources, risks, and competing priorities. Coordinate multiple projects, workstreams, activities, and deliverables simultaneously. Develop and maintain project schedules, work plans, timelines, task assignments, and tracking mechanisms. Monitor project milestones, deliverables, dependencies, risks, issues, and resource requirements. Coordinate meetings, prepare agendas and materials, document decisions and action items, and follow up on outstanding tasks. Work with project teams and stakeholders to ensure deliverables are completed on time and within established scope. Identify project challenges and escalate issues when appropriate. Support continuous improvement by identifying opportunities to improve processes, workflows, and project outcomes.</li>\n<li>Scope, Policy &amp; Regulatory Compliance: Develop a strong understanding of project scopes, objectives, requirements, policies, procedures, contracts, and applicable regulations. Ensure project activities and deliverables remain consistent with approved scope and organizational requirements. Review project information and documentation for alignment with policies, standards, and regulatory obligations. Identify potential compliance, operational, or project risks and communicate them to appropriate stakeholders. Maintain accurate records to support accountability, transparency, audits, and reporting requirements.</li>\n<li>Data Analysis &amp; Interpretation: Ability to evaluate complex quantitative and qualitative information and derive meaningful insights. Interpret qualitative information, stakeholder feedback, interviews, surveys, and other non-numerical data.</li>\n<li>Decision-Making: Ability to evaluate information objectively and make well-reasoned recommendations. Apply appropriate analytical methods to support project objectives and decision-making. Use data, project findings, policies, and established criteria to assess options and make recommendations. Exercise sound judgment when addressing project issues, competing priorities, and unexpected challenges. Clearly communicate the rationale, supporting evidence, risks, and potential impacts associated with recommendations.</li>\n<li>Demonstrated ability to understand and apply policies, procedures, project scopes, and regulatory requirements.</li>\n<li>Strong organizational and time-management skills with the ability to manage multiple priorities and deadlines.</li>\n<li>Proficiency with Microsoft Office or comparable productivity and data-analysis tools.</li>\n</ul>\n\n<p><strong>Qualifications</strong></p>\n<p>Bachelor\u2019s degree in data analytics, business administration, public administration, statistics, social sciences, or a related field. An equivalent combination of education, training, and relevant experience may be considered.</p>\n<ul>\n<li>At least 1-2 years of experience working with tool development and data collection related to program monitoring, quality improvement, and/or evaluation systems. Experience should include qualitative data collection and analysis (e.g., interviews, focus groups, observations, document review) and translating findings into clear written products.</li>\n<li>Project management experience and/or applicable business experience. Demonstrated experience independently managing qualitative evaluation or monitoring workstreams, including planning, data collection, synthesis, and deliverables, strongly preferred.</li>\n<li>Demonstrated ability to draft, edit, and finalize reports with minimal supervision\u2014including organizing complex information, synthesizing qualitative findings, and producing clear, accurate, and publication-ready written materials for leadership and external stakeholders\u2014strongly preferred.</li>\n<li>Strong writing and editing skills are essential, including the ability to apply consistent style, ensure accuracy, and tailor content for different audiences (e.g., practitioners, leadership, and external reviewers).</li>\n</ul>\n<p>Ability to exercise independent judgment and make sound decisions based on available information.</p>\n\n<p><strong>Additional Information</strong></p>\n<p><strong>TO APPLY:</strong> <strong>Interested candidates must submit a cover letter, resume, and references.</strong></p>\n<p>Salary Range: $60,000 - $75,000</p>\n<p><strong>Discover the Perks of Being a City of Philadelphia Employee:</strong></p>\n<ul>\n<li><strong>Transportation</strong>: City employees get unlimited <strong>FREE</strong> public transportation all year long through SEPTA\u2019s Key Advantage program. Employees can ride on SEPTA buses, subways, trolleys, and regional rail for their daily commute and more.</li>\n<li>Parental Benefits: The City offers its employees 8 weeks of paid parental leave.</li>\n<li>We offer Comprehensive health coverage for employees and their eligible dependents.</li>\n<li>Our wellness program offers eligibility into the discounted medical plan.</li>\n<li>Employees receive paid vacation, sick leave, and holidays.</li>\n<li>Generous retirement savings options are available.</li>\n<li><strong>Pay off your student loans faster</strong> - As a qualifying employer, City of Philadelphia employees are eligible to participate in the Public Service Loan Forgiveness program. Join the ranks of hundreds of employees who have already benefited from this program and achieved student loan forgiveness.</li>\n<li><strong>Unlock Tuition Discounts and Scholarships</strong> - The City of Philadelphia has forged partnerships with over a dozen esteemed colleges and universities in the area, ensuring that our employees have access to a wide range of tuition discounts and scholarships. Experience savings of 10% to 40% on your educational expenses, extending not only to City employees but in some cases, spouse and dependents too!</li>\n</ul>\n<p>Join the City of Philadelphia team today and seize these incredible benefits designed to enhance your financial well-being and personal growth!</p>\n<p><em><strong>*The successful candidate must be a city of Philadelphia resident within six months of hire</strong></em></p>\n<p>Effective May 22, 2023, vaccinations are <strong>no longer required</strong> for new employees that work in non-medical, non-emergency or patient facing positions with the City of Philadelphia. As a result, only employees in positions providing services that are patient-facing medical care (ex: Nurses, doctors, emergency medical personnel), must be fully vaccinated.</p>\n<p>The City of Philadelphia is an Equal Opportunity employer and does not permit discrimination based on race, ethnicity, color, sex, sexual orientation, gender identity, religion, national origin, ancestry, age, disability, marital status, source of income, familial status, genetic information or domestic or sexual violence victim status. If you believe you were discriminated against, call the Philadelphia Commission on Human Relations at 215-686-4670 or send an email to faqpchr@phila.gov.</p>\n<p>For more information, go to: Human Relations Website: <a href=\"http://www.phila.gov/humanrelations/Pages/default.aspx\">http://www.phila.gov/humanrelations/Pages/default.aspx</a></p>", "hiringOrganization": {"@type": "Organization", "name": "City of Philadelphia", "sameAs": "https://phila.gov"}, "title": "Office of Children and Families (OCF) - Data Service Coordinator", "employmentType": "FULL_TIME", "validThrough": "2026-12-25", "baseSalary": {"@type": "MonetaryAmount", "currency": "USD", "value": {"@type": "QuantitativeValue", "minValue": 60000, "maxValue": 75000, "unitText": "YEAR"}}, "jobLocationType": "TELECOMMUTE", "applicantLocationRequirements": {"@type": "Country", "name": "USA"}}
+    </script>
+
+    <script type='text/javascript'
+            src='https://platform-api.sharethis.com/js/sharethis.js#property=5b93121491dd5500119062f1&product=inline-share-buttons'
+            async='async'></script>
+
+
+
+    
+        <link rel="canonical" href="https://techjobsforgood.com/jobs/38231/"/>
+    
+
+    <!-- Site Properties -->
+    
+
+    <!--Custom Styles-->
+    <style>
+        body {
+            background-color: #F2F4F4;
+        }
+
+        .overview {
+            background-color: #ffffff;
+            padding: 8px 15px 8px 15px;
+        }
+
+        .values {
+            padding: 0px 6px 0px 6px;
+        }
+
+        .posted {
+            padding: 8px 15px 8px 15px;
+        }
+
+        .impact-areas {
+            padding: 0px 6px 0px 6px;
+        }
+
+        .tech-stack {
+            padding: 0px 6px 0px 6px;
+        }
+
+        .sidebar {
+            padding: 80px 20px 40px 20px;
+        }
+
+        /* Save Job CSS" */
+        #save-job {
+            text-align: right;
+            float: right;
+            background-color: #FFFFFF;
+            color: #1D252C;
+            border: 2px solid #1D252C;
+            width: 120px;
+        }
+
+        /* Save Job Hover" */
+        #save-job:hover {
+            text-align: right;
+            float: right;
+            background-color: #D0D0CE;
+            color: #1D252C;
+            border: 2px solid #1D252C;
+            width: 120px;
+        }
+
+        @media only screen and (max-width: 1432px) {
+            .sidebar {
+                display: none;
+            }
+        }
+
+        
+        
+
+    </style>
+
+    <!-- Scripts to load last -->
+    <link rel="preload"
+          href="https://cdn.jsdelivr.net/combine/npm/semantic-ui@2.4.2/dist/components/container.min.css,npm/semantic-ui@2.4.2/dist/components/button.min.css,npm/semantic-ui@2.4.2/dist/components/card.min.css"
+          as="style" onload="this.onload=null;this.rel='stylesheet'"
+          media="handheld"/>
+
+    <noscript>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/semantic-ui@2.4.2/dist/semantic.min.css">
+    </noscript>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/semantic-ui@2.4.2/dist/semantic.min.css" media="screen"/>
+
+    <!-- Twitter universal website tag code
+    <script>
+        !function (e, t, n, s, u, a) {
+            e.twq || (s = e.twq = function () {
+                s.exe ? s.exe.apply(s, arguments) : s.queue.push(arguments);
+            }, s.version = '1.1', s.queue = [], u = t.createElement(n), u.async = !0, u.src = '//static.ads-twitter.com/uwt.js',
+                a = t.getElementsByTagName(n)[0], a.parentNode.insertBefore(u, a))
+        }(window, document, 'script');
+        // Insert Twitter Pixel ID and Standard Event data below
+        twq('init', 'o8j0b');
+        twq('track', 'PageView');
+    </script>
+    End Twitter universal website tag code -->
+
+    <!-- Tech Jobs for Good Branding Settings -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/jobs/TJFG_branding.css">
+
+    <script defer src="/static/jobs/js/base.js"></script>
+    
+    <script src="/static/js/job_posting.js"></script>
+    <script src="/static/js/my_applications.js"></script>
+
+</head>
+
+<body>
+
+<!-- Google Tag Manager (noscript)
+<noscript>
+    <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P26SV22"
+            height="0" width="0" style="display:none;visibility:hidden"></iframe>
+</noscript>
+ End Google Tag Manager (noscript) -->
+
+<div class="ui secondary container menu">
+    <a href="/" class="ui item" style="padding: 0px 0px 0px 0px;">
+        <img src="/static/jobs/Tech_Jobs_for_Good_Logo_Light_RGB.png" alt="Tech Jobs for Good Logo"
+             class="ui small image">
+    </a>
+    
+        <div class="ui dropdown item" id="job-seeker-header-menu">
+            For Job Seekers
+            <i class="dropdown icon"></i>
+            <div class="menu">
+                <a href="/jobs/" class="item">Browse Jobs</a>
+                <a href="/companies/" class="item">Browse Organizations</a>
+                <a href="/accounts/signup/" class="item">Get Matched to Companies</a>
+                <a href="/impact-areas/" class="item">About our Impact Areas</a>
+            </div>
+        </div>
+        <div class="ui dropdown item" id="employer-header-menu">
+            For Employers
+            <i class="dropdown icon"></i>
+            <div class="menu">
+                <a href="/jobs/new/" class="item" id="click-post-job-menu">Post a Job</a>
+                <a href="/jobs/companies/create" class="item">Create Employer Profile</a>
+                <a href="/pricing/" class="item">Pricing</a>
+            </div>
+        </div>
+        <div class="ui dropdown item" id="community-header-menu">
+            Community
+            <i class="dropdown icon"></i>
+            <div class="menu">
+                <a href="/events/" class="item">Events</a>
+                <a href="/blog/" class="item">Blog</a>
+                <a href="https://subscribe.page/s/937d3fc580" class="item">Subscribe to Newsletter</a>
+            </div>
+        </div>
+    
+
+
+    <div class="right menu">
+        <div class="item" id="login-header-menu">
+            
+                <a href="/accounts/login">Log In</a>
+            
+        </div>
+
+        
+
+        <div class="item">
+            
+                <a href="/pricing/" class="ui button" id="click-post-job-header">
+                    Post a Job
+                </a>
+            
+        </div>
+
+        <div class="ui dropdown right icon item">
+            <i class="bars icon"></i>
+            <div class="menu">
+                
+                    <div class="job-seeker-bars header" style="color: #0047BB;">
+                        For Job Seekers
+                    </div>
+                    <a href="/" class="job-seeker-bars item">Find a Job</a>
+                    <a href="/companies/" class="job-seeker-bars item">Browse Organizations</a>
+                    <a href="/users/profile/edit/" class="job-seeker-bars item">Get Matched to Companies</a>
+                    <a href="/impact-areas/" class="job-seeker-bars item">About our Impact Areas</a>
+
+                    <div class="job-seeker-bars divider"></div>
+
+
+                    <div class="employer-bars header" style="color: #0047BB;">
+                        For Employers
+                    </div>
+                    <a href="/jobs/new/" class="employer-bars item" id="click-post-job-burger-menu">Post a Job</a>
+                    <a href="/jobs/companies/create" class="employer-bars item">Create Employer Profile</a>
+                    <a href="/pricing/" class="employer-bars item">Pricing</a>
+
+                    <div class="employer-bars divider"></div>
+                
+
+                
+
+                
+
+
+                <div class="community-bars header" style="color: #0047BB;">
+                    Community
+                </div>
+                <a href="/events/" class="community-bars item">Events</a>
+                <a href="/blog/" class="community-bars item">Blog</a>
+
+                <div class="community-bars divider"></div>
+
+                <div class="header" style="color: #0047BB;">
+                    Account
+                </div>
+
+                
+                    <a href="/accounts/signup/" class="item">Create Account</a>
+                    <a href="/accounts/login/" class="item">Log In</a>
+                
+            </div>
+        </div>
+    </div>
+</div>
+
+<div></div>
+
+<!--Load content here-->
+
+    
+
+    <!--Container-->
+    <div class="ui container">
+
+        
+
+        
+
+        <div class="ui segments overview"
+             >
+            <!--Container for job description-->
+            <div class="ui description">
+                <div class="content">
+
+                    <h1 id="enter-email" itemprop="title">Office of Children and Families (OCF) - Data Service Coordinator
+                        
+                            <button id="save-job" class="ui large right aligned button plausible-event-name=Save+Job"
+                                    onclick="location.href='/accounts/signup/?add_saved_job=38231';"
+                                    style="float:right;">
+                                <i class="heart outline icon"></i>Save
+                            </button>
+                        
+                    </h1>
+                    
+                        <div class="ui accordion">
+                            <div class="title">
+                                <button id="apply-modal" 
+                                        onClick="this.style.visibility= 'hidden';window.location.href='#enter-email';"
+                                        class="positive large fluid ui button  plausible-event-name=Apply+to+Job">Apply
+                                </button>
+                            </div>
+                            <div class="content">
+                                <p class="transition hidden">
+                                <div class="ui message">
+                                    <div class="header">
+                                        To apply for this job please <a href="/accounts/signup">sign in</a> or
+                                        enter your email below.
+                                    </div>
+                                </div>
+                                <div class="ui form">
+                                    <form method="POST" class="JobApplicationInterest">
+                                        <input type="hidden" name="csrfmiddlewaretoken" value="QiHcdw4pz8UXdg6afi1JNkeaCEqceHyBoFDerK0hLajMXk5fMgzA4Cu6tEEspcqA">
+                                        <div class="fieldWrapper field required">
+                                            
+                                            <label for="id_email">Email:</label>
+                                            <input type="email" name="email" maxlength="254" required id="id_email">
+                                        </div>
+                                        <button id="apply-for-job" name="job_interest_form" type="submit"
+                                                
+                                                class="positive large fluid ui button plausible-event-name=Apply+to+Job">
+                                            Apply
+                                            for
+                                            job
+                                        </button>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    
+                    <p class="lh-copy">
+                        
+                            <a href="/companies/city-of-philadelphia?ref=jp-38231"
+                               itemprop="company_name" class="link dim near-black fw5 company-link">
+                                City of Philadelphia</a>
+                        
+                        ·
+                        <span itemprop="jobLocation">Philadelphia, PA</span>
+                    </p>
+
+                    
+                        <div class="ui violet label" style="margin-top: 4px;">Data + Analytics</div>
+                    
+
+                    
+                        
+                            <div class="ui label"
+                                 style="background-color: #0047BB;color: #F1F1F1;margin-top: 4px;">Public Service &amp; Civic Engagement</div>
+                        
+                    
+
+                    
+                        <div class="ui green basic label" style="margin-top: 4px;">
+                            $60,000 -
+                            $75,000
+                            
+                                Per Year
+                            
+                        </div>
+                    
+
+                    
+
+                    <span itemprop="datePosted" class="f6">Posted 5 days ago</span>
+
+                    
+                        <p></p>
+                        <div>
+                            
+                                <div class="ui basic blue label" style="margin-top: 4px;">Excel</div>
+                            
+                                <div class="ui basic blue label" style="margin-top: 4px;">Tableau</div>
+                            
+                                <div class="ui basic blue label" style="margin-top: 4px;">Project Management</div>
+                            
+                        </div>
+                    
+
+                    <!--Report an Issue-->
+                    <div id="mobile-report-breaks" style="display: none;">
+                        <br><br>
+                    </div>
+                    <div style="display: flex; justify-content: flex-end; gap: 1em; margin-top: 0.5em;">
+                        <a href="https://forms.gle/EQYq2ujq2JGMZnEbA" target="_blank" id="report-an-issue"
+                           style="float: right;padding-right: 20px;margin-top: -20px;"><u>Report an Issue</u></a>
+
+                        
+                    </div>
+
+                    
+
+                    
+
+
+                    <div class="ui divider"></div>
+
+                    <div class="w-100 w-60-l db pl5-l">
+                        
+
+                        <div itemprop="description" class="f5 lh-copy">
+                            
+                                <p><strong>Company Description</strong></p>
+<p>A best-in-class city that attracts best-in-class talent, Philadelphia is an incredible place to build a career. From our thriving arts scene and rich history to our culture of passion and grit, there are countless reasons to love living and working here. With a workforce of over 30,000 people, and more than 1,000 different job categories, the City of Philadelphia offers boundless opportunities to make an impact.</p>
+<p>As an employer, the City of Philadelphia values inclusion, integrity, innovation, empowerment, and hard work above all else. We offer a vibrant work environment, comprehensive health care and benefits, and the experience you need to grow and excel. If you’re interested in working with a passionate team of people who care about the future of Philadelphia, start here.</p>
+<p><strong>What we offer</strong></p>
+<ul>
+<li><strong>Impact</strong> - The work you do here matters to millions.</li>
+<li><strong>Growth</strong> - Philadelphia is growing, why not grow with it?</li>
+<li><strong>Diversity &amp; Inclusion</strong> - Find a career in a place where everyone belongs.</li>
+<li><strong>Benefits</strong> - We care about your well-being.</li>
+</ul>
+<p><strong>Agency Description</strong></p>
+<p>The Office of Children and Families (OCF) aligns the City’s policies, resources, and services for children and families. Our priorities are: Safe children, Strong families, Supported schools and communities.</p>
+<p>The following departments and programs are part of the Office of Children and Families: Department of Human Services (DHS), Out-of-School Time, Career Connected Learning PHL, and PHLpreK.</p>
+<p>The Philadelphia Department of Human Services (DHS) is the county child welfare and juvenile justice agency with a workforce of over 1,500 employees, serving approximately 10,000 children per year with an array of supportive services. With a budget of over 900 million dollars, DHS’ mission is to serve Philadelphia’s children, youth, families, and communities by building on their strengths and advancing safe and supportive environments.</p>
+<p>The Division of Performance Management and Technology supports the core missions of OCF and DHS in the following ways:</p>
+<ul>
+<li>Evaluating service quality and consistency, identifying needed improvements, and tracking these improvements over time;</li>
+<li>Building a world class data and information technology infrastructure;</li>
+<li>Developing and maintaining integrated information systems and data analytics so that practitioners can easily access and utilize quality and accurate data in their day-to-day decisions;</li>
+<li>Strengthening how the child welfare system utilizes data to make informed decisions about the children and families we serve; and</li>
+<li>Conducting short- and long-term research to evaluate the effectiveness of programs and system-wide initiatives to continually inform child welfare policy and practice.</li>
+</ul>
+
+<p><strong>Job Description</strong></p>
+<p>The Data Services Coordinator is responsible for coordinating projects involving the collection, analysis, interpretation, and reporting of large volumes of quantitative and qualitative data. The Data Services Coordinator will also support evaluation and data-related activities associated with inquiries from the Office of the Youth Ombudsperson (OYO) and PMT Service Concerns, including data wrangling, structured review of inquiry materials, review of Service Concern reports and supporting documentation, and development of analytic summaries to support timely, accurate evaluation responses, in alignment with PMT processes for service concerns and system oversight.</p>
+<p>The Data Services Coordinator will work collaboratively with internal teams, stakeholders, leadership, and external partners to monitor project progress, identify issues, support informed decision-making, and ensure projects are delivered effectively and in accordance with established requirements.</p>
+<p>In addition, the Data Services Coordinator will support evaluation, monitoring, and data collection activities related to DHS contracted residential providers including compliance monitoring, fidelity to policy and practice standards, and data collection associated with youth safety, rights, and service quality. This position will require periodic local travel, including quarterly on-site visits to the Philadelphia Juvenile Justice Services Center (PJJSC) and other DHS contracted facilities to support evaluation and monitoring activities. This role supports project planning and execution while ensuring that project activities align with defined scopes, organizational policies, regulatory requirements, and applicable standards.</p>
+<p><strong>Essential Functions</strong></p>
+<ol>
+<li>Support data collection, monitoring, and evaluation activities related to PJJSC operations, including review of incident data, policy-aligned monitoring tools, and structured documentation, and conduct best practice research to inform tool updates, workflow improvements, and practical guidance materials used in internal oversight work.</li>
+<li>Assist with qualitative and quantitative data collection efforts related to youth experiences, staff practices, and program conditions, including surveys, observations, and document reviews as assigned, in coordination with PMT team members and site stakeholders to support strong working relationships and effective data collection.</li>
+<li>Contribute to preparation of data summaries, monitoring outputs, and evaluation materials used to inform PMT leadership, DHS leadership, and external oversight entities as appropriate.</li>
+<li>Support continuous quality improvement efforts by identifying data gaps, trends, and implementation challenges related to PJJSC compliance and service quality.</li>
+<li>Support evaluation-related review of Office of the Youth Ombudsperson (OYO) inquiries and Service Concerns by organizing, reviewing, and synthesizing relevant qualitative and quantitative data, including incident documentation, timelines, program records, and Service Concern reports.</li>
+<li>Assist with data cleaning, validation and data management activities related to OYO inquiries and Service Concerns, ensuring data accuracy, version control, and alignment with PMT data standards.</li>
+<li>Support structured review processes which include preparation of analytic summaries, data tables, and documentation to inform PMT leadership review.</li>
+<li>Coordinate with PMT staff to track Service Concern-related data, themes, and trends over time to support continuous quality improvement and system learning.</li>
+</ol>
+<p><strong>Required Competencies, Knowledge, Skills, and Abilities</strong></p>
+<ul>
+<li>Data Collection, Analysis &amp; Reporting: Collect, organize, validate, and maintain large quantitative and qualitative datasets from multiple sources. Analyze data to identify trends, patterns, gaps, risks, and opportunities.</li>
+<li>Report Writing: Ability to produce accurate, concise, well-structured reports for diverse audiences.</li>
+<li>Knowledge of Microsoft Office Suite, including data analysis tools like Excel and/or open-source tools, Tableau or other data visualization software. Proficiency in producing high-quality written products using Microsoft Word (or similar), including editing for clarity, structure, tone, and audience.</li>
+<li>Attention to Detail: Ability to identify discrepancies, maintain data integrity, and ensure accuracy.</li>
+<li>Regulatory &amp; Policy Awareness: Ability to understand and apply applicable policies, procedures, standards, and regulations.</li>
+<li>Problem Solving: Ability to identify issues, evaluate alternatives, and develop practical solutions.</li>
+<li>Stakeholder Engagement: Ability to work effectively with diverse teams, stakeholders, and leadership. Serve as a central point of coordination among project teams, management, stakeholders, and external partners. Communicate project status, findings, risks, and recommendations clearly and professionally. Adapt written and verbal communication to technical and non-technical audiences. Facilitate information sharing and collaboration across departments and project teams. Build effective working relationships with stakeholders at varying levels of the organization.</li>
+<li>Project Coordination &amp; Management: Ability to coordinate timelines, deliverables, resources, risks, and competing priorities. Coordinate multiple projects, workstreams, activities, and deliverables simultaneously. Develop and maintain project schedules, work plans, timelines, task assignments, and tracking mechanisms. Monitor project milestones, deliverables, dependencies, risks, issues, and resource requirements. Coordinate meetings, prepare agendas and materials, document decisions and action items, and follow up on outstanding tasks. Work with project teams and stakeholders to ensure deliverables are completed on time and within established scope. Identify project challenges and escalate issues when appropriate. Support continuous improvement by identifying opportunities to improve processes, workflows, and project outcomes.</li>
+<li>Scope, Policy &amp; Regulatory Compliance: Develop a strong understanding of project scopes, objectives, requirements, policies, procedures, contracts, and applicable regulations. Ensure project activities and deliverables remain consistent with approved scope and organizational requirements. Review project information and documentation for alignment with policies, standards, and regulatory obligations. Identify potential compliance, operational, or project risks and communicate them to appropriate stakeholders. Maintain accurate records to support accountability, transparency, audits, and reporting requirements.</li>
+<li>Data Analysis &amp; Interpretation: Ability to evaluate complex quantitative and qualitative information and derive meaningful insights. Interpret qualitative information, stakeholder feedback, interviews, surveys, and other non-numerical data.</li>
+<li>Decision-Making: Ability to evaluate information objectively and make well-reasoned recommendations. Apply appropriate analytical methods to support project objectives and decision-making. Use data, project findings, policies, and established criteria to assess options and make recommendations. Exercise sound judgment when addressing project issues, competing priorities, and unexpected challenges. Clearly communicate the rationale, supporting evidence, risks, and potential impacts associated with recommendations.</li>
+<li>Demonstrated ability to understand and apply policies, procedures, project scopes, and regulatory requirements.</li>
+<li>Strong organizational and time-management skills with the ability to manage multiple priorities and deadlines.</li>
+<li>Proficiency with Microsoft Office or comparable productivity and data-analysis tools.</li>
+</ul>
+
+<p><strong>Qualifications</strong></p>
+<p>Bachelor’s degree in data analytics, business administration, public administration, statistics, social sciences, or a related field. An equivalent combination of education, training, and relevant experience may be considered.</p>
+<ul>
+<li>At least 1-2 years of experience working with tool development and data collection related to program monitoring, quality improvement, and/or evaluation systems. Experience should include qualitative data collection and analysis (e.g., interviews, focus groups, observations, document review) and translating findings into clear written products.</li>
+<li>Project management experience and/or applicable business experience. Demonstrated experience independently managing qualitative evaluation or monitoring workstreams, including planning, data collection, synthesis, and deliverables, strongly preferred.</li>
+<li>Demonstrated ability to draft, edit, and finalize reports with minimal supervision—including organizing complex information, synthesizing qualitative findings, and producing clear, accurate, and publication-ready written materials for leadership and external stakeholders—strongly preferred.</li>
+<li>Strong writing and editing skills are essential, including the ability to apply consistent style, ensure accuracy, and tailor content for different audiences (e.g., practitioners, leadership, and external reviewers).</li>
+</ul>
+<p>Ability to exercise independent judgment and make sound decisions based on available information.</p>
+
+<p><strong>Additional Information</strong></p>
+<p><strong>TO APPLY:</strong> <strong>Interested candidates must submit a cover letter, resume, and references.</strong></p>
+<p>Salary Range: $60,000 - $75,000</p>
+<p><strong>Discover the Perks of Being a City of Philadelphia Employee:</strong></p>
+<ul>
+<li><strong>Transportation</strong>: City employees get unlimited <strong>FREE</strong> public transportation all year long through SEPTA’s Key Advantage program. Employees can ride on SEPTA buses, subways, trolleys, and regional rail for their daily commute and more.</li>
+<li>Parental Benefits: The City offers its employees 8 weeks of paid parental leave.</li>
+<li>We offer Comprehensive health coverage for employees and their eligible dependents.</li>
+<li>Our wellness program offers eligibility into the discounted medical plan.</li>
+<li>Employees receive paid vacation, sick leave, and holidays.</li>
+<li>Generous retirement savings options are available.</li>
+<li><strong>Pay off your student loans faster</strong> - As a qualifying employer, City of Philadelphia employees are eligible to participate in the Public Service Loan Forgiveness program. Join the ranks of hundreds of employees who have already benefited from this program and achieved student loan forgiveness.</li>
+<li><strong>Unlock Tuition Discounts and Scholarships</strong> - The City of Philadelphia has forged partnerships with over a dozen esteemed colleges and universities in the area, ensuring that our employees have access to a wide range of tuition discounts and scholarships. Experience savings of 10% to 40% on your educational expenses, extending not only to City employees but in some cases, spouse and dependents too!</li>
+</ul>
+<p>Join the City of Philadelphia team today and seize these incredible benefits designed to enhance your financial well-being and personal growth!</p>
+<p><em><strong>*The successful candidate must be a city of Philadelphia resident within six months of hire</strong></em></p>
+<p>Effective May 22, 2023, vaccinations are <strong>no longer required</strong> for new employees that work in non-medical, non-emergency or patient facing positions with the City of Philadelphia. As a result, only employees in positions providing services that are patient-facing medical care (ex: Nurses, doctors, emergency medical personnel), must be fully vaccinated.</p>
+<p>The City of Philadelphia is an Equal Opportunity employer and does not permit discrimination based on race, ethnicity, color, sex, sexual orientation, gender identity, religion, national origin, ancestry, age, disability, marital status, source of income, familial status, genetic information or domestic or sexual violence victim status. If you believe you were discriminated against, call the Philadelphia Commission on Human Relations at 215-686-4670 or send an email to <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="deb8bfafaebdb6ac9eaeb6b7b2bff0b9b1a8">[email&#160;protected]</a>.</p>
+<p>For more information, go to: Human Relations Website: <a href="http://www.phila.gov/humanrelations/Pages/default.aspx">http://www.phila.gov/humanrelations/Pages/default.aspx</a></p>
+                            
+                            <!--
+                                <div class="ui accordion">
+                                    <div class="title">
+                                        <button id="apply-modal" onClick="this.style.visibility= 'hidden';"
+                                                class="positive large fluid ui button">Apply
+                                        </button>
+                                    </div>
+                                    <div class="content">
+                                        <p class="transition hidden">
+                                        <div class="ui message">
+                                            <div class="header">
+                                                To apply for this job please <a href="/accounts/signup">sign in</a> or
+                                                enter your email below.
+                                            </div>
+                                        </div>
+                                        <div class="ui form">
+                                            <form method="POST" class="JobApplicationInterest">
+                                                <input type="hidden" name="csrfmiddlewaretoken" value="QiHcdw4pz8UXdg6afi1JNkeaCEqceHyBoFDerK0hLajMXk5fMgzA4Cu6tEEspcqA">
+                                                <div class="fieldWrapper field required">
+                                                    
+                                                    <label for="id_email">Email:</label>
+                                                    <input type="email" name="email" maxlength="254" required id="id_email">
+                                                </div>
+                                                <button id="apply-for-job" name="job_interest_form" type="submit"
+                                                        class="positive large fluid ui button">Apply
+                                                    for
+                                                    job
+                                                </button>
+                                            </form>
+                                        </div>
+                                    </div>
+                                </div>
+                            -->
+                        </div>
+                    </div>
+                    <!--<button itemprop="apply later" class="orange large fluid ui button">Apply later</button>
+                    <button itemprop="send to a friend" class="blue large fluid ui button">Send to a friend</button>-->
+                </div>
+
+                <!---->
+
+                <!---->
+            </div>
+        </div>
+
+        
+            <div class="ui relaxed divided list">
+                <h3>Related Jobs</h3>
+                <div class="item">
+                    <div class="content">
+                        <a href="/jobs/38238?ref=rel-38231" class="header">Data Engineer-Integration Specialist
+                            - City of Philadelphia</a>
+                        <div class="description">Philadelphia, PA - Posted 6 days ago</div>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="content">
+                        <a href="/jobs/37932?ref=rel-38231" class="header">Advisor, Data Privacy, Security, and Classification
+                            - BME Strategies</a>
+                        <div class="description">Remote - Posted 2 weeks ago</div>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="content">
+                        <a href="/jobs/38163?ref=rel-38231" class="header">Database Architect
+                            - City of Los Angeles</a>
+                        <div class="description">Los Angeles, CA - Posted 1 week ago</div>
+                    </div>
+                </div>
+            </div>
+
+        
+
+        
+            
+
+            
+                <a href="https://techjobsforgood.com/city/philadelphia-pa/">View more
+                    open tech jobs in Philadelphia, PA</a>  <br>
+            
+
+            
+
+            
+                <div class="ui attached teal message" style="z-index: -1;">
+                    <div class="header"> Be the first to see new Office of Children and Families (OCF) - Data Service Coordinator jobs</div>
+                    <p> Save this search to get an email when new jobs match this search.</p>
+                    <a class="ui white button" name="create-alert" id="save-search"
+                       href="/accounts/signup/?add_search_term=Office of Children and Families (OCF) - Data Service Coordinator">
+                        <i class="bell outline icon"></i>
+                        Create Email Alert
+                    </a>
+                </div>
+            
+        
+
+        <div class="ui hidden divider">
+        </div>
+
+        <div class="ui centered item">
+            <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script async data-uid="1c13270b52"
+                    src="https://tech-jobs-for-good.ck.page/1c13270b52/index.js"></script>
+        </div>
+
+    </div>
+
+
+    <input type="hidden" name="csrfmiddlewaretoken" value="QiHcdw4pz8UXdg6afi1JNkeaCEqceHyBoFDerK0hLajMXk5fMgzA4Cu6tEEspcqA">
+    <script type="text/javascript">
+        document.addEventListener("DOMContentLoaded", function () {
+            var csrftoken = jQuery("[name=csrfmiddlewaretoken]").val();
+            $.ajaxSetup({
+                beforeSend: function (xhr, settings) {
+                    if (!this.crossDomain) {
+                        xhr.setRequestHeader("X-CSRFToken", csrftoken);
+                    }
+                }
+            });
+
+            $("#apply-for-job").on("click", function (event) {
+                console.log("applied");
+
+                $.ajax({
+                    'type': 'POST',
+                    'url': '/jobs/38231/',
+                    'contentType': 'application/JSON',
+                    'data': {'job_id': 38231},
+                    'async': true
+                }).always(function () {
+                    console.log("always");
+                }).done(function () {
+                    console.log("done");
+                }).fail(function () {
+                    console.log("fail");
+                })
+                
+                    window.open('https://jobs.smartrecruiters.com/CityofPhiladelphia/744000162574700-office-of-children-and-families-ocf-data-service-coordinator-', target = '_blank');
+                
+            });
+
+            // Save Job Toggle
+            $("#save-job").on("click", function (event) {
+
+                var saveButton = document.getElementById('save-job');
+
+                if (saveButton.innerText == "Save") {
+                    saveButton.innerText = '';
+                    saveButton.innerHTML = '<i class="heart icon" style="color: #FF595A;"></i>Saved';
+                    //saveButton.children[0].className = 'heart icon';
+                    //saveButton.innerText = 'Job Saved';
+
+                    $.ajax({
+                        'type': 'POST',
+                        'url': '/jobs/save-job-webhook/38231/',
+                        'contentType': 'application/JSON',
+                        'data': jQuery.param({
+                            job_id: 38231
+                        }),
+                        'async': true
+                    }).always(function () {
+                        console.log("always");
+                    }).done(function () {
+                        console.log("done");
+                    }).fail(function () {
+                        console.log("fail");
+                    });
+                    console.log("job saved");
+                } else {
+                    saveButton.innerText = '';
+                    saveButton.innerHTML = '<i class="heart outline icon"></i>Save';
+                    //saveButton.children[0].className = 'heart outline icon';
+                    //saveButton.innerText = 'Save Job';
+                    $.ajax({
+                        'type': 'POST',
+                        'url': '/jobs/save-job-webhook/38231/',
+                        'contentType': 'application/JSON',
+                        'data': jQuery.param({
+                            job_id: 38231
+                        }),
+                        'async': true
+                    }).always(function () {
+                        console.log("always");
+                    }).done(function () {
+                        console.log("done");
+                    }).fail(function () {
+                        console.log("fail");
+                    });
+                    console.log("job unsaved");
+                }
+
+            })
+            ;
+        })
+        ;
+    </script>
+
+    <style>
+
+        /* Apply for Job CSS" */
+        #apply-for-job {
+            background-color: #97D700;
+            color: #1D252C;
+            width: 120px;
+            float: right;
+        }
+
+        /* Apply for Job Hover" */
+        #apply-for-job:hover {
+            background-color: #7EBE00;
+            color: #1D252C;
+            width: 120px;
+            float: right;
+        }
+
+        /* Apply Modal CSS" */
+        #apply-modal {
+            background-color: #97D700;
+            color: #1D252C;
+            width: 120px;
+            float: right;
+        }
+
+        /* Apply Modal Hover" */
+        #apply-modal:hover {
+            background-color: #7EBE00;
+            color: #1D252C;
+            width: 120px;
+            float: right;
+        }
+
+        @media only screen and (min-width: 0px) and (max-width: 520px) {
+            /* put your css styles in here */
+            /* Save Job CSS" */
+            #save-job {
+                color: #1D252C;
+                margin-bottom: 0px;
+                position: fixed;
+                text-align: center;
+                height: 67px;
+                width: 50vw;
+                left: 50vw;
+                right: 0%;
+                bottom: 0px;
+            }
+
+            #save-job:hover {
+                color: #1D252C;
+                margin-bottom: 0px;
+                position: fixed;
+                text-align: center;
+                height: 67px;
+                width: 50vw;
+                left: 50vw;
+                right: 0%;
+                bottom: 0px;
+            }
+
+            #apply-for-job {
+                margin-bottom: 0px;
+                position: fixed;
+                text-align: center;
+                height: 67px;
+                width: 50vw;
+                left: 0%;
+                right: 0%;
+                bottom: 0px;
+            }
+
+            #apply-for-job:hover {
+                background-color: #7EBE00;
+                color: #1D252C;
+                margin-bottom: 0px;
+                position: fixed;
+                text-align: center;
+                height: 67px;
+                width: 50vw;
+                left: 0%;
+                right: 0%;
+                bottom: 0px;
+            }
+
+            /* Apply Modal CSS" */
+            #apply-modal {
+                background-color: #97D700;
+                color: #1D252C;
+                margin-bottom: 0px;
+                position: fixed;
+                text-align: center;
+                height: 67px;
+                width: 50vw;
+                left: 0%;
+                right: 0%;
+                bottom: 0px;
+            }
+
+            /* Apply Modal Hover" */
+            #apply-modal:hover {
+                background-color: #7EBE00;
+                color: #1D252C;
+                margin-bottom: 0px;
+                position: fixed;
+                text-align: center;
+                height: 67px;
+                width: 50vw;
+                left: 0%;
+                right: 0%;
+                bottom: 0px;
+            }
+
+            /* Report an Issue breaks on mobile */
+            #mobile-report-breaks {
+                display: block;
+            }
+
+        }
+    </style>
+
+
+
+<!--Container for footer-->
+<div class="ui inverted vertical footer segment" style="background: #1D252C;">
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            $('.menu .item').tab();
+            $('.ui.accordion').accordion();
+            $('.ui.dropdown').dropdown();
+            $('.message .close')
+                .on('click', function () {
+                    $(this)
+                        .closest('.message')
+                        .transition('fade')
+                    ;
+                })
+            ;
+        });
+    </script>
+    <div class="ui center aligned container">
+        <br>
+        <div class="ui stackable inverted divided grid">
+            <div class="three wide column">
+                <h4 class="ui inverted header">For Job Seekers</h4>
+                <div class="ui inverted link list">
+                    <a href="/" class="item">Find a Job</a>
+                    <a href="/users/profile/edit/" class="item">Get Matched to Companies</a>
+                    <a href="/companies/" class="item">Browse Organizations</a>
+                    <a href="https://techjobsforgood.com/remote-jobs/" class="item">Find a Remote Tech Job</a>
+                    <a href="https://techjobsforgood.com/impact-areas/" class="item">Our Impact Areas</a>
+                </div>
+            </div>
+            <div class="three wide column">
+                <h4 class="ui inverted header">For Companies</h4>
+                <div class="ui inverted link list">
+                    <a href="/jobs/new/" class="item" id="click-post-job-footer-link">Post a Job</a>
+                    <a href="/jobs/companies/create/" class="item">Create Company Profile</a>
+                    <a href="/users/search/" class="item">Search Candidate Database</a>
+                    <a href="/pricing/" class="item">Pricing</a>
+                    <!-- <a href="/blog/" class="item">Community Blog</a>-->
+                </div>
+            </div>
+            <div class="three wide column">
+                <h4 class="ui inverted header">Connect with Us</h4>
+                <div class="ui inverted link list">
+                    <a href="/about/" class="item">About Us</a>
+                    <a href="/events/" class="item">Upcoming Events</a>
+                    <a href="/blog/" class="item">Community Blog</a>
+                    <a href="https://www.linkedin.com/company/tech-jobs-for-good/" target="_blank"
+                       class="item" rel="noopener">LinkedIn</a>
+                    <a href="https://bsky.app/profile/techjobsforgood.bsky.social" target="_blank"
+                       class="item">Bluesky</a>
+                </div>
+            </div>
+            <div class="seven wide column">
+                <h4 class="ui inverted header">About Tech Jobs for Good</h4>
+                <p style="font-size: 1em;">Tech Jobs for Good helps mission-driven companies hire the best tech talent
+                    in the United States.</p>
+                <div class="ui large green buttons">
+                    <button onclick="window.location.href='/jobs/'" class="ui button"
+                            id="click-find-a-job-footer-button">Find a
+                        Job
+                    </button>
+                    <div class="or" style="z-index:0;"></div>
+                    <button onclick="window.location.href='/jobs/new/'" class="ui button"
+                            id="click-post-job-footer-button">Post a Job
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="ui inverted section divider"></div>
+        <a href="/" class="ui item">
+            <img src="/static/jobs/TJFG%20Logo_Stacked_DarkMode_RGB%201%20-%20no%20border.png"
+                 class="ui centered small image"
+                 alt="Tech Jobs for Good Logo">
+        </a>
+        <div class="ui horizontal inverted small divided link list">
+            <a class="item" href="/cdn-cgi/l/email-protection#b6c5c3c6c6d9c4c2f6c2d3d5dedcd9d4c5d0d9c4d1d9d9d298d5d9db">Contact Us</a>
+            <a class="item"
+               href="https://app.termly.io/document/terms-of-use-for-saas/01597699-ff1e-43b8-b193-eb4fff26f271"
+               target="_blank" rel="noopener">Terms and Conditions</a>
+            <a class="item" href="https://app.termly.io/document/privacy-policy/03839c01-7246-4617-9cc6-a300c34546fb"
+               target="_blank" rel="noopener">Privacy Policy</a>
+        </div>
+    </div>
+</div>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a62c131f9f82c96f',t:'MTc5NjA2NTAxMw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a62c131f9f82c96f',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+<footer>
+
+    <!-- CSS -->
+    <style>
+        body {
+            background-color: #F2F4F4;
+        }
+
+        #click-find-a-job-footer-button {
+            background-color: #97D700;
+            color: #1D252C;
+            border-radius: 100px;
+        }
+
+        #click-find-a-job-footer-button:hover {
+            background-color: #7EBE00;
+            border-radius: 100px;
+        }
+
+        #click-post-job-footer-button {
+            background-color: #97D700;
+            color: #1D252C;
+            border-radius: 100px;
+        }
+
+        #click-post-job-footer-button:hover {
+            background-color: #7EBE00;
+            border-radius: 100px;
+        }
+
+        #click-post-job-header {
+            background-color: #97D700;
+            color: #1D252C;
+            border-radius: 100px;
+        }
+
+        #click-post-job-header:hover {
+            background-color: #7EBE00;
+            border-radius: 100px;
+        }
+    </style>
+
+
+    <!-- Non critical scripts-->
+
+    <!-- Start of Async Drift Code - don't run on mobile -->
+    <script defer>
+        function isMobile() {
+            return /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
+        }
+
+        if (!isMobile()) {
+//place script you don't want to run on mobile here
+            "use strict";
+
+            <!-- HelpScout -->
+            !function (e, t, n) {
+                function a() {
+                    var e = t.getElementsByTagName("script")[0], n = t.createElement("script");
+                    n.type = "text/javascript", n.async = !0, n.src = "https://beacon-v2.helpscout.net", e.parentNode.insertBefore(n, e)
+                }
+
+                if (e.Beacon = n = function (t, n, a) {
+                    e.Beacon.readyQueue.push({method: t, options: n, data: a})
+                }, n.readyQueue = [], "complete" === t.readyState) return a();
+                e.attachEvent ? e.attachEvent("onload", a) : e.addEventListener("load", a, !1)
+            }(window, document, window.Beacon || function () {
+            });
+            window.Beacon('init', '8596340c-3e4e-46ba-a7e3-56e56b18c538');
+
+        }
+    </script>
+    <!-- End of Async Drift Code -->
+
+
+    <!--Convertkit ten seconds on page only anonymous users-->
+    
+        <script defer data-uid="d8b9006888" src="https://tech-jobs-for-good.ck.page/d8b9006888/index.js"></script>
+    
+
+    <style>
+        @media only screen and (min-width: 990px) {
+            /* Logged out */
+            .community-bars {
+                display: none !important;
+            }
+
+            .job-seeker-bars {
+                display: none !important;
+            }
+
+            .employer-bars {
+                display: none !important;
+            }
+
+            /* Logged in - Job Seeker */
+            .jobs-bars {
+                display: none !important;
+            }
+
+            .profile-bars {
+                display: none !important;
+            }
+
+            /* Logged in - Employer */
+            .job-postings-bars {
+                display: none !important;
+            }
+
+            .candidates-bars {
+                display: none !important;
+            }
+
+            .employer-profile-bars {
+                display: none !important;
+            }
+
+        }
+
+        @media only screen and (min-width: 778px) and (max-width: 990px) {
+            /* Logged out */
+            #community-header-menu {
+                display: none;
+            }
+
+            .job-seeker-bars {
+                display: none !important;
+            }
+
+            .employer-bars {
+                display: none !important;
+            }
+
+            /* Logged in - Job Seeker */
+            #job-seeker-community-header-menu {
+                display: none;
+            }
+
+            .jobs-bars {
+                display: none !important;
+            }
+
+            .profile-bars {
+                display: none !important;
+            }
+
+            /* Logged in - Employer */
+            #employer-profile-header-menu {
+                display: none;
+            }
+
+            .job-postings-bars {
+                display: none !important;
+            }
+
+            .candidates-bars {
+                display: none !important;
+            }
+        }
+
+        @media only screen and (min-width: 440px) and (max-width: 778px) {
+            /* Logged out */
+            #community-header-menu {
+                display: none;
+            }
+
+            #job-seeker-header-menu {
+                display: none;
+            }
+
+            #employer-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Job Seeker */
+            #job-seeker-community-header-menu {
+                display: none;
+            }
+
+            #job-seeker-jobs-header-menu {
+                display: none;
+            }
+
+            #job-seeker-profile-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Employer */
+            #employer-profile-header-menu {
+                display: none;
+            }
+
+            #employer-job-postings-header-menu {
+                display: none;
+            }
+
+            #employer-candidates-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Premium Job Seeker */
+            #premium-menu-text {
+                display: none;
+            }
+
+            #premium-gem-header {
+                display: none;
+            }
+        }
+
+        @media only screen and (max-width: 440px) {
+            /* Logged out */
+            #community-header-menu {
+                display: none;
+            }
+
+            #job-seeker-header-menu {
+                display: none;
+            }
+
+            #employer-header-menu {
+                display: none;
+            }
+
+            #login-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Job Seeker */
+            #job-seeker-community-header-menu {
+                display: none;
+            }
+
+            #job-seeker-jobs-header-menu {
+                display: none;
+            }
+
+            #job-seeker-profile-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Employer */
+            #employer-profile-header-menu {
+                display: none;
+            }
+
+            #employer-job-postings-header-menu {
+                display: none;
+            }
+
+            #employer-candidates-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Premium Job Seeker */
+            #premium-menu-text {
+                display: none;
+            }
+
+            #premium-gem-header {
+                display: none;
+            }
+        }
+    </style>
+    <!--CSS Styles -->
+</footer>
+</html>

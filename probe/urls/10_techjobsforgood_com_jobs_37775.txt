@@ -1,0 +1,1178 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <!-- Load Jquery first -->
+    <script defer
+            src="https://code.jquery.com/jquery-3.4.0.min.js"
+            integrity="sha256-BJeo0qm959uMBGb65z40ejJYGSgR7REI4+CW1fNKwOg="
+            crossorigin="anonymous"></script>
+    <!-- <script defer src="https://cdnjs.cloudflare.com/ajax/libs/semantic-ui/2.4.1/semantic.min.js"></script>-->
+
+    <script defer
+            src="https://cdn.jsdelivr.net/combine/npm/semantic-ui@2.4.2/dist/components/accordion.min.js,npm/semantic-ui@2.4.2/dist/components/dimmer.min.js,npm/semantic-ui@2.4.2/dist/components/api.min.js,npm/semantic-ui@2.4.2/dist/components/checkbox.min.js,npm/semantic-ui@2.4.2/dist/components/dropdown.min.js,npm/semantic-ui@2.4.2/dist/components/form.min.js,npm/semantic-ui@2.4.2/dist/components/modal.min.js,npm/semantic-ui@2.4.2/dist/components/progress.min.js,npm/semantic-ui@2.4.2/dist/components/rating.min.js,npm/semantic-ui@2.4.2/dist/components/search.min.js,npm/semantic-ui@2.4.2/dist/components/sidebar.min.js,npm/semantic-ui@2.4.2/dist/components/site.min.js,npm/semantic-ui@2.4.2/dist/components/tab.min.js,npm/semantic-ui@2.4.2/dist/components/visibility.min.js,npm/semantic-ui@2.4.2/dist/components/transition.min.js"></script>
+
+    <!-- Google Tag Manager
+    <script>(function (w, d, s, l, i) {
+        w[l] = w[l] || [];
+        w[l].push({
+            'gtm.start':
+                new Date().getTime(), event: 'gtm.js'
+        });
+        var f = d.getElementsByTagName(s)[0],
+            j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : '';
+        j.async = true;
+        j.src =
+            'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+        f.parentNode.insertBefore(j, f);
+    })(window, document, 'script', 'dataLayer', 'GTM-P26SV22');</script>
+    End Google Tag Manager -->
+
+
+    <!-- Plausible analytics -->
+    <script defer data-domain="techjobsforgood.com"
+            src="https://plausible.io/js/script.outbound-links.tagged-events.js"></script>
+
+    <!-- / Plausible -->
+
+    <!-- Standard Meta -->
+    <meta charset="utf-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+
+    <!--Favicon
+    <link rel="icon"
+          type="image/x-icon"
+          href="/static/jobs/favicon.ico">-->
+
+    <link rel="icon" href="/static/jobs/svG.svg" type="image/svg+xml">
+
+    
+    <!-- HTML Meta Tags -->
+    <title>Senior Policy Analyst – State Programming (Term Limited) at National Association of Medicaid Directors | Tech Jobs for Good</title>
+
+    <!-- Google / Search Engine Tags -->
+    <meta itemprop="name" content="Senior Policy Analyst – State Programming (Term Limited) at National Association of Medicaid Directors">
+    
+        <meta name="description"
+              content="Overview
+The National Association of Medicaid Directors (NAMD) seeks a term-limited Senior Policy Analyst. The Senior Policy Analyst will manage the association&rsquo;s HRSA-funded cooperative agree…">
+    
+    
+        <meta itemprop="image" content="https://techjobsforgood-prod.s3.amazonaws.com/company_profile_photos/b30fa6a1-ef8a-4e75-a976-2ba0ebfec2de-20250903-213523.orgsize600">
+    
+
+    <!-- Facebook Meta Tags -->
+    <meta property="og:url" content="https://techjobsforgood.com/jobs/37775/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Senior Policy Analyst – State Programming (Term Limited) at National Association of Medicaid Directors">
+    
+        <meta name="og:description"
+              content="Overview
+The National Association of Medicaid Directors (NAMD) seeks a term-limited Senior Policy Analyst. The Senior Policy Analyst will manage the association&rsquo;s HRSA-funded cooperative agree…">
+    
+    
+        <meta property="og:image" content="https://techjobsforgood-prod.s3.amazonaws.com/company_profile_photos/b30fa6a1-ef8a-4e75-a976-2ba0ebfec2de-20250903-213523.orgsize600">
+    
+
+    <!-- Twitter Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Senior Policy Analyst – State Programming (Term Limited) at National Association of Medicaid Directors">
+    
+        <meta name="twitter:description"
+              content="Overview
+The National Association of Medicaid Directors (NAMD) seeks a term-limited Senior Policy Analyst. The Senior Policy Analyst will manage the association&rsquo;s HRSA-funded cooperative agree…">
+    
+    
+        <meta name="twitter:image" content="https://techjobsforgood-prod.s3.amazonaws.com/company_profile_photos/b30fa6a1-ef8a-4e75-a976-2ba0ebfec2de-20250903-213523.orgsize600">
+    
+
+    <!-- Meta Tags Generated via http://heymeta.com -->
+
+    
+        <link rel="canonical" href="https://techjobsforgood.com/jobs/37775/"/>
+    
+
+    <!-- Google Enriched Job Posting Info - SEO -->
+    <script type="application/ld+json">
+    {"@context": "http://schema.org/", "@type": "JobPosting", "datePosted": "2026-11-09", "description": "<p><strong>Overview</strong></p>\r\n<p>The National Association of Medicaid Directors (NAMD) seeks a term-limited Senior Policy Analyst. The Senior Policy Analyst will manage the association&rsquo;s HRSA-funded cooperative agreement, which aims to build literacy among state and territory Medicaid directors and public health leaders about HRSA priorities and initiatives; to establish strong, routine connections between Medicaid Directors and state/territory public health leaders that transcend projects and endure over transitions of federal and state administrations; and to identify opportunities to align strategies as well as to braid use of HRSA and Medicaid funding to ensure sustainable impact. <strong>This is a grant-funded, term-limited position with an anticipated end date of October 31, 2027. Continuation beyond that date depends on renewal of grant funding.</strong></p>\r\n<p><strong>About NAMD</strong></p>\r\n<p>NAMD is a nonpartisan, nonprofit, professional association representing leaders of state Medicaid agencies and Children&rsquo;s Health Insurance Programs (CHIP) across the country. Members from the 56 states and territories drive major innovations in health care while overseeing Medicaid and CHIP, two of the nation&rsquo;s most vital health care programs serving millions of beneficiaries.</p>\r\n<p><strong>Position Description</strong></p>\r\n<p>The Senior Policy Analyst will be a key member of a small, highly collaborative team that provides peer learning opportunities and other programming to Medicaid leaders in all 50 states, DC, and the territories. This individual will be dedicated full-time to executing NAMD&rsquo;s HRSA cooperative agreement as the project manager and will play a lead role in developing cooperative agreement deliverables. This individual will report to the Director of Medicaid Programming and will work closely with the NAMD leadership team.</p>\r\n<p><strong>Position Term</strong></p>\r\n<p>This position is funded by a federal grant and is expected to run through October 31, 2027. A project completion bonus will be available at the end of the term upon satisfactory completion of work. If the grant is renewed or extended, the position may be extended as well, depending on available funding and organizational needs. Continued employment beyond the anticipated end date is not guaranteed.</p>\r\n<p><strong>Position Responsibilities</strong></p>\r\n<p>This individual will be an experienced project manager responsible for coordinating activities for the HRSA cooperative agreement including:</p>\r\n<ol>\r\n<li>Serving as project manager across NAMD&rsquo;s state programming, federal policy, communications, and operations teams;</li>\r\n<li>Liaising directly with state/territory Medicaid and public health leaders, HRSA, national associations, and other external partners for the purpose of creating connection between Medicaid and public health;</li>\r\n<li>Coordinating strategic meetings with NAMD leadership, state/territory Medicaid leaders, HRSA leadership, public health officials, behavioral health officials, community health centers, and other external partners to share best practices and align efforts towards shared goals;</li>\r\n<li>Identifying and coordinating opportunities for HRSA engagement with state/territory Medicaid leaders at NAMD&rsquo;s Fall Conference, Annual Membership Meeting, and other events;</li>\r\n<li>Designing and convening virtual events with state/territory Medicaid leaders, other state health officials, and public health leaders to support shared learning;</li>\r\n<li>Developing written resources to translate policy issues into actionable materials for state/territory Medicaid leaders, state health officials, and public health leaders;</li>\r\n<li>Coordinating the collection and analysis of information from Medicaid leaders from polls, surveys, and listservs; and</li>\r\n<li>Leading performance measurement, reporting, and evaluation efforts for NAMD&rsquo;s HRSA cooperative agreement.</li>\r\n</ol>\r\n<p><strong>Minimum Qualifications</strong></p>\r\n<ul>\r\n<li>At least 4-5 years of applied work experience in public policy, public health, government, or related areas, with some applied work experience in health policy. Applied work experience in Medicaid, public health, or state policy is a plus.\r\n<ul>\r\n<li>A Master&rsquo;s degree in political science, public policy, public health or other related area of study can substitute for two years of work experience.</li>\r\n</ul>\r\n</li>\r\n<li>Demonstrated project and grant management skills. Experience managing federal grants or cooperative agreements is a plus.</li>\r\n<li>Ability to work in a cooperative, fast-paced, and team-oriented environment.</li>\r\n<li>Excellent written and oral communication skills, including the ability to communicate complex ideas in a concise and neutral manner.</li>\r\n<li>Ability to manage multiple competing tasks and self-direct workflow.</li>\r\n<li>Excellent interpersonal skills with a practical, positive, service-oriented mindset.</li>\r\n<li>Proficiency in Microsoft Word, PowerPoint and Excel.</li>\r\n<li>Ability to occasionally travel to NAMD meetings and events.</li>\r\n<li>Lived experience with the Medicaid program is greatly valued by NAMD.</li>\r\n</ul>\r\n<p><strong>General Applicant Information</strong></p>\r\n<p>This position is based in NAMD&rsquo;s Washington, DC office with two days of in-office presence required per week. NAMD&rsquo;s salary range for the Senior Policy Analyst position is $112,000 to $120,000 with a term completion bonus of $7,500 to $10,000.</p>\r\n<p>NAMD offers a comprehensive, competitive benefits package designed to support the needs of NAMD employees, including:</p>\r\n<ul>\r\n<li>Retirement Plan: Employer match of up to 5% after six months, plus a discretionary employer contribution of 5% after one year, with no employee contribution required for the employer contribution. Employee contributions are vested from day one.</li>\r\n<li>Medical, dental, and vision insurance.</li>\r\n<li>Life insurance, short-term disability, and long-term disability insurance.</li>\r\n<li>Monthly cellular reimbursement.</li>\r\n<li>Annual stipend for professional development.</li>\r\n<li>Generous vacation and leave policy.</li>\r\n<li>Flexible telework policy with two days in office/three days remote per week.</li>\r\n</ul>\r\n<p>To apply, <a href=\"https://pyg43.share.hsforms.com/2X_JioC2kRuGlhRg2IaWPsg\" target=\"_blank\" rel=\"noopener\">please complete and submit this form along with your resume and cover letter</a>. No phone calls. Posting remains open until the position is filled.</p>\r\n<p>NAMD is an equal opportunity employer and is committed to attracting and retaining a diverse staff and honoring the experiences, perspectives, and unique identity of applicants.</p>", "hiringOrganization": {"@type": "Organization", "name": "National Association of Medicaid Directors", "sameAs": "https://medicaiddirectors.org"}, "title": "Senior Policy Analyst \u2013 State Programming (Term Limited)", "employmentType": "FULL_TIME", "validThrough": "2026-12-09", "baseSalary": {"@type": "MonetaryAmount", "currency": "USD", "value": {"@type": "QuantitativeValue", "minValue": 112000, "maxValue": 120000, "unitText": "YEAR"}}, "jobLocationType": "TELECOMMUTE", "applicantLocationRequirements": {"@type": "Country", "name": "USA"}}
+    </script>
+
+    <script type='text/javascript'
+            src='https://platform-api.sharethis.com/js/sharethis.js#property=5b93121491dd5500119062f1&product=inline-share-buttons'
+            async='async'></script>
+
+
+
+    
+        <link rel="canonical" href="https://techjobsforgood.com/jobs/37775/"/>
+    
+
+    <!-- Site Properties -->
+    
+
+    <!--Custom Styles-->
+    <style>
+        body {
+            background-color: #F2F4F4;
+        }
+
+        .overview {
+            background-color: #ffffff;
+            padding: 8px 15px 8px 15px;
+        }
+
+        .values {
+            padding: 0px 6px 0px 6px;
+        }
+
+        .posted {
+            padding: 8px 15px 8px 15px;
+        }
+
+        .impact-areas {
+            padding: 0px 6px 0px 6px;
+        }
+
+        .tech-stack {
+            padding: 0px 6px 0px 6px;
+        }
+
+        .sidebar {
+            padding: 80px 20px 40px 20px;
+        }
+
+        /* Save Job CSS" */
+        #save-job {
+            text-align: right;
+            float: right;
+            background-color: #FFFFFF;
+            color: #1D252C;
+            border: 2px solid #1D252C;
+            width: 120px;
+        }
+
+        /* Save Job Hover" */
+        #save-job:hover {
+            text-align: right;
+            float: right;
+            background-color: #D0D0CE;
+            color: #1D252C;
+            border: 2px solid #1D252C;
+            width: 120px;
+        }
+
+        @media only screen and (max-width: 1432px) {
+            .sidebar {
+                display: none;
+            }
+        }
+
+        
+        
+
+    </style>
+
+    <!-- Scripts to load last -->
+    <link rel="preload"
+          href="https://cdn.jsdelivr.net/combine/npm/semantic-ui@2.4.2/dist/components/container.min.css,npm/semantic-ui@2.4.2/dist/components/button.min.css,npm/semantic-ui@2.4.2/dist/components/card.min.css"
+          as="style" onload="this.onload=null;this.rel='stylesheet'"
+          media="handheld"/>
+
+    <noscript>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/semantic-ui@2.4.2/dist/semantic.min.css">
+    </noscript>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/semantic-ui@2.4.2/dist/semantic.min.css" media="screen"/>
+
+    <!-- Twitter universal website tag code
+    <script>
+        !function (e, t, n, s, u, a) {
+            e.twq || (s = e.twq = function () {
+                s.exe ? s.exe.apply(s, arguments) : s.queue.push(arguments);
+            }, s.version = '1.1', s.queue = [], u = t.createElement(n), u.async = !0, u.src = '//static.ads-twitter.com/uwt.js',
+                a = t.getElementsByTagName(n)[0], a.parentNode.insertBefore(u, a))
+        }(window, document, 'script');
+        // Insert Twitter Pixel ID and Standard Event data below
+        twq('init', 'o8j0b');
+        twq('track', 'PageView');
+    </script>
+    End Twitter universal website tag code -->
+
+    <!-- Tech Jobs for Good Branding Settings -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/jobs/TJFG_branding.css">
+
+    <script defer src="/static/jobs/js/base.js"></script>
+    
+    <script src="/static/js/job_posting.js"></script>
+    <script src="/static/js/my_applications.js"></script>
+
+</head>
+
+<body>
+
+<!-- Google Tag Manager (noscript)
+<noscript>
+    <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P26SV22"
+            height="0" width="0" style="display:none;visibility:hidden"></iframe>
+</noscript>
+ End Google Tag Manager (noscript) -->
+
+<div class="ui secondary container menu">
+    <a href="/" class="ui item" style="padding: 0px 0px 0px 0px;">
+        <img src="/static/jobs/Tech_Jobs_for_Good_Logo_Light_RGB.png" alt="Tech Jobs for Good Logo"
+             class="ui small image">
+    </a>
+    
+        <div class="ui dropdown item" id="job-seeker-header-menu">
+            For Job Seekers
+            <i class="dropdown icon"></i>
+            <div class="menu">
+                <a href="/jobs/" class="item">Browse Jobs</a>
+                <a href="/companies/" class="item">Browse Organizations</a>
+                <a href="/accounts/signup/" class="item">Get Matched to Companies</a>
+                <a href="/impact-areas/" class="item">About our Impact Areas</a>
+            </div>
+        </div>
+        <div class="ui dropdown item" id="employer-header-menu">
+            For Employers
+            <i class="dropdown icon"></i>
+            <div class="menu">
+                <a href="/jobs/new/" class="item" id="click-post-job-menu">Post a Job</a>
+                <a href="/jobs/companies/create" class="item">Create Employer Profile</a>
+                <a href="/pricing/" class="item">Pricing</a>
+            </div>
+        </div>
+        <div class="ui dropdown item" id="community-header-menu">
+            Community
+            <i class="dropdown icon"></i>
+            <div class="menu">
+                <a href="/events/" class="item">Events</a>
+                <a href="/blog/" class="item">Blog</a>
+                <a href="https://subscribe.page/s/937d3fc580" class="item">Subscribe to Newsletter</a>
+            </div>
+        </div>
+    
+
+
+    <div class="right menu">
+        <div class="item" id="login-header-menu">
+            
+                <a href="/accounts/login">Log In</a>
+            
+        </div>
+
+        
+
+        <div class="item">
+            
+                <a href="/pricing/" class="ui button" id="click-post-job-header">
+                    Post a Job
+                </a>
+            
+        </div>
+
+        <div class="ui dropdown right icon item">
+            <i class="bars icon"></i>
+            <div class="menu">
+                
+                    <div class="job-seeker-bars header" style="color: #0047BB;">
+                        For Job Seekers
+                    </div>
+                    <a href="/" class="job-seeker-bars item">Find a Job</a>
+                    <a href="/companies/" class="job-seeker-bars item">Browse Organizations</a>
+                    <a href="/users/profile/edit/" class="job-seeker-bars item">Get Matched to Companies</a>
+                    <a href="/impact-areas/" class="job-seeker-bars item">About our Impact Areas</a>
+
+                    <div class="job-seeker-bars divider"></div>
+
+
+                    <div class="employer-bars header" style="color: #0047BB;">
+                        For Employers
+                    </div>
+                    <a href="/jobs/new/" class="employer-bars item" id="click-post-job-burger-menu">Post a Job</a>
+                    <a href="/jobs/companies/create" class="employer-bars item">Create Employer Profile</a>
+                    <a href="/pricing/" class="employer-bars item">Pricing</a>
+
+                    <div class="employer-bars divider"></div>
+                
+
+                
+
+                
+
+
+                <div class="community-bars header" style="color: #0047BB;">
+                    Community
+                </div>
+                <a href="/events/" class="community-bars item">Events</a>
+                <a href="/blog/" class="community-bars item">Blog</a>
+
+                <div class="community-bars divider"></div>
+
+                <div class="header" style="color: #0047BB;">
+                    Account
+                </div>
+
+                
+                    <a href="/accounts/signup/" class="item">Create Account</a>
+                    <a href="/accounts/login/" class="item">Log In</a>
+                
+            </div>
+        </div>
+    </div>
+</div>
+
+<div></div>
+
+<!--Load content here-->
+
+    
+
+    <!--Container-->
+    <div class="ui container">
+
+        
+
+        
+
+        <div class="ui segments overview"
+             >
+            <!--Container for job description-->
+            <div class="ui description">
+                <div class="content">
+
+                    <h1 id="enter-email" itemprop="title">Senior Policy Analyst – State Programming (Term Limited)
+                        
+                            <button id="save-job" class="ui large right aligned button plausible-event-name=Save+Job"
+                                    onclick="location.href='/accounts/signup/?add_saved_job=37775';"
+                                    style="float:right;">
+                                <i class="heart outline icon"></i>Save
+                            </button>
+                        
+                    </h1>
+                    
+                        <div class="ui accordion">
+                            <div class="title">
+                                <button id="apply-modal" 
+                                        onClick="this.style.visibility= 'hidden';window.location.href='#enter-email';"
+                                        class="positive large fluid ui button  plausible-event-name=Apply+to+Job">Apply
+                                </button>
+                            </div>
+                            <div class="content">
+                                <p class="transition hidden">
+                                <div class="ui message">
+                                    <div class="header">
+                                        To apply for this job please <a href="/accounts/signup">sign in</a> or
+                                        enter your email below.
+                                    </div>
+                                </div>
+                                <div class="ui form">
+                                    <form method="POST" class="JobApplicationInterest">
+                                        <input type="hidden" name="csrfmiddlewaretoken" value="VQz1iYJIN4b5qk3iudyPohNknvnHsKjftdv3wcFAZ6AUao2n1b6GFz3gevBXDfbe">
+                                        <div class="fieldWrapper field required">
+                                            
+                                            <label for="id_email">Email:</label>
+                                            <input type="email" name="email" maxlength="254" required id="id_email">
+                                        </div>
+                                        <button id="apply-for-job" name="job_interest_form" type="submit"
+                                                
+                                                class="positive large fluid ui button plausible-event-name=Apply+to+Job">
+                                            Apply
+                                            for
+                                            job
+                                        </button>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    
+                    <p class="lh-copy">
+                        
+                            <a href="/companies/national-association-of-medicaid-directors?ref=jp-37775"
+                               itemprop="company_name" class="link dim near-black fw5 company-link">
+                                National Association of Medicaid Directors</a>
+                        
+                        ·
+                        <span itemprop="jobLocation">Washington, DC</span>
+                    </p>
+
+                    
+                        <div class="ui violet label" style="margin-top: 4px;">Information Technology</div>
+                    
+
+                    
+                        
+                    
+
+                    
+                        <div class="ui green basic label" style="margin-top: 4px;">
+                            $112,000 -
+                            $120,000
+                            
+                                Per Year
+                            
+                        </div>
+                    
+
+                    
+
+                    <span itemprop="datePosted" class="f6">Posted 3 weeks ago</span>
+
+                    
+                        <p></p>
+                        <div>
+                            
+                                <div class="ui basic blue label" style="margin-top: 4px;">Excel</div>
+                            
+                        </div>
+                    
+
+                    <!--Report an Issue-->
+                    <div id="mobile-report-breaks" style="display: none;">
+                        <br><br>
+                    </div>
+                    <div style="display: flex; justify-content: flex-end; gap: 1em; margin-top: 0.5em;">
+                        <a href="https://forms.gle/EQYq2ujq2JGMZnEbA" target="_blank" id="report-an-issue"
+                           style="float: right;padding-right: 20px;margin-top: -20px;"><u>Report an Issue</u></a>
+
+                        
+                    </div>
+
+                    
+
+                    
+
+
+                    <div class="ui divider"></div>
+
+                    <div class="w-100 w-60-l db pl5-l">
+                        
+
+                        <div itemprop="description" class="f5 lh-copy">
+                            
+                                <p><strong>Overview</strong></p>
+<p>The National Association of Medicaid Directors (NAMD) seeks a term-limited Senior Policy Analyst. The Senior Policy Analyst will manage the association&rsquo;s HRSA-funded cooperative agreement, which aims to build literacy among state and territory Medicaid directors and public health leaders about HRSA priorities and initiatives; to establish strong, routine connections between Medicaid Directors and state/territory public health leaders that transcend projects and endure over transitions of federal and state administrations; and to identify opportunities to align strategies as well as to braid use of HRSA and Medicaid funding to ensure sustainable impact. <strong>This is a grant-funded, term-limited position with an anticipated end date of October 31, 2027. Continuation beyond that date depends on renewal of grant funding.</strong></p>
+<p><strong>About NAMD</strong></p>
+<p>NAMD is a nonpartisan, nonprofit, professional association representing leaders of state Medicaid agencies and Children&rsquo;s Health Insurance Programs (CHIP) across the country. Members from the 56 states and territories drive major innovations in health care while overseeing Medicaid and CHIP, two of the nation&rsquo;s most vital health care programs serving millions of beneficiaries.</p>
+<p><strong>Position Description</strong></p>
+<p>The Senior Policy Analyst will be a key member of a small, highly collaborative team that provides peer learning opportunities and other programming to Medicaid leaders in all 50 states, DC, and the territories. This individual will be dedicated full-time to executing NAMD&rsquo;s HRSA cooperative agreement as the project manager and will play a lead role in developing cooperative agreement deliverables. This individual will report to the Director of Medicaid Programming and will work closely with the NAMD leadership team.</p>
+<p><strong>Position Term</strong></p>
+<p>This position is funded by a federal grant and is expected to run through October 31, 2027. A project completion bonus will be available at the end of the term upon satisfactory completion of work. If the grant is renewed or extended, the position may be extended as well, depending on available funding and organizational needs. Continued employment beyond the anticipated end date is not guaranteed.</p>
+<p><strong>Position Responsibilities</strong></p>
+<p>This individual will be an experienced project manager responsible for coordinating activities for the HRSA cooperative agreement including:</p>
+<ol>
+<li>Serving as project manager across NAMD&rsquo;s state programming, federal policy, communications, and operations teams;</li>
+<li>Liaising directly with state/territory Medicaid and public health leaders, HRSA, national associations, and other external partners for the purpose of creating connection between Medicaid and public health;</li>
+<li>Coordinating strategic meetings with NAMD leadership, state/territory Medicaid leaders, HRSA leadership, public health officials, behavioral health officials, community health centers, and other external partners to share best practices and align efforts towards shared goals;</li>
+<li>Identifying and coordinating opportunities for HRSA engagement with state/territory Medicaid leaders at NAMD&rsquo;s Fall Conference, Annual Membership Meeting, and other events;</li>
+<li>Designing and convening virtual events with state/territory Medicaid leaders, other state health officials, and public health leaders to support shared learning;</li>
+<li>Developing written resources to translate policy issues into actionable materials for state/territory Medicaid leaders, state health officials, and public health leaders;</li>
+<li>Coordinating the collection and analysis of information from Medicaid leaders from polls, surveys, and listservs; and</li>
+<li>Leading performance measurement, reporting, and evaluation efforts for NAMD&rsquo;s HRSA cooperative agreement.</li>
+</ol>
+<p><strong>Minimum Qualifications</strong></p>
+<ul>
+<li>At least 4-5 years of applied work experience in public policy, public health, government, or related areas, with some applied work experience in health policy. Applied work experience in Medicaid, public health, or state policy is a plus.
+<ul>
+<li>A Master&rsquo;s degree in political science, public policy, public health or other related area of study can substitute for two years of work experience.</li>
+</ul>
+</li>
+<li>Demonstrated project and grant management skills. Experience managing federal grants or cooperative agreements is a plus.</li>
+<li>Ability to work in a cooperative, fast-paced, and team-oriented environment.</li>
+<li>Excellent written and oral communication skills, including the ability to communicate complex ideas in a concise and neutral manner.</li>
+<li>Ability to manage multiple competing tasks and self-direct workflow.</li>
+<li>Excellent interpersonal skills with a practical, positive, service-oriented mindset.</li>
+<li>Proficiency in Microsoft Word, PowerPoint and Excel.</li>
+<li>Ability to occasionally travel to NAMD meetings and events.</li>
+<li>Lived experience with the Medicaid program is greatly valued by NAMD.</li>
+</ul>
+<p><strong>General Applicant Information</strong></p>
+<p>This position is based in NAMD&rsquo;s Washington, DC office with two days of in-office presence required per week. NAMD&rsquo;s salary range for the Senior Policy Analyst position is $112,000 to $120,000 with a term completion bonus of $7,500 to $10,000.</p>
+<p>NAMD offers a comprehensive, competitive benefits package designed to support the needs of NAMD employees, including:</p>
+<ul>
+<li>Retirement Plan: Employer match of up to 5% after six months, plus a discretionary employer contribution of 5% after one year, with no employee contribution required for the employer contribution. Employee contributions are vested from day one.</li>
+<li>Medical, dental, and vision insurance.</li>
+<li>Life insurance, short-term disability, and long-term disability insurance.</li>
+<li>Monthly cellular reimbursement.</li>
+<li>Annual stipend for professional development.</li>
+<li>Generous vacation and leave policy.</li>
+<li>Flexible telework policy with two days in office/three days remote per week.</li>
+</ul>
+<p>To apply, <a href="https://pyg43.share.hsforms.com/2X_JioC2kRuGlhRg2IaWPsg" target="_blank" rel="noopener">please complete and submit this form along with your resume and cover letter</a>. No phone calls. Posting remains open until the position is filled.</p>
+<p>NAMD is an equal opportunity employer and is committed to attracting and retaining a diverse staff and honoring the experiences, perspectives, and unique identity of applicants.</p>
+                            
+                            <!--
+                                <div class="ui accordion">
+                                    <div class="title">
+                                        <button id="apply-modal" onClick="this.style.visibility= 'hidden';"
+                                                class="positive large fluid ui button">Apply
+                                        </button>
+                                    </div>
+                                    <div class="content">
+                                        <p class="transition hidden">
+                                        <div class="ui message">
+                                            <div class="header">
+                                                To apply for this job please <a href="/accounts/signup">sign in</a> or
+                                                enter your email below.
+                                            </div>
+                                        </div>
+                                        <div class="ui form">
+                                            <form method="POST" class="JobApplicationInterest">
+                                                <input type="hidden" name="csrfmiddlewaretoken" value="VQz1iYJIN4b5qk3iudyPohNknvnHsKjftdv3wcFAZ6AUao2n1b6GFz3gevBXDfbe">
+                                                <div class="fieldWrapper field required">
+                                                    
+                                                    <label for="id_email">Email:</label>
+                                                    <input type="email" name="email" maxlength="254" required id="id_email">
+                                                </div>
+                                                <button id="apply-for-job" name="job_interest_form" type="submit"
+                                                        class="positive large fluid ui button">Apply
+                                                    for
+                                                    job
+                                                </button>
+                                            </form>
+                                        </div>
+                                    </div>
+                                </div>
+                            -->
+                        </div>
+                    </div>
+                    <!--<button itemprop="apply later" class="orange large fluid ui button">Apply later</button>
+                    <button itemprop="send to a friend" class="blue large fluid ui button">Send to a friend</button>-->
+                </div>
+
+                <!---->
+
+                <!---->
+            </div>
+        </div>
+
+        
+            <div class="ui relaxed divided list">
+                <h3>Related Jobs</h3>
+                <div class="item">
+                    <div class="content">
+                        <a href="/jobs/36742?ref=rel-37775" class="header">Senior Director, Quality Coaching – Technology Innovation and Impact
+                            - Strada Education Foundation</a>
+                        <div class="description">Washington, DC - Posted 1 month ago</div>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="content">
+                        <a href="/jobs/37634?ref=rel-37775" class="header">Senior Systems Engineer
+                            - National Public Radio, Inc.</a>
+                        <div class="description">Washington, DC - Posted 4 weeks ago</div>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="content">
+                        <a href="/jobs/37858?ref=rel-37775" class="header">Senior Museum Technology Support Engineer
+                            - National Geographic Society</a>
+                        <div class="description">Washington, DC - Posted 3 weeks ago</div>
+                    </div>
+                </div>
+            </div>
+
+        
+
+        
+            
+
+            
+                <a href="https://techjobsforgood.com/city/washington-dc/">View more
+                    open tech jobs in Washington, DC</a>  <br>
+            
+
+            
+
+            
+                <div class="ui attached teal message" style="z-index: -1;">
+                    <div class="header"> Be the first to see new Senior Policy Analyst – State Programming (Term Limited) jobs</div>
+                    <p> Save this search to get an email when new jobs match this search.</p>
+                    <a class="ui white button" name="create-alert" id="save-search"
+                       href="/accounts/signup/?add_search_term=Senior Policy Analyst – State Programming (Term Limited)">
+                        <i class="bell outline icon"></i>
+                        Create Email Alert
+                    </a>
+                </div>
+            
+        
+
+        <div class="ui hidden divider">
+        </div>
+
+        <div class="ui centered item">
+            <script async data-uid="1c13270b52"
+                    src="https://tech-jobs-for-good.ck.page/1c13270b52/index.js"></script>
+        </div>
+
+    </div>
+
+
+    <input type="hidden" name="csrfmiddlewaretoken" value="VQz1iYJIN4b5qk3iudyPohNknvnHsKjftdv3wcFAZ6AUao2n1b6GFz3gevBXDfbe">
+    <script type="text/javascript">
+        document.addEventListener("DOMContentLoaded", function () {
+            var csrftoken = jQuery("[name=csrfmiddlewaretoken]").val();
+            $.ajaxSetup({
+                beforeSend: function (xhr, settings) {
+                    if (!this.crossDomain) {
+                        xhr.setRequestHeader("X-CSRFToken", csrftoken);
+                    }
+                }
+            });
+
+            $("#apply-for-job").on("click", function (event) {
+                console.log("applied");
+
+                $.ajax({
+                    'type': 'POST',
+                    'url': '/jobs/37775/',
+                    'contentType': 'application/JSON',
+                    'data': {'job_id': 37775},
+                    'async': true
+                }).always(function () {
+                    console.log("always");
+                }).done(function () {
+                    console.log("done");
+                }).fail(function () {
+                    console.log("fail");
+                })
+                
+                    window.open('https://medicaiddirectors.org/who-we-are/state-jobs/', target = '_blank');
+                
+            });
+
+            // Save Job Toggle
+            $("#save-job").on("click", function (event) {
+
+                var saveButton = document.getElementById('save-job');
+
+                if (saveButton.innerText == "Save") {
+                    saveButton.innerText = '';
+                    saveButton.innerHTML = '<i class="heart icon" style="color: #FF595A;"></i>Saved';
+                    //saveButton.children[0].className = 'heart icon';
+                    //saveButton.innerText = 'Job Saved';
+
+                    $.ajax({
+                        'type': 'POST',
+                        'url': '/jobs/save-job-webhook/37775/',
+                        'contentType': 'application/JSON',
+                        'data': jQuery.param({
+                            job_id: 37775
+                        }),
+                        'async': true
+                    }).always(function () {
+                        console.log("always");
+                    }).done(function () {
+                        console.log("done");
+                    }).fail(function () {
+                        console.log("fail");
+                    });
+                    console.log("job saved");
+                } else {
+                    saveButton.innerText = '';
+                    saveButton.innerHTML = '<i class="heart outline icon"></i>Save';
+                    //saveButton.children[0].className = 'heart outline icon';
+                    //saveButton.innerText = 'Save Job';
+                    $.ajax({
+                        'type': 'POST',
+                        'url': '/jobs/save-job-webhook/37775/',
+                        'contentType': 'application/JSON',
+                        'data': jQuery.param({
+                            job_id: 37775
+                        }),
+                        'async': true
+                    }).always(function () {
+                        console.log("always");
+                    }).done(function () {
+                        console.log("done");
+                    }).fail(function () {
+                        console.log("fail");
+                    });
+                    console.log("job unsaved");
+                }
+
+            })
+            ;
+        })
+        ;
+    </script>
+
+    <style>
+
+        /* Apply for Job CSS" */
+        #apply-for-job {
+            background-color: #97D700;
+            color: #1D252C;
+            width: 120px;
+            float: right;
+        }
+
+        /* Apply for Job Hover" */
+        #apply-for-job:hover {
+            background-color: #7EBE00;
+            color: #1D252C;
+            width: 120px;
+            float: right;
+        }
+
+        /* Apply Modal CSS" */
+        #apply-modal {
+            background-color: #97D700;
+            color: #1D252C;
+            width: 120px;
+            float: right;
+        }
+
+        /* Apply Modal Hover" */
+        #apply-modal:hover {
+            background-color: #7EBE00;
+            color: #1D252C;
+            width: 120px;
+            float: right;
+        }
+
+        @media only screen and (min-width: 0px) and (max-width: 520px) {
+            /* put your css styles in here */
+            /* Save Job CSS" */
+            #save-job {
+                color: #1D252C;
+                margin-bottom: 0px;
+                position: fixed;
+                text-align: center;
+                height: 67px;
+                width: 50vw;
+                left: 50vw;
+                right: 0%;
+                bottom: 0px;
+            }
+
+            #save-job:hover {
+                color: #1D252C;
+                margin-bottom: 0px;
+                position: fixed;
+                text-align: center;
+                height: 67px;
+                width: 50vw;
+                left: 50vw;
+                right: 0%;
+                bottom: 0px;
+            }
+
+            #apply-for-job {
+                margin-bottom: 0px;
+                position: fixed;
+                text-align: center;
+                height: 67px;
+                width: 50vw;
+                left: 0%;
+                right: 0%;
+                bottom: 0px;
+            }
+
+            #apply-for-job:hover {
+                background-color: #7EBE00;
+                color: #1D252C;
+                margin-bottom: 0px;
+                position: fixed;
+                text-align: center;
+                height: 67px;
+                width: 50vw;
+                left: 0%;
+                right: 0%;
+                bottom: 0px;
+            }
+
+            /* Apply Modal CSS" */
+            #apply-modal {
+                background-color: #97D700;
+                color: #1D252C;
+                margin-bottom: 0px;
+                position: fixed;
+                text-align: center;
+                height: 67px;
+                width: 50vw;
+                left: 0%;
+                right: 0%;
+                bottom: 0px;
+            }
+
+            /* Apply Modal Hover" */
+            #apply-modal:hover {
+                background-color: #7EBE00;
+                color: #1D252C;
+                margin-bottom: 0px;
+                position: fixed;
+                text-align: center;
+                height: 67px;
+                width: 50vw;
+                left: 0%;
+                right: 0%;
+                bottom: 0px;
+            }
+
+            /* Report an Issue breaks on mobile */
+            #mobile-report-breaks {
+                display: block;
+            }
+
+        }
+    </style>
+
+
+
+<!--Container for footer-->
+<div class="ui inverted vertical footer segment" style="background: #1D252C;">
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            $('.menu .item').tab();
+            $('.ui.accordion').accordion();
+            $('.ui.dropdown').dropdown();
+            $('.message .close')
+                .on('click', function () {
+                    $(this)
+                        .closest('.message')
+                        .transition('fade')
+                    ;
+                })
+            ;
+        });
+    </script>
+    <div class="ui center aligned container">
+        <br>
+        <div class="ui stackable inverted divided grid">
+            <div class="three wide column">
+                <h4 class="ui inverted header">For Job Seekers</h4>
+                <div class="ui inverted link list">
+                    <a href="/" class="item">Find a Job</a>
+                    <a href="/users/profile/edit/" class="item">Get Matched to Companies</a>
+                    <a href="/companies/" class="item">Browse Organizations</a>
+                    <a href="https://techjobsforgood.com/remote-jobs/" class="item">Find a Remote Tech Job</a>
+                    <a href="https://techjobsforgood.com/impact-areas/" class="item">Our Impact Areas</a>
+                </div>
+            </div>
+            <div class="three wide column">
+                <h4 class="ui inverted header">For Companies</h4>
+                <div class="ui inverted link list">
+                    <a href="/jobs/new/" class="item" id="click-post-job-footer-link">Post a Job</a>
+                    <a href="/jobs/companies/create/" class="item">Create Company Profile</a>
+                    <a href="/users/search/" class="item">Search Candidate Database</a>
+                    <a href="/pricing/" class="item">Pricing</a>
+                    <!-- <a href="/blog/" class="item">Community Blog</a>-->
+                </div>
+            </div>
+            <div class="three wide column">
+                <h4 class="ui inverted header">Connect with Us</h4>
+                <div class="ui inverted link list">
+                    <a href="/about/" class="item">About Us</a>
+                    <a href="/events/" class="item">Upcoming Events</a>
+                    <a href="/blog/" class="item">Community Blog</a>
+                    <a href="https://www.linkedin.com/company/tech-jobs-for-good/" target="_blank"
+                       class="item" rel="noopener">LinkedIn</a>
+                    <a href="https://bsky.app/profile/techjobsforgood.bsky.social" target="_blank"
+                       class="item">Bluesky</a>
+                </div>
+            </div>
+            <div class="seven wide column">
+                <h4 class="ui inverted header">About Tech Jobs for Good</h4>
+                <p style="font-size: 1em;">Tech Jobs for Good helps mission-driven companies hire the best tech talent
+                    in the United States.</p>
+                <div class="ui large green buttons">
+                    <button onclick="window.location.href='/jobs/'" class="ui button"
+                            id="click-find-a-job-footer-button">Find a
+                        Job
+                    </button>
+                    <div class="or" style="z-index:0;"></div>
+                    <button onclick="window.location.href='/jobs/new/'" class="ui button"
+                            id="click-post-job-footer-button">Post a Job
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="ui inverted section divider"></div>
+        <a href="/" class="ui item">
+            <img src="/static/jobs/TJFG%20Logo_Stacked_DarkMode_RGB%201%20-%20no%20border.png"
+                 class="ui centered small image"
+                 alt="Tech Jobs for Good Logo">
+        </a>
+        <div class="ui horizontal inverted small divided link list">
+            <a class="item" href="/cdn-cgi/l/email-protection#ea999f9a9a85989eaa9e8f8982808588998c85988d85858ec4898587">Contact Us</a>
+            <a class="item"
+               href="https://app.termly.io/document/terms-of-use-for-saas/01597699-ff1e-43b8-b193-eb4fff26f271"
+               target="_blank" rel="noopener">Terms and Conditions</a>
+            <a class="item" href="https://app.termly.io/document/privacy-policy/03839c01-7246-4617-9cc6-a300c34546fb"
+               target="_blank" rel="noopener">Privacy Policy</a>
+        </div>
+    </div>
+</div>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a62c13160ed1c96f',t:'MTc5NjA2NTAxMg=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a62c13160ed1c96f',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+<footer>
+
+    <!-- CSS -->
+    <style>
+        body {
+            background-color: #F2F4F4;
+        }
+
+        #click-find-a-job-footer-button {
+            background-color: #97D700;
+            color: #1D252C;
+            border-radius: 100px;
+        }
+
+        #click-find-a-job-footer-button:hover {
+            background-color: #7EBE00;
+            border-radius: 100px;
+        }
+
+        #click-post-job-footer-button {
+            background-color: #97D700;
+            color: #1D252C;
+            border-radius: 100px;
+        }
+
+        #click-post-job-footer-button:hover {
+            background-color: #7EBE00;
+            border-radius: 100px;
+        }
+
+        #click-post-job-header {
+            background-color: #97D700;
+            color: #1D252C;
+            border-radius: 100px;
+        }
+
+        #click-post-job-header:hover {
+            background-color: #7EBE00;
+            border-radius: 100px;
+        }
+    </style>
+
+
+    <!-- Non critical scripts-->
+
+    <!-- Start of Async Drift Code - don't run on mobile -->
+    <script defer>
+        function isMobile() {
+            return /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
+        }
+
+        if (!isMobile()) {
+//place script you don't want to run on mobile here
+            "use strict";
+
+            <!-- HelpScout -->
+            !function (e, t, n) {
+                function a() {
+                    var e = t.getElementsByTagName("script")[0], n = t.createElement("script");
+                    n.type = "text/javascript", n.async = !0, n.src = "https://beacon-v2.helpscout.net", e.parentNode.insertBefore(n, e)
+                }
+
+                if (e.Beacon = n = function (t, n, a) {
+                    e.Beacon.readyQueue.push({method: t, options: n, data: a})
+                }, n.readyQueue = [], "complete" === t.readyState) return a();
+                e.attachEvent ? e.attachEvent("onload", a) : e.addEventListener("load", a, !1)
+            }(window, document, window.Beacon || function () {
+            });
+            window.Beacon('init', '8596340c-3e4e-46ba-a7e3-56e56b18c538');
+
+        }
+    </script>
+    <!-- End of Async Drift Code -->
+
+
+    <!--Convertkit ten seconds on page only anonymous users-->
+    
+        <script defer data-uid="d8b9006888" src="https://tech-jobs-for-good.ck.page/d8b9006888/index.js"></script>
+    
+
+    <style>
+        @media only screen and (min-width: 990px) {
+            /* Logged out */
+            .community-bars {
+                display: none !important;
+            }
+
+            .job-seeker-bars {
+                display: none !important;
+            }
+
+            .employer-bars {
+                display: none !important;
+            }
+
+            /* Logged in - Job Seeker */
+            .jobs-bars {
+                display: none !important;
+            }
+
+            .profile-bars {
+                display: none !important;
+            }
+
+            /* Logged in - Employer */
+            .job-postings-bars {
+                display: none !important;
+            }
+
+            .candidates-bars {
+                display: none !important;
+            }
+
+            .employer-profile-bars {
+                display: none !important;
+            }
+
+        }
+
+        @media only screen and (min-width: 778px) and (max-width: 990px) {
+            /* Logged out */
+            #community-header-menu {
+                display: none;
+            }
+
+            .job-seeker-bars {
+                display: none !important;
+            }
+
+            .employer-bars {
+                display: none !important;
+            }
+
+            /* Logged in - Job Seeker */
+            #job-seeker-community-header-menu {
+                display: none;
+            }
+
+            .jobs-bars {
+                display: none !important;
+            }
+
+            .profile-bars {
+                display: none !important;
+            }
+
+            /* Logged in - Employer */
+            #employer-profile-header-menu {
+                display: none;
+            }
+
+            .job-postings-bars {
+                display: none !important;
+            }
+
+            .candidates-bars {
+                display: none !important;
+            }
+        }
+
+        @media only screen and (min-width: 440px) and (max-width: 778px) {
+            /* Logged out */
+            #community-header-menu {
+                display: none;
+            }
+
+            #job-seeker-header-menu {
+                display: none;
+            }
+
+            #employer-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Job Seeker */
+            #job-seeker-community-header-menu {
+                display: none;
+            }
+
+            #job-seeker-jobs-header-menu {
+                display: none;
+            }
+
+            #job-seeker-profile-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Employer */
+            #employer-profile-header-menu {
+                display: none;
+            }
+
+            #employer-job-postings-header-menu {
+                display: none;
+            }
+
+            #employer-candidates-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Premium Job Seeker */
+            #premium-menu-text {
+                display: none;
+            }
+
+            #premium-gem-header {
+                display: none;
+            }
+        }
+
+        @media only screen and (max-width: 440px) {
+            /* Logged out */
+            #community-header-menu {
+                display: none;
+            }
+
+            #job-seeker-header-menu {
+                display: none;
+            }
+
+            #employer-header-menu {
+                display: none;
+            }
+
+            #login-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Job Seeker */
+            #job-seeker-community-header-menu {
+                display: none;
+            }
+
+            #job-seeker-jobs-header-menu {
+                display: none;
+            }
+
+            #job-seeker-profile-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Employer */
+            #employer-profile-header-menu {
+                display: none;
+            }
+
+            #employer-job-postings-header-menu {
+                display: none;
+            }
+
+            #employer-candidates-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Premium Job Seeker */
+            #premium-menu-text {
+                display: none;
+            }
+
+            #premium-gem-header {
+                display: none;
+            }
+        }
+    </style>
+    <!--CSS Styles -->
+</footer>
+</html>

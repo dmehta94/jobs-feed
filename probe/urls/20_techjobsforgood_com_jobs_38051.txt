@@ -1,0 +1,1203 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <!-- Load Jquery first -->
+    <script defer
+            src="https://code.jquery.com/jquery-3.4.0.min.js"
+            integrity="sha256-BJeo0qm959uMBGb65z40ejJYGSgR7REI4+CW1fNKwOg="
+            crossorigin="anonymous"></script>
+    <!-- <script defer src="https://cdnjs.cloudflare.com/ajax/libs/semantic-ui/2.4.1/semantic.min.js"></script>-->
+
+    <script defer
+            src="https://cdn.jsdelivr.net/combine/npm/semantic-ui@2.4.2/dist/components/accordion.min.js,npm/semantic-ui@2.4.2/dist/components/dimmer.min.js,npm/semantic-ui@2.4.2/dist/components/api.min.js,npm/semantic-ui@2.4.2/dist/components/checkbox.min.js,npm/semantic-ui@2.4.2/dist/components/dropdown.min.js,npm/semantic-ui@2.4.2/dist/components/form.min.js,npm/semantic-ui@2.4.2/dist/components/modal.min.js,npm/semantic-ui@2.4.2/dist/components/progress.min.js,npm/semantic-ui@2.4.2/dist/components/rating.min.js,npm/semantic-ui@2.4.2/dist/components/search.min.js,npm/semantic-ui@2.4.2/dist/components/sidebar.min.js,npm/semantic-ui@2.4.2/dist/components/site.min.js,npm/semantic-ui@2.4.2/dist/components/tab.min.js,npm/semantic-ui@2.4.2/dist/components/visibility.min.js,npm/semantic-ui@2.4.2/dist/components/transition.min.js"></script>
+
+    <!-- Google Tag Manager
+    <script>(function (w, d, s, l, i) {
+        w[l] = w[l] || [];
+        w[l].push({
+            'gtm.start':
+                new Date().getTime(), event: 'gtm.js'
+        });
+        var f = d.getElementsByTagName(s)[0],
+            j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : '';
+        j.async = true;
+        j.src =
+            'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+        f.parentNode.insertBefore(j, f);
+    })(window, document, 'script', 'dataLayer', 'GTM-P26SV22');</script>
+    End Google Tag Manager -->
+
+
+    <!-- Plausible analytics -->
+    <script defer data-domain="techjobsforgood.com"
+            src="https://plausible.io/js/script.outbound-links.tagged-events.js"></script>
+
+    <!-- / Plausible -->
+
+    <!-- Standard Meta -->
+    <meta charset="utf-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+
+    <!--Favicon
+    <link rel="icon"
+          type="image/x-icon"
+          href="/static/jobs/favicon.ico">-->
+
+    <link rel="icon" href="/static/jobs/svG.svg" type="image/svg+xml">
+
+    
+    <!-- HTML Meta Tags -->
+    <title>Senior Product Designer, Global Evidence at Flatiron Health | Tech Jobs for Good</title>
+
+    <!-- Google / Search Engine Tags -->
+    <meta itemprop="name" content="Senior Product Designer, Global Evidence at Flatiron Health">
+    
+        <meta name="description"
+              content="
+
+Reimagine how we translate complex ML and LLM capabilities into clear, actionable insights for researchers, data scientists, and evidence teams. This is your chance to design software and systems…">
+    
+    
+        <meta itemprop="image" content="https://techjobsforgood-prod.s3.amazonaws.com/company_profile_photos/c785dea6-4095-40f1-8bac-049a269e2eb1-20191105-163226.png">
+    
+
+    <!-- Facebook Meta Tags -->
+    <meta property="og:url" content="https://techjobsforgood.com/jobs/38051/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Senior Product Designer, Global Evidence at Flatiron Health">
+    
+        <meta name="og:description"
+              content="
+
+Reimagine how we translate complex ML and LLM capabilities into clear, actionable insights for researchers, data scientists, and evidence teams. This is your chance to design software and systems…">
+    
+    
+        <meta property="og:image" content="https://techjobsforgood-prod.s3.amazonaws.com/company_profile_photos/c785dea6-4095-40f1-8bac-049a269e2eb1-20191105-163226.png">
+    
+
+    <!-- Twitter Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Senior Product Designer, Global Evidence at Flatiron Health">
+    
+        <meta name="twitter:description"
+              content="
+
+Reimagine how we translate complex ML and LLM capabilities into clear, actionable insights for researchers, data scientists, and evidence teams. This is your chance to design software and systems…">
+    
+    
+        <meta name="twitter:image" content="https://techjobsforgood-prod.s3.amazonaws.com/company_profile_photos/c785dea6-4095-40f1-8bac-049a269e2eb1-20191105-163226.png">
+    
+
+    <!-- Meta Tags Generated via http://heymeta.com -->
+
+    
+        <link rel="canonical" href="https://techjobsforgood.com/jobs/38051/"/>
+    
+
+    <!-- Google Enriched Job Posting Info - SEO -->
+    <script type="application/ld+json">
+    {"@context": "http://schema.org/", "@type": "JobPosting", "datePosted": "2026-11-18", "description": "<div class=\"mx-auto\">\r\n<div class=\"hs_cos_wrapper_type_rich_text\">\r\n<p>Reimagine how we translate complex ML and LLM capabilities into clear, actionable insights for researchers, data scientists, and evidence teams. This is your chance to design software and systems that make the invisible visible&mdash;turning the complexity of our data processing pipelines into intuitive tools that make it easier and faster to work with complex data.</p>\r\n<p>We're looking for an experienced Senior Product Designer to help us accomplish our mission to improve lives by learning from the experience of every cancer patient. Here's what you need to know about the role, our team, and why Flatiron Health is the right next step in your career.</p>\r\n<h2>What You'll Do</h2>\r\n<p>You'll design tools and services that sit at the intersection of our Global Evidence business&mdash;where ML models, LLM systems, and complex data pipelines meet user-centered design. Your core responsibility is translating ML backend complexity and LLM variability into repeatable, insight-generating processes that help internal users make sense of large, iterative datasets.</p>\r\n<p>In this role, you'll:</p>\r\n<ul>\r\n<li><strong>Translate complexity into clarity</strong>: Work with data scientists and ML engineers to understand how our AI/LLM systems work, identifying opportunities to surface insights through thoughtful data presentation and visualization</li>\r\n<li><strong>Design for internal users</strong>: Collaborate with clinical data teams, research coordinators, and evidence operations staff to observe their workflows, understand pain points, and design tools that reduce friction in how they work with large datasets and model outputs</li>\r\n<li><strong>Own the full design process</strong>: Move fluidly from discovery and user research to prototyping, testing, and iterative refinement. You'll conduct user testing with real data and real workflows, dogfooding alongside your team to validate solutions</li>\r\n<li><strong>Think systemically</strong>: Understand how your work integrates with a wider ecosystem of data delivery and processing tools. Design solutions that balance core functionality, process improvements, experimental ML/LLM features, and regulatory requirements&mdash;always mindful of our limited engineering resources</li>\r\n<li><strong>Balance strategic tradeoffs</strong>: Work closely with product managers and engineering leads to prioritize design solutions against business strategy. You'll help navigate decisions between building new capabilities, improving existing workflows, experimenting with emerging tech, and maintaining compliance</li>\r\n<li><strong>Champion design systems and consistency</strong>: Contribute to and evolve our shared design system, ensuring it supports data-heavy, technically complex interfaces while maintaining usability and visual coherence across tools</li>\r\n<li><strong>Facilitate collaboration</strong>: Lead workshops, working sessions, and cross-functional design reviews. Create alignment among data scientists, engineers, product managers, and research operations on proposed solutions before moving into development</li>\r\n</ul>\r\n<h2>Who You Are</h2>\r\n<p>You're a Senior Product Designer with <strong>3 to 5 years of experience</strong> designing complex, data-heavy interfaces and multi-step workflows. You're excited by the challenge of making technical complexity accessible and actionable. You're a thoughtful problem-solver who balances user needs with technical constraints, seeks candid feedback, and is energized by the opportunity to make an important impact on cancer research.</p>\r\n<h2>You bring:</h2>\r\n<ul>\r\n<li><strong>Systems-oriented product design expertise</strong>: You have prior experience in applied product design, user experience design, or service design, with a demonstrated ability to design at every level: from individual interactions to comprehensive end-to-end workflows</li>\r\n<li><strong>Comfort with technical ambiguity</strong>: You can engage productively with data scientists, ML engineers, and research teams. You understand the basics of how ML models and LLM systems work and can ask the right questions to translate technical capabilities into user value</li>\r\n<li><strong>Strong research and validation skills</strong>: You're experienced in both quantitative and qualitative research methods. You love rapid prototyping, user testing, and iterating with real data. You're comfortable dogfooding tools alongside your team</li>\r\n<li><strong>Systems thinking</strong>: You naturally see connections across workflows, tools, and processes. You can map information flows, identify integration points, and design solutions that account for downstream impact</li>\r\n<li><strong>Product-agnostic thinking: </strong>You&rsquo;re comfortable thinking about how solutions may map across different, overlapping products, or require working on different tools than where you started. You prioritize user outcomes over product ownership</li>\r\n<li><strong>Resource awareness</strong>: You understand how to deliver high-impact design work within constraints. You can prioritize ruthlessly, scope solutions pragmatically, and make thoughtful tradeoffs between experimentation and stability</li>\r\n<li><strong>Strong communication</strong>: You can explain complex design decisions and technical tradeoffs to diverse audiences&mdash;from data scientists to senior leadership. You're skilled at building alignment and pushing back thoughtfully when needed</li>\r\n<li><strong>A bias toward lean design</strong>: You work efficiently with design systems, leverage existing patterns, and avoid over-engineering solutions. You move fast without sacrificing clarity or usability</li>\r\n</ul>\r\n<h2>Where you&rsquo;ll work</h2>\r\n<p>In this hybrid role, you&rsquo;ll have a defined work location that includes work from home and 3 office days set by you and your team. For more information on our approach to hybrid work, please visit the <a href=\"https://flatiron.com/careers/how-we-work?hs_preview=SnRudnya-115772611226\">how we work</a> website.</p>\r\n<h2>Life at Flatiron</h2>\r\n<p>At Flatiron Health, we offer a full range of benefits to support you and your loved ones so you can focus your working hours on improving cancer care and accelerating cancer research, and your non-working hours on everything else life has to offer:</p>\r\n<ul>\r\n<li>Work/life autonomy via flexible work hours and flexible paid time off</li>\r\n<li>Comprehensive compensation package</li>\r\n<li>401(k) contribution to help you reach your retirement planning goals</li>\r\n<li>Financial health resources including 1:1 financial advice</li>\r\n<li>Mental well-being tools and services</li>\r\n<li>Parental benefits and policies including family-building care and generous leave</li>\r\n<li>Path to parenthood programs supporting fertility, adoption and surrogacy</li>\r\n<li>Travel support for safe healthcare services</li>\r\n</ul>\r\n<p>In addition to our robust benefit offerings, visit our <a href=\"https://flatiron.com/careers/life-at-flatiron/\">Life at Flatiron</a> page to learn how we support continuous learning and celebrate inclusion and belonging in the workplace.</p>\r\n</div>\r\n</div>\r\n<div class=\"mx-auto mt-10\">\r\n<div>\r\n<h3>&nbsp;</h3>\r\n<h3>Job Compensation Range</h3>\r\n<p><span class=\"font-semibold\">Salary Range:</span> $136,000.00 - $187,000.00</p>\r\n</div>\r\n<div class=\"salary-note mb-12\">\r\n<p class=\"relative -top-4\"><span class=\"font-semibold\">Preferred Primary Location:</span> NY office</p>\r\n</div>\r\n<div class=\"salary-note mb-8\">\r\n<p class=\"body-copy font-bold mb-2\">An important note on compensation</p>\r\n<p>The pay range for this position is based on the preferred primary location of the role which is listed above. If you are applying to this role at a location that is not the preferred primary location, please keep in mind the salary range will vary and may fall outside of what is listed. Base pay offered may vary depending on job-related knowledge, skills, and experience. An annual bonus and equity may be provided as part of the compensation package, in addition to a full range of medical, financial, and/or other benefits, depending on the position offered.</p>\r\n</div>\r\n<div class=\"salary-note mb-4\">\r\n<p>Flatiron Health is proud to be an Equal Employment Opportunity employer.</p>\r\n<p>We do not discriminate based upon race, religion, color, national origin, gender (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, or other applicable legally protected characteristics.</p>\r\n</div>\r\n</div>", "hiringOrganization": {"@type": "Organization", "name": "Flatiron Health", "sameAs": "https://flatiron.com/"}, "title": "Senior Product Designer, Global Evidence", "employmentType": "FULL_TIME", "validThrough": "2026-12-18", "baseSalary": {"@type": "MonetaryAmount", "currency": "USD", "value": {"@type": "QuantitativeValue", "minValue": 136000, "maxValue": 187000, "unitText": "YEAR"}}, "jobLocationType": "TELECOMMUTE", "applicantLocationRequirements": {"@type": "Country", "name": "USA"}}
+    </script>
+
+    <script type='text/javascript'
+            src='https://platform-api.sharethis.com/js/sharethis.js#property=5b93121491dd5500119062f1&product=inline-share-buttons'
+            async='async'></script>
+
+
+
+    
+        <link rel="canonical" href="https://techjobsforgood.com/jobs/38051/"/>
+    
+
+    <!-- Site Properties -->
+    
+
+    <!--Custom Styles-->
+    <style>
+        body {
+            background-color: #F2F4F4;
+        }
+
+        .overview {
+            background-color: #ffffff;
+            padding: 8px 15px 8px 15px;
+        }
+
+        .values {
+            padding: 0px 6px 0px 6px;
+        }
+
+        .posted {
+            padding: 8px 15px 8px 15px;
+        }
+
+        .impact-areas {
+            padding: 0px 6px 0px 6px;
+        }
+
+        .tech-stack {
+            padding: 0px 6px 0px 6px;
+        }
+
+        .sidebar {
+            padding: 80px 20px 40px 20px;
+        }
+
+        /* Save Job CSS" */
+        #save-job {
+            text-align: right;
+            float: right;
+            background-color: #FFFFFF;
+            color: #1D252C;
+            border: 2px solid #1D252C;
+            width: 120px;
+        }
+
+        /* Save Job Hover" */
+        #save-job:hover {
+            text-align: right;
+            float: right;
+            background-color: #D0D0CE;
+            color: #1D252C;
+            border: 2px solid #1D252C;
+            width: 120px;
+        }
+
+        @media only screen and (max-width: 1432px) {
+            .sidebar {
+                display: none;
+            }
+        }
+
+        
+        
+
+    </style>
+
+    <!-- Scripts to load last -->
+    <link rel="preload"
+          href="https://cdn.jsdelivr.net/combine/npm/semantic-ui@2.4.2/dist/components/container.min.css,npm/semantic-ui@2.4.2/dist/components/button.min.css,npm/semantic-ui@2.4.2/dist/components/card.min.css"
+          as="style" onload="this.onload=null;this.rel='stylesheet'"
+          media="handheld"/>
+
+    <noscript>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/semantic-ui@2.4.2/dist/semantic.min.css">
+    </noscript>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/semantic-ui@2.4.2/dist/semantic.min.css" media="screen"/>
+
+    <!-- Twitter universal website tag code
+    <script>
+        !function (e, t, n, s, u, a) {
+            e.twq || (s = e.twq = function () {
+                s.exe ? s.exe.apply(s, arguments) : s.queue.push(arguments);
+            }, s.version = '1.1', s.queue = [], u = t.createElement(n), u.async = !0, u.src = '//static.ads-twitter.com/uwt.js',
+                a = t.getElementsByTagName(n)[0], a.parentNode.insertBefore(u, a))
+        }(window, document, 'script');
+        // Insert Twitter Pixel ID and Standard Event data below
+        twq('init', 'o8j0b');
+        twq('track', 'PageView');
+    </script>
+    End Twitter universal website tag code -->
+
+    <!-- Tech Jobs for Good Branding Settings -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/jobs/TJFG_branding.css">
+
+    <script defer src="/static/jobs/js/base.js"></script>
+    
+    <script src="/static/js/job_posting.js"></script>
+    <script src="/static/js/my_applications.js"></script>
+
+</head>
+
+<body>
+
+<!-- Google Tag Manager (noscript)
+<noscript>
+    <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P26SV22"
+            height="0" width="0" style="display:none;visibility:hidden"></iframe>
+</noscript>
+ End Google Tag Manager (noscript) -->
+
+<div class="ui secondary container menu">
+    <a href="/" class="ui item" style="padding: 0px 0px 0px 0px;">
+        <img src="/static/jobs/Tech_Jobs_for_Good_Logo_Light_RGB.png" alt="Tech Jobs for Good Logo"
+             class="ui small image">
+    </a>
+    
+        <div class="ui dropdown item" id="job-seeker-header-menu">
+            For Job Seekers
+            <i class="dropdown icon"></i>
+            <div class="menu">
+                <a href="/jobs/" class="item">Browse Jobs</a>
+                <a href="/companies/" class="item">Browse Organizations</a>
+                <a href="/accounts/signup/" class="item">Get Matched to Companies</a>
+                <a href="/impact-areas/" class="item">About our Impact Areas</a>
+            </div>
+        </div>
+        <div class="ui dropdown item" id="employer-header-menu">
+            For Employers
+            <i class="dropdown icon"></i>
+            <div class="menu">
+                <a href="/jobs/new/" class="item" id="click-post-job-menu">Post a Job</a>
+                <a href="/jobs/companies/create" class="item">Create Employer Profile</a>
+                <a href="/pricing/" class="item">Pricing</a>
+            </div>
+        </div>
+        <div class="ui dropdown item" id="community-header-menu">
+            Community
+            <i class="dropdown icon"></i>
+            <div class="menu">
+                <a href="/events/" class="item">Events</a>
+                <a href="/blog/" class="item">Blog</a>
+                <a href="https://subscribe.page/s/937d3fc580" class="item">Subscribe to Newsletter</a>
+            </div>
+        </div>
+    
+
+
+    <div class="right menu">
+        <div class="item" id="login-header-menu">
+            
+                <a href="/accounts/login">Log In</a>
+            
+        </div>
+
+        
+
+        <div class="item">
+            
+                <a href="/pricing/" class="ui button" id="click-post-job-header">
+                    Post a Job
+                </a>
+            
+        </div>
+
+        <div class="ui dropdown right icon item">
+            <i class="bars icon"></i>
+            <div class="menu">
+                
+                    <div class="job-seeker-bars header" style="color: #0047BB;">
+                        For Job Seekers
+                    </div>
+                    <a href="/" class="job-seeker-bars item">Find a Job</a>
+                    <a href="/companies/" class="job-seeker-bars item">Browse Organizations</a>
+                    <a href="/users/profile/edit/" class="job-seeker-bars item">Get Matched to Companies</a>
+                    <a href="/impact-areas/" class="job-seeker-bars item">About our Impact Areas</a>
+
+                    <div class="job-seeker-bars divider"></div>
+
+
+                    <div class="employer-bars header" style="color: #0047BB;">
+                        For Employers
+                    </div>
+                    <a href="/jobs/new/" class="employer-bars item" id="click-post-job-burger-menu">Post a Job</a>
+                    <a href="/jobs/companies/create" class="employer-bars item">Create Employer Profile</a>
+                    <a href="/pricing/" class="employer-bars item">Pricing</a>
+
+                    <div class="employer-bars divider"></div>
+                
+
+                
+
+                
+
+
+                <div class="community-bars header" style="color: #0047BB;">
+                    Community
+                </div>
+                <a href="/events/" class="community-bars item">Events</a>
+                <a href="/blog/" class="community-bars item">Blog</a>
+
+                <div class="community-bars divider"></div>
+
+                <div class="header" style="color: #0047BB;">
+                    Account
+                </div>
+
+                
+                    <a href="/accounts/signup/" class="item">Create Account</a>
+                    <a href="/accounts/login/" class="item">Log In</a>
+                
+            </div>
+        </div>
+    </div>
+</div>
+
+<div></div>
+
+<!--Load content here-->
+
+    
+
+    <!--Container-->
+    <div class="ui container">
+
+        
+
+        
+
+        <div class="ui segments overview"
+             >
+            <!--Container for job description-->
+            <div class="ui description">
+                <div class="content">
+
+                    <h1 id="enter-email" itemprop="title">Senior Product Designer, Global Evidence
+                        
+                            <button id="save-job" class="ui large right aligned button plausible-event-name=Save+Job"
+                                    onclick="location.href='/accounts/signup/?add_saved_job=38051';"
+                                    style="float:right;">
+                                <i class="heart outline icon"></i>Save
+                            </button>
+                        
+                    </h1>
+                    
+                        <div class="ui accordion">
+                            <div class="title">
+                                <button id="apply-modal" 
+                                        onClick="this.style.visibility= 'hidden';window.location.href='#enter-email';"
+                                        class="positive large fluid ui button  plausible-event-name=Apply+to+Job">Apply
+                                </button>
+                            </div>
+                            <div class="content">
+                                <p class="transition hidden">
+                                <div class="ui message">
+                                    <div class="header">
+                                        To apply for this job please <a href="/accounts/signup">sign in</a> or
+                                        enter your email below.
+                                    </div>
+                                </div>
+                                <div class="ui form">
+                                    <form method="POST" class="JobApplicationInterest">
+                                        <input type="hidden" name="csrfmiddlewaretoken" value="GgQcsIoGoDHQfyzvwq1UN2zoGaVe1NUMeDMeGWkyAF6FZCyA3ozL4kPkxa9uciML">
+                                        <div class="fieldWrapper field required">
+                                            
+                                            <label for="id_email">Email:</label>
+                                            <input type="email" name="email" maxlength="254" required id="id_email">
+                                        </div>
+                                        <button id="apply-for-job" name="job_interest_form" type="submit"
+                                                
+                                                class="positive large fluid ui button plausible-event-name=Apply+to+Job">
+                                            Apply
+                                            for
+                                            job
+                                        </button>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    
+                    <p class="lh-copy">
+                        
+                            <a href="/companies/flatiron-health?ref=jp-38051"
+                               itemprop="company_name" class="link dim near-black fw5 company-link">
+                                Flatiron Health</a>
+                        
+                        ·
+                        <span itemprop="jobLocation">New York, NY</span>
+                    </p>
+
+                    
+                        <div class="ui violet label" style="margin-top: 4px;">Product</div>
+                    
+
+                    
+                        
+                            <div class="ui label"
+                                 style="background-color: #0047BB;color: #F1F1F1;margin-top: 4px;">Health &amp; Well-Being</div>
+                        
+                            <div class="ui label"
+                                 style="background-color: #0047BB;color: #F1F1F1;margin-top: 4px;">Partners &amp; Advocates</div>
+                        
+                    
+
+                    
+                        <div class="ui green basic label" style="margin-top: 4px;">
+                            $136,000 -
+                            $187,000
+                            
+                                Per Year
+                            
+                        </div>
+                    
+
+                    
+
+                    <span itemprop="datePosted" class="f6">Posted 2 weeks ago</span>
+
+                    
+                        <p></p>
+                        <div>
+                            
+                                <div class="ui basic blue label" style="margin-top: 4px;">Rapid Prototyping</div>
+                            
+                                <div class="ui basic blue label" style="margin-top: 4px;">ExpressJS</div>
+                            
+                        </div>
+                    
+
+                    <!--Report an Issue-->
+                    <div id="mobile-report-breaks" style="display: none;">
+                        <br><br>
+                    </div>
+                    <div style="display: flex; justify-content: flex-end; gap: 1em; margin-top: 0.5em;">
+                        <a href="https://forms.gle/EQYq2ujq2JGMZnEbA" target="_blank" id="report-an-issue"
+                           style="float: right;padding-right: 20px;margin-top: -20px;"><u>Report an Issue</u></a>
+
+                        
+                    </div>
+
+                    
+
+                    
+
+
+                    <div class="ui divider"></div>
+
+                    <div class="w-100 w-60-l db pl5-l">
+                        
+
+                        <div itemprop="description" class="f5 lh-copy">
+                            
+                                <div class="mx-auto">
+<div class="hs_cos_wrapper_type_rich_text">
+<p>Reimagine how we translate complex ML and LLM capabilities into clear, actionable insights for researchers, data scientists, and evidence teams. This is your chance to design software and systems that make the invisible visible&mdash;turning the complexity of our data processing pipelines into intuitive tools that make it easier and faster to work with complex data.</p>
+<p>We're looking for an experienced Senior Product Designer to help us accomplish our mission to improve lives by learning from the experience of every cancer patient. Here's what you need to know about the role, our team, and why Flatiron Health is the right next step in your career.</p>
+<h2>What You'll Do</h2>
+<p>You'll design tools and services that sit at the intersection of our Global Evidence business&mdash;where ML models, LLM systems, and complex data pipelines meet user-centered design. Your core responsibility is translating ML backend complexity and LLM variability into repeatable, insight-generating processes that help internal users make sense of large, iterative datasets.</p>
+<p>In this role, you'll:</p>
+<ul>
+<li><strong>Translate complexity into clarity</strong>: Work with data scientists and ML engineers to understand how our AI/LLM systems work, identifying opportunities to surface insights through thoughtful data presentation and visualization</li>
+<li><strong>Design for internal users</strong>: Collaborate with clinical data teams, research coordinators, and evidence operations staff to observe their workflows, understand pain points, and design tools that reduce friction in how they work with large datasets and model outputs</li>
+<li><strong>Own the full design process</strong>: Move fluidly from discovery and user research to prototyping, testing, and iterative refinement. You'll conduct user testing with real data and real workflows, dogfooding alongside your team to validate solutions</li>
+<li><strong>Think systemically</strong>: Understand how your work integrates with a wider ecosystem of data delivery and processing tools. Design solutions that balance core functionality, process improvements, experimental ML/LLM features, and regulatory requirements&mdash;always mindful of our limited engineering resources</li>
+<li><strong>Balance strategic tradeoffs</strong>: Work closely with product managers and engineering leads to prioritize design solutions against business strategy. You'll help navigate decisions between building new capabilities, improving existing workflows, experimenting with emerging tech, and maintaining compliance</li>
+<li><strong>Champion design systems and consistency</strong>: Contribute to and evolve our shared design system, ensuring it supports data-heavy, technically complex interfaces while maintaining usability and visual coherence across tools</li>
+<li><strong>Facilitate collaboration</strong>: Lead workshops, working sessions, and cross-functional design reviews. Create alignment among data scientists, engineers, product managers, and research operations on proposed solutions before moving into development</li>
+</ul>
+<h2>Who You Are</h2>
+<p>You're a Senior Product Designer with <strong>3 to 5 years of experience</strong> designing complex, data-heavy interfaces and multi-step workflows. You're excited by the challenge of making technical complexity accessible and actionable. You're a thoughtful problem-solver who balances user needs with technical constraints, seeks candid feedback, and is energized by the opportunity to make an important impact on cancer research.</p>
+<h2>You bring:</h2>
+<ul>
+<li><strong>Systems-oriented product design expertise</strong>: You have prior experience in applied product design, user experience design, or service design, with a demonstrated ability to design at every level: from individual interactions to comprehensive end-to-end workflows</li>
+<li><strong>Comfort with technical ambiguity</strong>: You can engage productively with data scientists, ML engineers, and research teams. You understand the basics of how ML models and LLM systems work and can ask the right questions to translate technical capabilities into user value</li>
+<li><strong>Strong research and validation skills</strong>: You're experienced in both quantitative and qualitative research methods. You love rapid prototyping, user testing, and iterating with real data. You're comfortable dogfooding tools alongside your team</li>
+<li><strong>Systems thinking</strong>: You naturally see connections across workflows, tools, and processes. You can map information flows, identify integration points, and design solutions that account for downstream impact</li>
+<li><strong>Product-agnostic thinking: </strong>You&rsquo;re comfortable thinking about how solutions may map across different, overlapping products, or require working on different tools than where you started. You prioritize user outcomes over product ownership</li>
+<li><strong>Resource awareness</strong>: You understand how to deliver high-impact design work within constraints. You can prioritize ruthlessly, scope solutions pragmatically, and make thoughtful tradeoffs between experimentation and stability</li>
+<li><strong>Strong communication</strong>: You can explain complex design decisions and technical tradeoffs to diverse audiences&mdash;from data scientists to senior leadership. You're skilled at building alignment and pushing back thoughtfully when needed</li>
+<li><strong>A bias toward lean design</strong>: You work efficiently with design systems, leverage existing patterns, and avoid over-engineering solutions. You move fast without sacrificing clarity or usability</li>
+</ul>
+<h2>Where you&rsquo;ll work</h2>
+<p>In this hybrid role, you&rsquo;ll have a defined work location that includes work from home and 3 office days set by you and your team. For more information on our approach to hybrid work, please visit the <a href="https://flatiron.com/careers/how-we-work?hs_preview=SnRudnya-115772611226">how we work</a> website.</p>
+<h2>Life at Flatiron</h2>
+<p>At Flatiron Health, we offer a full range of benefits to support you and your loved ones so you can focus your working hours on improving cancer care and accelerating cancer research, and your non-working hours on everything else life has to offer:</p>
+<ul>
+<li>Work/life autonomy via flexible work hours and flexible paid time off</li>
+<li>Comprehensive compensation package</li>
+<li>401(k) contribution to help you reach your retirement planning goals</li>
+<li>Financial health resources including 1:1 financial advice</li>
+<li>Mental well-being tools and services</li>
+<li>Parental benefits and policies including family-building care and generous leave</li>
+<li>Path to parenthood programs supporting fertility, adoption and surrogacy</li>
+<li>Travel support for safe healthcare services</li>
+</ul>
+<p>In addition to our robust benefit offerings, visit our <a href="https://flatiron.com/careers/life-at-flatiron/">Life at Flatiron</a> page to learn how we support continuous learning and celebrate inclusion and belonging in the workplace.</p>
+</div>
+</div>
+<div class="mx-auto mt-10">
+<div>
+<h3>&nbsp;</h3>
+<h3>Job Compensation Range</h3>
+<p><span class="font-semibold">Salary Range:</span> $136,000.00 - $187,000.00</p>
+</div>
+<div class="salary-note mb-12">
+<p class="relative -top-4"><span class="font-semibold">Preferred Primary Location:</span> NY office</p>
+</div>
+<div class="salary-note mb-8">
+<p class="body-copy font-bold mb-2">An important note on compensation</p>
+<p>The pay range for this position is based on the preferred primary location of the role which is listed above. If you are applying to this role at a location that is not the preferred primary location, please keep in mind the salary range will vary and may fall outside of what is listed. Base pay offered may vary depending on job-related knowledge, skills, and experience. An annual bonus and equity may be provided as part of the compensation package, in addition to a full range of medical, financial, and/or other benefits, depending on the position offered.</p>
+</div>
+<div class="salary-note mb-4">
+<p>Flatiron Health is proud to be an Equal Employment Opportunity employer.</p>
+<p>We do not discriminate based upon race, religion, color, national origin, gender (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, or other applicable legally protected characteristics.</p>
+</div>
+</div>
+                            
+                            <!--
+                                <div class="ui accordion">
+                                    <div class="title">
+                                        <button id="apply-modal" onClick="this.style.visibility= 'hidden';"
+                                                class="positive large fluid ui button">Apply
+                                        </button>
+                                    </div>
+                                    <div class="content">
+                                        <p class="transition hidden">
+                                        <div class="ui message">
+                                            <div class="header">
+                                                To apply for this job please <a href="/accounts/signup">sign in</a> or
+                                                enter your email below.
+                                            </div>
+                                        </div>
+                                        <div class="ui form">
+                                            <form method="POST" class="JobApplicationInterest">
+                                                <input type="hidden" name="csrfmiddlewaretoken" value="GgQcsIoGoDHQfyzvwq1UN2zoGaVe1NUMeDMeGWkyAF6FZCyA3ozL4kPkxa9uciML">
+                                                <div class="fieldWrapper field required">
+                                                    
+                                                    <label for="id_email">Email:</label>
+                                                    <input type="email" name="email" maxlength="254" required id="id_email">
+                                                </div>
+                                                <button id="apply-for-job" name="job_interest_form" type="submit"
+                                                        class="positive large fluid ui button">Apply
+                                                    for
+                                                    job
+                                                </button>
+                                            </form>
+                                        </div>
+                                    </div>
+                                </div>
+                            -->
+                        </div>
+                    </div>
+                    <!--<button itemprop="apply later" class="orange large fluid ui button">Apply later</button>
+                    <button itemprop="send to a friend" class="blue large fluid ui button">Send to a friend</button>-->
+                </div>
+
+                <!---->
+
+                <!---->
+            </div>
+        </div>
+
+        
+            <div class="ui relaxed divided list">
+                <h3>Related Jobs</h3>
+                <div class="item">
+                    <div class="content">
+                        <a href="/jobs/38049?ref=rel-38051" class="header">Lead Product Manager (Clinical Workflows)
+                            - Flatiron Health</a>
+                        <div class="description">New York, NY - Posted 2 weeks ago</div>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="content">
+                        <a href="/jobs/36846?ref=rel-38051" class="header">Lead Product Manager, Care Experience
+                            - Spring Health</a>
+                        <div class="description">New York, NY - Posted 1 month ago</div>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="content">
+                        <a href="/jobs/37648?ref=rel-38051" class="header">Interim Associate Director, Product, Complex Care
+                            - Spring Health</a>
+                        <div class="description">New York, NY - Posted 4 weeks ago</div>
+                    </div>
+                </div>
+            </div>
+
+        
+
+        
+            
+
+            
+                <a href="https://techjobsforgood.com/city/new-york-ny/">View more
+                    open tech jobs in New York, NY</a>  <br>
+            
+
+            
+
+            
+                <div class="ui attached teal message" style="z-index: -1;">
+                    <div class="header"> Be the first to see new Senior Product Designer, Global Evidence jobs</div>
+                    <p> Save this search to get an email when new jobs match this search.</p>
+                    <a class="ui white button" name="create-alert" id="save-search"
+                       href="/accounts/signup/?add_search_term=Senior Product Designer, Global Evidence">
+                        <i class="bell outline icon"></i>
+                        Create Email Alert
+                    </a>
+                </div>
+            
+        
+
+        <div class="ui hidden divider">
+        </div>
+
+        <div class="ui centered item">
+            <script async data-uid="1c13270b52"
+                    src="https://tech-jobs-for-good.ck.page/1c13270b52/index.js"></script>
+        </div>
+
+    </div>
+
+
+    <input type="hidden" name="csrfmiddlewaretoken" value="GgQcsIoGoDHQfyzvwq1UN2zoGaVe1NUMeDMeGWkyAF6FZCyA3ozL4kPkxa9uciML">
+    <script type="text/javascript">
+        document.addEventListener("DOMContentLoaded", function () {
+            var csrftoken = jQuery("[name=csrfmiddlewaretoken]").val();
+            $.ajaxSetup({
+                beforeSend: function (xhr, settings) {
+                    if (!this.crossDomain) {
+                        xhr.setRequestHeader("X-CSRFToken", csrftoken);
+                    }
+                }
+            });
+
+            $("#apply-for-job").on("click", function (event) {
+                console.log("applied");
+
+                $.ajax({
+                    'type': 'POST',
+                    'url': '/jobs/38051/',
+                    'contentType': 'application/JSON',
+                    'data': {'job_id': 38051},
+                    'async': true
+                }).always(function () {
+                    console.log("always");
+                }).done(function () {
+                    console.log("done");
+                }).fail(function () {
+                    console.log("fail");
+                })
+                
+                    window.open('https://flatiron.com/careers/open-positions/job?gh_jid=8189157&gh_src=TechJobsforGood', target = '_blank');
+                
+            });
+
+            // Save Job Toggle
+            $("#save-job").on("click", function (event) {
+
+                var saveButton = document.getElementById('save-job');
+
+                if (saveButton.innerText == "Save") {
+                    saveButton.innerText = '';
+                    saveButton.innerHTML = '<i class="heart icon" style="color: #FF595A;"></i>Saved';
+                    //saveButton.children[0].className = 'heart icon';
+                    //saveButton.innerText = 'Job Saved';
+
+                    $.ajax({
+                        'type': 'POST',
+                        'url': '/jobs/save-job-webhook/38051/',
+                        'contentType': 'application/JSON',
+                        'data': jQuery.param({
+                            job_id: 38051
+                        }),
+                        'async': true
+                    }).always(function () {
+                        console.log("always");
+                    }).done(function () {
+                        console.log("done");
+                    }).fail(function () {
+                        console.log("fail");
+                    });
+                    console.log("job saved");
+                } else {
+                    saveButton.innerText = '';
+                    saveButton.innerHTML = '<i class="heart outline icon"></i>Save';
+                    //saveButton.children[0].className = 'heart outline icon';
+                    //saveButton.innerText = 'Save Job';
+                    $.ajax({
+                        'type': 'POST',
+                        'url': '/jobs/save-job-webhook/38051/',
+                        'contentType': 'application/JSON',
+                        'data': jQuery.param({
+                            job_id: 38051
+                        }),
+                        'async': true
+                    }).always(function () {
+                        console.log("always");
+                    }).done(function () {
+                        console.log("done");
+                    }).fail(function () {
+                        console.log("fail");
+                    });
+                    console.log("job unsaved");
+                }
+
+            })
+            ;
+        })
+        ;
+    </script>
+
+    <style>
+
+        /* Apply for Job CSS" */
+        #apply-for-job {
+            background-color: #97D700;
+            color: #1D252C;
+            width: 120px;
+            float: right;
+        }
+
+        /* Apply for Job Hover" */
+        #apply-for-job:hover {
+            background-color: #7EBE00;
+            color: #1D252C;
+            width: 120px;
+            float: right;
+        }
+
+        /* Apply Modal CSS" */
+        #apply-modal {
+            background-color: #97D700;
+            color: #1D252C;
+            width: 120px;
+            float: right;
+        }
+
+        /* Apply Modal Hover" */
+        #apply-modal:hover {
+            background-color: #7EBE00;
+            color: #1D252C;
+            width: 120px;
+            float: right;
+        }
+
+        @media only screen and (min-width: 0px) and (max-width: 520px) {
+            /* put your css styles in here */
+            /* Save Job CSS" */
+            #save-job {
+                color: #1D252C;
+                margin-bottom: 0px;
+                position: fixed;
+                text-align: center;
+                height: 67px;
+                width: 50vw;
+                left: 50vw;
+                right: 0%;
+                bottom: 0px;
+            }
+
+            #save-job:hover {
+                color: #1D252C;
+                margin-bottom: 0px;
+                position: fixed;
+                text-align: center;
+                height: 67px;
+                width: 50vw;
+                left: 50vw;
+                right: 0%;
+                bottom: 0px;
+            }
+
+            #apply-for-job {
+                margin-bottom: 0px;
+                position: fixed;
+                text-align: center;
+                height: 67px;
+                width: 50vw;
+                left: 0%;
+                right: 0%;
+                bottom: 0px;
+            }
+
+            #apply-for-job:hover {
+                background-color: #7EBE00;
+                color: #1D252C;
+                margin-bottom: 0px;
+                position: fixed;
+                text-align: center;
+                height: 67px;
+                width: 50vw;
+                left: 0%;
+                right: 0%;
+                bottom: 0px;
+            }
+
+            /* Apply Modal CSS" */
+            #apply-modal {
+                background-color: #97D700;
+                color: #1D252C;
+                margin-bottom: 0px;
+                position: fixed;
+                text-align: center;
+                height: 67px;
+                width: 50vw;
+                left: 0%;
+                right: 0%;
+                bottom: 0px;
+            }
+
+            /* Apply Modal Hover" */
+            #apply-modal:hover {
+                background-color: #7EBE00;
+                color: #1D252C;
+                margin-bottom: 0px;
+                position: fixed;
+                text-align: center;
+                height: 67px;
+                width: 50vw;
+                left: 0%;
+                right: 0%;
+                bottom: 0px;
+            }
+
+            /* Report an Issue breaks on mobile */
+            #mobile-report-breaks {
+                display: block;
+            }
+
+        }
+    </style>
+
+
+
+<!--Container for footer-->
+<div class="ui inverted vertical footer segment" style="background: #1D252C;">
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            $('.menu .item').tab();
+            $('.ui.accordion').accordion();
+            $('.ui.dropdown').dropdown();
+            $('.message .close')
+                .on('click', function () {
+                    $(this)
+                        .closest('.message')
+                        .transition('fade')
+                    ;
+                })
+            ;
+        });
+    </script>
+    <div class="ui center aligned container">
+        <br>
+        <div class="ui stackable inverted divided grid">
+            <div class="three wide column">
+                <h4 class="ui inverted header">For Job Seekers</h4>
+                <div class="ui inverted link list">
+                    <a href="/" class="item">Find a Job</a>
+                    <a href="/users/profile/edit/" class="item">Get Matched to Companies</a>
+                    <a href="/companies/" class="item">Browse Organizations</a>
+                    <a href="https://techjobsforgood.com/remote-jobs/" class="item">Find a Remote Tech Job</a>
+                    <a href="https://techjobsforgood.com/impact-areas/" class="item">Our Impact Areas</a>
+                </div>
+            </div>
+            <div class="three wide column">
+                <h4 class="ui inverted header">For Companies</h4>
+                <div class="ui inverted link list">
+                    <a href="/jobs/new/" class="item" id="click-post-job-footer-link">Post a Job</a>
+                    <a href="/jobs/companies/create/" class="item">Create Company Profile</a>
+                    <a href="/users/search/" class="item">Search Candidate Database</a>
+                    <a href="/pricing/" class="item">Pricing</a>
+                    <!-- <a href="/blog/" class="item">Community Blog</a>-->
+                </div>
+            </div>
+            <div class="three wide column">
+                <h4 class="ui inverted header">Connect with Us</h4>
+                <div class="ui inverted link list">
+                    <a href="/about/" class="item">About Us</a>
+                    <a href="/events/" class="item">Upcoming Events</a>
+                    <a href="/blog/" class="item">Community Blog</a>
+                    <a href="https://www.linkedin.com/company/tech-jobs-for-good/" target="_blank"
+                       class="item" rel="noopener">LinkedIn</a>
+                    <a href="https://bsky.app/profile/techjobsforgood.bsky.social" target="_blank"
+                       class="item">Bluesky</a>
+                </div>
+            </div>
+            <div class="seven wide column">
+                <h4 class="ui inverted header">About Tech Jobs for Good</h4>
+                <p style="font-size: 1em;">Tech Jobs for Good helps mission-driven companies hire the best tech talent
+                    in the United States.</p>
+                <div class="ui large green buttons">
+                    <button onclick="window.location.href='/jobs/'" class="ui button"
+                            id="click-find-a-job-footer-button">Find a
+                        Job
+                    </button>
+                    <div class="or" style="z-index:0;"></div>
+                    <button onclick="window.location.href='/jobs/new/'" class="ui button"
+                            id="click-post-job-footer-button">Post a Job
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="ui inverted section divider"></div>
+        <a href="/" class="ui item">
+            <img src="/static/jobs/TJFG%20Logo_Stacked_DarkMode_RGB%201%20-%20no%20border.png"
+                 class="ui centered small image"
+                 alt="Tech Jobs for Good Logo">
+        </a>
+        <div class="ui horizontal inverted small divided link list">
+            <a class="item" href="/cdn-cgi/l/email-protection#7704020707180503370312141f1d181504111805101818135914181a">Contact Us</a>
+            <a class="item"
+               href="https://app.termly.io/document/terms-of-use-for-saas/01597699-ff1e-43b8-b193-eb4fff26f271"
+               target="_blank" rel="noopener">Terms and Conditions</a>
+            <a class="item" href="https://app.termly.io/document/privacy-policy/03839c01-7246-4617-9cc6-a300c34546fb"
+               target="_blank" rel="noopener">Privacy Policy</a>
+        </div>
+    </div>
+</div>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a62c131c2a0dc96f',t:'MTc5NjA2NTAxMw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a62c131c2a0dc96f',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+<footer>
+
+    <!-- CSS -->
+    <style>
+        body {
+            background-color: #F2F4F4;
+        }
+
+        #click-find-a-job-footer-button {
+            background-color: #97D700;
+            color: #1D252C;
+            border-radius: 100px;
+        }
+
+        #click-find-a-job-footer-button:hover {
+            background-color: #7EBE00;
+            border-radius: 100px;
+        }
+
+        #click-post-job-footer-button {
+            background-color: #97D700;
+            color: #1D252C;
+            border-radius: 100px;
+        }
+
+        #click-post-job-footer-button:hover {
+            background-color: #7EBE00;
+            border-radius: 100px;
+        }
+
+        #click-post-job-header {
+            background-color: #97D700;
+            color: #1D252C;
+            border-radius: 100px;
+        }
+
+        #click-post-job-header:hover {
+            background-color: #7EBE00;
+            border-radius: 100px;
+        }
+    </style>
+
+
+    <!-- Non critical scripts-->
+
+    <!-- Start of Async Drift Code - don't run on mobile -->
+    <script defer>
+        function isMobile() {
+            return /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
+        }
+
+        if (!isMobile()) {
+//place script you don't want to run on mobile here
+            "use strict";
+
+            <!-- HelpScout -->
+            !function (e, t, n) {
+                function a() {
+                    var e = t.getElementsByTagName("script")[0], n = t.createElement("script");
+                    n.type = "text/javascript", n.async = !0, n.src = "https://beacon-v2.helpscout.net", e.parentNode.insertBefore(n, e)
+                }
+
+                if (e.Beacon = n = function (t, n, a) {
+                    e.Beacon.readyQueue.push({method: t, options: n, data: a})
+                }, n.readyQueue = [], "complete" === t.readyState) return a();
+                e.attachEvent ? e.attachEvent("onload", a) : e.addEventListener("load", a, !1)
+            }(window, document, window.Beacon || function () {
+            });
+            window.Beacon('init', '8596340c-3e4e-46ba-a7e3-56e56b18c538');
+
+        }
+    </script>
+    <!-- End of Async Drift Code -->
+
+
+    <!--Convertkit ten seconds on page only anonymous users-->
+    
+        <script defer data-uid="d8b9006888" src="https://tech-jobs-for-good.ck.page/d8b9006888/index.js"></script>
+    
+
+    <style>
+        @media only screen and (min-width: 990px) {
+            /* Logged out */
+            .community-bars {
+                display: none !important;
+            }
+
+            .job-seeker-bars {
+                display: none !important;
+            }
+
+            .employer-bars {
+                display: none !important;
+            }
+
+            /* Logged in - Job Seeker */
+            .jobs-bars {
+                display: none !important;
+            }
+
+            .profile-bars {
+                display: none !important;
+            }
+
+            /* Logged in - Employer */
+            .job-postings-bars {
+                display: none !important;
+            }
+
+            .candidates-bars {
+                display: none !important;
+            }
+
+            .employer-profile-bars {
+                display: none !important;
+            }
+
+        }
+
+        @media only screen and (min-width: 778px) and (max-width: 990px) {
+            /* Logged out */
+            #community-header-menu {
+                display: none;
+            }
+
+            .job-seeker-bars {
+                display: none !important;
+            }
+
+            .employer-bars {
+                display: none !important;
+            }
+
+            /* Logged in - Job Seeker */
+            #job-seeker-community-header-menu {
+                display: none;
+            }
+
+            .jobs-bars {
+                display: none !important;
+            }
+
+            .profile-bars {
+                display: none !important;
+            }
+
+            /* Logged in - Employer */
+            #employer-profile-header-menu {
+                display: none;
+            }
+
+            .job-postings-bars {
+                display: none !important;
+            }
+
+            .candidates-bars {
+                display: none !important;
+            }
+        }
+
+        @media only screen and (min-width: 440px) and (max-width: 778px) {
+            /* Logged out */
+            #community-header-menu {
+                display: none;
+            }
+
+            #job-seeker-header-menu {
+                display: none;
+            }
+
+            #employer-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Job Seeker */
+            #job-seeker-community-header-menu {
+                display: none;
+            }
+
+            #job-seeker-jobs-header-menu {
+                display: none;
+            }
+
+            #job-seeker-profile-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Employer */
+            #employer-profile-header-menu {
+                display: none;
+            }
+
+            #employer-job-postings-header-menu {
+                display: none;
+            }
+
+            #employer-candidates-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Premium Job Seeker */
+            #premium-menu-text {
+                display: none;
+            }
+
+            #premium-gem-header {
+                display: none;
+            }
+        }
+
+        @media only screen and (max-width: 440px) {
+            /* Logged out */
+            #community-header-menu {
+                display: none;
+            }
+
+            #job-seeker-header-menu {
+                display: none;
+            }
+
+            #employer-header-menu {
+                display: none;
+            }
+
+            #login-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Job Seeker */
+            #job-seeker-community-header-menu {
+                display: none;
+            }
+
+            #job-seeker-jobs-header-menu {
+                display: none;
+            }
+
+            #job-seeker-profile-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Employer */
+            #employer-profile-header-menu {
+                display: none;
+            }
+
+            #employer-job-postings-header-menu {
+                display: none;
+            }
+
+            #employer-candidates-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Premium Job Seeker */
+            #premium-menu-text {
+                display: none;
+            }
+
+            #premium-gem-header {
+                display: none;
+            }
+        }
+    </style>
+    <!--CSS Styles -->
+</footer>
+</html>

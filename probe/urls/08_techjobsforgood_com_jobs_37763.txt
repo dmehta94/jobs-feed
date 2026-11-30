@@ -1,0 +1,1202 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <!-- Load Jquery first -->
+    <script defer
+            src="https://code.jquery.com/jquery-3.4.0.min.js"
+            integrity="sha256-BJeo0qm959uMBGb65z40ejJYGSgR7REI4+CW1fNKwOg="
+            crossorigin="anonymous"></script>
+    <!-- <script defer src="https://cdnjs.cloudflare.com/ajax/libs/semantic-ui/2.4.1/semantic.min.js"></script>-->
+
+    <script defer
+            src="https://cdn.jsdelivr.net/combine/npm/semantic-ui@2.4.2/dist/components/accordion.min.js,npm/semantic-ui@2.4.2/dist/components/dimmer.min.js,npm/semantic-ui@2.4.2/dist/components/api.min.js,npm/semantic-ui@2.4.2/dist/components/checkbox.min.js,npm/semantic-ui@2.4.2/dist/components/dropdown.min.js,npm/semantic-ui@2.4.2/dist/components/form.min.js,npm/semantic-ui@2.4.2/dist/components/modal.min.js,npm/semantic-ui@2.4.2/dist/components/progress.min.js,npm/semantic-ui@2.4.2/dist/components/rating.min.js,npm/semantic-ui@2.4.2/dist/components/search.min.js,npm/semantic-ui@2.4.2/dist/components/sidebar.min.js,npm/semantic-ui@2.4.2/dist/components/site.min.js,npm/semantic-ui@2.4.2/dist/components/tab.min.js,npm/semantic-ui@2.4.2/dist/components/visibility.min.js,npm/semantic-ui@2.4.2/dist/components/transition.min.js"></script>
+
+    <!-- Google Tag Manager
+    <script>(function (w, d, s, l, i) {
+        w[l] = w[l] || [];
+        w[l].push({
+            'gtm.start':
+                new Date().getTime(), event: 'gtm.js'
+        });
+        var f = d.getElementsByTagName(s)[0],
+            j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : '';
+        j.async = true;
+        j.src =
+            'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+        f.parentNode.insertBefore(j, f);
+    })(window, document, 'script', 'dataLayer', 'GTM-P26SV22');</script>
+    End Google Tag Manager -->
+
+
+    <!-- Plausible analytics -->
+    <script defer data-domain="techjobsforgood.com"
+            src="https://plausible.io/js/script.outbound-links.tagged-events.js"></script>
+
+    <!-- / Plausible -->
+
+    <!-- Standard Meta -->
+    <meta charset="utf-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+
+    <!--Favicon
+    <link rel="icon"
+          type="image/x-icon"
+          href="/static/jobs/favicon.ico">-->
+
+    <link rel="icon" href="/static/jobs/svG.svg" type="image/svg+xml">
+
+    
+    <!-- HTML Meta Tags -->
+    <title>Data Specialist at Legal Services of Eastern Missouri | Tech Jobs for Good</title>
+
+    <!-- Google / Search Engine Tags -->
+    <meta itemprop="name" content="Data Specialist at Legal Services of Eastern Missouri">
+    
+        <meta name="description"
+              content="Legal Services of Eastern Missouri, Inc. (LSEM), a nonprofit law firm that provides free legal assistance to people living with low income/low opportunity, seeks a full-time Data Specialist.
+LSEM rec…">
+    
+    
+        <meta itemprop="image" content="https://techjobsforgood-prod.s3.amazonaws.com/company_profile_photos/b422db8e-11b4-483f-9252-af459987bdef-20250903-214511.orgsize600">
+    
+
+    <!-- Facebook Meta Tags -->
+    <meta property="og:url" content="https://techjobsforgood.com/jobs/37763/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Data Specialist at Legal Services of Eastern Missouri">
+    
+        <meta name="og:description"
+              content="Legal Services of Eastern Missouri, Inc. (LSEM), a nonprofit law firm that provides free legal assistance to people living with low income/low opportunity, seeks a full-time Data Specialist.
+LSEM rec…">
+    
+    
+        <meta property="og:image" content="https://techjobsforgood-prod.s3.amazonaws.com/company_profile_photos/b422db8e-11b4-483f-9252-af459987bdef-20250903-214511.orgsize600">
+    
+
+    <!-- Twitter Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Data Specialist at Legal Services of Eastern Missouri">
+    
+        <meta name="twitter:description"
+              content="Legal Services of Eastern Missouri, Inc. (LSEM), a nonprofit law firm that provides free legal assistance to people living with low income/low opportunity, seeks a full-time Data Specialist.
+LSEM rec…">
+    
+    
+        <meta name="twitter:image" content="https://techjobsforgood-prod.s3.amazonaws.com/company_profile_photos/b422db8e-11b4-483f-9252-af459987bdef-20250903-214511.orgsize600">
+    
+
+    <!-- Meta Tags Generated via http://heymeta.com -->
+
+    
+        <link rel="canonical" href="https://techjobsforgood.com/jobs/37763/"/>
+    
+
+    <!-- Google Enriched Job Posting Info - SEO -->
+    <script type="application/ld+json">
+    {"@context": "http://schema.org/", "@type": "JobPosting", "datePosted": "2026-11-08", "description": "<p>Legal Services of Eastern Missouri, Inc. (LSEM), a nonprofit law firm that provides free legal assistance to people living with low income/low opportunity, seeks a full-time Data Specialist.</p>\n<p>LSEM records data for case management, grant compliance and reporting, and strategic development and assessment of outcomes. LSEM utilizes LegalServer, cloud-based case management system (CMS), to store information and documents relating to people, including volunteer lawyers, cases, organizations, outreach, and projects, including case outcomes and advocate time keeping.</p>\n<p>The Data Specialist will maintain and optimize LegalServer to best meet executive, administrative, user, and client-related data needs for both internal management needs, grants management and standardized and new reporting needs. The Data Specialist will utilize and identify useful LegalServer functionalities, develop dashboards, queries, and other methods to analyze, compile, and present case and other advocacy data in readily understandable formats. The Data Specialist will conduct proactive and periodic review of client/case data to ensure compliance with regulatory and funder requirements. The Data Specialist will regularly provide training to staff on LegalServer functionality and best practices. The Data Specialist works with LSEM advocates and non-legal staff and reports to the IT Director. The Data Specialist also assists with other applications as needed.</p>\n\n<p><strong>Responsibilities</strong></p>\n<p><strong>CMS Administration:</strong></p>\n<ul>\n<li>Provide day-to-day administration of LegalServer.</li>\n<li>Maintain and update LegalServer configuration for purposes of grant and programmatic requirements and implement and educate staff on changes to the system, as needed.</li>\n<li>Provide technical support, configuration, training, and assistance to internal LegalServer users.</li>\n<li>Assist management with development of policies and/or protocols for case management system use.</li>\n<li>Manage new user CMS onboarding.</li>\n<li>Communicate with LegalServer developer, PSTI, to solve problems, prioritize issue management, and facilitate and support national LegalServer development and enhancement efforts.</li>\n<li>Engage with the national LegalServer stakeholder community.</li>\n</ul>\n<p><strong>Data & Reporting:</strong></p>\n<ul>\n<li>Evaluate and analyze internal data, as well as external data, for use in planning, program development and assessment, resource development, grant reporting, and other activities and IT projects.</li>\n<li>Develop and maintain dashboards, queries, and reports that present case and advocacy data in readily understandable formats.</li>\n<li>Perform regular reviews of internal data integrity for internal and regulatory compliance with funding requirements.</li>\n<li>Respond to requests from staff and management for data and reports, working with requesters to clarify what is needed and preparing the results in a readily usable format, including data used in grant reports.</li>\n</ul>\n<p><strong>Technology & Innovation:</strong></p>\n<ul>\n<li>Review regularly released, and currently unused, LegalServer enhancements, modules, and features, to determine utility for LSEM, in consultation with appropriate internal users, and evaluate impact on users.</li>\n<li>Evaluate artificial intelligence features offered within LegalServer and in integrated tools, such as the phone system, to determine their utility for LSEM, and support their responsible adoption consistent with Legal Services\u2019 policies and client confidentiality obligations.</li>\n<li>Identify and implement opportunities for process automation across LegalServer and other systems.</li>\n<li>Support other legal applications used across the organization.</li>\n<li>Carry out assigned tasks on IT projects led by the IT Director.</li>\n<li>Deliver technology training to staff.</li>\n</ul>\n<p><strong>Additional Duties:</strong></p>\n<ul>\n<li>Other duties as assigned.</li>\n</ul>\n\n<p><strong>Requirements</strong></p>\n<ul>\n<li>Experience with LegalServer or a similar case management system strongly preferred, particularly in a legal aid, non-profit, or law firm environment.</li>\n<li>Excellent analytical and evaluative skills.</li>\n<li>Computer proficiency in MS Office Suite, specifically mastery of Excel.</li>\n<li>Strong attention to detail, accuracy, and presentation.</li>\n<li>Curiosity about emerging technology and a demonstrated interest in finding better ways to use the tools available.</li>\n<li>Ability to plan and execute training for users in all positions.</li>\n<li>Excellent oral and written communication skills, including the ability to explain technical concepts to non-technical staff.</li>\n<li>Ability to work independently and prioritize competing requests in a diverse workplace and within a dynamic environment.</li>\n<li>Strong interpersonal skills, flexibility, and the ability to work effectively in high pressure environment in a mission-driven organization.</li>\n<li>High school diploma or equivalent required.</li>\n</ul>\n\n<p><strong>What we do</strong></p>\n<p>LSEM advances justice through legal representation, education, and supportive services. We partner with the community to improve lives, promote fairness, and create opportunities for those in need. Since 1956, LSEM has provided high-quality civil legal assistance and equal access to justice for low-income people in 21 counties in Missouri. We accomplish our mission through systemic advocacy/impact litigation and individual case work in a wide range of substantive civil areas which are in our priorities, e.g., family law for victims of domestic violence, prevention of homelessness/housing, health, public benefits, consumer, education, disability, community economic development, and immigration. As part of our community education/outreach efforts, LSEM works with over 150 agencies and participates in over 35 task forces/coalitions and has a vibrant Volunteer Lawyers Program.</p>\n\n<p><strong>Who we are</strong></p>\n<p>At Legal Services of Eastern Missouri, we embrace a culture that celebrates and promotes the many backgrounds, heritages, and perspectives of our colleagues and clients. We seek to hire individuals from a variety of backgrounds, who are professional, collaborative, and creative thinkers with a passion for our mission, and create an environment where everyone can thrive. We strongly encourage applications from all qualified individuals and will make employment decisions based on merit.</p>\n\n<p><strong>How to Apply</strong></p>\n<p>Upload your resume and cover letter through our online application. Applications without a cover letter will not be considered.</p>\n\n<p><strong>Salary & Benefits Information</strong></p>\n<p>The salary range for this position is $60,000 - $68,000. The specific salary offered within the range will be determined by years of relevant experience. Excellent benefits include medical, dental and vision insurance, a generous time off policy (starting at 4 weeks per year), 11 paid holidays, 12 weeks paid parental leave, 403(b) and 401(a) retirement plans, long-term disability and life insurance, and an employee assistance plan. An in-person/remote hybrid work option is also available.</p>\n\n<p><strong>Submission Deadline</strong></p>\n<p>Applications will be considered until the position is filled.</p>\n\n<p><em>Equal access to Legal Services of Eastern Missouri\u2019s office is available. Those applicants requiring accommodation to the interview/application process should contact Human Resources at the e-mail <a href=\"mailto:HR@lsem.org\">HR@lsem.org</a>. Legal Services of Eastern Missouri is an equal opportunity employer.</em></p>\n\n<p><strong>Notice of AI Use in Job Application Review</strong></p>\n<p>As part of our commitment in creating a fair, efficient, and consistent hiring process we may use artificial intelligence (AI) to help our recruiting teams organize, summarize, and analyze information provided by candidates, including resumes, application responses, and other materials submitted during the application process. AI may be used to identify patterns, highlight relevant skills, and experience, and assist in comparing a candidate\u2019s qualifications with the requirement of a specific role. These tools are to improve efficiency and consistency while supporting more informed hiring decisions, which will ultimately be made by the hiring team.</p>", "hiringOrganization": {"@type": "Organization", "name": "Legal Services of Eastern Missouri", "sameAs": "https://lsem.org"}, "title": "Data Specialist", "employmentType": "FULL_TIME", "validThrough": "2026-12-08", "baseSalary": {"@type": "MonetaryAmount", "currency": "USD", "value": {"@type": "QuantitativeValue", "minValue": 60000, "maxValue": 68000, "unitText": "YEAR"}}, "jobLocationType": "TELECOMMUTE", "applicantLocationRequirements": {"@type": "Country", "name": "USA"}}
+    </script>
+
+    <script type='text/javascript'
+            src='https://platform-api.sharethis.com/js/sharethis.js#property=5b93121491dd5500119062f1&product=inline-share-buttons'
+            async='async'></script>
+
+
+
+    
+        <link rel="canonical" href="https://techjobsforgood.com/jobs/37763/"/>
+    
+
+    <!-- Site Properties -->
+    
+
+    <!--Custom Styles-->
+    <style>
+        body {
+            background-color: #F2F4F4;
+        }
+
+        .overview {
+            background-color: #ffffff;
+            padding: 8px 15px 8px 15px;
+        }
+
+        .values {
+            padding: 0px 6px 0px 6px;
+        }
+
+        .posted {
+            padding: 8px 15px 8px 15px;
+        }
+
+        .impact-areas {
+            padding: 0px 6px 0px 6px;
+        }
+
+        .tech-stack {
+            padding: 0px 6px 0px 6px;
+        }
+
+        .sidebar {
+            padding: 80px 20px 40px 20px;
+        }
+
+        /* Save Job CSS" */
+        #save-job {
+            text-align: right;
+            float: right;
+            background-color: #FFFFFF;
+            color: #1D252C;
+            border: 2px solid #1D252C;
+            width: 120px;
+        }
+
+        /* Save Job Hover" */
+        #save-job:hover {
+            text-align: right;
+            float: right;
+            background-color: #D0D0CE;
+            color: #1D252C;
+            border: 2px solid #1D252C;
+            width: 120px;
+        }
+
+        @media only screen and (max-width: 1432px) {
+            .sidebar {
+                display: none;
+            }
+        }
+
+        
+        
+
+    </style>
+
+    <!-- Scripts to load last -->
+    <link rel="preload"
+          href="https://cdn.jsdelivr.net/combine/npm/semantic-ui@2.4.2/dist/components/container.min.css,npm/semantic-ui@2.4.2/dist/components/button.min.css,npm/semantic-ui@2.4.2/dist/components/card.min.css"
+          as="style" onload="this.onload=null;this.rel='stylesheet'"
+          media="handheld"/>
+
+    <noscript>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/semantic-ui@2.4.2/dist/semantic.min.css">
+    </noscript>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/semantic-ui@2.4.2/dist/semantic.min.css" media="screen"/>
+
+    <!-- Twitter universal website tag code
+    <script>
+        !function (e, t, n, s, u, a) {
+            e.twq || (s = e.twq = function () {
+                s.exe ? s.exe.apply(s, arguments) : s.queue.push(arguments);
+            }, s.version = '1.1', s.queue = [], u = t.createElement(n), u.async = !0, u.src = '//static.ads-twitter.com/uwt.js',
+                a = t.getElementsByTagName(n)[0], a.parentNode.insertBefore(u, a))
+        }(window, document, 'script');
+        // Insert Twitter Pixel ID and Standard Event data below
+        twq('init', 'o8j0b');
+        twq('track', 'PageView');
+    </script>
+    End Twitter universal website tag code -->
+
+    <!-- Tech Jobs for Good Branding Settings -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/jobs/TJFG_branding.css">
+
+    <script defer src="/static/jobs/js/base.js"></script>
+    
+    <script src="/static/js/job_posting.js"></script>
+    <script src="/static/js/my_applications.js"></script>
+
+</head>
+
+<body>
+
+<!-- Google Tag Manager (noscript)
+<noscript>
+    <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P26SV22"
+            height="0" width="0" style="display:none;visibility:hidden"></iframe>
+</noscript>
+ End Google Tag Manager (noscript) -->
+
+<div class="ui secondary container menu">
+    <a href="/" class="ui item" style="padding: 0px 0px 0px 0px;">
+        <img src="/static/jobs/Tech_Jobs_for_Good_Logo_Light_RGB.png" alt="Tech Jobs for Good Logo"
+             class="ui small image">
+    </a>
+    
+        <div class="ui dropdown item" id="job-seeker-header-menu">
+            For Job Seekers
+            <i class="dropdown icon"></i>
+            <div class="menu">
+                <a href="/jobs/" class="item">Browse Jobs</a>
+                <a href="/companies/" class="item">Browse Organizations</a>
+                <a href="/accounts/signup/" class="item">Get Matched to Companies</a>
+                <a href="/impact-areas/" class="item">About our Impact Areas</a>
+            </div>
+        </div>
+        <div class="ui dropdown item" id="employer-header-menu">
+            For Employers
+            <i class="dropdown icon"></i>
+            <div class="menu">
+                <a href="/jobs/new/" class="item" id="click-post-job-menu">Post a Job</a>
+                <a href="/jobs/companies/create" class="item">Create Employer Profile</a>
+                <a href="/pricing/" class="item">Pricing</a>
+            </div>
+        </div>
+        <div class="ui dropdown item" id="community-header-menu">
+            Community
+            <i class="dropdown icon"></i>
+            <div class="menu">
+                <a href="/events/" class="item">Events</a>
+                <a href="/blog/" class="item">Blog</a>
+                <a href="https://subscribe.page/s/937d3fc580" class="item">Subscribe to Newsletter</a>
+            </div>
+        </div>
+    
+
+
+    <div class="right menu">
+        <div class="item" id="login-header-menu">
+            
+                <a href="/accounts/login">Log In</a>
+            
+        </div>
+
+        
+
+        <div class="item">
+            
+                <a href="/pricing/" class="ui button" id="click-post-job-header">
+                    Post a Job
+                </a>
+            
+        </div>
+
+        <div class="ui dropdown right icon item">
+            <i class="bars icon"></i>
+            <div class="menu">
+                
+                    <div class="job-seeker-bars header" style="color: #0047BB;">
+                        For Job Seekers
+                    </div>
+                    <a href="/" class="job-seeker-bars item">Find a Job</a>
+                    <a href="/companies/" class="job-seeker-bars item">Browse Organizations</a>
+                    <a href="/users/profile/edit/" class="job-seeker-bars item">Get Matched to Companies</a>
+                    <a href="/impact-areas/" class="job-seeker-bars item">About our Impact Areas</a>
+
+                    <div class="job-seeker-bars divider"></div>
+
+
+                    <div class="employer-bars header" style="color: #0047BB;">
+                        For Employers
+                    </div>
+                    <a href="/jobs/new/" class="employer-bars item" id="click-post-job-burger-menu">Post a Job</a>
+                    <a href="/jobs/companies/create" class="employer-bars item">Create Employer Profile</a>
+                    <a href="/pricing/" class="employer-bars item">Pricing</a>
+
+                    <div class="employer-bars divider"></div>
+                
+
+                
+
+                
+
+
+                <div class="community-bars header" style="color: #0047BB;">
+                    Community
+                </div>
+                <a href="/events/" class="community-bars item">Events</a>
+                <a href="/blog/" class="community-bars item">Blog</a>
+
+                <div class="community-bars divider"></div>
+
+                <div class="header" style="color: #0047BB;">
+                    Account
+                </div>
+
+                
+                    <a href="/accounts/signup/" class="item">Create Account</a>
+                    <a href="/accounts/login/" class="item">Log In</a>
+                
+            </div>
+        </div>
+    </div>
+</div>
+
+<div></div>
+
+<!--Load content here-->
+
+    
+
+    <!--Container-->
+    <div class="ui container">
+
+        
+
+        
+
+        <div class="ui segments overview"
+             >
+            <!--Container for job description-->
+            <div class="ui description">
+                <div class="content">
+
+                    <h1 id="enter-email" itemprop="title">Data Specialist
+                        
+                            <button id="save-job" class="ui large right aligned button plausible-event-name=Save+Job"
+                                    onclick="location.href='/accounts/signup/?add_saved_job=37763';"
+                                    style="float:right;">
+                                <i class="heart outline icon"></i>Save
+                            </button>
+                        
+                    </h1>
+                    
+                        <div class="ui accordion">
+                            <div class="title">
+                                <button id="apply-modal" 
+                                        onClick="this.style.visibility= 'hidden';window.location.href='#enter-email';"
+                                        class="positive large fluid ui button  plausible-event-name=Apply+to+Job">Apply
+                                </button>
+                            </div>
+                            <div class="content">
+                                <p class="transition hidden">
+                                <div class="ui message">
+                                    <div class="header">
+                                        To apply for this job please <a href="/accounts/signup">sign in</a> or
+                                        enter your email below.
+                                    </div>
+                                </div>
+                                <div class="ui form">
+                                    <form method="POST" class="JobApplicationInterest">
+                                        <input type="hidden" name="csrfmiddlewaretoken" value="BaQFLkM0XLR7ojPVOPVN0oUgm1Z3ipPG9xMHZyIS9NgW8nO0lNtEhGacd1djtUHF">
+                                        <div class="fieldWrapper field required">
+                                            
+                                            <label for="id_email">Email:</label>
+                                            <input type="email" name="email" maxlength="254" required id="id_email">
+                                        </div>
+                                        <button id="apply-for-job" name="job_interest_form" type="submit"
+                                                
+                                                class="positive large fluid ui button plausible-event-name=Apply+to+Job">
+                                            Apply
+                                            for
+                                            job
+                                        </button>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    
+                    <p class="lh-copy">
+                        
+                            <a href="/companies/legal-services-of-eastern-missouri?ref=jp-37763"
+                               itemprop="company_name" class="link dim near-black fw5 company-link">
+                                Legal Services of Eastern Missouri</a>
+                        
+                        ·
+                        <span itemprop="jobLocation">St. Louis, MO</span>
+                    </p>
+
+                    
+                        <div class="ui violet label" style="margin-top: 4px;">Data + Analytics</div>
+                    
+
+                    
+                        
+                    
+
+                    
+                        <div class="ui green basic label" style="margin-top: 4px;">
+                            $60,000 -
+                            $68,000
+                            
+                                Per Year
+                            
+                        </div>
+                    
+
+                    
+
+                    <span itemprop="datePosted" class="f6">Posted 3 weeks ago</span>
+
+                    
+                        <p></p>
+                        <div>
+                            
+                                <div class="ui basic blue label" style="margin-top: 4px;">Excel</div>
+                            
+                                <div class="ui basic blue label" style="margin-top: 4px;">HTML</div>
+                            
+                        </div>
+                    
+
+                    <!--Report an Issue-->
+                    <div id="mobile-report-breaks" style="display: none;">
+                        <br><br>
+                    </div>
+                    <div style="display: flex; justify-content: flex-end; gap: 1em; margin-top: 0.5em;">
+                        <a href="https://forms.gle/EQYq2ujq2JGMZnEbA" target="_blank" id="report-an-issue"
+                           style="float: right;padding-right: 20px;margin-top: -20px;"><u>Report an Issue</u></a>
+
+                        
+                    </div>
+
+                    
+
+                    
+
+
+                    <div class="ui divider"></div>
+
+                    <div class="w-100 w-60-l db pl5-l">
+                        
+
+                        <div itemprop="description" class="f5 lh-copy">
+                            
+                                <p>Legal Services of Eastern Missouri, Inc. (LSEM), a nonprofit law firm that provides free legal assistance to people living with low income/low opportunity, seeks a full-time Data Specialist.</p>
+<p>LSEM records data for case management, grant compliance and reporting, and strategic development and assessment of outcomes. LSEM utilizes LegalServer, cloud-based case management system (CMS), to store information and documents relating to people, including volunteer lawyers, cases, organizations, outreach, and projects, including case outcomes and advocate time keeping.</p>
+<p>The Data Specialist will maintain and optimize LegalServer to best meet executive, administrative, user, and client-related data needs for both internal management needs, grants management and standardized and new reporting needs. The Data Specialist will utilize and identify useful LegalServer functionalities, develop dashboards, queries, and other methods to analyze, compile, and present case and other advocacy data in readily understandable formats. The Data Specialist will conduct proactive and periodic review of client/case data to ensure compliance with regulatory and funder requirements. The Data Specialist will regularly provide training to staff on LegalServer functionality and best practices. The Data Specialist works with LSEM advocates and non-legal staff and reports to the IT Director. The Data Specialist also assists with other applications as needed.</p>
+
+<p><strong>Responsibilities</strong></p>
+<p><strong>CMS Administration:</strong></p>
+<ul>
+<li>Provide day-to-day administration of LegalServer.</li>
+<li>Maintain and update LegalServer configuration for purposes of grant and programmatic requirements and implement and educate staff on changes to the system, as needed.</li>
+<li>Provide technical support, configuration, training, and assistance to internal LegalServer users.</li>
+<li>Assist management with development of policies and/or protocols for case management system use.</li>
+<li>Manage new user CMS onboarding.</li>
+<li>Communicate with LegalServer developer, PSTI, to solve problems, prioritize issue management, and facilitate and support national LegalServer development and enhancement efforts.</li>
+<li>Engage with the national LegalServer stakeholder community.</li>
+</ul>
+<p><strong>Data & Reporting:</strong></p>
+<ul>
+<li>Evaluate and analyze internal data, as well as external data, for use in planning, program development and assessment, resource development, grant reporting, and other activities and IT projects.</li>
+<li>Develop and maintain dashboards, queries, and reports that present case and advocacy data in readily understandable formats.</li>
+<li>Perform regular reviews of internal data integrity for internal and regulatory compliance with funding requirements.</li>
+<li>Respond to requests from staff and management for data and reports, working with requesters to clarify what is needed and preparing the results in a readily usable format, including data used in grant reports.</li>
+</ul>
+<p><strong>Technology & Innovation:</strong></p>
+<ul>
+<li>Review regularly released, and currently unused, LegalServer enhancements, modules, and features, to determine utility for LSEM, in consultation with appropriate internal users, and evaluate impact on users.</li>
+<li>Evaluate artificial intelligence features offered within LegalServer and in integrated tools, such as the phone system, to determine their utility for LSEM, and support their responsible adoption consistent with Legal Services’ policies and client confidentiality obligations.</li>
+<li>Identify and implement opportunities for process automation across LegalServer and other systems.</li>
+<li>Support other legal applications used across the organization.</li>
+<li>Carry out assigned tasks on IT projects led by the IT Director.</li>
+<li>Deliver technology training to staff.</li>
+</ul>
+<p><strong>Additional Duties:</strong></p>
+<ul>
+<li>Other duties as assigned.</li>
+</ul>
+
+<p><strong>Requirements</strong></p>
+<ul>
+<li>Experience with LegalServer or a similar case management system strongly preferred, particularly in a legal aid, non-profit, or law firm environment.</li>
+<li>Excellent analytical and evaluative skills.</li>
+<li>Computer proficiency in MS Office Suite, specifically mastery of Excel.</li>
+<li>Strong attention to detail, accuracy, and presentation.</li>
+<li>Curiosity about emerging technology and a demonstrated interest in finding better ways to use the tools available.</li>
+<li>Ability to plan and execute training for users in all positions.</li>
+<li>Excellent oral and written communication skills, including the ability to explain technical concepts to non-technical staff.</li>
+<li>Ability to work independently and prioritize competing requests in a diverse workplace and within a dynamic environment.</li>
+<li>Strong interpersonal skills, flexibility, and the ability to work effectively in high pressure environment in a mission-driven organization.</li>
+<li>High school diploma or equivalent required.</li>
+</ul>
+
+<p><strong>What we do</strong></p>
+<p>LSEM advances justice through legal representation, education, and supportive services. We partner with the community to improve lives, promote fairness, and create opportunities for those in need. Since 1956, LSEM has provided high-quality civil legal assistance and equal access to justice for low-income people in 21 counties in Missouri. We accomplish our mission through systemic advocacy/impact litigation and individual case work in a wide range of substantive civil areas which are in our priorities, e.g., family law for victims of domestic violence, prevention of homelessness/housing, health, public benefits, consumer, education, disability, community economic development, and immigration. As part of our community education/outreach efforts, LSEM works with over 150 agencies and participates in over 35 task forces/coalitions and has a vibrant Volunteer Lawyers Program.</p>
+
+<p><strong>Who we are</strong></p>
+<p>At Legal Services of Eastern Missouri, we embrace a culture that celebrates and promotes the many backgrounds, heritages, and perspectives of our colleagues and clients. We seek to hire individuals from a variety of backgrounds, who are professional, collaborative, and creative thinkers with a passion for our mission, and create an environment where everyone can thrive. We strongly encourage applications from all qualified individuals and will make employment decisions based on merit.</p>
+
+<p><strong>How to Apply</strong></p>
+<p>Upload your resume and cover letter through our online application. Applications without a cover letter will not be considered.</p>
+
+<p><strong>Salary & Benefits Information</strong></p>
+<p>The salary range for this position is $60,000 - $68,000. The specific salary offered within the range will be determined by years of relevant experience. Excellent benefits include medical, dental and vision insurance, a generous time off policy (starting at 4 weeks per year), 11 paid holidays, 12 weeks paid parental leave, 403(b) and 401(a) retirement plans, long-term disability and life insurance, and an employee assistance plan. An in-person/remote hybrid work option is also available.</p>
+
+<p><strong>Submission Deadline</strong></p>
+<p>Applications will be considered until the position is filled.</p>
+
+<p><em>Equal access to Legal Services of Eastern Missouri’s office is available. Those applicants requiring accommodation to the interview/application process should contact Human Resources at the e-mail <a href="/cdn-cgi/l/email-protection#165e44567a65737b38796471"><span class="__cf_email__" data-cfemail="b2fae0f2dec1d7df9cddc0d5">[email&#160;protected]</span></a>. Legal Services of Eastern Missouri is an equal opportunity employer.</em></p>
+
+<p><strong>Notice of AI Use in Job Application Review</strong></p>
+<p>As part of our commitment in creating a fair, efficient, and consistent hiring process we may use artificial intelligence (AI) to help our recruiting teams organize, summarize, and analyze information provided by candidates, including resumes, application responses, and other materials submitted during the application process. AI may be used to identify patterns, highlight relevant skills, and experience, and assist in comparing a candidate’s qualifications with the requirement of a specific role. These tools are to improve efficiency and consistency while supporting more informed hiring decisions, which will ultimately be made by the hiring team.</p>
+                            
+                            <!--
+                                <div class="ui accordion">
+                                    <div class="title">
+                                        <button id="apply-modal" onClick="this.style.visibility= 'hidden';"
+                                                class="positive large fluid ui button">Apply
+                                        </button>
+                                    </div>
+                                    <div class="content">
+                                        <p class="transition hidden">
+                                        <div class="ui message">
+                                            <div class="header">
+                                                To apply for this job please <a href="/accounts/signup">sign in</a> or
+                                                enter your email below.
+                                            </div>
+                                        </div>
+                                        <div class="ui form">
+                                            <form method="POST" class="JobApplicationInterest">
+                                                <input type="hidden" name="csrfmiddlewaretoken" value="BaQFLkM0XLR7ojPVOPVN0oUgm1Z3ipPG9xMHZyIS9NgW8nO0lNtEhGacd1djtUHF">
+                                                <div class="fieldWrapper field required">
+                                                    
+                                                    <label for="id_email">Email:</label>
+                                                    <input type="email" name="email" maxlength="254" required id="id_email">
+                                                </div>
+                                                <button id="apply-for-job" name="job_interest_form" type="submit"
+                                                        class="positive large fluid ui button">Apply
+                                                    for
+                                                    job
+                                                </button>
+                                            </form>
+                                        </div>
+                                    </div>
+                                </div>
+                            -->
+                        </div>
+                    </div>
+                    <!--<button itemprop="apply later" class="orange large fluid ui button">Apply later</button>
+                    <button itemprop="send to a friend" class="blue large fluid ui button">Send to a friend</button>-->
+                </div>
+
+                <!---->
+
+                <!---->
+            </div>
+        </div>
+
+        
+            <div class="ui relaxed divided list">
+                <h3>Related Jobs</h3>
+                <div class="item">
+                    <div class="content">
+                        <a href="/jobs/38262?ref=rel-37763" class="header">Data Specialist
+                            - Nurses For Newborns</a>
+                        <div class="description">St. Louis, MO - Posted 5 days ago</div>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="content">
+                        <a href="/jobs/36711?ref=rel-37763" class="header">Customer Data Specialist, US (fixed-term)
+                            - Watershed</a>
+                        <div class="description">New York, NY/San Francisco, CA - Posted 1 month ago</div>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="content">
+                        <a href="/jobs/38062?ref=rel-37763" class="header">Data Engineer
+                            - Education Analytics</a>
+                        <div class="description">Remote (US) / Madison, WI (Hybrid) - Posted 1 week ago</div>
+                    </div>
+                </div>
+            </div>
+
+        
+
+        
+            
+                <a href="https://techjobsforgood.com/job-title/data-specialist/">View more
+                    open Data Specialist jobs</a>  <br>
+            
+
+            
+                <a href="https://techjobsforgood.com/city/st-louis-mo/">View more
+                    open tech jobs in St. Louis, MO</a>  <br>
+            
+
+            
+
+            
+                <div class="ui attached teal message" style="z-index: -1;">
+                    <div class="header"> Be the first to see new Data Specialist jobs</div>
+                    <p> Save this search to get an email when new jobs match this search.</p>
+                    <a class="ui white button" name="create-alert" id="save-search"
+                       href="/accounts/signup/?add_search_term=Data Specialist">
+                        <i class="bell outline icon"></i>
+                        Create Email Alert
+                    </a>
+                </div>
+            
+        
+
+        <div class="ui hidden divider">
+        </div>
+
+        <div class="ui centered item">
+            <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script async data-uid="1c13270b52"
+                    src="https://tech-jobs-for-good.ck.page/1c13270b52/index.js"></script>
+        </div>
+
+    </div>
+
+
+    <input type="hidden" name="csrfmiddlewaretoken" value="BaQFLkM0XLR7ojPVOPVN0oUgm1Z3ipPG9xMHZyIS9NgW8nO0lNtEhGacd1djtUHF">
+    <script type="text/javascript">
+        document.addEventListener("DOMContentLoaded", function () {
+            var csrftoken = jQuery("[name=csrfmiddlewaretoken]").val();
+            $.ajaxSetup({
+                beforeSend: function (xhr, settings) {
+                    if (!this.crossDomain) {
+                        xhr.setRequestHeader("X-CSRFToken", csrftoken);
+                    }
+                }
+            });
+
+            $("#apply-for-job").on("click", function (event) {
+                console.log("applied");
+
+                $.ajax({
+                    'type': 'POST',
+                    'url': '/jobs/37763/',
+                    'contentType': 'application/JSON',
+                    'data': {'job_id': 37763},
+                    'async': true
+                }).always(function () {
+                    console.log("always");
+                }).done(function () {
+                    console.log("done");
+                }).fail(function () {
+                    console.log("fail");
+                })
+                
+                    window.open('https://recruiting.paylocity.com/recruiting/jobs/All/38f7b08f-9bd6-4e61-8269-eecad983ba76/Legal-Services-of-Eastern-Missouri-Inc', target = '_blank');
+                
+            });
+
+            // Save Job Toggle
+            $("#save-job").on("click", function (event) {
+
+                var saveButton = document.getElementById('save-job');
+
+                if (saveButton.innerText == "Save") {
+                    saveButton.innerText = '';
+                    saveButton.innerHTML = '<i class="heart icon" style="color: #FF595A;"></i>Saved';
+                    //saveButton.children[0].className = 'heart icon';
+                    //saveButton.innerText = 'Job Saved';
+
+                    $.ajax({
+                        'type': 'POST',
+                        'url': '/jobs/save-job-webhook/37763/',
+                        'contentType': 'application/JSON',
+                        'data': jQuery.param({
+                            job_id: 37763
+                        }),
+                        'async': true
+                    }).always(function () {
+                        console.log("always");
+                    }).done(function () {
+                        console.log("done");
+                    }).fail(function () {
+                        console.log("fail");
+                    });
+                    console.log("job saved");
+                } else {
+                    saveButton.innerText = '';
+                    saveButton.innerHTML = '<i class="heart outline icon"></i>Save';
+                    //saveButton.children[0].className = 'heart outline icon';
+                    //saveButton.innerText = 'Save Job';
+                    $.ajax({
+                        'type': 'POST',
+                        'url': '/jobs/save-job-webhook/37763/',
+                        'contentType': 'application/JSON',
+                        'data': jQuery.param({
+                            job_id: 37763
+                        }),
+                        'async': true
+                    }).always(function () {
+                        console.log("always");
+                    }).done(function () {
+                        console.log("done");
+                    }).fail(function () {
+                        console.log("fail");
+                    });
+                    console.log("job unsaved");
+                }
+
+            })
+            ;
+        })
+        ;
+    </script>
+
+    <style>
+
+        /* Apply for Job CSS" */
+        #apply-for-job {
+            background-color: #97D700;
+            color: #1D252C;
+            width: 120px;
+            float: right;
+        }
+
+        /* Apply for Job Hover" */
+        #apply-for-job:hover {
+            background-color: #7EBE00;
+            color: #1D252C;
+            width: 120px;
+            float: right;
+        }
+
+        /* Apply Modal CSS" */
+        #apply-modal {
+            background-color: #97D700;
+            color: #1D252C;
+            width: 120px;
+            float: right;
+        }
+
+        /* Apply Modal Hover" */
+        #apply-modal:hover {
+            background-color: #7EBE00;
+            color: #1D252C;
+            width: 120px;
+            float: right;
+        }
+
+        @media only screen and (min-width: 0px) and (max-width: 520px) {
+            /* put your css styles in here */
+            /* Save Job CSS" */
+            #save-job {
+                color: #1D252C;
+                margin-bottom: 0px;
+                position: fixed;
+                text-align: center;
+                height: 67px;
+                width: 50vw;
+                left: 50vw;
+                right: 0%;
+                bottom: 0px;
+            }
+
+            #save-job:hover {
+                color: #1D252C;
+                margin-bottom: 0px;
+                position: fixed;
+                text-align: center;
+                height: 67px;
+                width: 50vw;
+                left: 50vw;
+                right: 0%;
+                bottom: 0px;
+            }
+
+            #apply-for-job {
+                margin-bottom: 0px;
+                position: fixed;
+                text-align: center;
+                height: 67px;
+                width: 50vw;
+                left: 0%;
+                right: 0%;
+                bottom: 0px;
+            }
+
+            #apply-for-job:hover {
+                background-color: #7EBE00;
+                color: #1D252C;
+                margin-bottom: 0px;
+                position: fixed;
+                text-align: center;
+                height: 67px;
+                width: 50vw;
+                left: 0%;
+                right: 0%;
+                bottom: 0px;
+            }
+
+            /* Apply Modal CSS" */
+            #apply-modal {
+                background-color: #97D700;
+                color: #1D252C;
+                margin-bottom: 0px;
+                position: fixed;
+                text-align: center;
+                height: 67px;
+                width: 50vw;
+                left: 0%;
+                right: 0%;
+                bottom: 0px;
+            }
+
+            /* Apply Modal Hover" */
+            #apply-modal:hover {
+                background-color: #7EBE00;
+                color: #1D252C;
+                margin-bottom: 0px;
+                position: fixed;
+                text-align: center;
+                height: 67px;
+                width: 50vw;
+                left: 0%;
+                right: 0%;
+                bottom: 0px;
+            }
+
+            /* Report an Issue breaks on mobile */
+            #mobile-report-breaks {
+                display: block;
+            }
+
+        }
+    </style>
+
+
+
+<!--Container for footer-->
+<div class="ui inverted vertical footer segment" style="background: #1D252C;">
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            $('.menu .item').tab();
+            $('.ui.accordion').accordion();
+            $('.ui.dropdown').dropdown();
+            $('.message .close')
+                .on('click', function () {
+                    $(this)
+                        .closest('.message')
+                        .transition('fade')
+                    ;
+                })
+            ;
+        });
+    </script>
+    <div class="ui center aligned container">
+        <br>
+        <div class="ui stackable inverted divided grid">
+            <div class="three wide column">
+                <h4 class="ui inverted header">For Job Seekers</h4>
+                <div class="ui inverted link list">
+                    <a href="/" class="item">Find a Job</a>
+                    <a href="/users/profile/edit/" class="item">Get Matched to Companies</a>
+                    <a href="/companies/" class="item">Browse Organizations</a>
+                    <a href="https://techjobsforgood.com/remote-jobs/" class="item">Find a Remote Tech Job</a>
+                    <a href="https://techjobsforgood.com/impact-areas/" class="item">Our Impact Areas</a>
+                </div>
+            </div>
+            <div class="three wide column">
+                <h4 class="ui inverted header">For Companies</h4>
+                <div class="ui inverted link list">
+                    <a href="/jobs/new/" class="item" id="click-post-job-footer-link">Post a Job</a>
+                    <a href="/jobs/companies/create/" class="item">Create Company Profile</a>
+                    <a href="/users/search/" class="item">Search Candidate Database</a>
+                    <a href="/pricing/" class="item">Pricing</a>
+                    <!-- <a href="/blog/" class="item">Community Blog</a>-->
+                </div>
+            </div>
+            <div class="three wide column">
+                <h4 class="ui inverted header">Connect with Us</h4>
+                <div class="ui inverted link list">
+                    <a href="/about/" class="item">About Us</a>
+                    <a href="/events/" class="item">Upcoming Events</a>
+                    <a href="/blog/" class="item">Community Blog</a>
+                    <a href="https://www.linkedin.com/company/tech-jobs-for-good/" target="_blank"
+                       class="item" rel="noopener">LinkedIn</a>
+                    <a href="https://bsky.app/profile/techjobsforgood.bsky.social" target="_blank"
+                       class="item">Bluesky</a>
+                </div>
+            </div>
+            <div class="seven wide column">
+                <h4 class="ui inverted header">About Tech Jobs for Good</h4>
+                <p style="font-size: 1em;">Tech Jobs for Good helps mission-driven companies hire the best tech talent
+                    in the United States.</p>
+                <div class="ui large green buttons">
+                    <button onclick="window.location.href='/jobs/'" class="ui button"
+                            id="click-find-a-job-footer-button">Find a
+                        Job
+                    </button>
+                    <div class="or" style="z-index:0;"></div>
+                    <button onclick="window.location.href='/jobs/new/'" class="ui button"
+                            id="click-post-job-footer-button">Post a Job
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="ui inverted section divider"></div>
+        <a href="/" class="ui item">
+            <img src="/static/jobs/TJFG%20Logo_Stacked_DarkMode_RGB%201%20-%20no%20border.png"
+                 class="ui centered small image"
+                 alt="Tech Jobs for Good Logo">
+        </a>
+        <div class="ui horizontal inverted small divided link list">
+            <a class="item" href="/cdn-cgi/l/email-protection#7704020707180503370312141f1d181504111805101818135914181a">Contact Us</a>
+            <a class="item"
+               href="https://app.termly.io/document/terms-of-use-for-saas/01597699-ff1e-43b8-b193-eb4fff26f271"
+               target="_blank" rel="noopener">Terms and Conditions</a>
+            <a class="item" href="https://app.termly.io/document/privacy-policy/03839c01-7246-4617-9cc6-a300c34546fb"
+               target="_blank" rel="noopener">Privacy Policy</a>
+        </div>
+    </div>
+</div>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a62c1314bc52c96f',t:'MTc5NjA2NTAxMQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a62c1314bc52c96f',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+<footer>
+
+    <!-- CSS -->
+    <style>
+        body {
+            background-color: #F2F4F4;
+        }
+
+        #click-find-a-job-footer-button {
+            background-color: #97D700;
+            color: #1D252C;
+            border-radius: 100px;
+        }
+
+        #click-find-a-job-footer-button:hover {
+            background-color: #7EBE00;
+            border-radius: 100px;
+        }
+
+        #click-post-job-footer-button {
+            background-color: #97D700;
+            color: #1D252C;
+            border-radius: 100px;
+        }
+
+        #click-post-job-footer-button:hover {
+            background-color: #7EBE00;
+            border-radius: 100px;
+        }
+
+        #click-post-job-header {
+            background-color: #97D700;
+            color: #1D252C;
+            border-radius: 100px;
+        }
+
+        #click-post-job-header:hover {
+            background-color: #7EBE00;
+            border-radius: 100px;
+        }
+    </style>
+
+
+    <!-- Non critical scripts-->
+
+    <!-- Start of Async Drift Code - don't run on mobile -->
+    <script defer>
+        function isMobile() {
+            return /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
+        }
+
+        if (!isMobile()) {
+//place script you don't want to run on mobile here
+            "use strict";
+
+            <!-- HelpScout -->
+            !function (e, t, n) {
+                function a() {
+                    var e = t.getElementsByTagName("script")[0], n = t.createElement("script");
+                    n.type = "text/javascript", n.async = !0, n.src = "https://beacon-v2.helpscout.net", e.parentNode.insertBefore(n, e)
+                }
+
+                if (e.Beacon = n = function (t, n, a) {
+                    e.Beacon.readyQueue.push({method: t, options: n, data: a})
+                }, n.readyQueue = [], "complete" === t.readyState) return a();
+                e.attachEvent ? e.attachEvent("onload", a) : e.addEventListener("load", a, !1)
+            }(window, document, window.Beacon || function () {
+            });
+            window.Beacon('init', '8596340c-3e4e-46ba-a7e3-56e56b18c538');
+
+        }
+    </script>
+    <!-- End of Async Drift Code -->
+
+
+    <!--Convertkit ten seconds on page only anonymous users-->
+    
+        <script defer data-uid="d8b9006888" src="https://tech-jobs-for-good.ck.page/d8b9006888/index.js"></script>
+    
+
+    <style>
+        @media only screen and (min-width: 990px) {
+            /* Logged out */
+            .community-bars {
+                display: none !important;
+            }
+
+            .job-seeker-bars {
+                display: none !important;
+            }
+
+            .employer-bars {
+                display: none !important;
+            }
+
+            /* Logged in - Job Seeker */
+            .jobs-bars {
+                display: none !important;
+            }
+
+            .profile-bars {
+                display: none !important;
+            }
+
+            /* Logged in - Employer */
+            .job-postings-bars {
+                display: none !important;
+            }
+
+            .candidates-bars {
+                display: none !important;
+            }
+
+            .employer-profile-bars {
+                display: none !important;
+            }
+
+        }
+
+        @media only screen and (min-width: 778px) and (max-width: 990px) {
+            /* Logged out */
+            #community-header-menu {
+                display: none;
+            }
+
+            .job-seeker-bars {
+                display: none !important;
+            }
+
+            .employer-bars {
+                display: none !important;
+            }
+
+            /* Logged in - Job Seeker */
+            #job-seeker-community-header-menu {
+                display: none;
+            }
+
+            .jobs-bars {
+                display: none !important;
+            }
+
+            .profile-bars {
+                display: none !important;
+            }
+
+            /* Logged in - Employer */
+            #employer-profile-header-menu {
+                display: none;
+            }
+
+            .job-postings-bars {
+                display: none !important;
+            }
+
+            .candidates-bars {
+                display: none !important;
+            }
+        }
+
+        @media only screen and (min-width: 440px) and (max-width: 778px) {
+            /* Logged out */
+            #community-header-menu {
+                display: none;
+            }
+
+            #job-seeker-header-menu {
+                display: none;
+            }
+
+            #employer-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Job Seeker */
+            #job-seeker-community-header-menu {
+                display: none;
+            }
+
+            #job-seeker-jobs-header-menu {
+                display: none;
+            }
+
+            #job-seeker-profile-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Employer */
+            #employer-profile-header-menu {
+                display: none;
+            }
+
+            #employer-job-postings-header-menu {
+                display: none;
+            }
+
+            #employer-candidates-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Premium Job Seeker */
+            #premium-menu-text {
+                display: none;
+            }
+
+            #premium-gem-header {
+                display: none;
+            }
+        }
+
+        @media only screen and (max-width: 440px) {
+            /* Logged out */
+            #community-header-menu {
+                display: none;
+            }
+
+            #job-seeker-header-menu {
+                display: none;
+            }
+
+            #employer-header-menu {
+                display: none;
+            }
+
+            #login-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Job Seeker */
+            #job-seeker-community-header-menu {
+                display: none;
+            }
+
+            #job-seeker-jobs-header-menu {
+                display: none;
+            }
+
+            #job-seeker-profile-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Employer */
+            #employer-profile-header-menu {
+                display: none;
+            }
+
+            #employer-job-postings-header-menu {
+                display: none;
+            }
+
+            #employer-candidates-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Premium Job Seeker */
+            #premium-menu-text {
+                display: none;
+            }
+
+            #premium-gem-header {
+                display: none;
+            }
+        }
+    </style>
+    <!--CSS Styles -->
+</footer>
+</html>

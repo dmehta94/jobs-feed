@@ -1,0 +1,1185 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <!-- Load Jquery first -->
+    <script defer
+            src="https://code.jquery.com/jquery-3.4.0.min.js"
+            integrity="sha256-BJeo0qm959uMBGb65z40ejJYGSgR7REI4+CW1fNKwOg="
+            crossorigin="anonymous"></script>
+    <!-- <script defer src="https://cdnjs.cloudflare.com/ajax/libs/semantic-ui/2.4.1/semantic.min.js"></script>-->
+
+    <script defer
+            src="https://cdn.jsdelivr.net/combine/npm/semantic-ui@2.4.2/dist/components/accordion.min.js,npm/semantic-ui@2.4.2/dist/components/dimmer.min.js,npm/semantic-ui@2.4.2/dist/components/api.min.js,npm/semantic-ui@2.4.2/dist/components/checkbox.min.js,npm/semantic-ui@2.4.2/dist/components/dropdown.min.js,npm/semantic-ui@2.4.2/dist/components/form.min.js,npm/semantic-ui@2.4.2/dist/components/modal.min.js,npm/semantic-ui@2.4.2/dist/components/progress.min.js,npm/semantic-ui@2.4.2/dist/components/rating.min.js,npm/semantic-ui@2.4.2/dist/components/search.min.js,npm/semantic-ui@2.4.2/dist/components/sidebar.min.js,npm/semantic-ui@2.4.2/dist/components/site.min.js,npm/semantic-ui@2.4.2/dist/components/tab.min.js,npm/semantic-ui@2.4.2/dist/components/visibility.min.js,npm/semantic-ui@2.4.2/dist/components/transition.min.js"></script>
+
+    <!-- Google Tag Manager
+    <script>(function (w, d, s, l, i) {
+        w[l] = w[l] || [];
+        w[l].push({
+            'gtm.start':
+                new Date().getTime(), event: 'gtm.js'
+        });
+        var f = d.getElementsByTagName(s)[0],
+            j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : '';
+        j.async = true;
+        j.src =
+            'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+        f.parentNode.insertBefore(j, f);
+    })(window, document, 'script', 'dataLayer', 'GTM-P26SV22');</script>
+    End Google Tag Manager -->
+
+
+    <!-- Plausible analytics -->
+    <script defer data-domain="techjobsforgood.com"
+            src="https://plausible.io/js/script.outbound-links.tagged-events.js"></script>
+
+    <!-- / Plausible -->
+
+    <!-- Standard Meta -->
+    <meta charset="utf-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+
+    <!--Favicon
+    <link rel="icon"
+          type="image/x-icon"
+          href="/static/jobs/favicon.ico">-->
+
+    <link rel="icon" href="/static/jobs/svG.svg" type="image/svg+xml">
+
+    
+    <!-- HTML Meta Tags -->
+    <title>Web Administration &amp; Technology Specialist at University of Georgia | Tech Jobs for Good</title>
+
+    <!-- Google / Search Engine Tags -->
+    <meta itemprop="name" content="Web Administration &amp; Technology Specialist at University of Georgia">
+    
+        <meta name="description"
+              content="Web Administrator &amp; Technology Specialist&nbsp;
+Reporting to the Associate Director of Data Science &amp; Technology, this position serves as the Career Center&rsquo;s primary web administrator …">
+    
+    
+        <meta itemprop="image" content="https://techjobsforgood-prod.s3.amazonaws.com/company_profile_photos/4a19588f-7ed4-4359-bd62-a165c8049256-20250903-134920.jpeg">
+    
+
+    <!-- Facebook Meta Tags -->
+    <meta property="og:url" content="https://techjobsforgood.com/jobs/38092/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Web Administration &amp; Technology Specialist at University of Georgia">
+    
+        <meta name="og:description"
+              content="Web Administrator &amp; Technology Specialist&nbsp;
+Reporting to the Associate Director of Data Science &amp; Technology, this position serves as the Career Center&rsquo;s primary web administrator …">
+    
+    
+        <meta property="og:image" content="https://techjobsforgood-prod.s3.amazonaws.com/company_profile_photos/4a19588f-7ed4-4359-bd62-a165c8049256-20250903-134920.jpeg">
+    
+
+    <!-- Twitter Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Web Administration &amp; Technology Specialist at University of Georgia">
+    
+        <meta name="twitter:description"
+              content="Web Administrator &amp; Technology Specialist&nbsp;
+Reporting to the Associate Director of Data Science &amp; Technology, this position serves as the Career Center&rsquo;s primary web administrator …">
+    
+    
+        <meta name="twitter:image" content="https://techjobsforgood-prod.s3.amazonaws.com/company_profile_photos/4a19588f-7ed4-4359-bd62-a165c8049256-20250903-134920.jpeg">
+    
+
+    <!-- Meta Tags Generated via http://heymeta.com -->
+
+    
+        <link rel="canonical" href="https://techjobsforgood.com/jobs/38092/"/>
+    
+
+    <!-- Google Enriched Job Posting Info - SEO -->
+    <script type="application/ld+json">
+    {"@context": "http://schema.org/", "@type": "JobPosting", "datePosted": "2026-11-20", "description": "<h3><strong>Web Administrator &amp; Technology Specialist&nbsp;</strong></h3>\r\n<p>Reporting to the Associate Director of Data Science &amp; Technology, this position serves as the Career Center&rsquo;s primary web administrator and technology support professional. The position is responsible for the administration, maintenance, accessibility compliance, and continuous improvement of the Career Center&rsquo;s websites and related digital resources. Using approved CMS&rsquo; and other web technologies, the incumbent creates and maintains web content, manages website content, configuration, navigation, and approved website components, implements approved content and configuration changes, monitors website performance, and ensures that digital resources remain accessible, accurate, and user-focused. The position analyzes web traffic and engagement metrics to support continuous improvement of Career Center online services and communications.</p>\r\n<p>In addition to web administration responsibilities, the position provides support for Career Center technology systems and equipment, including staff computers, classroom and conference room technology, event-related technology, digital signage, kiosk systems, and associated hardware and software. The position collaborates closely with DAR Advancement IT, Enterprise Information Technology Services (EITS), and other campus partners to support technology operations and resolve technical issues. The incumbent maintains technology inventories, assists with hardware lifecycle planning, and assists with deployment, configuration, support, and maintenance of departmental technology resources. The successful candidate will possess strong website administration, content management, accessibility compliance, website governance, troubleshooting, and customer-service skills, along with the ability to support a diverse technology environment while advancing the Career Center&rsquo;s digital presence and operational effectiveness.</p>\r\n<p><strong>Additional Schedule Information</strong></p>\r\n<p>8:00am-5:00pm</p>\r\n<p><strong>Special Instructions to Applicants</strong></p>\r\n<p>This position is structured as a permanent position within the Division of Development &amp; Alumni Relations. We are unable to sponsor a work visa for this position.</p>\r\n<h3><strong>Minimum Qualifications</strong></h3>\r\n<p>High school diploma or equivalent and 2 years of related experience</p>\r\n<h3><strong>Preferred Qualifications</strong></h3>\r\n<ul>\r\n<li>A bachelor&rsquo;s degree in information technology, information systems, web administration, digital communications, instructional technology, business technology, or a related field; or an equivalent combination of education and experience</li>\r\n<li>Familiarity with website usability and responsive design frameworks</li>\r\n<li>Familiarity with web CMS management/administration</li>\r\n<li>Strong understanding of data security and digital accessibility compliance in higher education</li>\r\n<li>Familiarity with computer/pc hardware</li>\r\n<li>Familiarity with Windows operating system/environment and applications&nbsp;</li>\r\n<li>Ability to multitask and manage multiple priorities</li>\r\n</ul>\r\n<h3><strong>Knowledge, Skills, Abilities and/or Competencies</strong></h3>\r\n<ul>\r\n<li>Demonstrated knowledge of website administration, content management systems, web publishing practices, and website maintenance.</li>\r\n<li>Knowledge of web accessibility standards and best practices, with the ability to ensure compliance with digital content and web resources.</li>\r\n<li>Ability to create, organize, maintain, and update web content in a manner that promotes usability, accessibility, and a positive user experience.</li>\r\n<li>Knowledge of web analytics tools and the ability to interpret website usage and performance data to support continuous improvement efforts.</li>\r\n<li>Working knowledge of HTML and CSS sufficient to support website administration, accessibility remediation, content publishing, and common website technologies.</li>\r\n<li>Ability to install, configure, and manage website plugins, themes, and related web technologies.</li>\r\n<li>Strong technical troubleshooting and problem-solving skills related to websites, software, hardware, and technology systems.</li>\r\n<li>Knowledge of desktop and laptop computer hardware, peripheral devices, audiovisual equipment, digital signage systems, and related technologies.</li>\r\n<li>Ability to support classroom, conference room, and event-related technology, including diagnosing and resolving technical issues in a timely manner.</li>\r\n<li>Ability to maintain technology asset inventories and coordinate hardware replacement and lifecycle management activities.</li>\r\n<li>Ability to interpret technical documentation, vendor resources, and university technology standards and apply them to operational needs.</li>\r\n<li>Strong organizational and project coordination skills, including the ability to manage multiple priorities and meet established deadlines.</li>\r\n<li>Ability to communicate technical concepts clearly and effectively to both technical and non-technical audiences.</li>\r\n<li>Ability to collaborate effectively with campus partners, technology service providers, vendors, and departmental staff.</li>\r\n<li>Demonstrated customer service skills and the ability to provide responsive, professional technical support.</li>\r\n<li>Ability to work independently, exercise sound judgment, and identify practical technology solutions that support departmental goals and objectives.</li>\r\n<li>Strong attention to detail and commitment to maintaining accurate, reliable, and secure digital and technology resources.</li>\r\n</ul>\r\n<h3><strong>Additional Division Expectations</strong></h3>\r\n<ul>\r\n<li>Through open, honest, and respectful communication, all staff, supervisors, and colleagues of the Division of Development &amp; Alumni Relations are expected to interact with fairness, compassion, and decency. All employees will be held accountable for meeting the expectation of promoting a stable, productive, and healthy work environment.</li>\r\n<li>Adherence to CASE standards and commonly accepted industry standards relating to fundraising reporting are expected of all fundraisers. All fundraisers will be held accountable for meeting this expectation.</li>\r\n</ul>\r\n<h3><strong>Physical Demands</strong></h3>\r\n<ul>\r\n<li>Sit or stand for extended periods while working and during travel as required by job responsibilities</li>\r\n<li>Travel in and out of state as needed to perform job duties</li>\r\n<li>Work evenings and weekends as needed to perform job duties</li>\r\n<li>Work using electronic mail, telephone, face-to-face discussions, paper form correspondence</li>\r\n<li>Communicate effectively in writing, speaking, and listening</li>\r\n<li>Organize and establish priorities; Remember detail; multi-task</li>\r\n<li>Lift and/or move up to 30 pounds</li>\r\n<li>Transport equipment and supplies</li>\r\n<li>Walk, stand, bend, stoop, lift, kneel, climb</li>\r\n</ul>\r\n<h3><strong>Duties/Responsibilities</strong></h3>\r\n<p><strong>(45%) Administer and maintain Career Center websites and digital resources</strong></p>\r\n<ul>\r\n<li>Create, organize, update, publish, and maintain website content and web resources through approved content management systems</li>\r\n<li>Install, configure, maintain, and troubleshoot website plugins, themes, and related components.</li>\r\n<li>Coordinate website content reviews, updates, accessibility improvements, and publishing workflows to ensure accuracy, usability, and consistency.</li>\r\n<li>Monitor website functionality and resolve website-related issues in a timely manner.</li>\r\n<li>Collaborate with staff to create, publish, review, and maintain website content that supports departmental goals and student engagement initiatives.</li>\r\n</ul>\r\n<p><strong>(10%) Ensure digital accessibility compliance and support continuous improvement of Career Center web resources.</strong></p>\r\n<ul>\r\n<li>Ensure websites, digital content, and online resources comply with all applicable accessibility requirements (including, but not limited to, WCAG 2.1 and Section 508).</li>\r\n<li>Conduct accessibility reviews and remediate identified issues.</li>\r\n<li>Provide guidance and support to staff regarding accessible web/digital content and digital communications practices.</li>\r\n<li>Monitor and analyze website usage, engagement, and performance metrics.</li>\r\n<li>Utilize web analytics and assessment data to inform improvements to user experience and website effectiveness.</li>\r\n</ul>\r\n<p><strong>(45%) Provide departmental technology support and technology operations assistance.</strong></p>\r\n<ul>\r\n<li>Provide end user technology support for Career Center staff (hardware/software/systems)</li>\r\n<li>Coordinate with DAR Advancement IT and other campus technology partners to resolve technology issues and implement technology solutions.</li>\r\n<li>Assist with software deployment, device configuration, system updates, and technology-related problem resolution.</li>\r\n<li>Support departmental technology projects and initiatives.</li>\r\n<li>Assist with configuration, maintenance, and troubleshooting of classroom and conference room computers, audiovisual equipment, and presentation technologies.</li>\r\n<li>Support event-related technology including laptops, tablets, printers, check-in systems, and related equipment utilized during Career Fairs, workshops, and events.</li>\r\n<li>Maintain and support digital signage, kiosk systems, and related technologies.</li>\r\n<li>Assist staff with technology setup and support for meetings, presentations, and events.</li>\r\n<li>Assist with maintaining an accurate inventory of Career Center technology assets.</li>\r\n<li>Assist with hardware replacements, upgrades, and lifecycle management activities.</li>\r\n<li>Assist with technology planning and procurement recommendations to ensure reliable and effective departmental operations.</li>\r\n</ul>\r\n<h3><strong>About the University of Georgia</strong></h3>\r\n<p>Chartered&nbsp;by the state of Georgia in 1785, the University of Georgia is the birthplace of public higher education in America and is the state&rsquo;s flagship university (<a href=\"https://www.uga.edu/\" rel=\"nofollow\" data-cke-saved-href=\"https://www.uga.edu/\"><strong>https://www.uga.edu/</strong></a>). The proof is in our more than 240 years of academic and professional achievements and our continual commitment to higher education. UGA is currently ranked among the top 20 public universities in U.S. News &amp; World Report. The University&rsquo;s main campus is located in Athens, approximately 65 miles northeast of Atlanta, with extended campuses in Atlanta, Griffin, Gwinnett, and Tifton. UGA employs approximately 3,200 faculty and more than 7,900 full-time staff. The University&rsquo;s enrollment exceeds 44,000 students including over 33,000 undergraduates and over 11,000 graduate and professional students. Academic programs reside in 20 schools and colleges, including the newly established School of Medicine and the Victoria Kay Investor School of Nursing.</p>\r\n<h3><strong>About the Division of Development and Alumni Relations</strong></h3>\r\n<p>The Division of Development and Alumni Relations at the University of Georgia advances the goals, objectives, and priorities of the university by generating private financial support, building and maintaining relationships with alumni and donors, and assisting students with career development opportunities.</p>\r\n<h3><strong>About the Career Center</strong></h3>\r\n<p>The University of Georgia Career Center is the provider of centralized career services to undergraduate, graduate students, and alumni at The University of Georgia.&nbsp; Career Center staff work collaboratively with faculty and staff of all departments to enhance the career success of University of Georgia students/alumni. Several of the &ldquo;nuts &amp; bolts&rdquo; services the UGA Career Center provides to its students include career counseling, job search training, and opportunities to connect with employers. &nbsp;</p>\r\n<p>The Career Center also serves as a corporate gateway to the University by helping employers meet key faculty/staff, understand culture and curriculum, and successfully recruit UGA students and alumni. A broad group of corporate, government, and nonprofit employers recruit at The University of Georgia, and the Career Center facilitates this process through career fairs, on-campus interviews, and a variety of recruiting and educational programs and events.&nbsp;</p>\r\n<p><strong>EEO Policy Statement</strong></p>\r\n<p>The&nbsp;University of Georgia is an Equal Opportunity employer. All qualified applicants will receive consideration for employment without regard to age, color, disability, genetic information, national origin, race, religion, sex, or veteran status or other protected status. Persons needing accommodations or assistance with the accessibility of materials related to this search are encouraged to contact Central HR (<a href=\"mailto:hrweb@uga.edu\" rel=\"nofollow\" data-cke-saved-href=\"mailto:hrweb@uga.edu\"><strong>hrweb@uga.edu</strong></a>).</p>\r\n<p><strong>USG Core Values Statement</strong></p>\r\n<p>The University System of Georgia is comprised of our 25 institutions of higher education and learning, as well the System Office. Our USG Statement of Core Values are Integrity, Excellence, Accountability, and Respect. These values serve as the foundation for all that we do as an organization, and each USG community member is responsible for demonstrating and upholding these standards. More details on the USG Statement of Core Values and Code of Conduct are available in <a href=\"https://usg.policystat.com/policy/19093620/latest#autoid-6x4ne\" rel=\"nofollow\" data-cke-saved-href=\"https://usg.policystat.com/policy/19093620/latest#autoid-6x4ne\"><strong>USG Board Policy 08.02.18.01.02</strong></a>.<br /><br />Additionally, USG supports Freedom of Expression as stated in <a href=\"https://usg.policystat.com/policy/19087733/latest\" rel=\"nofollow\" data-cke-saved-href=\"https://usg.policystat.com/policy/19087733/latest\"><strong>Board Policy 06.05 Freedom of Expression and Academic Freedom</strong></a>.</p>\r\n<p>&nbsp;</p>", "hiringOrganization": {"@type": "Organization", "name": "University of Georgia", "sameAs": "https://www.uga.edu/"}, "title": "Web Administration & Technology Specialist", "employmentType": "FULL_TIME", "validThrough": "2026-12-20", "baseSalary": {"@type": "MonetaryAmount", "currency": "USD", "value": {"@type": "QuantitativeValue", "minValue": 50000, "maxValue": 55000, "unitText": "YEAR"}}, "jobLocationType": "TELECOMMUTE", "applicantLocationRequirements": {"@type": "Country", "name": "USA"}}
+    </script>
+
+    <script type='text/javascript'
+            src='https://platform-api.sharethis.com/js/sharethis.js#property=5b93121491dd5500119062f1&product=inline-share-buttons'
+            async='async'></script>
+
+
+
+    
+        <link rel="canonical" href="https://techjobsforgood.com/jobs/38092/"/>
+    
+
+    <!-- Site Properties -->
+    
+
+    <!--Custom Styles-->
+    <style>
+        body {
+            background-color: #F2F4F4;
+        }
+
+        .overview {
+            background-color: #ffffff;
+            padding: 8px 15px 8px 15px;
+        }
+
+        .values {
+            padding: 0px 6px 0px 6px;
+        }
+
+        .posted {
+            padding: 8px 15px 8px 15px;
+        }
+
+        .impact-areas {
+            padding: 0px 6px 0px 6px;
+        }
+
+        .tech-stack {
+            padding: 0px 6px 0px 6px;
+        }
+
+        .sidebar {
+            padding: 80px 20px 40px 20px;
+        }
+
+        /* Save Job CSS" */
+        #save-job {
+            text-align: right;
+            float: right;
+            background-color: #FFFFFF;
+            color: #1D252C;
+            border: 2px solid #1D252C;
+            width: 120px;
+        }
+
+        /* Save Job Hover" */
+        #save-job:hover {
+            text-align: right;
+            float: right;
+            background-color: #D0D0CE;
+            color: #1D252C;
+            border: 2px solid #1D252C;
+            width: 120px;
+        }
+
+        @media only screen and (max-width: 1432px) {
+            .sidebar {
+                display: none;
+            }
+        }
+
+        
+        
+
+    </style>
+
+    <!-- Scripts to load last -->
+    <link rel="preload"
+          href="https://cdn.jsdelivr.net/combine/npm/semantic-ui@2.4.2/dist/components/container.min.css,npm/semantic-ui@2.4.2/dist/components/button.min.css,npm/semantic-ui@2.4.2/dist/components/card.min.css"
+          as="style" onload="this.onload=null;this.rel='stylesheet'"
+          media="handheld"/>
+
+    <noscript>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/semantic-ui@2.4.2/dist/semantic.min.css">
+    </noscript>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/semantic-ui@2.4.2/dist/semantic.min.css" media="screen"/>
+
+    <!-- Twitter universal website tag code
+    <script>
+        !function (e, t, n, s, u, a) {
+            e.twq || (s = e.twq = function () {
+                s.exe ? s.exe.apply(s, arguments) : s.queue.push(arguments);
+            }, s.version = '1.1', s.queue = [], u = t.createElement(n), u.async = !0, u.src = '//static.ads-twitter.com/uwt.js',
+                a = t.getElementsByTagName(n)[0], a.parentNode.insertBefore(u, a))
+        }(window, document, 'script');
+        // Insert Twitter Pixel ID and Standard Event data below
+        twq('init', 'o8j0b');
+        twq('track', 'PageView');
+    </script>
+    End Twitter universal website tag code -->
+
+    <!-- Tech Jobs for Good Branding Settings -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/jobs/TJFG_branding.css">
+
+    <script defer src="/static/jobs/js/base.js"></script>
+    
+    <script src="/static/js/job_posting.js"></script>
+    <script src="/static/js/my_applications.js"></script>
+
+</head>
+
+<body>
+
+<!-- Google Tag Manager (noscript)
+<noscript>
+    <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P26SV22"
+            height="0" width="0" style="display:none;visibility:hidden"></iframe>
+</noscript>
+ End Google Tag Manager (noscript) -->
+
+<div class="ui secondary container menu">
+    <a href="/" class="ui item" style="padding: 0px 0px 0px 0px;">
+        <img src="/static/jobs/Tech_Jobs_for_Good_Logo_Light_RGB.png" alt="Tech Jobs for Good Logo"
+             class="ui small image">
+    </a>
+    
+        <div class="ui dropdown item" id="job-seeker-header-menu">
+            For Job Seekers
+            <i class="dropdown icon"></i>
+            <div class="menu">
+                <a href="/jobs/" class="item">Browse Jobs</a>
+                <a href="/companies/" class="item">Browse Organizations</a>
+                <a href="/accounts/signup/" class="item">Get Matched to Companies</a>
+                <a href="/impact-areas/" class="item">About our Impact Areas</a>
+            </div>
+        </div>
+        <div class="ui dropdown item" id="employer-header-menu">
+            For Employers
+            <i class="dropdown icon"></i>
+            <div class="menu">
+                <a href="/jobs/new/" class="item" id="click-post-job-menu">Post a Job</a>
+                <a href="/jobs/companies/create" class="item">Create Employer Profile</a>
+                <a href="/pricing/" class="item">Pricing</a>
+            </div>
+        </div>
+        <div class="ui dropdown item" id="community-header-menu">
+            Community
+            <i class="dropdown icon"></i>
+            <div class="menu">
+                <a href="/events/" class="item">Events</a>
+                <a href="/blog/" class="item">Blog</a>
+                <a href="https://subscribe.page/s/937d3fc580" class="item">Subscribe to Newsletter</a>
+            </div>
+        </div>
+    
+
+
+    <div class="right menu">
+        <div class="item" id="login-header-menu">
+            
+                <a href="/accounts/login">Log In</a>
+            
+        </div>
+
+        
+
+        <div class="item">
+            
+                <a href="/pricing/" class="ui button" id="click-post-job-header">
+                    Post a Job
+                </a>
+            
+        </div>
+
+        <div class="ui dropdown right icon item">
+            <i class="bars icon"></i>
+            <div class="menu">
+                
+                    <div class="job-seeker-bars header" style="color: #0047BB;">
+                        For Job Seekers
+                    </div>
+                    <a href="/" class="job-seeker-bars item">Find a Job</a>
+                    <a href="/companies/" class="job-seeker-bars item">Browse Organizations</a>
+                    <a href="/users/profile/edit/" class="job-seeker-bars item">Get Matched to Companies</a>
+                    <a href="/impact-areas/" class="job-seeker-bars item">About our Impact Areas</a>
+
+                    <div class="job-seeker-bars divider"></div>
+
+
+                    <div class="employer-bars header" style="color: #0047BB;">
+                        For Employers
+                    </div>
+                    <a href="/jobs/new/" class="employer-bars item" id="click-post-job-burger-menu">Post a Job</a>
+                    <a href="/jobs/companies/create" class="employer-bars item">Create Employer Profile</a>
+                    <a href="/pricing/" class="employer-bars item">Pricing</a>
+
+                    <div class="employer-bars divider"></div>
+                
+
+                
+
+                
+
+
+                <div class="community-bars header" style="color: #0047BB;">
+                    Community
+                </div>
+                <a href="/events/" class="community-bars item">Events</a>
+                <a href="/blog/" class="community-bars item">Blog</a>
+
+                <div class="community-bars divider"></div>
+
+                <div class="header" style="color: #0047BB;">
+                    Account
+                </div>
+
+                
+                    <a href="/accounts/signup/" class="item">Create Account</a>
+                    <a href="/accounts/login/" class="item">Log In</a>
+                
+            </div>
+        </div>
+    </div>
+</div>
+
+<div></div>
+
+<!--Load content here-->
+
+    
+
+    <!--Container-->
+    <div class="ui container">
+
+        
+
+        
+
+        <div class="ui segments overview"
+             >
+            <!--Container for job description-->
+            <div class="ui description">
+                <div class="content">
+
+                    <h1 id="enter-email" itemprop="title">Web Administration &amp; Technology Specialist
+                        
+                            <button id="save-job" class="ui large right aligned button plausible-event-name=Save+Job"
+                                    onclick="location.href='/accounts/signup/?add_saved_job=38092';"
+                                    style="float:right;">
+                                <i class="heart outline icon"></i>Save
+                            </button>
+                        
+                    </h1>
+                    
+                        <div class="ui item" style="text-align: right;float: right;">
+                            <button id="apply-for-job" 
+                                    class="positive large right aligned ui button plausible-event-name=Apply+to+Job">
+                                Apply
+                            </button>
+                        </div>
+                    
+                    <p class="lh-copy">
+                        
+                            <a href="/companies/university-of-georgia?ref=jp-38092"
+                               itemprop="company_name" class="link dim near-black fw5 company-link">
+                                University of Georgia</a>
+                        
+                        ·
+                        <span itemprop="jobLocation">Athens, GA</span>
+                    </p>
+
+                    
+                        <div class="ui violet label" style="margin-top: 4px;">Information Technology</div>
+                    
+
+                    
+                        
+                            <div class="ui label"
+                                 style="background-color: #0047BB;color: #F1F1F1;margin-top: 4px;">Education</div>
+                        
+                    
+
+                    
+                        <div class="ui green basic label" style="margin-top: 4px;">
+                            $50,000 -
+                            $55,000
+                            
+                                Per Year
+                            
+                        </div>
+                    
+
+                    
+
+                    <span itemprop="datePosted" class="f6">Posted 1 week ago</span>
+
+                    
+                        <p></p>
+                        <div>
+                            
+                                <div class="ui basic blue label" style="margin-top: 4px;">Excel</div>
+                            
+                                <div class="ui basic blue label" style="margin-top: 4px;">HTML</div>
+                            
+                                <div class="ui basic blue label" style="margin-top: 4px;">Security</div>
+                            
+                                <div class="ui basic blue label" style="margin-top: 4px;">Data Science</div>
+                            
+                                <div class="ui basic blue label" style="margin-top: 4px;">CSS</div>
+                            
+                                <div class="ui basic blue label" style="margin-top: 4px;">ExpressJS</div>
+                            
+                        </div>
+                    
+
+                    <!--Report an Issue-->
+                    <div id="mobile-report-breaks" style="display: none;">
+                        <br><br>
+                    </div>
+                    <div style="display: flex; justify-content: flex-end; gap: 1em; margin-top: 0.5em;">
+                        <a href="https://forms.gle/EQYq2ujq2JGMZnEbA" target="_blank" id="report-an-issue"
+                           style="float: right;padding-right: 20px;margin-top: -20px;"><u>Report an Issue</u></a>
+
+                        
+                    </div>
+
+                    
+
+                    
+
+
+                    <div class="ui divider"></div>
+
+                    <div class="w-100 w-60-l db pl5-l">
+                        
+                            <div class="ui orange ribbon label">Featured Job</div>
+                            <p></p>
+                        
+
+                        <div itemprop="description" class="f5 lh-copy">
+                            
+                                <h3><strong>Web Administrator &amp; Technology Specialist&nbsp;</strong></h3>
+<p>Reporting to the Associate Director of Data Science &amp; Technology, this position serves as the Career Center&rsquo;s primary web administrator and technology support professional. The position is responsible for the administration, maintenance, accessibility compliance, and continuous improvement of the Career Center&rsquo;s websites and related digital resources. Using approved CMS&rsquo; and other web technologies, the incumbent creates and maintains web content, manages website content, configuration, navigation, and approved website components, implements approved content and configuration changes, monitors website performance, and ensures that digital resources remain accessible, accurate, and user-focused. The position analyzes web traffic and engagement metrics to support continuous improvement of Career Center online services and communications.</p>
+<p>In addition to web administration responsibilities, the position provides support for Career Center technology systems and equipment, including staff computers, classroom and conference room technology, event-related technology, digital signage, kiosk systems, and associated hardware and software. The position collaborates closely with DAR Advancement IT, Enterprise Information Technology Services (EITS), and other campus partners to support technology operations and resolve technical issues. The incumbent maintains technology inventories, assists with hardware lifecycle planning, and assists with deployment, configuration, support, and maintenance of departmental technology resources. The successful candidate will possess strong website administration, content management, accessibility compliance, website governance, troubleshooting, and customer-service skills, along with the ability to support a diverse technology environment while advancing the Career Center&rsquo;s digital presence and operational effectiveness.</p>
+<p><strong>Additional Schedule Information</strong></p>
+<p>8:00am-5:00pm</p>
+<p><strong>Special Instructions to Applicants</strong></p>
+<p>This position is structured as a permanent position within the Division of Development &amp; Alumni Relations. We are unable to sponsor a work visa for this position.</p>
+<h3><strong>Minimum Qualifications</strong></h3>
+<p>High school diploma or equivalent and 2 years of related experience</p>
+<h3><strong>Preferred Qualifications</strong></h3>
+<ul>
+<li>A bachelor&rsquo;s degree in information technology, information systems, web administration, digital communications, instructional technology, business technology, or a related field; or an equivalent combination of education and experience</li>
+<li>Familiarity with website usability and responsive design frameworks</li>
+<li>Familiarity with web CMS management/administration</li>
+<li>Strong understanding of data security and digital accessibility compliance in higher education</li>
+<li>Familiarity with computer/pc hardware</li>
+<li>Familiarity with Windows operating system/environment and applications&nbsp;</li>
+<li>Ability to multitask and manage multiple priorities</li>
+</ul>
+<h3><strong>Knowledge, Skills, Abilities and/or Competencies</strong></h3>
+<ul>
+<li>Demonstrated knowledge of website administration, content management systems, web publishing practices, and website maintenance.</li>
+<li>Knowledge of web accessibility standards and best practices, with the ability to ensure compliance with digital content and web resources.</li>
+<li>Ability to create, organize, maintain, and update web content in a manner that promotes usability, accessibility, and a positive user experience.</li>
+<li>Knowledge of web analytics tools and the ability to interpret website usage and performance data to support continuous improvement efforts.</li>
+<li>Working knowledge of HTML and CSS sufficient to support website administration, accessibility remediation, content publishing, and common website technologies.</li>
+<li>Ability to install, configure, and manage website plugins, themes, and related web technologies.</li>
+<li>Strong technical troubleshooting and problem-solving skills related to websites, software, hardware, and technology systems.</li>
+<li>Knowledge of desktop and laptop computer hardware, peripheral devices, audiovisual equipment, digital signage systems, and related technologies.</li>
+<li>Ability to support classroom, conference room, and event-related technology, including diagnosing and resolving technical issues in a timely manner.</li>
+<li>Ability to maintain technology asset inventories and coordinate hardware replacement and lifecycle management activities.</li>
+<li>Ability to interpret technical documentation, vendor resources, and university technology standards and apply them to operational needs.</li>
+<li>Strong organizational and project coordination skills, including the ability to manage multiple priorities and meet established deadlines.</li>
+<li>Ability to communicate technical concepts clearly and effectively to both technical and non-technical audiences.</li>
+<li>Ability to collaborate effectively with campus partners, technology service providers, vendors, and departmental staff.</li>
+<li>Demonstrated customer service skills and the ability to provide responsive, professional technical support.</li>
+<li>Ability to work independently, exercise sound judgment, and identify practical technology solutions that support departmental goals and objectives.</li>
+<li>Strong attention to detail and commitment to maintaining accurate, reliable, and secure digital and technology resources.</li>
+</ul>
+<h3><strong>Additional Division Expectations</strong></h3>
+<ul>
+<li>Through open, honest, and respectful communication, all staff, supervisors, and colleagues of the Division of Development &amp; Alumni Relations are expected to interact with fairness, compassion, and decency. All employees will be held accountable for meeting the expectation of promoting a stable, productive, and healthy work environment.</li>
+<li>Adherence to CASE standards and commonly accepted industry standards relating to fundraising reporting are expected of all fundraisers. All fundraisers will be held accountable for meeting this expectation.</li>
+</ul>
+<h3><strong>Physical Demands</strong></h3>
+<ul>
+<li>Sit or stand for extended periods while working and during travel as required by job responsibilities</li>
+<li>Travel in and out of state as needed to perform job duties</li>
+<li>Work evenings and weekends as needed to perform job duties</li>
+<li>Work using electronic mail, telephone, face-to-face discussions, paper form correspondence</li>
+<li>Communicate effectively in writing, speaking, and listening</li>
+<li>Organize and establish priorities; Remember detail; multi-task</li>
+<li>Lift and/or move up to 30 pounds</li>
+<li>Transport equipment and supplies</li>
+<li>Walk, stand, bend, stoop, lift, kneel, climb</li>
+</ul>
+<h3><strong>Duties/Responsibilities</strong></h3>
+<p><strong>(45%) Administer and maintain Career Center websites and digital resources</strong></p>
+<ul>
+<li>Create, organize, update, publish, and maintain website content and web resources through approved content management systems</li>
+<li>Install, configure, maintain, and troubleshoot website plugins, themes, and related components.</li>
+<li>Coordinate website content reviews, updates, accessibility improvements, and publishing workflows to ensure accuracy, usability, and consistency.</li>
+<li>Monitor website functionality and resolve website-related issues in a timely manner.</li>
+<li>Collaborate with staff to create, publish, review, and maintain website content that supports departmental goals and student engagement initiatives.</li>
+</ul>
+<p><strong>(10%) Ensure digital accessibility compliance and support continuous improvement of Career Center web resources.</strong></p>
+<ul>
+<li>Ensure websites, digital content, and online resources comply with all applicable accessibility requirements (including, but not limited to, WCAG 2.1 and Section 508).</li>
+<li>Conduct accessibility reviews and remediate identified issues.</li>
+<li>Provide guidance and support to staff regarding accessible web/digital content and digital communications practices.</li>
+<li>Monitor and analyze website usage, engagement, and performance metrics.</li>
+<li>Utilize web analytics and assessment data to inform improvements to user experience and website effectiveness.</li>
+</ul>
+<p><strong>(45%) Provide departmental technology support and technology operations assistance.</strong></p>
+<ul>
+<li>Provide end user technology support for Career Center staff (hardware/software/systems)</li>
+<li>Coordinate with DAR Advancement IT and other campus technology partners to resolve technology issues and implement technology solutions.</li>
+<li>Assist with software deployment, device configuration, system updates, and technology-related problem resolution.</li>
+<li>Support departmental technology projects and initiatives.</li>
+<li>Assist with configuration, maintenance, and troubleshooting of classroom and conference room computers, audiovisual equipment, and presentation technologies.</li>
+<li>Support event-related technology including laptops, tablets, printers, check-in systems, and related equipment utilized during Career Fairs, workshops, and events.</li>
+<li>Maintain and support digital signage, kiosk systems, and related technologies.</li>
+<li>Assist staff with technology setup and support for meetings, presentations, and events.</li>
+<li>Assist with maintaining an accurate inventory of Career Center technology assets.</li>
+<li>Assist with hardware replacements, upgrades, and lifecycle management activities.</li>
+<li>Assist with technology planning and procurement recommendations to ensure reliable and effective departmental operations.</li>
+</ul>
+<h3><strong>About the University of Georgia</strong></h3>
+<p>Chartered&nbsp;by the state of Georgia in 1785, the University of Georgia is the birthplace of public higher education in America and is the state&rsquo;s flagship university (<a href="https://www.uga.edu/" rel="nofollow" data-cke-saved-href="https://www.uga.edu/"><strong>https://www.uga.edu/</strong></a>). The proof is in our more than 240 years of academic and professional achievements and our continual commitment to higher education. UGA is currently ranked among the top 20 public universities in U.S. News &amp; World Report. The University&rsquo;s main campus is located in Athens, approximately 65 miles northeast of Atlanta, with extended campuses in Atlanta, Griffin, Gwinnett, and Tifton. UGA employs approximately 3,200 faculty and more than 7,900 full-time staff. The University&rsquo;s enrollment exceeds 44,000 students including over 33,000 undergraduates and over 11,000 graduate and professional students. Academic programs reside in 20 schools and colleges, including the newly established School of Medicine and the Victoria Kay Investor School of Nursing.</p>
+<h3><strong>About the Division of Development and Alumni Relations</strong></h3>
+<p>The Division of Development and Alumni Relations at the University of Georgia advances the goals, objectives, and priorities of the university by generating private financial support, building and maintaining relationships with alumni and donors, and assisting students with career development opportunities.</p>
+<h3><strong>About the Career Center</strong></h3>
+<p>The University of Georgia Career Center is the provider of centralized career services to undergraduate, graduate students, and alumni at The University of Georgia.&nbsp; Career Center staff work collaboratively with faculty and staff of all departments to enhance the career success of University of Georgia students/alumni. Several of the &ldquo;nuts &amp; bolts&rdquo; services the UGA Career Center provides to its students include career counseling, job search training, and opportunities to connect with employers. &nbsp;</p>
+<p>The Career Center also serves as a corporate gateway to the University by helping employers meet key faculty/staff, understand culture and curriculum, and successfully recruit UGA students and alumni. A broad group of corporate, government, and nonprofit employers recruit at The University of Georgia, and the Career Center facilitates this process through career fairs, on-campus interviews, and a variety of recruiting and educational programs and events.&nbsp;</p>
+<p><strong>EEO Policy Statement</strong></p>
+<p>The&nbsp;University of Georgia is an Equal Opportunity employer. All qualified applicants will receive consideration for employment without regard to age, color, disability, genetic information, national origin, race, religion, sex, or veteran status or other protected status. Persons needing accommodations or assistance with the accessibility of materials related to this search are encouraged to contact Central HR (<a href="/cdn-cgi/l/email-protection#8ee6fcf9ebeccefbe9efa0ebeafb" rel="nofollow" data-cke-saved-href="mailto:hrweb@uga.edu"><strong><span class="__cf_email__" data-cfemail="224a50554740625745430c474657">[email&#160;protected]</span></strong></a>).</p>
+<p><strong>USG Core Values Statement</strong></p>
+<p>The University System of Georgia is comprised of our 25 institutions of higher education and learning, as well the System Office. Our USG Statement of Core Values are Integrity, Excellence, Accountability, and Respect. These values serve as the foundation for all that we do as an organization, and each USG community member is responsible for demonstrating and upholding these standards. More details on the USG Statement of Core Values and Code of Conduct are available in <a href="https://usg.policystat.com/policy/19093620/latest#autoid-6x4ne" rel="nofollow" data-cke-saved-href="https://usg.policystat.com/policy/19093620/latest#autoid-6x4ne"><strong>USG Board Policy 08.02.18.01.02</strong></a>.<br /><br />Additionally, USG supports Freedom of Expression as stated in <a href="https://usg.policystat.com/policy/19087733/latest" rel="nofollow" data-cke-saved-href="https://usg.policystat.com/policy/19087733/latest"><strong>Board Policy 06.05 Freedom of Expression and Academic Freedom</strong></a>.</p>
+<p>&nbsp;</p>
+                            
+                            <!--
+                                <div class="three ui buttons">
+                                    <button id="apply-for-job" class="positive large fluid ui button">Apply
+                                    </button>
+                                </div>
+                            -->
+                        </div>
+                    </div>
+                    <!--<button itemprop="apply later" class="orange large fluid ui button">Apply later</button>
+                    <button itemprop="send to a friend" class="blue large fluid ui button">Send to a friend</button>-->
+                </div>
+
+                <!---->
+
+                <!---->
+            </div>
+        </div>
+
+        
+            <div class="ui relaxed divided list">
+                <h3>Related Jobs</h3>
+                <div class="item">
+                    <div class="content">
+                        <a href="/jobs/38094?ref=rel-38092" class="header">Instructional Assistant (Data Analytics)
+                            - Per Scholas</a>
+                        <div class="description">Remote (US) - Posted 1 week ago</div>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="content">
+                        <a href="/jobs/38120?ref=rel-38092" class="header">Instructional Assistant (IT Support)
+                            - Per Scholas</a>
+                        <div class="description">Charlotte, NC - Posted 1 week ago</div>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="content">
+                        <a href="/jobs/37810?ref=rel-38092" class="header">Data Preservation Specialist
+                            - Workforce Opportunity Services</a>
+                        <div class="description">Raritan, NJ - Posted 3 weeks ago</div>
+                    </div>
+                </div>
+            </div>
+
+        
+
+        
+            
+
+            
+
+            
+
+            
+                <div class="ui attached teal message" style="z-index: -1;">
+                    <div class="header"> Be the first to see new Web Administration &amp; Technology Specialist jobs</div>
+                    <p> Save this search to get an email when new jobs match this search.</p>
+                    <a class="ui white button" name="create-alert" id="save-search"
+                       href="/accounts/signup/?add_search_term=Web Administration &amp; Technology Specialist">
+                        <i class="bell outline icon"></i>
+                        Create Email Alert
+                    </a>
+                </div>
+            
+        
+
+        <div class="ui hidden divider">
+        </div>
+
+        <div class="ui centered item">
+            <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script async data-uid="1c13270b52"
+                    src="https://tech-jobs-for-good.ck.page/1c13270b52/index.js"></script>
+        </div>
+
+    </div>
+
+
+    <input type="hidden" name="csrfmiddlewaretoken" value="UMYuBDyRPVBh0J3oj8q9WPoNDeIdUkHds9UwPRuJ1X06KN2tQ6Y0d7EJueWt5Pzc">
+    <script type="text/javascript">
+        document.addEventListener("DOMContentLoaded", function () {
+            var csrftoken = jQuery("[name=csrfmiddlewaretoken]").val();
+            $.ajaxSetup({
+                beforeSend: function (xhr, settings) {
+                    if (!this.crossDomain) {
+                        xhr.setRequestHeader("X-CSRFToken", csrftoken);
+                    }
+                }
+            });
+
+            $("#apply-for-job").on("click", function (event) {
+                console.log("applied");
+
+                $.ajax({
+                    'type': 'POST',
+                    'url': '/jobs/38092/',
+                    'contentType': 'application/JSON',
+                    'data': {'job_id': 38092},
+                    'async': true
+                }).always(function () {
+                    console.log("always");
+                }).done(function () {
+                    console.log("done");
+                }).fail(function () {
+                    console.log("fail");
+                })
+                
+                    window.open('https://www.ugajobsearch.com/postings/513205', target = '_blank');
+                
+            });
+
+            // Save Job Toggle
+            $("#save-job").on("click", function (event) {
+
+                var saveButton = document.getElementById('save-job');
+
+                if (saveButton.innerText == "Save") {
+                    saveButton.innerText = '';
+                    saveButton.innerHTML = '<i class="heart icon" style="color: #FF595A;"></i>Saved';
+                    //saveButton.children[0].className = 'heart icon';
+                    //saveButton.innerText = 'Job Saved';
+
+                    $.ajax({
+                        'type': 'POST',
+                        'url': '/jobs/save-job-webhook/38092/',
+                        'contentType': 'application/JSON',
+                        'data': jQuery.param({
+                            job_id: 38092
+                        }),
+                        'async': true
+                    }).always(function () {
+                        console.log("always");
+                    }).done(function () {
+                        console.log("done");
+                    }).fail(function () {
+                        console.log("fail");
+                    });
+                    console.log("job saved");
+                } else {
+                    saveButton.innerText = '';
+                    saveButton.innerHTML = '<i class="heart outline icon"></i>Save';
+                    //saveButton.children[0].className = 'heart outline icon';
+                    //saveButton.innerText = 'Save Job';
+                    $.ajax({
+                        'type': 'POST',
+                        'url': '/jobs/save-job-webhook/38092/',
+                        'contentType': 'application/JSON',
+                        'data': jQuery.param({
+                            job_id: 38092
+                        }),
+                        'async': true
+                    }).always(function () {
+                        console.log("always");
+                    }).done(function () {
+                        console.log("done");
+                    }).fail(function () {
+                        console.log("fail");
+                    });
+                    console.log("job unsaved");
+                }
+
+            })
+            ;
+        })
+        ;
+    </script>
+
+    <style>
+
+        /* Apply for Job CSS" */
+        #apply-for-job {
+            background-color: #97D700;
+            color: #1D252C;
+            width: 120px;
+            float: right;
+        }
+
+        /* Apply for Job Hover" */
+        #apply-for-job:hover {
+            background-color: #7EBE00;
+            color: #1D252C;
+            width: 120px;
+            float: right;
+        }
+
+        /* Apply Modal CSS" */
+        #apply-modal {
+            background-color: #97D700;
+            color: #1D252C;
+            width: 120px;
+            float: right;
+        }
+
+        /* Apply Modal Hover" */
+        #apply-modal:hover {
+            background-color: #7EBE00;
+            color: #1D252C;
+            width: 120px;
+            float: right;
+        }
+
+        @media only screen and (min-width: 0px) and (max-width: 520px) {
+            /* put your css styles in here */
+            /* Save Job CSS" */
+            #save-job {
+                color: #1D252C;
+                margin-bottom: 0px;
+                position: fixed;
+                text-align: center;
+                height: 67px;
+                width: 50vw;
+                left: 50vw;
+                right: 0%;
+                bottom: 0px;
+            }
+
+            #save-job:hover {
+                color: #1D252C;
+                margin-bottom: 0px;
+                position: fixed;
+                text-align: center;
+                height: 67px;
+                width: 50vw;
+                left: 50vw;
+                right: 0%;
+                bottom: 0px;
+            }
+
+            #apply-for-job {
+                margin-bottom: 0px;
+                position: fixed;
+                text-align: center;
+                height: 67px;
+                width: 50vw;
+                left: 0%;
+                right: 0%;
+                bottom: 0px;
+            }
+
+            #apply-for-job:hover {
+                background-color: #7EBE00;
+                color: #1D252C;
+                margin-bottom: 0px;
+                position: fixed;
+                text-align: center;
+                height: 67px;
+                width: 50vw;
+                left: 0%;
+                right: 0%;
+                bottom: 0px;
+            }
+
+            /* Apply Modal CSS" */
+            #apply-modal {
+                background-color: #97D700;
+                color: #1D252C;
+                margin-bottom: 0px;
+                position: fixed;
+                text-align: center;
+                height: 67px;
+                width: 50vw;
+                left: 0%;
+                right: 0%;
+                bottom: 0px;
+            }
+
+            /* Apply Modal Hover" */
+            #apply-modal:hover {
+                background-color: #7EBE00;
+                color: #1D252C;
+                margin-bottom: 0px;
+                position: fixed;
+                text-align: center;
+                height: 67px;
+                width: 50vw;
+                left: 0%;
+                right: 0%;
+                bottom: 0px;
+            }
+
+            /* Report an Issue breaks on mobile */
+            #mobile-report-breaks {
+                display: block;
+            }
+
+        }
+    </style>
+
+
+
+<!--Container for footer-->
+<div class="ui inverted vertical footer segment" style="background: #1D252C;">
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            $('.menu .item').tab();
+            $('.ui.accordion').accordion();
+            $('.ui.dropdown').dropdown();
+            $('.message .close')
+                .on('click', function () {
+                    $(this)
+                        .closest('.message')
+                        .transition('fade')
+                    ;
+                })
+            ;
+        });
+    </script>
+    <div class="ui center aligned container">
+        <br>
+        <div class="ui stackable inverted divided grid">
+            <div class="three wide column">
+                <h4 class="ui inverted header">For Job Seekers</h4>
+                <div class="ui inverted link list">
+                    <a href="/" class="item">Find a Job</a>
+                    <a href="/users/profile/edit/" class="item">Get Matched to Companies</a>
+                    <a href="/companies/" class="item">Browse Organizations</a>
+                    <a href="https://techjobsforgood.com/remote-jobs/" class="item">Find a Remote Tech Job</a>
+                    <a href="https://techjobsforgood.com/impact-areas/" class="item">Our Impact Areas</a>
+                </div>
+            </div>
+            <div class="three wide column">
+                <h4 class="ui inverted header">For Companies</h4>
+                <div class="ui inverted link list">
+                    <a href="/jobs/new/" class="item" id="click-post-job-footer-link">Post a Job</a>
+                    <a href="/jobs/companies/create/" class="item">Create Company Profile</a>
+                    <a href="/users/search/" class="item">Search Candidate Database</a>
+                    <a href="/pricing/" class="item">Pricing</a>
+                    <!-- <a href="/blog/" class="item">Community Blog</a>-->
+                </div>
+            </div>
+            <div class="three wide column">
+                <h4 class="ui inverted header">Connect with Us</h4>
+                <div class="ui inverted link list">
+                    <a href="/about/" class="item">About Us</a>
+                    <a href="/events/" class="item">Upcoming Events</a>
+                    <a href="/blog/" class="item">Community Blog</a>
+                    <a href="https://www.linkedin.com/company/tech-jobs-for-good/" target="_blank"
+                       class="item" rel="noopener">LinkedIn</a>
+                    <a href="https://bsky.app/profile/techjobsforgood.bsky.social" target="_blank"
+                       class="item">Bluesky</a>
+                </div>
+            </div>
+            <div class="seven wide column">
+                <h4 class="ui inverted header">About Tech Jobs for Good</h4>
+                <p style="font-size: 1em;">Tech Jobs for Good helps mission-driven companies hire the best tech talent
+                    in the United States.</p>
+                <div class="ui large green buttons">
+                    <button onclick="window.location.href='/jobs/'" class="ui button"
+                            id="click-find-a-job-footer-button">Find a
+                        Job
+                    </button>
+                    <div class="or" style="z-index:0;"></div>
+                    <button onclick="window.location.href='/jobs/new/'" class="ui button"
+                            id="click-post-job-footer-button">Post a Job
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="ui inverted section divider"></div>
+        <a href="/" class="ui item">
+            <img src="/static/jobs/TJFG%20Logo_Stacked_DarkMode_RGB%201%20-%20no%20border.png"
+                 class="ui centered small image"
+                 alt="Tech Jobs for Good Logo">
+        </a>
+        <div class="ui horizontal inverted small divided link list">
+            <a class="item" href="/cdn-cgi/l/email-protection#8cfff9fcfce3fef8ccf8e9efe4e6e3eeffeae3feebe3e3e8a2efe3e1">Contact Us</a>
+            <a class="item"
+               href="https://app.termly.io/document/terms-of-use-for-saas/01597699-ff1e-43b8-b193-eb4fff26f271"
+               target="_blank" rel="noopener">Terms and Conditions</a>
+            <a class="item" href="https://app.termly.io/document/privacy-policy/03839c01-7246-4617-9cc6-a300c34546fb"
+               target="_blank" rel="noopener">Privacy Policy</a>
+        </div>
+    </div>
+</div>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a62c131d9c72c96f',t:'MTc5NjA2NTAxMw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a62c131d9c72c96f',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+<footer>
+
+    <!-- CSS -->
+    <style>
+        body {
+            background-color: #F2F4F4;
+        }
+
+        #click-find-a-job-footer-button {
+            background-color: #97D700;
+            color: #1D252C;
+            border-radius: 100px;
+        }
+
+        #click-find-a-job-footer-button:hover {
+            background-color: #7EBE00;
+            border-radius: 100px;
+        }
+
+        #click-post-job-footer-button {
+            background-color: #97D700;
+            color: #1D252C;
+            border-radius: 100px;
+        }
+
+        #click-post-job-footer-button:hover {
+            background-color: #7EBE00;
+            border-radius: 100px;
+        }
+
+        #click-post-job-header {
+            background-color: #97D700;
+            color: #1D252C;
+            border-radius: 100px;
+        }
+
+        #click-post-job-header:hover {
+            background-color: #7EBE00;
+            border-radius: 100px;
+        }
+    </style>
+
+
+    <!-- Non critical scripts-->
+
+    <!-- Start of Async Drift Code - don't run on mobile -->
+    <script defer>
+        function isMobile() {
+            return /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
+        }
+
+        if (!isMobile()) {
+//place script you don't want to run on mobile here
+            "use strict";
+
+            <!-- HelpScout -->
+            !function (e, t, n) {
+                function a() {
+                    var e = t.getElementsByTagName("script")[0], n = t.createElement("script");
+                    n.type = "text/javascript", n.async = !0, n.src = "https://beacon-v2.helpscout.net", e.parentNode.insertBefore(n, e)
+                }
+
+                if (e.Beacon = n = function (t, n, a) {
+                    e.Beacon.readyQueue.push({method: t, options: n, data: a})
+                }, n.readyQueue = [], "complete" === t.readyState) return a();
+                e.attachEvent ? e.attachEvent("onload", a) : e.addEventListener("load", a, !1)
+            }(window, document, window.Beacon || function () {
+            });
+            window.Beacon('init', '8596340c-3e4e-46ba-a7e3-56e56b18c538');
+
+        }
+    </script>
+    <!-- End of Async Drift Code -->
+
+
+    <!--Convertkit ten seconds on page only anonymous users-->
+    
+        <script defer data-uid="d8b9006888" src="https://tech-jobs-for-good.ck.page/d8b9006888/index.js"></script>
+    
+
+    <style>
+        @media only screen and (min-width: 990px) {
+            /* Logged out */
+            .community-bars {
+                display: none !important;
+            }
+
+            .job-seeker-bars {
+                display: none !important;
+            }
+
+            .employer-bars {
+                display: none !important;
+            }
+
+            /* Logged in - Job Seeker */
+            .jobs-bars {
+                display: none !important;
+            }
+
+            .profile-bars {
+                display: none !important;
+            }
+
+            /* Logged in - Employer */
+            .job-postings-bars {
+                display: none !important;
+            }
+
+            .candidates-bars {
+                display: none !important;
+            }
+
+            .employer-profile-bars {
+                display: none !important;
+            }
+
+        }
+
+        @media only screen and (min-width: 778px) and (max-width: 990px) {
+            /* Logged out */
+            #community-header-menu {
+                display: none;
+            }
+
+            .job-seeker-bars {
+                display: none !important;
+            }
+
+            .employer-bars {
+                display: none !important;
+            }
+
+            /* Logged in - Job Seeker */
+            #job-seeker-community-header-menu {
+                display: none;
+            }
+
+            .jobs-bars {
+                display: none !important;
+            }
+
+            .profile-bars {
+                display: none !important;
+            }
+
+            /* Logged in - Employer */
+            #employer-profile-header-menu {
+                display: none;
+            }
+
+            .job-postings-bars {
+                display: none !important;
+            }
+
+            .candidates-bars {
+                display: none !important;
+            }
+        }
+
+        @media only screen and (min-width: 440px) and (max-width: 778px) {
+            /* Logged out */
+            #community-header-menu {
+                display: none;
+            }
+
+            #job-seeker-header-menu {
+                display: none;
+            }
+
+            #employer-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Job Seeker */
+            #job-seeker-community-header-menu {
+                display: none;
+            }
+
+            #job-seeker-jobs-header-menu {
+                display: none;
+            }
+
+            #job-seeker-profile-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Employer */
+            #employer-profile-header-menu {
+                display: none;
+            }
+
+            #employer-job-postings-header-menu {
+                display: none;
+            }
+
+            #employer-candidates-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Premium Job Seeker */
+            #premium-menu-text {
+                display: none;
+            }
+
+            #premium-gem-header {
+                display: none;
+            }
+        }
+
+        @media only screen and (max-width: 440px) {
+            /* Logged out */
+            #community-header-menu {
+                display: none;
+            }
+
+            #job-seeker-header-menu {
+                display: none;
+            }
+
+            #employer-header-menu {
+                display: none;
+            }
+
+            #login-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Job Seeker */
+            #job-seeker-community-header-menu {
+                display: none;
+            }
+
+            #job-seeker-jobs-header-menu {
+                display: none;
+            }
+
+            #job-seeker-profile-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Employer */
+            #employer-profile-header-menu {
+                display: none;
+            }
+
+            #employer-job-postings-header-menu {
+                display: none;
+            }
+
+            #employer-candidates-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Premium Job Seeker */
+            #premium-menu-text {
+                display: none;
+            }
+
+            #premium-gem-header {
+                display: none;
+            }
+        }
+    </style>
+    <!--CSS Styles -->
+</footer>
+</html>
