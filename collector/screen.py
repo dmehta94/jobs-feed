@@ -34,10 +34,13 @@ MAX_YEARS = 5
 # roles still need reading (Gemini and product roles are out), which the reader does.
 AI_EMPLOYER = re.compile(r"^\W*(openai|google(?!\s*deepmind)|alphabet|meta(?: platforms)?|facebook|microsoft|amazon|aws|"
                          r"x\.?ai|mistral(?: ai)?|cohere)\b", re.I)
+# Employers whose business is mostly defense or intelligence; they stay out even for civilian roles. Mixed employers
+# where that work is a minority (Parsons: Critical Infrastructure is about half its revenue) are left to the reader,
+# which judges each role by its own work.
 DEFENSE_CONTRACTOR = re.compile(
     r"\b(lockheed|raytheon|\brtx\b|northrop|general dynamics|bae systems|l3harris|leidos|booz allen|\bsaic\b|"
     r"science applications international|\bcaci\b|mantech|peraton|palantir|anduril|huntington ingalls|"
-    r"textron|parsons corporation|\bkbr\b)", re.I)
+    r"textron|\bkbr\b)", re.I)
 # Finance and sales titles. Grant and budget-adjacent titles that could be research work are left to the reader.
 FINANCE_SALES_TITLE = re.compile(
     r"\b(financ\w*|accounting|accountant|budget|revenue|payroll|treasury|investment|investor relations|"
