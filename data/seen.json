@@ -2511,7 +2511,7 @@
   "https://egpy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/JoinAbt/job/107354": {
     "first_seen": "2026-11-09",
     "first_seen_at": "2026-11-09T00:00:00+00:00",
-    "last_seen": "2026-11-28"
+    "last_seen": "2026-11-30"
   },
   "https://egpy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/JoinAbt/job/107377": {
     "first_seen": "2026-11-16",
@@ -2587,6 +2587,11 @@
   "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/203908": {
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-23"
+  },
+  "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/204162": {
+    "first_seen": "2026-11-30",
+    "first_seen_at": "2026-11-30T16:55:58+00:00",
+    "last_seen": "2026-11-30"
   },
   "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/204259": {
     "first_seen": "2026-11-23",
@@ -2665,7 +2670,7 @@
   "https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26286": {
     "first_seen": "2026-10-21",
     "first_seen_at": "2026-10-21T00:00:00+00:00",
-    "last_seen": "2026-11-28"
+    "last_seen": "2026-11-30"
   },
   "https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26423": {
     "first_seen": "2026-10-26",
@@ -4007,6 +4012,11 @@
     "first_seen_at": "2026-11-23T00:00:00+00:00",
     "last_seen": "2026-11-30"
   },
+  "https://mathematica.csod.com/ux/ats/careersite/4/home/requisition/410?c=mathematica": {
+    "first_seen": "2026-11-30",
+    "first_seen_at": "2026-11-30T16:55:58+00:00",
+    "last_seen": "2026-11-30"
+  },
   "https://nyp.wd1.myworkdayjobs.com/nypcareers/job/NYPBrooklyn-Methodist-Hospital/Analyst-Implant-Inventory---Procedural-Area-Supply-Chain---Evening-Shift-Including-Flexibility-to-Cover-Weekends-And-Holidays-On-An-As-Needed-Basis_00889541": {
     "first_seen": "2026-11-09",
     "last_seen": "2026-11-09"
@@ -4137,6 +4147,11 @@
   "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=229599": {
     "first_seen": "2026-11-26",
     "first_seen_at": "2026-11-26T17:48:06+00:00",
+    "last_seen": "2026-11-30"
+  },
+  "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=229736": {
+    "first_seen": "2026-11-30",
+    "first_seen_at": "2026-11-30T16:55:58+00:00",
     "last_seen": "2026-11-30"
   },
   "https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Evaluation-and-Research-Scientist_JR34533": {
@@ -5816,6 +5831,11 @@
     "first_seen": "2026-11-23",
     "last_seen": "2026-11-23"
   },
+  "https://www.usajobs.gov:443/job/893311900": {
+    "first_seen": "2026-11-30",
+    "first_seen_at": "2026-11-30T16:55:58+00:00",
+    "last_seen": "2026-11-30"
+  },
   "https://www.usajobs.gov:443/job/893316500": {
     "first_seen": "2026-11-23",
     "last_seen": "2026-11-23"
@@ -5969,6 +5989,11 @@
     "first_seen_at": "2026-11-23T00:00:00+00:00",
     "last_seen": "2026-11-30"
   },
+  "https://www.usajobs.gov:443/job/893761700": {
+    "first_seen": "2026-11-30",
+    "first_seen_at": "2026-11-30T16:55:58+00:00",
+    "last_seen": "2026-11-30"
+  },
   "https://www.usajobs.gov:443/job/893767800": {
     "first_seen": "2026-11-23",
     "last_seen": "2026-11-23"
@@ -6107,6 +6132,16 @@
     "first_seen_at": "2026-11-26T17:48:06+00:00",
     "last_seen": "2026-11-30"
   },
+  "https://www.usajobs.gov:443/job/894194700": {
+    "first_seen": "2026-11-30",
+    "first_seen_at": "2026-11-30T16:55:58+00:00",
+    "last_seen": "2026-11-30"
+  },
+  "https://www.usajobs.gov:443/job/894220100": {
+    "first_seen": "2026-11-30",
+    "first_seen_at": "2026-11-30T16:55:58+00:00",
+    "last_seen": "2026-11-30"
+  },
   "https://www.usajobs.gov:443/job/894260900": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T15:06:12+00:00",
@@ -6142,9 +6177,39 @@
     "first_seen_at": "2026-11-27T15:06:12+00:00",
     "last_seen": "2026-11-30"
   },
+  "https://www.usajobs.gov:443/job/894414300": {
+    "first_seen": "2026-11-30",
+    "first_seen_at": "2026-11-30T16:55:58+00:00",
+    "last_seen": "2026-11-30"
+  },
+  "https://www.usajobs.gov:443/job/894422000": {
+    "first_seen": "2026-11-30",
+    "first_seen_at": "2026-11-30T16:55:58+00:00",
+    "last_seen": "2026-11-30"
+  },
+  "https://www.usajobs.gov:443/job/894431300": {
+    "first_seen": "2026-11-30",
+    "first_seen_at": "2026-11-30T16:55:58+00:00",
+    "last_seen": "2026-11-30"
+  },
   "https://www.usajobs.gov:443/job/894431600": {
     "first_seen": "2026-11-28",
     "first_seen_at": "2026-11-28T03:55:56+00:00",
+    "last_seen": "2026-11-30"
+  },
+  "https://www.usajobs.gov:443/job/894467900": {
+    "first_seen": "2026-11-30",
+    "first_seen_at": "2026-11-30T16:55:58+00:00",
+    "last_seen": "2026-11-30"
+  },
+  "https://www.usajobs.gov:443/job/894478500": {
+    "first_seen": "2026-11-30",
+    "first_seen_at": "2026-11-30T16:55:58+00:00",
+    "last_seen": "2026-11-30"
+  },
+  "https://www.usajobs.gov:443/job/894519700": {
+    "first_seen": "2026-11-30",
+    "first_seen_at": "2026-11-30T16:55:58+00:00",
     "last_seen": "2026-11-30"
   }
 }

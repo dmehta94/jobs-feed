@@ -335,6 +335,10 @@
     "platform": "workday",
     "token": "wd1.myworkdaysite.com|upenn|careers-at-penn"
   },
+  "Urban Institute": {
+    "platform": "workday",
+    "token": "urban.wd115.myworkdayjobs.com|urban|Urban-Careers"
+  },
   "Vanderbilt University": {
     "platform": "oracle",
     "token": "ecsr.fa.us2.oraclecloud.com|CX_1"
