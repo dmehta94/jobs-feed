@@ -52,6 +52,8 @@ def test_excluded_employers():
     assert reason(org="New York City Police Department") is not None
     assert reason(org="Department of Correction") is not None
     assert reason(org="Booz Allen Hamilton") == "defense contractor"
+    assert reason(org="Leidos") == "defense contractor" and reason(org="KBR") == "defense contractor"
+    assert reason(org="Parsons Corporation") is None  # minority-defense employer: the reader judges each role
     assert reason(org="OpenAI") == "frontier AI or big-tech AI employer"
     assert reason(org="Google") == "frontier AI or big-tech AI employer"
     assert reason(org="Google DeepMind") is None
