@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T17:05:13+00:00",
+  "generated_at": "2026-12-01T11:04:45+00:00",
   "sources": [
     {
       "org": "Zearn",
@@ -42,8 +42,8 @@
       "token": "amplify",
       "found_by": "cached",
       "status": "ok",
-      "total": 28,
-      "relevant": 3
+      "total": 26,
+      "relevant": 2
     },
     {
       "org": "Illustrative Mathematics",
@@ -108,7 +108,7 @@
       "token": "careers.curriculumassociates.com|curriculumassociates.com",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 60,
+      "total": 59,
       "relevant": 0
     },
     {
@@ -273,7 +273,7 @@
       "token": "digital-promise",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 3,
+      "total": 2,
       "relevant": 0
     },
     {
@@ -295,7 +295,7 @@
       "token": "sagaeducation",
       "found_by": "cached",
       "status": "ok",
-      "total": 9,
+      "total": 7,
       "relevant": 0
     },
     {
@@ -328,7 +328,7 @@
       "token": "coursera",
       "found_by": "cached",
       "status": "ok",
-      "total": 35,
+      "total": 33,
       "relevant": 1
     },
     {
@@ -372,7 +372,7 @@
       "token": "https://careers.mheducation.com",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 89,
+      "total": 87,
       "relevant": 13
     },
     {
@@ -383,8 +383,8 @@
       "token": "hccz.fa.em3.oraclecloud.com|CX_2",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 193,
-      "relevant": 3
+      "total": 194,
+      "relevant": 2
     },
     {
       "org": "College Board",
@@ -416,7 +416,7 @@
       "token": "mathematica|4",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 30,
+      "total": 31,
       "relevant": 19
     },
     {
@@ -448,7 +448,7 @@
       "tier": 2,
       "platform": "workday",
       "token": "urban.wd115.myworkdayjobs.com|urban|Urban-Careers",
-      "found_by": "careers page",
+      "found_by": "cached",
       "status": "ok",
       "total": 6,
       "relevant": 0
@@ -505,7 +505,7 @@
       "token": "egpy.fa.us2.oraclecloud.com|JoinAbt",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 7,
+      "total": 6,
       "relevant": 1
     },
     {
@@ -549,7 +549,7 @@
       "token": "9e2312b5-b5bd-498a-975d-1e1c12aead82|9200770504427_3",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 4,
+      "total": 5,
       "relevant": 0
     },
     {
@@ -582,7 +582,7 @@
       "token": "careers-brookings.icims.com",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 5,
+      "total": 6,
       "relevant": 1
     },
     {
@@ -615,7 +615,7 @@
       "token": "bfa63131-def5-44e4-b58b-93b120048fdf",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 8,
+      "total": 5,
       "relevant": 1
     },
     {
@@ -670,7 +670,7 @@
       "token": "963627e8-e7cc-484e-be0c-95c248a520de",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 3,
+      "total": 2,
       "relevant": 0
     },
     {
@@ -725,7 +725,7 @@
       "token": "propel",
       "found_by": "cached",
       "status": "ok",
-      "total": 8,
+      "total": 7,
       "relevant": 1
     },
     {
@@ -769,8 +769,8 @@
       "token": "anthropic",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 629,
-      "relevant": 80
+      "total": 631,
+      "relevant": 81
     },
     {
       "org": "Chan Zuckerberg Initiative",
@@ -790,8 +790,8 @@
       "platform": "workday",
       "token": "gatesfoundation.wd1.myworkdayjobs.com|gatesfoundation|Gates",
       "found_by": "careers page",
-      "status": "fetch failed: HTTP 429",
-      "total": 0,
+      "status": "ok",
+      "total": 29,
       "relevant": 0
     },
     {
@@ -901,8 +901,8 @@
       "token": "ebbb9e9f-4b7c-4d22-9984-b930aaf04fa6",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 1,
-      "relevant": 1
+      "total": 0,
+      "relevant": 0
     },
     {
       "org": "Data Recognition Corporation",
@@ -1078,7 +1078,7 @@
       "token": "HarvardUniversity",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 364,
+      "total": 368,
       "relevant": 3
     },
     {
@@ -1089,7 +1089,7 @@
       "token": "careersearch.stanford.edu|stanford",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 256,
+      "total": 249,
       "relevant": 4
     },
     {
@@ -1157,7 +1157,7 @@
       "found_by": "cached",
       "status": "ok",
       "total": 119,
-      "relevant": 3
+      "relevant": 4
     },
     {
       "org": "University of Michigan",
@@ -1310,8 +1310,8 @@
       "token": "eppr.fa.us2.oraclecloud.com|CX_2",
       "found_by": "cached",
       "status": "ok",
-      "total": 243,
-      "relevant": 3
+      "total": 264,
+      "relevant": 4
     },
     {
       "org": "NewYork-Presbyterian",
@@ -1365,8 +1365,8 @@
       "token": "all",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 1747,
-      "relevant": 13
+      "total": 1675,
+      "relevant": 12
     },
     {
       "org": "CUNY (cuny.jobs)",
@@ -1376,8 +1376,8 @@
       "token": "https://cuny.jobs/jobs/feed/rss/",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 371,
-      "relevant": 23
+      "total": 367,
+      "relevant": 24
     },
     {
       "org": "NYN Jobs",
@@ -1409,7 +1409,7 @@
       "token": "all",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 12,
+      "total": 9,
       "relevant": 3
     },
     {
@@ -1563,7 +1563,7 @@
       "token": "figma",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 136,
+      "total": 138,
       "relevant": 14
     },
     {
@@ -1597,7 +1597,7 @@
       "token": "careers-nrdc.icims.com",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 22,
+      "total": 23,
       "relevant": 2
     },
     {
@@ -1650,7 +1650,7 @@
       "tier": 2,
       "platform": null,
       "token": null,
-      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x72ca167427b0>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
+      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x75f531e04c50>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
       "status": "no supported platform found",
       "total": 0,
       "relevant": 0
@@ -1663,7 +1663,7 @@
       "token": "via",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 181,
+      "total": 180,
       "relevant": 0
     },
     {
@@ -1674,8 +1674,8 @@
       "token": "hraadvisors",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 16,
-      "relevant": 9
+      "total": 17,
+      "relevant": 10
     },
     {
       "org": "Udacity",
@@ -1696,7 +1696,7 @@
       "token": "careers-pnnl.icims.com",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 52,
+      "total": 49,
       "relevant": 7
     },
     {
@@ -1711,17 +1711,136 @@
       "relevant": 3
     },
     {
-      "org": "NYC Jobs (NYC Open Data)",
-      "category": "NYC Government",
+      "org": "Savvas Learning Company",
+      "category": "Education",
+      "tier": 2,
+      "platform": "unsupported:dayforce",
+      "token": null,
+      "found_by": "not found on careers page",
+      "status": "no supported platform found",
+      "total": 0,
+      "relevant": 0
+    },
+    {
+      "org": "The University of Arizona",
+      "category": "Higher Ed",
+      "tier": 2,
+      "platform": "csod",
+      "token": "arizona|4",
+      "found_by": "careers page",
       "status": "ok",
-      "total": 1377,
-      "relevant": 253
+      "total": 421,
+      "relevant": 2
+    },
+    {
+      "org": "Public Consulting Group",
+      "category": "Research & Policy",
+      "tier": 2,
+      "platform": "workday",
+      "token": "pcg.wd1.myworkdayjobs.com|pcg|PCG_External_Careers",
+      "found_by": "careers page",
+      "status": "fetch failed: HTTP 429",
+      "total": 0,
+      "relevant": 0
+    },
+    {
+      "org": "CentralReach",
+      "category": "Health",
+      "tier": 2,
+      "platform": "greenhouse",
+      "token": "centralreach",
+      "found_by": "orgs.csv",
+      "status": "ok",
+      "total": 15,
+      "relevant": 1
+    },
+    {
+      "org": "Environmental Defense Fund",
+      "category": "Research & Policy",
+      "tier": 2,
+      "platform": "workday",
+      "token": "osv-edf.wd5.myworkdayjobs.com|osv-edf|EDF_External_Careers",
+      "found_by": "careers page",
+      "status": "fetch failed: HTTP 429",
+      "total": 0,
+      "relevant": 0
+    },
+    {
+      "org": "UnityPoint Health",
+      "category": "Health",
+      "tier": 2,
+      "platform": null,
+      "token": null,
+      "found_by": "not found on careers page",
+      "status": "no supported platform found",
+      "total": 0,
+      "relevant": 0
+    },
+    {
+      "org": "Prometheus",
+      "category": "Civic Tech",
+      "tier": 2,
+      "platform": null,
+      "token": null,
+      "found_by": "not found on careers page",
+      "status": "no supported platform found",
+      "total": 0,
+      "relevant": 0
+    },
+    {
+      "org": "We the Action",
+      "category": "Civic Tech",
+      "tier": 2,
+      "platform": null,
+      "token": null,
+      "found_by": "not found on careers page",
+      "status": "no supported platform found",
+      "total": 0,
+      "relevant": 0
+    },
+    {
+      "org": "Legal Advocates for Safe Science and Technology (LASST)",
+      "category": "AI & Tech",
+      "tier": 2,
+      "platform": null,
+      "token": null,
+      "found_by": "not found on careers page",
+      "status": "no supported platform found",
+      "total": 0,
+      "relevant": 0
+    },
+    {
+      "org": "AI Now Institute",
+      "category": "AI & Tech",
+      "tier": 2,
+      "platform": null,
+      "token": null,
+      "found_by": "not found on careers page",
+      "status": "no supported platform found",
+      "total": 0,
+      "relevant": 0
+    },
+    {
+      "org": "NYU Public Safety Lab",
+      "category": "Research & Policy",
+      "tier": 2,
+      "platform": null,
+      "token": null,
+      "found_by": "not found on careers page",
+      "status": "no supported platform found",
+      "total": 0,
+      "relevant": 0
+    },
+    {
+      "org": "NYC Jobs (NYC Open Data)",
+      "status": "fetch failed: HTTP 503",
+      "carried_over": 253
     },
     {
       "org": "USAJOBS",
       "status": "ok",
-      "total": 484,
-      "relevant": 95
+      "total": 477,
+      "relevant": 86
     },
     {
       "org": "The Muse",
@@ -1732,7 +1851,7 @@
       "org": "Remotive",
       "category": "Discovered",
       "status": "ok",
-      "total": 28,
+      "total": 30,
       "relevant": 0
     },
     {

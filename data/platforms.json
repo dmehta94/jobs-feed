@@ -55,6 +55,10 @@
     "platform": "jazzhr",
     "token": "innovatingjustice"
   },
+  "CentralReach": {
+    "platform": "greenhouse",
+    "token": "centralreach"
+  },
   "Chalkbeat": {
     "platform": "adp",
     "token": "963627e8-e7cc-484e-be0c-95c248a520de"
@@ -142,6 +146,10 @@
   "Figma": {
     "platform": "greenhouse",
     "token": "figma"
+  },
+  "Gates Foundation": {
+    "platform": "workday",
+    "token": "gatesfoundation.wd1.myworkdayjobs.com|gatesfoundation|Gates"
   },
   "Great Minds": {
     "platform": "greenhouse",
@@ -322,6 +330,10 @@
   "The Education Trust": {
     "platform": "adp",
     "token": "9e2312b5-b5bd-498a-975d-1e1c12aead82|9200770504427_3"
+  },
+  "The University of Arizona": {
+    "platform": "csod",
+    "token": "arizona|4"
   },
   "U.S. Digital Response": {
     "platform": "breezy",

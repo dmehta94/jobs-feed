@@ -1,22 +1,379 @@
 {
- "generated_at": "2026-11-30T17:05:13+00:00",
- "screened_at": "2026-11-30T17:05:18+00:00",
- "window_start": "2026-11-23T17:05:18+00:00",
- "sources_ok": 96,
- "sources_total": 162,
- "candidate_count": 132,
+ "generated_at": "2026-12-01T11:04:45+00:00",
+ "screened_at": "2026-12-01T11:04:49+00:00",
+ "window_start": "2026-11-24T11:04:49+00:00",
+ "sources_ok": 98,
+ "sources_total": 173,
+ "candidate_count": 146,
  "teaching_lead_count": 0,
- "dropped_count": 78,
+ "dropped_count": 79,
  "dropped_by_reason": {
-  "5+ years required": 23,
-  "advanced degree required": 20,
-  "policing, corrections, intelligence, or military employer or role": 16,
-  "finance or sales title": 11,
-  "pay below the $60K floor": 4,
+  "5+ years required": 24,
+  "advanced degree required": 21,
+  "policing, corrections, intelligence, or military employer or role": 15,
+  "finance or sales title": 13,
   "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken": 3,
+  "pay below the $60K floor": 2,
   "defense contractor": 1
  },
  "candidates": [
+  {
+   "id": "f361fa23728c",
+   "org": "American Institutes for Research",
+   "category": "Research & Policy",
+   "tier": 2,
+   "source": "greenhouse",
+   "title": "Senior Researcher, Evidence Synthesis & Meta-Analysis",
+   "location": "US-Remote",
+   "remote": true,
+   "url": "https://job-boards.greenhouse.io/americaninstitutesforresearch/jobs/5496514008",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-01",
+   "first_seen_at": "2026-12-01T10:56:57+00:00",
+   "department": "R11 - Education Systems and Policy",
+   "salary_min": 120000.0,
+   "salary_max": 150000.0,
+   "salary_text": "based in the United States. Anticipated Annual Salary Range $120,000 — $150,000 USD",
+   "years_required": 3,
+   "flags": [],
+   "requirements_and_duties": "AIR is seeking a Senior Researcher, Evidence Synthesis & Meta-Analysis to join our Education Systems & Policy team. The Senior Researcher will provide intellectual, methodological, and project leadership for rigorous evidence synthesis and evaluation across a range of education topics. The ideal candidate will bring expertise in modern statistical approaches to research synthesis and meta-analysis; rigorous quantitative research and evaluation methods; demonstrated proficiency in statistical programming; and familiarity with What Works Clearinghouse standards and procedures Candidates hired fo Responsibilities: Lead and oversee systematic reviews and meta-analyses, including the development of research questions and review protocols, literature searches and screening, data extraction and coding, assessment of study quality, quantitative synthesis, interpretation, and reporting. Apply advanced statistical and methodological approaches to research synthesis and meta-analysis across a range of research designs, ensuring that analytic approaches are rigorous and appropriate to the research questions and available evidence. Provide leadership in applying What Works Clearinghouse standards and procedures and other rigorous evidence review frameworks to assess the quality and strength of research evidence. Design and lead complex impact and implementation evaluations, including randomized controlled trials and quasi-experimental studies, using appropriate quantitative and mixed-methods approaches to address questions about program effectiveness, implementation, and variation in outcomes. Collaborate with clients, subject-matter experts, practitioners, and research partners on study design and dissemination strategies that align with project goals and policy and practice needs. Lead knowledge translation and dissemination strategies and develop high-quality products that make rigorous research and evidence-based recommendations accessible and useful to policymakers, practitioners, clients, and other audiences. Lead the development and delivery of training, technical assistance, and other professional learning activities related to evidence synthesis, research and evaluation methods, and the interpretation and use of research evidence. Lead projects and major project tasks, providing intellectual and methodological leadership; coordinating multidisciplinary teams; managing resources; ensuring high-quality, on-time work; and maintaining effective relationships with clients and partners. Develop and lead investigator-driven research proposals that generate external funding and strengthen AIR’s portfolio of evidence synthesis, evaluation, and related research. Mentor and support junior and mid-level staff through methodological guidance, professional development, and constructive feedback on their work. Advance and apply innovative, transparent, and efficient approaches to evidence synthesis and evaluation, including the responsible use of emerging technologies and AI-enabled tools where appropriate. Qualifications: Education, Knowledge, and Experience PhD in education, statistics, research methods, public policy, psychology, economics, or a related social or behavioral science field with 3+ years of relevant experience, or a master’s degree in a related field with 7+ years of relevant experience. Demonstrated experience conducting and leading systematic reviews and meta-analyses. Strong familiarity with modern statistical approaches to research …",
+   "description_chars": 9170
+  },
+  {
+   "id": "6d2c8f085c92",
+   "org": "CentralReach",
+   "category": "Health",
+   "tier": 2,
+   "source": "greenhouse",
+   "title": "Instructional Designer I",
+   "location": "Fort Lauderdale, Florida, United States, Holmdel, New Jersey, United States, McLean, Virginia, United States, Remote - US",
+   "remote": true,
+   "url": "https://job-boards.greenhouse.io/centralreach/jobs/4511461009",
+   "posted": "2026-11-18",
+   "first_seen": "2026-12-01",
+   "first_seen_at": "2026-12-01T10:56:57+00:00",
+   "department": "Customer Education",
+   "salary_min": 65000.0,
+   "salary_max": 80000.0,
+   "salary_text": "o learning and problem-solving #LI-Remote Base Salary Range $65,000 — $80,000 USD Backed by Roper",
+   "years_required": 1,
+   "flags": [],
+   "requirements_and_duties": "CentralReach is a leading provider of autism and IDD care software for Applied Behavior Analysis (ABA), multidisciplinary therapy, and special education. Trusted by more than 200,000 users, we enable therapy providers, educators, and employers to scale the way they deliver ABA and related therapies with innovative technology, market-leading industry expertise, and world-class customer satisfaction. We are looking for a passionate and detail-oriented Instructional Designer to join our mission-driven team dedicated to improving the lives of individuals with autism and other IDDs. In this role, y As a hybrid company with collaborative offices in Ft. We offer competitive compensation, comprehensive health benefits, generous PTO, 401(k) matching, and paid parental leave to our full-time employees. Our team members also enjoy hybrid work schedules, career development support, wellness programs, and opportunities to give back through CR Cares™, our community engagement initiative.",
+   "description_chars": 3742
+  },
+  {
+   "id": "dd2d1b6b725d",
+   "org": "NYS Attorney General, Office of the",
+   "category": "NYS Government",
+   "tier": 2,
+   "source": "statejobsny",
+   "title": "nvestigative Analyst, Office of Immigrant Trust (6471)",
+   "location": "Manhattan, NY",
+   "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=229809",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-01",
+   "first_seen_at": "2026-12-01T10:56:57+00:00",
+   "department": "Attorney General, Office of the",
+   "salary_min": 75539.0,
+   "salary_max": 75539.0,
+   "salary_text": "M/C - Managerial/Confidential (Unrepresented) Salary Range $75,539 - $75,539 Annually Employment",
+   "post_until": "2026-12-18",
+   "flags": [
+    "pay tops out below $80K: bridge track only"
+   ],
+   "requirements_and_duties": "Yes Telecommuting allowed? Duties: • Managing a caseload of active investigations in coordination with OIT attorneys; • Reviewing intakes to identify complaints and allegations of unlawful cooperation and assistance, including making recommendations to escalate/prioritize matters; • Completing field work, including canvassing for witnesses and cameras, scheduling and conducting witness interviews, and traveling to incident scenes to obtain evidence such as photos, measurements, and video and audio footage; • Developing investigative plans; • Reviewing, analyzing, and synthesizing evidence such as police documents, property records, audio and video recordings, etc.; • Preparing written investigative reports and summarizing the facts accurately and succinctly; • Assisting with other investigative and case-related work such as drafting subpoenas and requests for materials, communicating with third-parties regarding document production, and completing other writing and research assignments as needed; • Documenting all work in record-keeping systems; and • Providing support for stakeholder outreach and other activities as needed. Minimum Qualifications Qualifications: • The ideal candidate will have a bachelor’s degree and at least two (2) years of relevant work experience, preferably in a civil rights or investigative capacity; • Availability for regular travel in assigned region, a valid New York State Driver’s License, and the ability to operate a motor vehicle are also required; • Applicants with experience in any of the following areas are strongly encouraged to apply: civil rights or immigration issues, investigating police misconduct, and using databases to complete research; • Strong interpersonal skills, with a preference for demonstrated experience interviewing witnesses about complex and/or sensitive topics, including working with and/or engaging people from historically marginalized communities; • Proactive and detailed-oriented with strong writing, reasoning, and organization skills; • Able to work well independently and effectively contribute to a team, including self-managing deadlines/priorities; • Sound judgement with the ability to handle confidential information with sensitivity and discretion; • Comfort using technology, including proficiency with Microsoft Word, Excel, and SharePoint, and searching social media; and • Proficiency in other languages, in addition to English, is a plus. Additional Comments The annual salary for this position is $71,389 plus $4,150 in location pay. As an employee of OAG, you will join a team of dedicated individuals who work to serve the people of our state through a wide variety of occupations. We offer a comprehensive New York state benefits package, including paid leave, health, dental, vision, and retirement benefits, and family-friendly policies. Additionally, OAG offers a robust Workplace Flexibilities Program with multiple options for employees, including telecommuting (up to two days per week) and alternative work schedules. Candidates from diverse backgrounds are encouraged to apply. The OAG is an equal opportunity employer and is committed to workplace diversity. Some positions may require additional credentials or a background check to verify your identity. How to Apply Name Legal Recruitment Telephone 2124168080 Fax Email Address recruitment@ag.ny.gov Address Street 28 Liberty St Legal Recruitment Bureau City New York State NY Zip Code 10005 Notes on Applying Applications must …",
+   "description_chars": 7876
+  },
+  {
+   "id": "3ebd3600f527",
+   "org": "Northwell Health",
+   "category": "Health",
+   "tier": 2,
+   "source": "oracle",
+   "title": "Lead Epic Professional Billing Applications Analyst",
+   "location": "New York, New York, United States",
+   "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/196752",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-01",
+   "first_seen_at": "2026-12-01T10:56:57+00:00",
+   "flags": [
+    "pay not listed"
+   ],
+   "requirements_and_duties": "Job Description Serves as a strategic and technical lead who drives the strategy and execution of Epic EHR application configuration, optimization, and sustainment across the health system. Addresses issues of diverse scope and complexity, overseeing complex projects from start to implementation. Mentors and coaches team members, exercises considerable judgement on high-impact decisions, and collaborates strategically with leadership to define and implement the long-term vision for Epic applications, ensuring system integrity and compliance. Highly Preferred: EPIC PROFESSIONAL BILLING Certific Job Qualification 1.Bachelor's Degree required, or equivalent combination of education and related experience. 2.Five to seven (5-7) years of relevant experience and progressive experience where team leadership was demonstrated, required. 3.Epic certification, required.",
+   "description_chars": 3178
+  },
+  {
+   "id": "20fe4cc9affe",
+   "org": "Northwell Health",
+   "category": "Health",
+   "tier": 2,
+   "source": "oracle",
+   "title": "Strategic Planning and Analytics Intern",
+   "location": "Lake Success, Nassau, United States",
+   "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/201092",
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "first_seen_at": "2026-12-01T10:56:57+00:00",
+   "flags": [
+    "pay not listed"
+   ],
+   "requirements_and_duties": "Performs administrative staff work in support of research and review projects focusing on Hospital policies and procedures and department operations. The Office of Strategic Planning fosters a culture of strategic thinking. Specifically, Strategic planning are the curators of external facing market data and our role is to analysis and interpret this data to make recommendations to growth margin and drive Northwell's mission. Responsibilities Participates in the collection and preparation of data relative to the work of the department. Assists in studies to objectivity ascertain the efficiency, Currently enrolled in bachelor's level program as a rising sophomore, junior or senior or in a graduate level program majoring in Health Policy, Health Management, Data Science, Computer Science or Business, required. Schedule and Location: Hybrid role; full-time hours Duration: June 2027 through August 2027 Lake Success, NY *Please note: we do not offer a stipend to cover lodging, travel, and meal expenses. *Additional Salary Detail The salary range and/or hourly rate listed is a good faith determination of potential base compensation that may be offered to a successful applicant for this position at the time of this job advertisement and may be modified in the future. When determining a team member's base salary and/or rate, several factors may be considered as applicable (e.g., location, specialty, service line, years of relevant experience, education, credentials, negotiated contracts, budget and internal equity).",
+   "description_chars": 2051
+  },
+  {
+   "id": "c5d345181c5c",
+   "org": "The University of Arizona",
+   "category": "Higher Ed",
+   "tier": 2,
+   "source": "csod",
+   "title": "Clinical Research Coordinator II, Family and Community Medicine (Multiple)",
+   "location": "",
+   "url": "https://arizona.csod.com/ux/ats/careersite/4/home/requisition/27133?c=arizona",
+   "posted": "2026-09-23",
+   "first_seen": "2026-12-01",
+   "first_seen_at": "2026-12-01T10:56:57+00:00",
+   "flags": [
+    "pay not listed",
+    "worksite not stated"
+   ],
+   "requirements_and_duties": "Clinical Trial & Patient/Participant Coordination Coordinate clinical trial recruitment, including study participant recruitment, screening/interviews, evaluation of potential participants, obtaining informed consent, and subject data collection. Conduct protocol-dependent research activities. Serve as a resource for patients and families regarding study-related concerns and information. Create and prepare recruitment, retention, education, and training materials for patients, families, and clinical staff to assure patient safety, retention, and adherence to protocols. Administer and assist in Must have a valid driver’s license and ability to drive according to the University Fleet Safety Policy.",
+   "description_chars": 3422
+  },
+  {
+   "id": "408642eb8523",
+   "org": "The University of Arizona",
+   "category": "Higher Ed",
+   "tier": 2,
+   "source": "csod",
+   "title": "Postdoctoral Research Associate I",
+   "location": "",
+   "url": "https://arizona.csod.com/ux/ats/careersite/4/home/requisition/27785?c=arizona",
+   "posted": "2026-11-25",
+   "first_seen": "2026-12-01",
+   "first_seen_at": "2026-12-01T10:56:57+00:00",
+   "flags": [
+    "pay not listed",
+    "worksite not stated"
+   ],
+   "requirements_and_duties": "Plan, coordinate, and conduct field research on small mammals in Laikipia, Kenya, with collaborators from Iowa State University, Kansas State University, and the National Museums of Kenya. Plan, coordinate, and conduct metabarcoding analysis of small mammal diets with collaborators at Brown University. Analyze data collected during the project, present the results at scientific meetings, and submit the results for publication in peer-reviewed journals. Participate in training, mentoring, and outreach opportunities as an affiliate of the Lovejoy Center for Bridging Biodiversity, Conservation Sc",
+   "description_chars": 1068
+  },
+  {
+   "id": "f5901a7e109b",
+   "org": "Vanderbilt University",
+   "category": "Higher Ed",
+   "tier": 2,
+   "source": "oracle",
+   "title": "Student Systems Analyst",
+   "location": "Nashville, TN, United States",
+   "remote": true,
+   "url": "https://ecsr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10009171",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-01",
+   "first_seen_at": "2026-12-01T10:56:57+00:00",
+   "flags": [
+    "pay not listed"
+   ],
+   "requirements_and_duties": "Position Summary: The Student Systems Analyst is responsible for maintenance and processing of student information using the student systems in place at Vanderbilt University. The Student Systems Analyst must have a thorough understanding of university academic policy and must perform all duties and responsibilities according to established protocol, policies, and procedures. The Student Systems Analyst must be willing to work in a team setting with other Enrollment Affairs personnel as well as work independently with minimal direct supervision. The ability to multi-task and prioritize system and end-user needs is required. Key Functions and Expected Performance: Configure and maintain degree audit rules to accurately reflect approved curriculum, catalog requirements, and academic policies. Assist with processing approved degree requirement exceptions, course substitutions, and overrides in the degree audit system. Education and Certifications: A Bachelor’s degree from an accredited institution of higher education and two years of experience or the equivalent is necessary. Experience and Skills: At least two years of relevant professional experience is necessary. Experience with PeopleSoft Campus Solutions is preferred. Proficiency with Microsoft Office, especially Excel, is preferred. Ability to independently analyze problems and determine potential solutions is necessary . Attention to detail and a commitment to defining and documenting processes and ensuring accuracy is necessary .",
+   "description_chars": 3569
+  },
+  {
+   "id": "916448f50001",
+   "org": "Bureau of Land Management",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Management and Program Analyst",
+   "location": "Location Negotiable After Selection",
+   "url": "https://www.usajobs.gov:443/job/894619300",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-01",
+   "first_seen_at": "2026-12-01T10:56:57+00:00",
+   "employment_type": "",
+   "department": "Department of the Interior",
+   "salary_min": 125776.0,
+   "salary_max": 163514.0,
+   "salary_text": "$125776–$163514 Per Year",
+   "flags": [
+    "location outside NYC and DC with no remote statement found; check it"
+   ],
+   "requirements_and_duties": "You will serve as a Management and Program Analyst with Bureau of Land Management. The Management and Program Analyst will provide management improvement strategies, program policy coordination, and management metrics. Pay will vary based on duty location for which you're selected. First time hires to the Federal government normally start at the step 1 rate. You will be required to perform your duties on-site at only a designated BLM office location. Qualifications: Qualifications: All qualifications must be met by the closing date of this announcement - 12/15/2026-unless otherwise stated in this vacancy announcement. Competitive candidates must also meet Time-in-Grade requirements as defined in 5 CFR 300, Subpart F. For current Federal employees, if hours worked per week are not included on your resume, you must submit a non-award SF-50 as part of your application to be used to validate your work schedule and determine the amount of specialized experience that you will be granted. An award SF-50 will not be acceptable documentation for which to consider your amount of qualifying experience. For periods of time that reflect military service, the DD-214 or Statement of Service is sufficient to meet the work schedule requirement as the service dates will be reflected. For all other applicants who are not current federal employees, your resume must state either \"full-time\" (or \"40 hours a week\") or \"part-time\" with the number of hours worked per week to ensure proper crediting of specialized experience. Minimum Qualification Requirements: To qualify for this position, you must meet the following minimum qualifications: Specialized Experience for the series to which you are applying. Specialized Experience: To qualify for this position at the GS-14 grade level: To qualify, you must possess at least one full year of specialized experience equivalent to the GS-13 level in the Federal service (obtained in either the public or private sectors). Specialized experience is defined as demonstrated experience: Served as a Budget Officer for a state or regional office. Such as preparing and completing various components of budget related documents including program packages, strategy plans, budget estimates, justifications and amendments for a state or regional office. Assist with State or regional performance tracking and strategic planning. Conduct continuing management practice assessments of a state or regional office and establishing polices. Analyze policies and procedures for program requirements to recommend changes at a state or regional office. Coordinate state or regional strategic planning efforts including working across programs and objectives to integrate goals and objectives into the overall BLM plan. You must include hours per week worked. Volunteer Experience: Experience refers to paid and unpaid experience, including volunteer work done through National Service programs (e.g., Peace Corps, AmeriCorps) and other organizations (e.g., professional; philanthropic; religious; spiritual; community, student, social). Volunteer work helps build critical competencies, knowledge, and skills and can provide valuable training and experience that translates directly to paid employment. You will receive credit for all qualifying experience, including volunteer experience.",
+   "description_chars": 3323
+  },
+  {
+   "id": "db4de9735a3a",
+   "org": "Cambium Learning Group",
+   "category": "Discovered",
+   "tier": 3,
+   "source": "edtech.com",
+   "title": "Psychometrician",
+   "location": "Remote",
+   "remote": true,
+   "url": "https://www.edtech.com/jobs/psychometrician-43497",
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "first_seen_at": "2026-12-01T10:56:57+00:00",
+   "employment_type": "FULL_TIME",
+   "flags": [
+    "pay not listed"
+   ],
+   "requirements_and_duties": "Job Responsibilities: The Psychometrician will provide oversight of the technical quality of educational assessment activities. Runs operational psychometric activities and research projects for large-scale assessment systems. Plans, coordinates, and performs statistical analyses and review for basic and/or segments of complex projects. Representsorganization's position on technical issues to clients and external boards and panels. Accountable for basic and complex statistical design such as variance estimations (weighting), sample design, statistical modeling, and psychometrics. Ensures quality control of deliverables. Designs, develops anddocuments technical and operational procedures and statistical guidelines. Applies advanced knowledge of statistical procedures, psychometric methods and their applications and statistical programming (e.g., R, Python). Job Requirements: Ph.D. in Statistics, Education Measurement, Psychometrics, Psychological Measurement, or a related field with an emphasis on quantitative research or psychometrics. One to two years of relevant experience highly preferred. Advanced training in Psychometric research and statistics including item response theory, scaling, and equating, Monte Carlo methods, sample design and computer programming. Experience with assessment systems, sampling theory and item response theory. Excellent written and verbal communication skills. . To learn more about our organization and the exciting work we do, visit https://www.cambiumassessment.com/ Remote First Work Environment Our Remote First approach gives employees the flexibility and trust they need to effectively balance work with life. It creates a culture in which all employees are valued and where success is measured in results. It allows us to work collaboratively, inclusively and for greater positive impact, regardless of our individual locations. If you will be working remotely, either occasionally or on a permanent basis, you must have a reliable internet connection through a cable or fiber-optic broadband service with minimum speeds of 10 Mbps download and 5 Mbps upload. The successful candidate will be expected to actively participate in video-based interviews during the recruiting process and ongoing virtual meetings with their camera on, as part of their role. To maintain confidentiality and ensure a fair evaluation process, the use of note-taking tools, reference materials, or AI-powered tools (including generative AI, language models, or similar technologies) during interviews or other selection activities is prohibited unless prior written approval has been obtained from the People Experience team. If you require an exception for medical, accessibility, or other reasons, please contact your Talent Acquisition team member to discuss accommodations in advance. As part of our Remote-First benefits, Cambium offers reimbursement to help cover the cost of setting up your home or remote office. An Equal Opportunity Employer We are dedicated to fostering a culture that celebrates unique backgrounds, ideas, and experiences. All qualified applicants will receive consideration for employment without discrimination on the basis of race, color, age, religion, sex (including pregnancy, gender, gender identity/expression, or sexual orientation), national origin, protected veteran status, disability, or genetic information (including family medical history). We will provide reasonable accommodations for qualified individuals with …",
+   "description_chars": 4295
+  },
+  {
+   "id": "5a96e995312e",
+   "org": "CreatorIQ",
+   "category": "Discovered",
+   "tier": 3,
+   "source": "edtech.com",
+   "title": "Instructional Designer, Customer Education & Enablement",
+   "location": "Remote",
+   "remote": true,
+   "url": "https://www.edtech.com/jobs/instructional-designer-customer-education-enablement-64756",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-01",
+   "first_seen_at": "2026-12-01T10:56:57+00:00",
+   "employment_type": "FULL_TIME",
+   "salary_min": 82000,
+   "salary_max": 98000,
+   "salary_text": "$82,000–$98,000",
+   "flags": [],
+   "requirements_and_duties": "Instructional Designer, Customer Education & Enablement New York; Austin; Chicago; Los Angeles; San Francisco Employment Type Full time Location Type Remote Department Customer Experience Compensation $82K – $98K • Offers Equity Overview Application Instructional Designer, Customer Education & Enablement As CreatorIQ's first dedicated Instructional Designer on the Customer Education & Enablement team, you will build an AI-enabled learning program from the ground up. You will set the standards others build on and use generative AI to produce learning at a pace a small team normally can't match. What you will get from us: People: work with colleagues who are sharp, kind, generous with their help, and as good at the work as they are to work with. Work from home stipend: to assist you in setting up a home office that works for you (or buy a new dog leash - your choice!). Powered by the Creator Graph®, CreatorIQ's proprietary AI and intelligence foundation grounded in over 11 years of data, it’s built for teams, agents, and the entire enterprise tech stack.",
+   "description_chars": 7161
+  },
+  {
+   "id": "a222b75ae069",
+   "org": "Defense Security Cooperation Agency",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "PROGRAM ANALYST",
+   "location": "Arlington, Virginia",
+   "url": "https://www.usajobs.gov:443/job/894580800",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-01",
+   "first_seen_at": "2026-12-01T10:56:57+00:00",
+   "employment_type": "",
+   "department": "Department of Defense",
+   "salary_min": 85447.0,
+   "salary_max": 111087.0,
+   "salary_text": "$85447–$111087 Per Year",
+   "flags": [
+    "DC area: check in-office days"
+   ],
+   "requirements_and_duties": "This position is part of the Defense Security Cooperation Agency. The incumbent will be responsible for serving as an advisor to the Deputy Assistant Director for the Regional Execution Division, the regional team assigned, and the Director of DSCA for the administration and execution of numerous DoD and DoS funded related activities. Qualifications: You may qualify at the GS-13 grade level, if you fulfill the following qualifications: A. One year of specialized experience equivalent to the GS-12 grade level in the Federal service: Developing and implementing executing policies, processes, and One year of specialized experience equivalent to the GS-11 grade level in the Federal service: Assisting in developing policies, processes, and procedures related SC Programs Researching integrated solutions of program activity Reviewing financial statements; and monitoring programs and activities. One year of specialized experience equivalent to the GS-09 grade level in the Federal service: assisting and coordinating programs policies, processes, and procedures related to Security Cooperation (SC) Programs. I possess a Ph.D. or equivalent doctoral degree or 3 full years of progressively higher level graduate education leading to such a degree or LL.M., if related. You have some specialized experience as described in A, but less than one year; and you have more than one year but less than two years of education as described in B. Then divide your semester hours of graduate education beyond the first year by 18.",
+   "description_chars": 2843
+  },
+  {
+   "id": "42cd1cde0749",
+   "org": "Department of State Headquarters",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Foreign Service Regional Medical Laboratory Scientist (RMLS)",
+   "location": "Department of State Posts - Overseas and Domestic",
+   "url": "https://www.usajobs.gov:443/job/894308000",
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "first_seen_at": "2026-12-01T10:56:57+00:00",
+   "employment_type": "Full-time",
+   "department": "Department of State",
+   "salary_min": 75194.0,
+   "salary_max": 98112.0,
+   "salary_text": "$75194–$98112 Per Year",
+   "flags": [
+    "location outside NYC and DC with no remote statement found; check it"
+   ],
+   "requirements_and_duties": "The U.S. Department of State is developing a rank-ordered list of eligible hires for a limited number of Foreign Service Regional Medical Laboratory Scientist (RMLS) positions. Learn more about Foreign Service medical careers at https://careers.state.gov. There is more to joining the Foreign Service than just salary. Refer to the Benefits section for more information on total compensation. Qualifications: Knowledge, Skills, and Abilities The Department bases its hiring decisions on extensive job analysis research that identifies the Knowledge, Skills, and Abilities (KSAs) and other attributes that lead to successful performance in this position. Hiring officials will evaluate each candidate's education, work experience, and other qualifications against these KSA-based criteria. The candidate demonstrates skill in performing tests with detail and accuracy and provides information to appropriate individuals as needed. The work requires a high degree of laboratory management and technical expertise. The candidate possesses knowledge of Medical Laboratory Science, General Anatomy, Medical Terminology, Quality Control procedures, Quality Assurance plans, and the laboratory equipment used to perform a variety of laboratory tests. The candidate also demonstrates skill in performing preventive maintenance and troubleshooting on laboratory equipment and can train other medical professionals in laboratory techniques. The candidate is a skilled and experienced Medical Laboratory Scientist who can work independently. Experience performing laboratory techniques to diagnose infectious and tropical diseases is preferred. The candidate develops, coordinates, and administers food and safety programs and procedures, and teaches laboratory and safety topics to both small and large groups. The candidate organizes and supervises a varied group of health care staff with different levels of expertise, education, and English proficiency. The candidate understands the unique cultural differences related to laboratory methods and health care delivery in various countries and addresses these differences in a positive manner. The candidate builds cooperation and gains the confidence of patients, co-workers, supervisors, and subordinates. The candidate works effectively in a multidisciplinary setting and demonstrates team building, leadership, and management experience. The candidate writes and speaks clearly and presents laboratory findings in a clear and concise manner to both medical and non-medical personnel. Demonstrated ability to teach or lecture groups on laboratory issues is preferred. The candidate uses computers effectively and demonstrates proficiency with Microsoft Office. The candidate demonstrates a high degree of technical expertise and management experience. The candidate manages all administrative aspects of a health unit laboratory and copes effectively with extraordinary issues that may occur in remote and isolated settings. Previous experience as a supervisor, section chief, or in an overseas setting is advantageous. The candidate is a skilled and experienced medical laboratory scientist with excellent interpersonal skills. The candidate functions well within a complex organization, works effectively in high-stress environments, and recognizes and understands the challenges of delivering laboratory services to U.S. citizens posted in locations where local laboratory resources are limited or non-existent. The candidate objectively evaluates the …",
+   "description_chars": 6889
+  },
+  {
+   "id": "1558fc0e1d1d",
+   "org": "Internal Revenue Service",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Tax Analyst",
+   "location": "Multiple Locations",
+   "url": "https://www.usajobs.gov:443/job/894563800",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-01",
+   "first_seen_at": "2026-12-01T10:56:57+00:00",
+   "employment_type": "Tour of Duty: Day shift, Monday-Friday Start and Stop times between 6:00am - 6:00pm, 40 hours per week.",
+   "department": "Department of the Treasury",
+   "salary_min": 106437.0,
+   "salary_max": 158322.0,
+   "salary_text": "$106437–$158322 Per Year",
+   "flags": [],
+   "requirements_and_duties": "WHAT IS CHIEF FINANCIAL OFFICER? One year of experience refers to full-time work; part-timework is considered on a prorated basis. To ensure full credit for your work experience, please indicate dates of employment by month/day/year, and indicate number of hours worked per week, on your resume. You must meet the following requirements by the closing date of this announcement. SPECIALIZED EXPERIENCE GS-13: To be eligible for this position, you must have one (1) year of specialized experience at a level of difficulty and responsibility equivalent to the GS-12 grade level in the Federal service. Specialized experience includes: Experience evaluating Internal Revenue Service (IRS) programs, policies, procedures, and operational requirements to determine effects on program goals, resources, and work processes. Experience conducting program reviews and studies by collecting and validating data, comparing results with established measures, identifying trends, and documenting findings. Experience applying management planning, program analysis, and process analysis methods to develop or revise program procedures and operating approaches. Experience developing recommendations from program findings and coordinating implementation with program officials and cross-functional stakeholders. Experience interpreting and applying tax administration laws, regulations, rulings, and agency guidance to program issues and recommending implementation actions. AND You must also meet the following requirement(s): TIME AFTER COMPETITIVE APPOINTMENT (TACA): By the closing date (or if this is an open continuous announcement, by the cut-off date) specified in this job announcement, current civilian employees must have completed at least 90 days of federal civilian service since their latest non-temporary appointment from a competitive referral certificate, known as time after competitive appointment. For this requirement, a competitive appointment is one where you applied to and were appointed from an announcement open to \"All US Citizens\" TIME IN GRADE (TIG): For positions above the GS-05, applicants must meet applicable time-in-­grade requirements to be considered eligible. One year (52 weeks) at the next lower grade level is required to meet the time-in-grade requirements for the grade you are applying for. For positions at the GS-05, you cannot advance to the GS-05 if you have held a GS-02 in the past 52 weeks. There is no TIG restriction for GS-02, 03 or 04 positions. For more information on qualifications please refer to OPM's Qualifications Standards.",
+   "description_chars": 3122
+  },
+  {
+   "id": "7ed16f8bace3",
+   "org": "Internal Revenue Service",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Tax Policy Analyst",
+   "location": "IRS Nationwide Locations",
+   "url": "https://www.usajobs.gov:443/job/894087400",
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "first_seen_at": "2026-12-01T10:56:57+00:00",
+   "employment_type": "Tour of Duty: Monday - Friday, Day Shift, between 6:00am-6:00pm.",
+   "department": "Department of the Treasury",
+   "salary_min": 74678.0,
+   "salary_max": 145468.0,
+   "salary_text": "$74678–$145468 Per Year",
+   "years_required": 1,
+   "flags": [],
+   "requirements_and_duties": "WHAT IS SMALL BUSINESS/SELF-EMPLOYED (SB/SE)? One year of experience refers to full-time work; part-timework is considered on a prorated basis. To ensure full credit for your work experience, please indicate dates of employment by month/day/year, and indicate number of hours worked per week, on your resume. You must meet the following requirements by the closing date of this announcement. QUALIFICATION REQUIREMENTS: SPECIALIZED EXPERIENCE GS-11: You must have 1 year of specialized experience at a level of difficulty and responsibility equivalent to the GS-9 grade level in the Federal service. Specialized experience for this position must include at least four (4) of the following: Assisting with the evaluation of mission critical tax compliance by being responsible for an assigned area, including system implementation, problem detection, or conducting analytical studies. Serving as a liaison between customers and other government entities which includes sensitive and/or confidential information. Assisting senior tax analysts by making determination and recommendations to influence the development of programs and/or procedures. Assisting with the development of resource guidance for subordinate activities. Communicating both orally and in writing to present plans/proposals to individuals and groups, which includes written reports, disseminating information, and documenting recommendations. OR A Ph.D. or equivalent doctoral degree in a related field of study that demonstrated the knowledge, skills, and abilities necessary to do the work. OR 3 full years of progressively higher level graduate education leading to a Ph.D. or equivalent doctoral degree in a related field of study that demonstrated the knowledge, skills, and abilities necessary to do the work. OR LL.M., if related. OR You may qualify by a combination of experience and education. SPECIALIZED EXPERIENCE GRADE-12: You must have 1 year of specialized experience at a level of difficulty and responsibility equivalent to the GS-11 level in the Federal service. Specialized experience for this position must include the following: Leading the evaluation of mission critical tax compliance by being responsible for an assigned area, including system implementation, problem detection, and conducting analytical studies. Acting as a primary liaison between customers and other government entities which includes sensitive and/or confidential information. Leveraging management planning, program analysis, and process analysis to implement new or revised procedures to assigned area. Assisting in coordinating the organization's position on industry issues and assisting in reconciling inconsistent positions with taxpayer interactions, protests, or appeals. Sets precedent and influences guidance, procedures, and actions for compliance specialty, or compliance related programs. Communicating both orally and in writing to present plans/proposals to individuals and groups, which includes written reports, disseminating information, and documenting recommendations. AND You must also meet the following requirement(s): TIME AFTER COMPETITIVE APPOINTMENT (TACA): Current civilian employees must have completed at least 90 days of federal civilian service since their latest non-temporary appointment from a competitive referral certificate, known as time after competitive appointment. For this requirement, a competitive appointment is one where you applied to and were appointed from an announcement open to …",
+   "description_chars": 4599
+  },
+  {
+   "id": "69c77c1ad495",
+   "org": "Office of the Secretary of the Interior",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Program Analyst",
+   "location": "Multiple Locations",
+   "url": "https://www.usajobs.gov:443/job/894545400",
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "first_seen_at": "2026-12-01T10:56:57+00:00",
+   "employment_type": "",
+   "department": "Department of the Interior",
+   "salary_min": 68819.0,
+   "salary_max": 91815.0,
+   "salary_text": "$68819–$91815 Per Year",
+   "flags": [],
+   "requirements_and_duties": "The incumbent will be responsible for providing administrative and analytical support for acquisition activities. GS Salary Locations: Lakewood, CO - $68,819 - $89,470 Herndon, VA - $70,623 - $91,815 Qualifications: At the GS-09 level, you must meet one of the following qualifications: A. Have one year of specialized experience equivalent to at least the GS-07 level. Specialized experience is defined as experience that is in or related to the line of work of this position and has equipped you with the particular knowledge, skills, abilities, and competencies to successfully perform the duties of this position. More specifically, this requirement involves experience providing administrative and analytical support for program or acquisition activities; collecting, validating, compiling, and analyzing information to monitor workload, schedules, funding, or performance; assisting with pre- and post-award monitoring of contracts, grants, other transactions, or cooperative agreements; preparing recurring status reports; reviewing invoices and supporting documentation to identify discrepancies; and maintaining official records and coordinating follow-up with appropriate stakeholders. OR B. Have a master's or equivalent graduate degree; or 2 full years of progressively higher-level graduate education leading to such a degree; or LL.B. or J.D., if related; (Note: Applicants who select this response must provide transcripts as verification of their education.) OR C. Have a combination of specialized experience and graduate level education as defined above which equals at least 100%. (e.g. 6 months of specialized experience and 1 year and 6 months of graduate level education (i.e. 41 quarter hours or 27 semester hours of education)). (Note: Applicants who select this response must provide transcripts as verification of their education). Applicants must carefully review the information in the \"How You Will Be Evaluated\" section for important information and instructions pertaining to the multi-hurdle assessment process for this position. Only experience and education obtained by the closing date of this announcement will be considered. TIME-IN-GRADE: Current career or career-conditional employees of the Federal government, or former career or career-conditional employees, who have a break in service of less than one year, are required to meet the time-in-grade restriction of one year of Federal experience at the next lower grade, with few exceptions outlined in 5 CFR 300.603(b).",
+   "description_chars": 2854
+  },
+  {
+   "id": "5f063ee7a075",
+   "org": "Veterans Health Administration",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Program Analyst",
+   "location": "Anywhere in the U.S. (remote job)",
+   "url": "https://www.usajobs.gov:443/job/894538900",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-01",
+   "first_seen_at": "2026-12-01T10:56:57+00:00",
+   "employment_type": "",
+   "department": "Department of Veterans Affairs",
+   "salary_min": 74678.0,
+   "salary_max": 121371.0,
+   "salary_text": "$74678–$121371 Per Year",
+   "flags": [
+    "Master's named, but the posting also offers an experience route; check"
+   ],
+   "requirements_and_duties": "The employee will serve as the Program Analyst in the Peer Support Outreach Center (PSOC), Veterans Crisis Line (VCL). The VCL is a 24-hour, 7-days-a-week, 365-days-a-year service aimed at connecting callers worldwide to a caring, qualified Veterans Administration employee. The VCL's mission is to provide 24/7, world-class suicide prevention and crisis intervention services to Veterans, Service Members and their family members. Qualifications: To qualify for this position, applicants must meet all requirements by the closing date of this announcement, 12/04/2026. Time-In-Grade Requirement: Applicants who are current Federal employees and have held a GS grade any time in the past 52 weeks must also meet time-in-grade requirements by the closing date of this announcement. For a GS-11 position you must have served 52 weeks at the GS-9. The grade may have been in any occupation, but must have been held in the Federal service. An SF-50 that shows your time-in-grade eligibility must be submitted with your application materials. If the most recent SF-50 has an effective date within the past year, it may not clearly demonstrate you possess one-year time-in-grade, as required by the announcement. In this instance, you must provide an additional SF-50 that clearly demonstrates one-year time-in-grade. Specialized Experience: You must have one year of specialized experience equivalent to at least the next lower grade (GS-9) in the normal line of progression for the occupation in the organization. The specialized experience required for this position includes: Managing assigned programs, projects, or studies as the point of contact, including scheduling, coordinating, tracking, and reporting on team tasks to meet deadlines. Analyzing program data to identify trends, patterns, and discrepancies, and recommending improvements in program efficiency, effectiveness, or compliance with regulations and policies. Using tools such as Microsoft Excel, SharePoint, and Power BI to extract data and prepare reports, charts, and graphs. Communicating data findings and program information in writing and in briefings to supervisors, team members, and internal or external partners. Experience assisting in data interpretation and project management within a peer services and/or other clinical service delivery areas. OR, Education: Applicants may substitute education for the required experience. To qualify based on education for this grade level you must have a Ph.D. or equivalent doctoral degree or 3 full years of progressively higher level graduate education leading to such a degree or LL.M. if related, in a field that is directly related to the work of this position that demonstrate the knowledge, skills, and abilities necessary to do the work.. Note: A full year of work is considered to be 35-40 hours of work per week. Part-time experience will be credited on the basis of time actually spent in appropriate activities.",
+   "description_chars": 4173
+  },
   {
    "id": "124bac69bc0b",
    "org": "Mathematica",
@@ -57,25 +414,6 @@
    "flags": [],
    "requirements_and_duties": "No Telecommuting allowed? Assist contractors / consultants to identify New York State-certified MWBE and SDVOB subcontractors and suppliers. Requires exposure to weather and temperature extremes, loud noises, and other work safety hazards (chemicals, fumes, etc.) of a construction site. Minimum Qualifications Minimum Qualifications Bachelor’s degree plus three years relevant experience or Associate’s degree plus six years’ relevant experience or High School diploma or equivalent plus eight years of DASNY relevant experience. Preferred Qualifications Bachelor's degree in Business Administration or related field plus three years relevant experience strongly preferred or Associate’s degree plus six years’ experience in MWBE, SDVOB and Affirmative Action contract compliance including knowledge of Article 15A of the Executive Law and other applicable laws. The days designated as telecommute days must be consistent with operational needs as determined by DASNY division, department and/or unit management. Employees may only telecommute on up to four (4) workdays per pay period and shall be limited to no more than two (2) contiguous telecommute workdays. Limited Work from Home (LWFH) – additional telecommute days according to DASNY’s Telecommuting Program Guidelines.",
    "description_chars": 10619
-  },
-  {
-   "id": "27959f4c2e8b",
-   "org": "Northwell Health",
-   "category": "Health",
-   "tier": 2,
-   "source": "oracle",
-   "title": "Clinical Research Coordinator",
-   "location": "New Hyde Park, Queens, United States",
-   "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/204162",
-   "posted": "2026-11-30",
-   "first_seen": "2026-11-30",
-   "first_seen_at": "2026-11-30T16:55:58+00:00",
-   "years_required": 1,
-   "flags": [
-    "pay not listed"
-   ],
-   "requirements_and_duties": "Job Description Coordinates and monitors research trials; actively oversees the recruitment of study participants. May be required to perform venipuncture on study participants; collects, processes, and ships specimens according to protocol and training requirements. Adheres to good clinical practice, and complies with regulatory and grant agency requirements, and study protocol; maintains study records and collaborates with the institutional review board as necessary. Job Responsibility Responsible for coordination of a designated study or group of studies. In research projects, oversees recr Job Qualification Bachelor's Degree required, or equivalent combination of education and related experience. 1-3 years of relevant experience, required.",
-   "description_chars": 3102
   },
   {
    "id": "83bf53739381",
@@ -168,28 +506,6 @@
    "description_chars": 2203
   },
   {
-   "id": "6584f7b8b845",
-   "org": "National Institutes of Health",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Program Analyst",
-   "location": "Multiple Locations",
-   "url": "https://www.usajobs.gov:443/job/893761700",
-   "posted": "2026-11-30",
-   "first_seen": "2026-11-30",
-   "first_seen_at": "2026-11-30T16:55:58+00:00",
-   "employment_type": "",
-   "department": "Department of Health and Human Services",
-   "salary_min": 74678.0,
-   "salary_max": 158322.0,
-   "salary_text": "$74678–$158322 Per Year",
-   "years_required": 1,
-   "flags": [],
-   "requirements_and_duties": "This position leads teams of specialists or independently analyzes and evaluates the effectiveness of programs and operations in meeting established goals, integrating financial, technical, and programmatic information to support informed decision-making. The role uses relevant research, legislative developments, and policy trends to advise agency managers and shape regulatory, legislative, and budgetary proposals that enhance overall program performance. Qualifications: You qualify at the Program Analyst, GS-343-11 level, if you meet one of the following qualification requirements: A. completed a Ph.D. or equivalent doctoral degree, or 3 full years of progressively higher level graduate education leading to such a degree or an LL.M., if related; OR B. 1 year of specialized experience equivalent to at least the GS-09 level in the Federal service obtained in either the private or public sector, performing the following types of tasks: 1.) Analyzing the effectiveness, efficiency and productivity of conventional problems involving program operations. 2.) Reviewing the effectiveness of policies and procedures related to the management and administration of financial and budgeting operations. 3.) Gathering and organizing statistical information to improve the effectiveness and efficiency of program operations. AND 4.) Drafting recommendations for modifying, revising, or implementing procedures to improve the effectiveness and efficiency of program operations; OR C. a combination of post baccalaureate education that is related to the position and experience that meets 100% of the qualification requirements for this position. You qualify at the Program Analyst, GS-343-12 level, if you meet the following qualification requirements: A. 1 year specialized experience equivalent to at least the GS-11 level in the Federal service obtained in either the private or public sector, performing the following types of tasks: 1.) Analyzing and measuring the effectiveness, efficiency and productivity of organizational programs. 2.) Performing studies and analyses to evaluate the effectiveness of policies and procedures related to the management and administration of financial and budgeting operations. 3.) Implementing procedures to improve the effectiveness and efficiency of program operations. 4.) Recommending and implementing operations solutions to senior management. You qualify at the Program Analyst, GS-343-13 level, if you meet the following qualification requirements: A.1 year specialized experience equivalent to at least the GS-12 level in the Federal service obtained in either the private or public sector, performing the following types of tasks: 1.) Analyzing the effectiveness of programs and operations in achieving established goals and objectives. 2.) Developing and implementing policies to support program functions. 3.) Conducting research and reconciling conflicting data to provide recommendations for program improvement. AND 4.) Evaluating the impact of new or modified legislation, policies, and procedures on organizational programs. You will receive credit for all experience material to the position, including experience gained in religious, civic, welfare, service, and organizational activities, regardless of whether you received pay. Do not copy and paste the duties or specialized experience from this announcement into your resume as that will not be considered a demonstration of your qualifications for this position. We may verify or …",
-   "description_chars": 4037
-  },
-  {
    "id": "002bd1e78751",
    "org": "National Science Foundation",
    "category": "Federal Government",
@@ -234,27 +550,6 @@
    ],
    "requirements_and_duties": "You will serve as an OPERATIONS RESEARCH ANALYST or DATA SCIENTIST in the Strategic Support Department of NAVAIRWARCENACDIV. In this position, you will use scientific, computational, and AI-enabled methods to build models, simulations, data pipelines, and visualizations that inform acquisition planning, execution, oversight, affordability, performance, risk management, procurement strategy, and resourcing for assigned aircraft and weapon systems. Qualifications: In addition to the Basic Requirements for this position, your resume must also demonstrate at least one year of specialized experience equivalent to the next STRL DP-04 Pay Band or equivalent GS Grade Level (GS-12/13) as a professional Operations Research Analyst and/or Data Scientist in the Federal Service or equivalent experience in the private or public sector. Examples of specialized experience for this position include: (1) Demonstrating progressive working knowledge of data analytics, statistical analysis, and proper application of advanced mathematical formulas for procurement/acquisition technologies and in support of a major aircraft weapons system program; (2) Designing, building, and deploying Artificial Intelligence/Super Intelligence (AI/SI) based technologies, including system design and architecture for assigned aircraft weapons system; (3) Combining, analyzing, and interpreting large and complex data sets, while making data-driven recommendations for procurement and acquisition problem sets; (4) Developing and sustaining systems and data pipelines supporting deployment of AI/SI applications for procurement and acquisition solutions; (5) Developing statistical software and computer programs to perform predictive analysis of statistical data and findings for procurement and acquisition of aircraft weapons system; (6) Providing project/program management to meet cost, schedule, and performance requirements for a major aircraft weapons system program; and (7) Communicating, orally and in writing, with internal and external contacts in order to exchange information, develop or interpret requirements, enforce adherence to policies and specifications, and negotiate approval of suggestions and requests. Additional education and qualification information can be found from the following Office of Personnel Management websites: https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/#url=List-by-Occupational-Series https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/1500/operations-research-series-1515/ https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/1500/data-science-series-1560/ Experience refers to paid and unpaid experience, including volunteer work done through National Service programs (e.g., professional, philanthropic, religious, spiritual, community, student, social). Volunteer work helps build critical competencies, knowledge, and skills and can provide valuable training and experience that translates directly to paid employment.",
    "description_chars": 3138
-  },
-  {
-   "id": "f9313777dfe3",
-   "org": "Small Business Administration",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Data Scientist (Direct Hire) - TERM",
-   "location": "Anywhere in the U.S. (remote job)",
-   "url": "https://www.usajobs.gov:443/job/894467900",
-   "posted": "2026-11-30",
-   "first_seen": "2026-11-30",
-   "first_seen_at": "2026-11-30T16:55:58+00:00",
-   "employment_type": "",
-   "department": "Other Agencies and Independent Organizations",
-   "salary_min": 107446.0,
-   "salary_max": 164301.0,
-   "salary_text": "$107446–$164301 Per Year",
-   "flags": [],
-   "requirements_and_duties": "This announcement will be used to fill vacancies through OPM-Authorized Government-Wide Direct Hire Authority. Category rating, veteran's preference, and traditional rating and ranking of applicants DO NOT APPLY to this vacancy. For more information on OPM's Authorization of Direct Hire Authority, please click here. Qualifications: In order to qualify for this position, your resume must provide sufficient evidence of experience, knowledge, skills, and abilities needed to perform the duties of the position. Therefore, we encourage you to submit a thorough resume that directly relates to this position. Applicants must meet any basic requirements and specialized experience. Basic Education Requirement: Degree: A baccalaureate-level degree (or higher) in mathematics, statistics, computer science, data science, or another field directly related to the position. Combination of education and experience: A combination of 30 semester hours in a major field of study (as above) plus additional education or relevant experience. Specialized Experience Statement: To qualify for the GS-14 grade level, applicants must possess at least one year of specialized experience equivalent to the GS-13 grade level in the Federal service that demonstrates experience: Applying advanced statistical, mathematical, and data science methodologies to analyze large, complex, structured and unstructured datasets to identify trends, anomalies, risks, and potential fraud indicators; Developing and implementing predictive models, machine learning algorithms, data mining techniques, and analytical solutions using programming languages Python, R, SQL and using tools like Databricks or comparable technologies; Designing and conducting complex data analyses to evaluate program operations, financial transactions, internal controls, or organizational risks and developing actionable recommendations based on analytical findings; and Communicating complex analytical findings through technical reports, data visualizations, dashboards, or presentations to support management decisions, audits, investigations, or program improvements. Applicants must demonstrate experience in all four areas To qualify for the GS-15 grade level, applicants must possess at least one year of specialized experience equivalent to the GS-14 grade level in the Federal service that demonstrates experience: Serving as a senior technical authority in planning, developing, and directing complex, organization-wide data science initiatives involving advanced statistical modeling, predictive analytics, machine learning, or super intelligence to address significant operational, financial, or program integrity risks; Developing innovative analytical methodologies, technical frameworks, and data science strategies to resolve unprecedented or highly complex problems involving multiple data sources, systems, and organizational functions; Establishing technical standards, evaluating analytical models and methodologies, and providing authoritative guidance on data science practices, data quality, model reliability, and the interpretation of complex analytical results; Leading or coordinating multidisciplinary analytical initiatives to identify systemic vulnerabilities, fraud risks, emerging trends, or weaknesses in program operations and internal controls; and Advising senior executives and organizational leadership on significant analytical findings, strategic risks, and recommendations that influence organizational …",
-   "description_chars": 4491
   },
   {
    "id": "78e92b9add85",
@@ -803,25 +1098,6 @@
    "description_chars": 8000
   },
   {
-   "id": "1720ab8c90c2",
-   "org": "HR&A Advisors",
-   "category": "Research & Policy",
-   "tier": 2,
-   "source": "jazzhr",
-   "title": "Analyst, Real Estate",
-   "location": "Washington, DC, DC",
-   "url": "https://hraadvisors.applytojob.com/apply/qq1AGC21ZP/Analyst-Real-Estate",
-   "first_seen": "2026-11-27",
-   "first_seen_at": "2026-11-27T04:17:54+00:00",
-   "salary_min": 83200.0,
-   "salary_max": 98571.0,
-   "salary_text": ". COMPENSATION | The base salary range for this position is $83,200 - $98,571, plus the opportuni",
-   "years_required": 2,
-   "flags": [],
-   "requirements_and_duties": "ABOUT US | HR&A Advisors, Inc. (HR&A) is an employee-owned company advising public, private, non-profit, and philanthropic clients on how to increase opportunity and advance quality of life in cities. We believe in creating vital places, building equitable and resilient communities, and improving people’s lives. From Brooklyn to London, Medellin to Hong Kong, we have guided hundreds of clients in transforming real estate and economic development concepts, and public infrastructure, first into actionable plans and then into job-producing, community-strengthening assets. Our clients include real THE ROLE | HR&A’s is seeking a full-time Analyst, Real Estate based in our office in Washington D.C. Analysts are early career professionals with 2-4 years of professional experience and draft the substance of our client work products. Bachelor’s degree in a related field such as Real Estate, Finance, Urban Planning, Economics, Statistics, or Public Policy Master’s degree in Real Estate Development (MRED), Business Administration (MBA), Urban Planning, Economics, or a related field is preferred. HYBRID WORK POLICY | HR&A fosters a collaborative and flexible work environment through our hybrid work policy. Employees work from the office at least three days a week, which allows individuals the freedom to balance their professional and personal lives while maintaining a strong connection to their teams. COMPENSATION | The base salary range for this position is $83,200 - $98,571, plus the opportunity for a discretionary year-end bonus. Each year, the firm will contribute funds to this long-term wealth-building account and may make contributions to other retirement accounts. Please list your degree, e.g., B.A.",
-   "description_chars": 5810
-  },
-  {
    "id": "fb5f1bff9c14",
    "org": "HR&A Advisors",
    "category": "Research & Policy",
@@ -839,6 +1115,25 @@
    "flags": [],
    "requirements_and_duties": "ABOUT US | HR&A Advisors, Inc. (HR&A) is an employee-owned company advising public, private, non-profit, and philanthropic clients on how to increase opportunity and advance quality of life in cities. We believe in creating vital places, building equitable and resilient communities, and improving people’s lives. From Brooklyn to London, Medellin to Hong Kong, we have guided hundreds of clients in transforming real estate and economic development concepts, and public infrastructure, first into actionable plans and then into job-producing, community-strengthening assets. Our clients include real THE ROLE | HR&A’s is seeking a full-time Analyst, Real Estate based in our office in New York City. Analysts are early career professionals with 2-4 years of professional experience and draft the substance of our client work products. Bachelor’s degree in a related field such as Real Estate, Finance, Urban Planning, Economics, Statistics, or Public Policy Master’s degree in Real Estate Development (MRED), Business Administration (MBA), Urban Planning, Economics, or a related field is preferred. HYBRID WORK POLICY | HR&A fosters a collaborative and flexible work environment through our hybrid work policy. Employees work from the office at least three days a week, which allows individuals the freedom to balance their professional and personal lives while maintaining a strong connection to their teams. COMPENSATION | The base salary range for this position is $83,200 - $98,571, plus the opportunity for a discretionary year-end bonus. Each year, the firm will contribute funds to this long-term wealth-building account and may make contributions to other retirement accounts. Please list your degree, e.g., B.A.",
    "description_chars": 5809
+  },
+  {
+   "id": "1720ab8c90c2",
+   "org": "HR&A Advisors",
+   "category": "Research & Policy",
+   "tier": 2,
+   "source": "jazzhr",
+   "title": "Analyst, Real Estate",
+   "location": "Washington, DC, DC",
+   "url": "https://hraadvisors.applytojob.com/apply/qq1AGC21ZP/Analyst-Real-Estate",
+   "first_seen": "2026-11-27",
+   "first_seen_at": "2026-11-27T04:17:54+00:00",
+   "salary_min": 83200.0,
+   "salary_max": 98571.0,
+   "salary_text": ". COMPENSATION | The base salary range for this position is $83,200 - $98,571, plus the opportuni",
+   "years_required": 2,
+   "flags": [],
+   "requirements_and_duties": "ABOUT US | HR&A Advisors, Inc. (HR&A) is an employee-owned company advising public, private, non-profit, and philanthropic clients on how to increase opportunity and advance quality of life in cities. We believe in creating vital places, building equitable and resilient communities, and improving people’s lives. From Brooklyn to London, Medellin to Hong Kong, we have guided hundreds of clients in transforming real estate and economic development concepts, and public infrastructure, first into actionable plans and then into job-producing, community-strengthening assets. Our clients include real THE ROLE | HR&A’s is seeking a full-time Analyst, Real Estate based in our office in Washington D.C. Analysts are early career professionals with 2-4 years of professional experience and draft the substance of our client work products. Bachelor’s degree in a related field such as Real Estate, Finance, Urban Planning, Economics, Statistics, or Public Policy Master’s degree in Real Estate Development (MRED), Business Administration (MBA), Urban Planning, Economics, or a related field is preferred. HYBRID WORK POLICY | HR&A fosters a collaborative and flexible work environment through our hybrid work policy. Employees work from the office at least three days a week, which allows individuals the freedom to balance their professional and personal lives while maintaining a strong connection to their teams. COMPENSATION | The base salary range for this position is $83,200 - $98,571, plus the opportunity for a discretionary year-end bonus. Each year, the firm will contribute funds to this long-term wealth-building account and may make contributions to other retirement accounts. Please list your degree, e.g., B.A.",
+   "description_chars": 5810
   },
   {
    "id": "6c43d826abb0",
@@ -2609,6 +2904,27 @@
    "description_chars": 7344
   },
   {
+   "id": "714636dcd609",
+   "org": "UnityPoint Health",
+   "category": "Health",
+   "tier": 2,
+   "source": "edtech.com",
+   "title": "Epic Instructional Design Analyst",
+   "location": "Remote",
+   "remote": true,
+   "url": "https://www.edtech.com/jobs/epic-instructional-design-analyst-12119",
+   "posted": "2026-11-25",
+   "first_seen": "2026-11-26",
+   "first_seen_at": "2026-11-26T17:48:06+00:00",
+   "employment_type": "FULL_TIME",
+   "years_required": 2,
+   "flags": [
+    "pay not listed"
+   ],
+   "requirements_and_duties": "Epic Instructional Design Analyst (Non-clinical, Revenue Cycle) UnityPoint Health | Des Moines Thornton 6100 Thornton Ave, Des Moines, IA Job Description Area of Interest: Information Systems & Technical Support FTE/Hours per pay period: 1.0 Department: Hours: Monday-Friday, standard business hours Location: Remote - applicants must reside within the UnityPoint Health footprint of Iowa, Illinois, or Wisconsin Position Focus: Non-clinical, Revenue Cycle focused. Why UnityPoint Health? At UnityPoint Health, you matter. We’re proud to be recognized as a Top 150 Place to Work in Healthcare by Becker's Healthcare several years in a row for our commitment to our team members. Our competitive Total Rewards program offers benefits options that align with your needs and priorities, no matter what life stage you’re in. Dental and health insurance, paid holidays, short and long-term disability and more. Responsibilities Training & Education: Designs, develops, maintains, and delivers training for Epic and integrated third‑party applications using established instructional design models and adult learning principles Partners with clinical, operational, and technical stakeholders to assess workflow impacts across Epic and related systems and translate requirements into effective training and change management materials Builds and maintains training environments for Epic and supported third‑party applications in alignment with enterprise standards and implementation timelines Develops workflow‑based training scenarios that span Epic and third‑party applications to reflect end‑to‑end user workflows Operational Support & Involvement: Researches and recommends training approaches for Epic and third‑party system implementations, upgrades, and optimizations Identifies opportunities to improve training consistency and user experience across multiple integrated applications Develops and maintains training documentation, job aids, and reference materials supporting Epic and third‑party solutions Shares learning and best practices related to Epic and enterprise application training standards with peers and stakeholders Project Management: Leads and coordinates training deliverables for Epic and third‑party application projects. Supports communication and deployment planning for enterprise system rollouts involving multiple integrated platforms Clinical Excellence: Applies clinical, operational, or informatics knowledge (when applicable) to ensure training reflects real‑world workflows spanning Epic and third‑party systems Collaborates with subject matter experts to validate accuracy and relevance of training content across integrated applications Issue Resolution: Independently supports and resolves complex issues with assigned applications in adherence with service expectations and change management policies. Incorporates nursing knowledge to troubleshoot workflow related issues Takes ownership of escalated customer issues and works with multiple parties and/or vendor to help resolve issues Compliance & Security: Adheres to HIPAA, regulatory, and security requirements related to Epic training environments and access Follows organizational policies for Epic security, privacy, and data protection Qualifications Education Required: High school diploma or equivalent. Preferred: Associate’s or bachelor’s degree. Experience Required: Minimum of 2 years of Epic EHR experience, including Epic training, implementation, or optimization support. Preferred: 3 years of …",
+   "description_chars": 5578
+  },
+  {
    "id": "4b9f17273e3d",
    "org": "WestEd",
    "category": "Research & Policy",
@@ -2870,27 +3186,6 @@
    ],
    "requirements_and_duties": "Securing Travel, Protecting People - At the Transportation Security Administration, you will serve in a high-stakes environment to safeguard the American way of life. In cities across the country, you would secure airports, seaports, railroads, highways, and/or public transit systems, thus protecting America's transportation infrastructure and ensuring freedom of movement for people and commerce. Qualifications: To qualify for the SV-G Pay Band (equivalent to GS-11), applicants must possess one full year (52 weeks) of specialized experience at the SV-F band, (equivalent to the GS-09) in the Federal service. Specialized experience MUST include all the following: Utilizing knowledge of Federal laws, regulations, policies, and precedents to serve as an authority on assigned program areas; Compiling and analyzing data from multiple sources to prepare data analyses and related reports; and Assessing program development, execution, and management and making recommendations to improve effectiveness and efficiency. OR Achievement of a Ph.D. or equivalent doctoral degree in a field of study which is in or directly related to this position. OR Three full years of progressively higher-level graduate education leading to such a degree. OR L.M., if related. OR Combining Education and Experience: Combinations of successfully completed graduate level education, beyond the second year, and experience maybe used to meet total qualification requirements for this position, and maybe computed by first determining your total qualifying experience as a percentage of the experience required for the band level; then determining your education as a percentage of the education required for the band level; and then adding the two percentages. The total percentages must equal at least 100 percent. Graduate Education: Education at the graduate level in an accredited college or university in the amounts indicated above meets the requirements for this position. Such education must demonstrate the knowledge, skills, and abilities necessary to do the work. One year of full-time graduate education is considered to be the number of credit hours that the school attended has determined to represent one year of full-time study. If that information cannot be obtained from the school, 18 semester hours should be considered as satisfying the one year of full-time study requirement. To qualify for the SV-H Pay Band (equivalent to GS-12), applicants must possess one full year (52 weeks) of specialized experience at the SV-G band, (equivalent to the GS-11) in the Federal service. Specialized experience MUST include all the following: Utilizing knowledge of Federal laws, regulations, policies, and precedents to serve as an authority on assigned program areas; Compiling and analyzing data from multiple sources to prepare data analyses and related reports; Assessing program development, execution, and management and making recommendations to improve effectiveness and efficiency; and Communicating both orally and in writing to explain analyses and fully support recommendations for program and operations changes. Credit for experience is given based on a 40-hour workweek. Part-time experience is credited on a part-time ratio, i.e., working 20 hours per week for two months equals one month of experience. No additional credit is given for overtime. National Service Experience (i.e., volunteer experience): Experience refers to paid and unpaid experience, including volunteer work done …",
    "description_chars": 4408
-  },
-  {
-   "id": "714636dcd609",
-   "org": "UnityPoint Health",
-   "category": "Discovered",
-   "tier": 3,
-   "source": "edtech.com",
-   "title": "Epic Instructional Design Analyst",
-   "location": "Remote",
-   "remote": true,
-   "url": "https://www.edtech.com/jobs/epic-instructional-design-analyst-12119",
-   "posted": "2026-11-25",
-   "first_seen": "2026-11-26",
-   "first_seen_at": "2026-11-26T17:48:06+00:00",
-   "employment_type": "FULL_TIME",
-   "years_required": 2,
-   "flags": [
-    "pay not listed"
-   ],
-   "requirements_and_duties": "Epic Instructional Design Analyst (Non-clinical, Revenue Cycle) UnityPoint Health | Des Moines Thornton 6100 Thornton Ave, Des Moines, IA Job Description Area of Interest: Information Systems & Technical Support FTE/Hours per pay period: 1.0 Department: Hours: Monday-Friday, standard business hours Location: Remote - applicants must reside within the UnityPoint Health footprint of Iowa, Illinois, or Wisconsin Position Focus: Non-clinical, Revenue Cycle focused. Why UnityPoint Health? At UnityPoint Health, you matter. We’re proud to be recognized as a Top 150 Place to Work in Healthcare by Becker's Healthcare several years in a row for our commitment to our team members. Our competitive Total Rewards program offers benefits options that align with your needs and priorities, no matter what life stage you’re in. Dental and health insurance, paid holidays, short and long-term disability and more. Responsibilities Training & Education: Designs, develops, maintains, and delivers training for Epic and integrated third‑party applications using established instructional design models and adult learning principles Partners with clinical, operational, and technical stakeholders to assess workflow impacts across Epic and related systems and translate requirements into effective training and change management materials Builds and maintains training environments for Epic and supported third‑party applications in alignment with enterprise standards and implementation timelines Develops workflow‑based training scenarios that span Epic and third‑party applications to reflect end‑to‑end user workflows Operational Support & Involvement: Researches and recommends training approaches for Epic and third‑party system implementations, upgrades, and optimizations Identifies opportunities to improve training consistency and user experience across multiple integrated applications Develops and maintains training documentation, job aids, and reference materials supporting Epic and third‑party solutions Shares learning and best practices related to Epic and enterprise application training standards with peers and stakeholders Project Management: Leads and coordinates training deliverables for Epic and third‑party application projects. Supports communication and deployment planning for enterprise system rollouts involving multiple integrated platforms Clinical Excellence: Applies clinical, operational, or informatics knowledge (when applicable) to ensure training reflects real‑world workflows spanning Epic and third‑party systems Collaborates with subject matter experts to validate accuracy and relevance of training content across integrated applications Issue Resolution: Independently supports and resolves complex issues with assigned applications in adherence with service expectations and change management policies. Incorporates nursing knowledge to troubleshoot workflow related issues Takes ownership of escalated customer issues and works with multiple parties and/or vendor to help resolve issues Compliance & Security: Adheres to HIPAA, regulatory, and security requirements related to Epic training environments and access Follows organizational policies for Epic security, privacy, and data protection Qualifications Education Required: High school diploma or equivalent. Preferred: Associate’s or bachelor’s degree. Experience Required: Minimum of 2 years of Epic EHR experience, including Epic training, implementation, or optimization support. Preferred: 3 years of …",
-   "description_chars": 5578
   }
  ],
  "teaching_leads": [],
@@ -2900,6 +3195,13 @@
    "title": "Accounting Analytics & BI Engineer",
    "reason": "finance or sales title",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5471539008"
+  },
+  {
+   "org": "Anthropic",
+   "title": "Analyst Relations Lead, Enterprise Marketing",
+   "reason": "5+ years required",
+   "detail": "10 years",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497045008"
   },
   {
    "org": "CUNY",
@@ -2933,6 +3235,12 @@
    "reason": "pay below the $60K floor",
    "detail": "tops out at $56,501",
    "url": "https://cuny.jobs/71E4817148DF4E128B83A5B8AB1D1A9B25"
+  },
+  {
+   "org": "CUNY",
+   "title": "Data Analyst, University Budget Office",
+   "reason": "finance or sales title",
+   "url": "https://cuny.jobs/42367792C8A54AF08F6D5C01F35B08A725"
   },
   {
    "org": "CUNY",
@@ -3160,6 +3468,13 @@
    "url": "https://greatminds.org/careers?gh_jid=4488931009"
   },
   {
+   "org": "HR&A Advisors",
+   "title": "Senior Analyst, Workforce Development - Tech & Society",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://hraadvisors.applytojob.com/apply/5vUtwm1SRK/Senior-Analyst-Workforce-Development-Tech-Society"
+  },
+  {
    "org": "Harvard University",
    "title": "Business Systems Analyst - Harvard Integrated Life Sciences",
    "reason": "5+ years required",
@@ -3227,20 +3542,6 @@
    "reason": "5+ years required",
    "detail": "5 years",
    "url": "https://careers-mheducation.icims.com/jobs/8595/login"
-  },
-  {
-   "org": "NYS Assembly Minority, NYS",
-   "title": "Budget Analyst",
-   "reason": "pay below the $60K floor",
-   "detail": "tops out at $50,000",
-   "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=229452"
-  },
-  {
-   "org": "NYS Financial Services, Department of",
-   "title": "Special Advisor to the Superintendent for Technology Policy (Special Assistant, NS)",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=226367"
   },
   {
    "org": "Office Of Management & Budget",
@@ -3331,22 +3632,10 @@
    "url": "https://www.usajobs.gov:443/job/894133400"
   },
   {
-   "org": "Defense Health Agency",
-   "title": "Management and Program Analyst",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/894015300"
-  },
-  {
    "org": "Defense Information Systems Agency",
    "title": "Program Analyst",
    "reason": "policing, corrections, intelligence, or military employer or role",
    "url": "https://www.usajobs.gov:443/job/894070000"
-  },
-  {
-   "org": "Defense Logistics Agency",
-   "title": "Program Analyst",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/893958600"
   },
   {
    "org": "Ellucian",
@@ -3356,11 +3645,17 @@
    "url": "https://www.edtech.com/jobs/solutions-specialist-student-success-curriculum-94081"
   },
   {
-   "org": "Liberty University",
-   "title": "Business Data Analyst I",
-   "reason": "pay below the $60K floor",
-   "detail": "tops out at $55,000",
-   "url": "https://www.edtech.com/jobs/business-data-analyst-i-19264"
+   "org": "Internal Revenue Service",
+   "title": "Revenue Officer (Senior Program Analyst) Temp NTE 1yr, MBE 1yr, MBMP",
+   "reason": "finance or sales title",
+   "url": "https://www.usajobs.gov:443/job/894274000"
+  },
+  {
+   "org": "National Defense University",
+   "title": "IR ASSESSMENT AND ACCRED ASSOCIATE II",
+   "reason": "advanced degree required",
+   "detail": "Master's",
+   "url": "https://www.usajobs.gov:443/job/894263100"
   },
   {
    "org": "New York City Independent Budget Office",
@@ -3373,6 +3668,12 @@
    "title": "Public Safety Budget and Policy Analyst",
    "reason": "finance or sales title",
    "url": "https://jobs.cityandstateny.com/jobs/650856151-public-safety-budget-and-policy-analyst-at-new-york-city-independent-budget-office"
+  },
+  {
+   "org": "Office of the Secretary of the Army",
+   "title": "Deputy Assistant Secretary of the Army (Policy and Legislation)",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/894578600"
   },
   {
    "org": "Treasury, Financial Crimes Enforcement Network",
