@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T13:14:33+00:00",
+  "generated_at": "2026-12-01T17:18:13+00:00",
   "sources": [
     {
       "org": "Zearn",
@@ -42,8 +42,8 @@
       "token": "amplify",
       "found_by": "cached",
       "status": "ok",
-      "total": 26,
-      "relevant": 2
+      "total": 21,
+      "relevant": 1
     },
     {
       "org": "Illustrative Mathematics",
@@ -108,8 +108,8 @@
       "token": "careers.curriculumassociates.com|curriculumassociates.com",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 59,
-      "relevant": 0
+      "total": 60,
+      "relevant": 1
     },
     {
       "org": "NWEA (HMH)",
@@ -185,7 +185,7 @@
       "token": "codeorg",
       "found_by": "cached",
       "status": "ok",
-      "total": 2,
+      "total": 3,
       "relevant": 1
     },
     {
@@ -196,7 +196,7 @@
       "token": "commonlit",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 1,
+      "total": 2,
       "relevant": 1
     },
     {
@@ -328,7 +328,7 @@
       "token": "coursera",
       "found_by": "cached",
       "status": "ok",
-      "total": 33,
+      "total": 35,
       "relevant": 1
     },
     {
@@ -350,7 +350,7 @@
       "token": "renaissancelearning-nam",
       "found_by": "cached",
       "status": "ok",
-      "total": 17,
+      "total": 16,
       "relevant": 0
     },
     {
@@ -372,7 +372,7 @@
       "token": "https://careers.mheducation.com",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 87,
+      "total": 84,
       "relevant": 13
     },
     {
@@ -383,7 +383,7 @@
       "token": "hccz.fa.em3.oraclecloud.com|CX_2",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 195,
+      "total": 197,
       "relevant": 2
     },
     {
@@ -448,7 +448,7 @@
       "tier": 2,
       "platform": "workday",
       "token": "urban.wd115.myworkdayjobs.com|urban|Urban-Careers",
-      "found_by": "cached",
+      "found_by": "careers page",
       "status": "fetch failed: HTTP 429",
       "total": 0,
       "relevant": 0
@@ -648,7 +648,7 @@
       "token": "innovatingjustice",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 55,
+      "total": 56,
       "relevant": 1
     },
     {
@@ -681,7 +681,7 @@
       "token": "recidiviz",
       "found_by": "cached",
       "status": "ok",
-      "total": 10,
+      "total": 9,
       "relevant": 4
     },
     {
@@ -769,7 +769,7 @@
       "token": "anthropic",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 630,
+      "total": 637,
       "relevant": 81
     },
     {
@@ -789,7 +789,7 @@
       "tier": 2,
       "platform": "workday",
       "token": "gatesfoundation.wd1.myworkdayjobs.com|gatesfoundation|Gates",
-      "found_by": "cached",
+      "found_by": "careers page",
       "status": "fetch failed: HTTP 429",
       "total": 0,
       "relevant": 0
@@ -901,7 +901,7 @@
       "token": "ebbb9e9f-4b7c-4d22-9984-b930aaf04fa6",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 0,
+      "total": 1,
       "relevant": 0
     },
     {
@@ -1078,7 +1078,7 @@
       "token": "HarvardUniversity",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 368,
+      "total": 367,
       "relevant": 3
     },
     {
@@ -1123,7 +1123,7 @@
       "token": "wd1.myworkdaysite.com|upenn|careers-at-penn",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 316,
+      "total": 312,
       "relevant": 1
     },
     {
@@ -1156,7 +1156,7 @@
       "token": "ecsr.fa.us2.oraclecloud.com|CX_1",
       "found_by": "cached",
       "status": "ok",
-      "total": 119,
+      "total": 118,
       "relevant": 4
     },
     {
@@ -1222,7 +1222,7 @@
       "token": "educationnorthwest",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 0,
+      "total": 1,
       "relevant": 0
     },
     {
@@ -1310,7 +1310,7 @@
       "token": "eppr.fa.us2.oraclecloud.com|CX_2",
       "found_by": "cached",
       "status": "ok",
-      "total": 265,
+      "total": 275,
       "relevant": 5
     },
     {
@@ -1365,7 +1365,7 @@
       "token": "all",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 1675,
+      "total": 1711,
       "relevant": 12
     },
     {
@@ -1597,7 +1597,7 @@
       "token": "careers-nrdc.icims.com",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 23,
+      "total": 22,
       "relevant": 2
     },
     {
@@ -1650,7 +1650,7 @@
       "tier": 2,
       "platform": null,
       "token": null,
-      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x7171cc5699d0>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
+      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x7562350961e0>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
       "status": "no supported platform found",
       "total": 0,
       "relevant": 0
@@ -1663,7 +1663,7 @@
       "token": "via",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 182,
+      "total": 181,
       "relevant": 0
     },
     {
@@ -1761,7 +1761,7 @@
       "platform": "workday",
       "token": "osv-edf.wd5.myworkdayjobs.com|osv-edf|EDF_External_Careers",
       "found_by": "careers page",
-      "status": "fetch failed: HTTP 429",
+      "status": "fetch failed: HTTP 422",
       "total": 0,
       "relevant": 0
     },
@@ -1841,8 +1841,8 @@
     {
       "org": "USAJOBS",
       "status": "ok",
-      "total": 477,
-      "relevant": 86
+      "total": 476,
+      "relevant": 89
     },
     {
       "org": "The Muse",

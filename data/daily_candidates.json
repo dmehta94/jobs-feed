@@ -1,22 +1,64 @@
 {
- "generated_at": "2026-12-01T13:14:33+00:00",
- "screened_at": "2026-12-01T13:14:41+00:00",
- "window_start": "2026-11-24T13:14:41+00:00",
+ "generated_at": "2026-12-01T17:18:13+00:00",
+ "screened_at": "2026-12-01T17:18:21+00:00",
+ "window_start": "2026-11-24T17:18:21+00:00",
  "sources_ok": 97,
  "sources_total": 173,
- "candidate_count": 147,
+ "candidate_count": 149,
  "teaching_lead_count": 0,
- "dropped_count": 79,
+ "dropped_count": 81,
  "dropped_by_reason": {
-  "5+ years required": 24,
+  "5+ years required": 25,
   "advanced degree required": 21,
-  "policing, corrections, intelligence, or military employer or role": 15,
+  "policing, corrections, intelligence, or military employer or role": 16,
   "finance or sales title": 13,
   "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken": 3,
   "pay below the $60K floor": 2,
   "defense contractor": 1
  },
  "candidates": [
+  {
+   "id": "afd63187955e",
+   "org": "Selective Service System",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Program Analyst",
+   "location": "Multiple Locations",
+   "url": "https://www.usajobs.gov:443/job/894708800",
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "first_seen_at": "2026-12-01T17:08:24+00:00",
+   "employment_type": "",
+   "department": "Other Agencies and Independent Organizations",
+   "salary_min": 65271.0,
+   "salary_max": 111087.0,
+   "salary_text": "$65271–$111087 Per Year",
+   "flags": [],
+   "requirements_and_duties": "The incumbent will be responsible for researching, analyzing, planning, evaluating and improving the effectiveness of readiness, performance management, operations, mobilization, alternative service, workload issues and organizational training. Qualifications: At the GS-09 level, you must meet one of the following qualifications: A. Have one year of specialized experience equivalent to at least the GS-07 level. Specialized experience is defined as experience that is in or related to the line of work of this position and has equipped you with the particular knowledge, skills, abilities, and com Have a master's or equivalent graduate degree; or 2 full years of progressively higher-level graduate education leading to such a degree; or LL.B. 6 months of specialized experience and 1 year and 6 months of graduate level education (i.e. Have one year of specialized experience equivalent to at least the GS-09 level. Have a Ph.D. or equivalent doctoral degree; or 3 full years of progressively higher-level graduate education leading to such a degree; or LL.M., if related in one of the following fields political science, business administration, policy management, or business management. 6 months of specialized experience and 2 years and 6 months of graduate level education (i.e. Only experience and education obtained by the closing date of this announcement will be considered.",
+   "description_chars": 4078
+  },
+  {
+   "id": "9dd1178ed1a8",
+   "org": "Selective Service System",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Program Analyst",
+   "location": "Multiple Locations",
+   "url": "https://www.usajobs.gov:443/job/894710800",
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "first_seen_at": "2026-12-01T17:08:24+00:00",
+   "employment_type": "",
+   "department": "Other Agencies and Independent Organizations",
+   "salary_min": 65271.0,
+   "salary_max": 111087.0,
+   "salary_text": "$65271–$111087 Per Year",
+   "flags": [],
+   "requirements_and_duties": "The incumbent will be responsible for researching, analyzing, planning, evaluating and improving the effectiveness of readiness, performance management, operations, mobilization, alternative service, workload issues and organizational training. Qualifications: At the GS-09 level, you must meet one of the following qualifications: A. Have one year of specialized experience equivalent to at least the GS-07 level. Specialized experience is defined as experience that is in or related to the line of work of this position and has equipped you with the particular knowledge, skills, abilities, and competencies to successfully perform the duties of this position. More specifically, this requirement involves experience 1) evaluating the effectiveness and efficiency of business operations to make recommendations for improvement; 2) reviewing invoices or contract payment authorizations to resolve errors and process payments. 3) performing annual inventory audits; OR B. Have a master's or equivalent graduate degree; or 2 full years of progressively higher-level graduate education leading to such a degree; or LL.B. or J.D., if related in one of the following fields political science, business administration, policy management, or business management. (Note: Applicants who select this response must provide transcripts as verification of their education.); OR C. Have a combination of specialized experience and graduate level education as defined above which equals at least 100%. (e.g. 6 months of specialized experience and 1 year and 6 months of graduate level education (i.e. 41 quarter hours or 27 semester hours of education)). (Note: Applicants who select this response must provide transcripts as verification of their education). At the GS-11 level, you must meet one of the following qualifications: A. Have one year of specialized experience equivalent to at least the GS-09 level. Specialized experience is defined as experience that is in or related to the line of work of this position and has equipped you with the particular knowledge, skills, abilities, and competencies to successfully perform the duties of this position. More specifically, this requirement involves experience 1) analyzing program and policy issues and developing recommendations for policy and program improvements; 2) developing budget plans by performing analysis of budget systems, cost standards, cost effectiveness, cost/benefit ratios and/or historical spending; 3) preparing annual inventory for management review; 4) determines training requirements and coordinates all logistics and communications for training sessions; OR B. Have a Ph.D. or equivalent doctoral degree; or 3 full years of progressively higher-level graduate education leading to such a degree; or LL.M., if related in one of the following fields political science, business administration, policy management, or business management. (Note: Applicants who select this response must provide transcripts as verification of their education.); OR C. Have a combination of specialized experience and post-graduate level education as defined above which equals at least 100%. (e.g. 6 months of specialized experience and 2 years and 6 months of graduate level education (i.e. 68 quarter hours or 45 semester hours of education)). (Note: Applicants who select this response must provide transcripts as verification of their education). Applicants must carefully review the information in the \"How You Will Be Evaluated\" section for …",
+   "description_chars": 4428
+  },
   {
    "id": "77cee360fe67",
    "org": "Northwell Health",
@@ -3309,6 +3351,13 @@
    "url": "https://job-boards.greenhouse.io/coursera/jobs/6266564004"
   },
   {
+   "org": "Curriculum Associates",
+   "title": "Senior Benefits Analyst",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://careers.curriculumassociates.com/careers/job/1443154419716"
+  },
+  {
    "org": "Department For The Aging",
    "title": "Administrative Budget Analyst",
    "reason": "finance or sales title",
@@ -3723,6 +3772,12 @@
    "title": "STUDENT TRAINEE (MATHEMATICS AND STATISTICS)",
    "reason": "policing, corrections, intelligence, or military employer or role",
    "url": "https://www.usajobs.gov:443/job/893695100"
+  },
+  {
+   "org": "U.S. Coast Guard",
+   "title": "Education Services Specialist",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/894670700"
   },
   {
    "org": "United States Army Installation Management Command",

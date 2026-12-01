@@ -281,6 +281,11 @@
     "first_seen_at": "2026-11-27T04:17:54+00:00",
     "last_seen": "2026-12-01"
   },
+  "https://careers.curriculumassociates.com/careers/job/1443154419716": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T17:08:24+00:00",
+    "last_seen": "2026-12-01"
+  },
   "https://careers.duolingo.com/jobs/8610345002?gh_jid=8610345002": {
     "first_seen": "2026-10-21",
     "first_seen_at": "2026-10-21T00:00:00+00:00",
@@ -6331,6 +6336,21 @@
   "https://www.usajobs.gov:443/job/894619300": {
     "first_seen": "2026-12-01",
     "first_seen_at": "2026-12-01T10:56:57+00:00",
+    "last_seen": "2026-12-01"
+  },
+  "https://www.usajobs.gov:443/job/894670700": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T17:08:24+00:00",
+    "last_seen": "2026-12-01"
+  },
+  "https://www.usajobs.gov:443/job/894708800": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T17:08:24+00:00",
+    "last_seen": "2026-12-01"
+  },
+  "https://www.usajobs.gov:443/job/894710800": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T17:08:24+00:00",
     "last_seen": "2026-12-01"
   }
 }

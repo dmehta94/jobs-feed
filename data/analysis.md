@@ -1,9 +1,9 @@
 # What the collected postings ask for
 
-Based on 676 postings with descriptions (collection run 2026-12-01T13:14:33+00:00).
+Based on 679 postings with descriptions (collection run 2026-12-01T17:18:13+00:00).
 
-## All postings (676 postings)
-median experience asked: 3 yrs (34% ask 2 or fewer; 229 state a number); median top of pay range: $114,503 (595 list pay); master's or PhD required: 16% (PhD: 11%)
+## All postings (679 postings)
+median experience asked: 3.0 yrs (34% ask 2 or fewer; 230 state a number); median top of pay range: $114,503 (599 list pay); master's or PhD required: 16% (PhD: 11%)
 
 | Mentioned | Share |
 |---|---|
@@ -20,7 +20,7 @@ median experience asked: 3 yrs (34% ask 2 or fewer; 229 state a number); median 
 | Survey methods | 9% |
 | Psychometrics (IRT, validity, reliability) | 9% |
 | Machine learning | 8% |
-| Tableau | 8% |
+| Tableau | 7% |
 | Power BI | 7% |
 | GIS | 7% |
 | K-12 or school experience | 4% |
@@ -34,41 +34,41 @@ median experience asked: 3 yrs (34% ask 2 or fewer; 229 state a number); median 
 | Regression | 2% |
 | Stata | 2% |
 | Snowflake | 2% |
-| Looker | 1% |
 | BigQuery / GCP | 1% |
+| Looker | 1% |
 | SPSS | 1% |
 
 Most postings from: Anthropic (81), Dept Of Health/Mental Hygiene (66), ICF (35), CUNY (24), Office Of The Mayor (24), Department Of Transportation (22), Mathematica (19), Dept Of Environment Protection (16)
 
-## General data analysis (251 postings)
-median experience asked: 3.0 yrs (34% ask 2 or fewer; 86 state a number); median top of pay range: $110,000 (221 list pay); master's or PhD required: 16% (PhD: 9%)
+## General data analysis (253 postings)
+median experience asked: 3 yrs (33% ask 2 or fewer; 87 state a number); median top of pay range: $110,000 (224 list pay); master's or PhD required: 15% (PhD: 9%)
 
 | Mentioned | Share |
 |---|---|
-| Writing / reports | 76% |
+| Writing / reports | 77% |
 | Qualitative methods | 39% |
 | Excel | 30% |
 | AI / LLM tools | 27% |
-| Master's preferred or required | 24% |
-| Data visualization / dashboards | 22% |
+| Master's preferred or required | 25% |
+| Data visualization / dashboards | 21% |
 | SQL | 21% |
 | Python | 14% |
-| Explaining to non-technical audiences | 14% |
-| Power BI | 13% |
-| Tableau | 10% |
+| Explaining to non-technical audiences | 13% |
+| Power BI | 12% |
+| Tableau | 9% |
 | Psychometrics (IRT, validity, reliability) | 7% |
-| R | 7% |
 | Survey methods | 6% |
+| R | 6% |
 | Machine learning | 4% |
 
 Most postings from: Anthropic (31), Dept Of Health/Mental Hygiene (20), ICF (15), Dept Of Environment Protection (9), HR&A Advisors (9), CUNY (8), Department Of Transportation (7), Hra/Dept Of Social Services (7)
 
-## Other (220 postings)
-median experience asked: 3.0 yrs (42% ask 2 or fewer; 64 state a number); median top of pay range: $111,552 (201 list pay); master's or PhD required: 20% (PhD: 15%)
+## Other (221 postings)
+median experience asked: 3.0 yrs (42% ask 2 or fewer; 64 state a number); median top of pay range: $111,552 (202 list pay); master's or PhD required: 20% (PhD: 15%)
 
 | Mentioned | Share |
 |---|---|
-| Writing / reports | 70% |
+| Writing / reports | 69% |
 | Qualitative methods | 33% |
 | Master's preferred or required | 29% |
 | AI / LLM tools | 24% |
@@ -96,8 +96,8 @@ median experience asked: 4.0 yrs (22% ask 2 or fewer; 32 state a number); median
 | AI / LLM tools | 27% |
 | Data visualization / dashboards | 22% |
 | Python | 19% |
-| Excel | 17% |
 | Survey methods | 17% |
+| Excel | 17% |
 | R | 16% |
 | Master's preferred or required | 15% |
 | Psychometrics (IRT, validity, reliability) | 10% |
@@ -114,8 +114,8 @@ median experience asked: 3 yrs (38% ask 2 or fewer; 13 state a number); median t
 
 | Mentioned | Share |
 |---|---|
-| AI / LLM tools | 72% |
 | Python | 72% |
+| AI / LLM tools | 72% |
 | SQL | 56% |
 | Writing / reports | 53% |
 | Machine learning | 50% |
@@ -144,8 +144,8 @@ median experience asked: 3.5 yrs (14% ask 2 or fewer; 14 state a number); median
 | Data visualization / dashboards | 50% |
 | Excel | 29% |
 | Python | 25% |
-| Power BI | 21% |
 | Tableau | 21% |
+| Power BI | 21% |
 | R | 17% |
 | Causal inference / quasi-experimental | 12% |
 | Explaining to non-technical audiences | 12% |
@@ -189,13 +189,13 @@ median experience asked: 2 yrs (67% ask 2 or fewer; 3 state a number); median to
 | AI / LLM tools | 21% |
 | Causal inference / quasi-experimental | 21% |
 | Survey methods | 21% |
-| Master's preferred or required | 21% |
-| SAS | 21% |
-| R | 21% |
 | SQL | 21% |
+| Master's preferred or required | 21% |
+| R | 21% |
+| SAS | 21% |
 | Python | 14% |
-| Longitudinal / panel data | 14% |
 | Excel | 14% |
+| Longitudinal / panel data | 14% |
 | Regression | 7% |
 | Experiments / RCTs | 7% |
 
@@ -207,18 +207,18 @@ median experience asked: 5 yrs (0% ask 2 or fewer; 1 state a number); median top
 | Mentioned | Share |
 |---|---|
 | Writing / reports | 100% |
-| Psychometrics (IRT, validity, reliability) | 60% |
 | R | 60% |
+| Psychometrics (IRT, validity, reliability) | 60% |
 | Data visualization / dashboards | 60% |
 | Python | 40% |
-| Master's preferred or required | 40% |
 | Survey methods | 40% |
+| Master's preferred or required | 40% |
 | Qualitative methods | 20% |
 | AI / LLM tools | 20% |
 | Power BI | 20% |
-| K-12 or school experience | 20% |
-| Looker | 20% |
 | SQL | 20% |
+| Looker | 20% |
+| K-12 or school experience | 20% |
 | Administrative data | 20% |
 | Explaining to non-technical audiences | 20% |
 
@@ -231,11 +231,11 @@ median experience asked: 7 yrs (0% ask 2 or fewer; 1 state a number); median top
 |---|---|
 | Writing / reports | 75% |
 | Survey methods | 50% |
-| Master's preferred or required | 25% |
-| Data visualization / dashboards | 25% |
 | Qualitative methods | 25% |
 | Tableau | 25% |
 | SQL | 25% |
+| Master's preferred or required | 25% |
+| Data visualization / dashboards | 25% |
 | AI / LLM tools | 25% |
 | Excel | 25% |
 
@@ -246,8 +246,8 @@ median experience asked: 3.5 yrs (50% ask 2 or fewer; 2 state a number); median 
 
 | Mentioned | Share |
 |---|---|
-| AI / LLM tools | 67% |
 | Python | 67% |
+| AI / LLM tools | 67% |
 | Psychometrics (IRT, validity, reliability) | 67% |
 | Writing / reports | 33% |
 | Machine learning | 33% |
