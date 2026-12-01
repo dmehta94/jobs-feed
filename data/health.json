@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T11:04:45+00:00",
+  "generated_at": "2026-12-01T13:14:33+00:00",
   "sources": [
     {
       "org": "Zearn",
@@ -383,7 +383,7 @@
       "token": "hccz.fa.em3.oraclecloud.com|CX_2",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 194,
+      "total": 195,
       "relevant": 2
     },
     {
@@ -449,8 +449,8 @@
       "platform": "workday",
       "token": "urban.wd115.myworkdayjobs.com|urban|Urban-Careers",
       "found_by": "cached",
-      "status": "ok",
-      "total": 6,
+      "status": "fetch failed: HTTP 429",
+      "total": 0,
       "relevant": 0
     },
     {
@@ -769,7 +769,7 @@
       "token": "anthropic",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 631,
+      "total": 630,
       "relevant": 81
     },
     {
@@ -789,9 +789,9 @@
       "tier": 2,
       "platform": "workday",
       "token": "gatesfoundation.wd1.myworkdayjobs.com|gatesfoundation|Gates",
-      "found_by": "careers page",
-      "status": "ok",
-      "total": 29,
+      "found_by": "cached",
+      "status": "fetch failed: HTTP 429",
+      "total": 0,
       "relevant": 0
     },
     {
@@ -1310,8 +1310,8 @@
       "token": "eppr.fa.us2.oraclecloud.com|CX_2",
       "found_by": "cached",
       "status": "ok",
-      "total": 264,
-      "relevant": 4
+      "total": 265,
+      "relevant": 5
     },
     {
       "org": "NewYork-Presbyterian",
@@ -1650,7 +1650,7 @@
       "tier": 2,
       "platform": null,
       "token": null,
-      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x75f531e04c50>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
+      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x7171cc5699d0>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
       "status": "no supported platform found",
       "total": 0,
       "relevant": 0
@@ -1663,7 +1663,7 @@
       "token": "via",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 180,
+      "total": 182,
       "relevant": 0
     },
     {
@@ -1727,7 +1727,7 @@
       "tier": 2,
       "platform": "csod",
       "token": "arizona|4",
-      "found_by": "careers page",
+      "found_by": "cached",
       "status": "ok",
       "total": 421,
       "relevant": 2
@@ -1833,8 +1833,10 @@
     },
     {
       "org": "NYC Jobs (NYC Open Data)",
-      "status": "fetch failed: HTTP 503",
-      "carried_over": 253
+      "category": "NYC Government",
+      "status": "ok",
+      "total": 1377,
+      "relevant": 253
     },
     {
       "org": "USAJOBS",
