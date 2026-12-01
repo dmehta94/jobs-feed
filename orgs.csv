@@ -165,3 +165,12 @@ We the Action,Civic Tech,2,https://wetheaction.org/,,,"Added from the recommende
 Legal Advocates for Safe Science and Technology (LASST),AI & Tech,2,https://lasst.org/,,,"Added from the recommender, 2026-11-30; posts on Idealist"
 AI Now Institute,AI & Tech,2,https://ainowinstitute.org/careers,,,"Added from the recommender, 2026-11-30; postings are PDF job descriptions"
 NYU Public Safety Lab,Research & Policy,2,https://publicsafetylab.org/,,,"Added from the recommender, 2026-11-30; staff roles may also post on NYU's iCIMS board, already collected"
+The New York Times,News and media,2,https://www.nytco.com/careers/,greenhouse,thenewyorktimes,"Newsroom data, graphics, investigations, research, and audience-insights roles are the priority; advertising, marketing analytics, and subscription-growth roles are flagged for the serves-capital filter"
+ProPublica,News and media,2,https://www.propublica.org/jobs/,greenhouse,propublica,"Nonprofit investigative newsroom; data, news apps, and research teams"
+THE CITY,News and media,2,https://www.thecity.nyc/jobs-internships-opportunties-at-the-city/,,,"NYC nonprofit newsroom; careers page lists roles only when open and names no applicant system (past roles applied by email), so the platform is left to detection"
+"New York Public Radio (WNYC, Gothamist)",News and media,2,https://www.nypublicradio.org/job-openings/,jobvite,newyork-public-radio,One employer for WNYC and Gothamist
+NPR,News and media,2,https://www.npr.org/careers,greenhouse,nationalpublicradioinc,DC and NYC offices; many remote-permitted roles
+The Marshall Project,News and media,2,https://www.themarshallproject.org/jobs,greenhouse,themarshallproject,Nonprofit criminal justice newsroom; data team
+The Markup (CalMatters),News and media,2,https://calmatters.org/about/jobs/,jazzhr,calmatters,"The Markup merged into CalMatters in 2024; hiring runs through CalMatters, so most roles are California-based"
+The Guardian US,News and media,2,https://workwithus.theguardian.com/job-search,,,"Global careers site lists postings as its own pages under nested paths, which no current reader handles; left to detection until one is added"
+Reuters,News and media,2,https://www.thomsonreuters.com/en/careers.html,workday,thomsonreuters.wd5.myworkdayjobs.com|thomsonreuters|External_Career_Site,Wire service. Read from Thomson Reuters' Workday site; the screen keeps only Reuters News roles and drops Thomson Reuters corporate and financial-data roles

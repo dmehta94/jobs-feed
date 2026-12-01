@@ -58,6 +58,30 @@ EXPERIENCE_ROUTE = re.compile(
     r"equivalent combination|specialized experience|or (?:a )?bachelor'?s degree (?:and|plus|with)|"
     r"bachelor'?s degree (?:and|plus|with) \w+ years?|or equivalent (?:work )?experience|"
     r"qualify based on)", re.I)
+# News and media. Advertising, ad sales, marketing analytics, and subscription-growth roles are flagged for the
+# "serves capital" hard filter rather than dropped; the reader decides. Newsroom data, graphics, investigations,
+# research, and audience-insights roles are the priority and get a note saying so.
+NEWS_CATEGORY = "News and media"
+SERVES_CAPITAL_ROLE = re.compile(
+    r"\b(advertis\w*|ad (?:sales|ops|operations|tech|products?|revenue)|adtech|programmatic|sponsor\w*|"
+    r"brand (?:partnerships?|studio)|marketing|subscri\w*|growth|monetiz\w*|paywall|retention|"
+    r"(?:customer|subscriber|reader) acquisition|conversion|lifecycle|crm)\b", re.I)
+NEWSROOM_PRIORITY_ROLE = re.compile(
+    r"\b(newsroom|data (?:journalis\w*|reporter|editor|desk|team)|graphics?|visual\w*|investigat\w*|research\w*|"
+    r"audience insights?|news ?apps?|editorial)\b", re.I)
+# Reuters is read from Thomson Reuters' Workday site, which also lists TR's corporate and financial-data roles.
+# Only Reuters News roles stay: the title names Reuters (not Thomson Reuters), or the description carries the
+# Reuters News boilerplate. A posting whose description hasn't been read yet passes with a flag.
+REUTERS_ORG = re.compile(r"^\W*reuters\b", re.I)
+REUTERS_NEWS = re.compile(r"(reuters,? part of thomson reuters|about reuters news|\breuters news\b|"
+                          r"reuters (?:newsroom|journalis\w*|graphics|bureau))", re.I)
+REUTERS_IN_TITLE = re.compile(r"(?<!thomson )\breuters\b", re.I)
+
+
+def _reuters_news(job):
+    return bool(REUTERS_IN_TITLE.search(job.get("title") or "") or REUTERS_NEWS.search(job.get("description") or ""))
+
+
 EXCLUDED_PLACE = re.compile(r"\b(bronx|staten island|jersey city|hoboken)\b", re.I)
 
 # Section headings inside descriptions (they arrive as one line, e.g. "Responsibilities: ...").
@@ -109,6 +133,8 @@ def drop_reason(job):
         return "frontier AI or big-tech AI employer", None
     if CHARTER.search(org) or CHARTER.search(title):
         return "charter or private school", None
+    if REUTERS_ORG.search(org) and desc and not _reuters_news(job):
+        return "Thomson Reuters role outside Reuters News", None
     if FINANCE_SALES_TITLE.search(title):
         return "finance or sales title", None
     if not job.get("remote"):
@@ -135,6 +161,14 @@ def flags(job):
         out.append(f"{job.get('advanced_degree_required') or 'PhD'} named, but the posting also offers an experience route; check")
     if re.search(r"deepmind", job.get("org") or "", re.I):
         out.append("DeepMind: check it isn't a Gemini or product role")
+    if job.get("category") == NEWS_CATEGORY:
+        role = " ".join([job.get("title") or "", job.get("department") or ""])
+        if SERVES_CAPITAL_ROLE.search(role):
+            out.append("News and media: advertising, marketing, or subscription-growth role; check the 'serves capital' hard filter")
+        elif NEWSROOM_PRIORITY_ROLE.search(role):
+            out.append("News and media: newsroom data, graphics, investigations, research, or audience-insights role (priority)")
+    if REUTERS_ORG.search(job.get("org") or "") and not job.get("description") and not _reuters_news(job):
+        out.append("Reuters: description not read; check it's a Reuters News role, not Thomson Reuters corporate or financial products")
     places = _places(job.get("location"))
     if not job.get("remote") and not places:
         out.append("worksite not stated")
