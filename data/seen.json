@@ -390,6 +390,11 @@
     "first_seen_at": "2026-11-26T17:48:06+00:00",
     "last_seen": "2026-12-01"
   },
+  "https://city-report-inc.breezy.hr/p/78f4124f8f8c-senior-editor-accountability-and-investigations": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
+  },
   "https://cityjobs.nyc.gov/jobs?q=715360": {
     "first_seen": "2026-10-21",
     "last_seen": "2026-11-02"
@@ -2636,6 +2641,11 @@
     "first_seen": "2026-11-23",
     "last_seen": "2026-11-23"
   },
+  "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/204617": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
+  },
   "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/205348": {
     "first_seen": "2026-12-01",
     "first_seen_at": "2026-12-01T13:05:12+00:00",
@@ -3775,6 +3785,26 @@
     "first_seen": "2026-10-21",
     "last_seen": "2026-10-26"
   },
+  "https://job-boards.greenhouse.io/nationalpublicradioinc/jobs/4753509005": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
+  },
+  "https://job-boards.greenhouse.io/nationalpublicradioinc/jobs/4754341005": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
+  },
+  "https://job-boards.greenhouse.io/nationalpublicradioinc/jobs/4754362005": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
+  },
+  "https://job-boards.greenhouse.io/nationalpublicradioinc/jobs/4754364005": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
+  },
   "https://job-boards.greenhouse.io/navapbc/jobs/4140877009": {
     "first_seen": "2026-10-21",
     "first_seen_at": "2026-10-21T00:00:00+00:00",
@@ -3812,6 +3842,11 @@
   "https://job-boards.greenhouse.io/newsela/jobs/8211995": {
     "first_seen": "2026-10-21",
     "last_seen": "2026-10-22"
+  },
+  "https://job-boards.greenhouse.io/propublica/jobs/4617572006": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
   },
   "https://job-boards.greenhouse.io/recidiviz/jobs/4657637006": {
     "first_seen": "2026-10-21",
@@ -3870,6 +3905,81 @@
   "https://job-boards.greenhouse.io/teachinglab/jobs/4452316009": {
     "first_seen": "2026-10-21",
     "last_seen": "2026-10-26"
+  },
+  "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4724759005": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
+  },
+  "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4725675005": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
+  },
+  "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4732855005": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
+  },
+  "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4736642005": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
+  },
+  "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4737120005": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
+  },
+  "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4737730005": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
+  },
+  "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4739489005": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
+  },
+  "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4739857005": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
+  },
+  "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4747045005": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
+  },
+  "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4747130005": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
+  },
+  "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4747574005": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
+  },
+  "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4750339005": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
+  },
+  "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4751531005": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
+  },
+  "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4751818005": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
+  },
+  "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4759164005": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
   },
   "https://job-boards.greenhouse.io/udacity/jobs/8296664002": {
     "first_seen": "2026-11-27",
@@ -4219,6 +4329,16 @@
     "first_seen_at": "2026-12-01T10:56:57+00:00",
     "last_seen": "2026-12-01"
   },
+  "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=229862": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
+  },
+  "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=229866": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
+  },
   "https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Evaluation-and-Research-Scientist_JR34533": {
     "first_seen": "2026-10-22",
     "last_seen": "2026-11-09"
@@ -4460,6 +4580,11 @@
     "first_seen": "2026-11-16",
     "first_seen_at": "2026-11-16T00:00:00+00:00",
     "last_seen": "2026-11-26"
+  },
+  "https://www.edtech.com/jobs/billing-operations-analyst-15673": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
   },
   "https://www.edtech.com/jobs/business-data-analyst-i-16599": {
     "first_seen": "2026-11-23",
@@ -5054,6 +5179,11 @@
     "first_seen_at": "2026-11-09T00:00:00+00:00",
     "last_seen": "2026-12-01"
   },
+  "https://www.usajobs.gov:443/job/852882500": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
+  },
   "https://www.usajobs.gov:443/job/853082300": {
     "first_seen": "2026-11-09",
     "first_seen_at": "2026-11-09T00:00:00+00:00",
@@ -5062,6 +5192,11 @@
   "https://www.usajobs.gov:443/job/853124700": {
     "first_seen": "2026-11-09",
     "first_seen_at": "2026-11-09T00:00:00+00:00",
+    "last_seen": "2026-12-01"
+  },
+  "https://www.usajobs.gov:443/job/855224900": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
     "last_seen": "2026-12-01"
   },
   "https://www.usajobs.gov:443/job/868120600": {
@@ -5082,6 +5217,21 @@
   "https://www.usajobs.gov:443/job/880073000": {
     "first_seen": "2026-10-30",
     "first_seen_at": "2026-10-30T00:00:00+00:00",
+    "last_seen": "2026-12-01"
+  },
+  "https://www.usajobs.gov:443/job/880675100": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
+  },
+  "https://www.usajobs.gov:443/job/880693100": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
+  },
+  "https://www.usajobs.gov:443/job/881333900": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
     "last_seen": "2026-12-01"
   },
   "https://www.usajobs.gov:443/job/885970400": {
@@ -5202,6 +5352,11 @@
   "https://www.usajobs.gov:443/job/890266000": {
     "first_seen": "2026-10-30",
     "last_seen": "2026-11-02"
+  },
+  "https://www.usajobs.gov:443/job/890326200": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
   },
   "https://www.usajobs.gov:443/job/890346100": {
     "first_seen": "2026-10-30",
@@ -5678,6 +5833,11 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-16"
   },
+  "https://www.usajobs.gov:443/job/892346800": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
+  },
   "https://www.usajobs.gov:443/job/892383100": {
     "first_seen": "2026-11-16",
     "first_seen_at": "2026-11-16T00:00:00+00:00",
@@ -5882,6 +6042,16 @@
     "first_seen_at": "2026-11-23T00:00:00+00:00",
     "last_seen": "2026-12-01"
   },
+  "https://www.usajobs.gov:443/job/893182800": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
+  },
+  "https://www.usajobs.gov:443/job/893183700": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
+  },
   "https://www.usajobs.gov:443/job/893229500": {
     "first_seen": "2026-11-23",
     "last_seen": "2026-11-23"
@@ -5968,6 +6138,11 @@
     "first_seen": "2026-11-23",
     "last_seen": "2026-11-23"
   },
+  "https://www.usajobs.gov:443/job/893448100": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
+  },
   "https://www.usajobs.gov:443/job/893450800": {
     "first_seen": "2026-11-23",
     "last_seen": "2026-11-23"
@@ -5975,6 +6150,11 @@
   "https://www.usajobs.gov:443/job/893454500": {
     "first_seen": "2026-11-23",
     "first_seen_at": "2026-11-23T00:00:00+00:00",
+    "last_seen": "2026-12-01"
+  },
+  "https://www.usajobs.gov:443/job/893466300": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
     "last_seen": "2026-12-01"
   },
   "https://www.usajobs.gov:443/job/893475300": {
@@ -6065,6 +6245,11 @@
     "first_seen_at": "2026-11-23T00:00:00+00:00",
     "last_seen": "2026-11-30"
   },
+  "https://www.usajobs.gov:443/job/893735300": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
+  },
   "https://www.usajobs.gov:443/job/893761700": {
     "first_seen": "2026-11-30",
     "first_seen_at": "2026-11-30T16:55:58+00:00",
@@ -6083,6 +6268,11 @@
     "first_seen_at": "2026-11-23T00:00:00+00:00",
     "last_seen": "2026-11-30"
   },
+  "https://www.usajobs.gov:443/job/893811900": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
+  },
   "https://www.usajobs.gov:443/job/893820100": {
     "first_seen": "2026-11-23",
     "first_seen_at": "2026-11-23T00:00:00+00:00",
@@ -6092,6 +6282,11 @@
     "first_seen": "2026-11-23",
     "first_seen_at": "2026-11-23T00:00:00+00:00",
     "last_seen": "2026-11-30"
+  },
+  "https://www.usajobs.gov:443/job/893828700": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
   },
   "https://www.usajobs.gov:443/job/893864700": {
     "first_seen": "2026-11-23",
@@ -6123,9 +6318,19 @@
     "first_seen_at": "2026-11-26T17:48:06+00:00",
     "last_seen": "2026-12-01"
   },
+  "https://www.usajobs.gov:443/job/893929300": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
+  },
   "https://www.usajobs.gov:443/job/893929800": {
     "first_seen": "2026-11-26",
     "first_seen_at": "2026-11-26T17:48:06+00:00",
+    "last_seen": "2026-12-01"
+  },
+  "https://www.usajobs.gov:443/job/893931900": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
     "last_seen": "2026-12-01"
   },
   "https://www.usajobs.gov:443/job/893936000": {
@@ -6148,6 +6353,11 @@
     "first_seen_at": "2026-11-26T17:48:06+00:00",
     "last_seen": "2026-12-01"
   },
+  "https://www.usajobs.gov:443/job/893974800": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
+  },
   "https://www.usajobs.gov:443/job/893983700": {
     "first_seen": "2026-11-28",
     "first_seen_at": "2026-11-28T14:13:37+00:00",
@@ -6158,6 +6368,11 @@
     "first_seen_at": "2026-11-26T17:48:06+00:00",
     "last_seen": "2026-12-01"
   },
+  "https://www.usajobs.gov:443/job/894004400": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
+  },
   "https://www.usajobs.gov:443/job/894015300": {
     "first_seen": "2026-11-26",
     "first_seen_at": "2026-11-26T17:48:06+00:00",
@@ -6166,6 +6381,11 @@
   "https://www.usajobs.gov:443/job/894018000": {
     "first_seen": "2026-11-26",
     "first_seen_at": "2026-11-26T17:48:06+00:00",
+    "last_seen": "2026-12-01"
+  },
+  "https://www.usajobs.gov:443/job/894019100": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
     "last_seen": "2026-12-01"
   },
   "https://www.usajobs.gov:443/job/894054900": {
@@ -6203,6 +6423,11 @@
     "first_seen_at": "2026-11-26T17:48:06+00:00",
     "last_seen": "2026-12-01"
   },
+  "https://www.usajobs.gov:443/job/894160900": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
+  },
   "https://www.usajobs.gov:443/job/894174100": {
     "first_seen": "2026-11-26",
     "first_seen_at": "2026-11-26T17:48:06+00:00",
@@ -6216,6 +6441,16 @@
   "https://www.usajobs.gov:443/job/894194700": {
     "first_seen": "2026-11-30",
     "first_seen_at": "2026-11-30T16:55:58+00:00",
+    "last_seen": "2026-12-01"
+  },
+  "https://www.usajobs.gov:443/job/894203900": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
+  },
+  "https://www.usajobs.gov:443/job/894213500": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
     "last_seen": "2026-12-01"
   },
   "https://www.usajobs.gov:443/job/894220100": {
@@ -6241,6 +6476,16 @@
   "https://www.usajobs.gov:443/job/894274000": {
     "first_seen": "2026-12-01",
     "first_seen_at": "2026-12-01T10:56:57+00:00",
+    "last_seen": "2026-12-01"
+  },
+  "https://www.usajobs.gov:443/job/894280700": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
+  },
+  "https://www.usajobs.gov:443/job/894284600": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
     "last_seen": "2026-12-01"
   },
   "https://www.usajobs.gov:443/job/894286100": {
@@ -6273,9 +6518,44 @@
     "first_seen_at": "2026-11-27T15:06:12+00:00",
     "last_seen": "2026-12-01"
   },
+  "https://www.usajobs.gov:443/job/894358200": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
+  },
+  "https://www.usajobs.gov:443/job/894366300": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
+  },
+  "https://www.usajobs.gov:443/job/894367900": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
+  },
+  "https://www.usajobs.gov:443/job/894389300": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
+  },
+  "https://www.usajobs.gov:443/job/894406100": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
+  },
+  "https://www.usajobs.gov:443/job/894411200": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
+  },
   "https://www.usajobs.gov:443/job/894414300": {
     "first_seen": "2026-11-30",
     "first_seen_at": "2026-11-30T16:55:58+00:00",
+    "last_seen": "2026-12-01"
+  },
+  "https://www.usajobs.gov:443/job/894418600": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
     "last_seen": "2026-12-01"
   },
   "https://www.usajobs.gov:443/job/894422000": {
@@ -6293,6 +6573,16 @@
     "first_seen_at": "2026-11-28T03:55:56+00:00",
     "last_seen": "2026-12-01"
   },
+  "https://www.usajobs.gov:443/job/894460300": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
+  },
+  "https://www.usajobs.gov:443/job/894460700": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
+  },
   "https://www.usajobs.gov:443/job/894467900": {
     "first_seen": "2026-11-30",
     "first_seen_at": "2026-11-30T16:55:58+00:00",
@@ -6303,9 +6593,24 @@
     "first_seen_at": "2026-11-30T16:55:58+00:00",
     "last_seen": "2026-12-01"
   },
+  "https://www.usajobs.gov:443/job/894490800": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
+  },
   "https://www.usajobs.gov:443/job/894519700": {
     "first_seen": "2026-11-30",
     "first_seen_at": "2026-11-30T16:55:58+00:00",
+    "last_seen": "2026-12-01"
+  },
+  "https://www.usajobs.gov:443/job/894528700": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
+  },
+  "https://www.usajobs.gov:443/job/894532900": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
     "last_seen": "2026-12-01"
   },
   "https://www.usajobs.gov:443/job/894538900": {
@@ -6323,6 +6628,11 @@
     "first_seen_at": "2026-12-01T10:56:57+00:00",
     "last_seen": "2026-12-01"
   },
+  "https://www.usajobs.gov:443/job/894569200": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
+    "last_seen": "2026-12-01"
+  },
   "https://www.usajobs.gov:443/job/894578600": {
     "first_seen": "2026-12-01",
     "first_seen_at": "2026-12-01T10:56:57+00:00",
@@ -6336,6 +6646,11 @@
   "https://www.usajobs.gov:443/job/894619300": {
     "first_seen": "2026-12-01",
     "first_seen_at": "2026-12-01T10:56:57+00:00",
+    "last_seen": "2026-12-01"
+  },
+  "https://www.usajobs.gov:443/job/894624000": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T18:03:33+00:00",
     "last_seen": "2026-12-01"
   },
   "https://www.usajobs.gov:443/job/894670700": {

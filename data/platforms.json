@@ -143,6 +143,10 @@
     "platform": "trakstar",
     "token": "educationnorthwest"
   },
+  "Education Week (Editorial Projects in Education)": {
+    "platform": "paycor",
+    "token": "8a7883c691e3132e01921f902a632cb4"
+  },
   "Figma": {
     "platform": "greenhouse",
     "token": "figma"
@@ -150,6 +154,10 @@
   "Great Minds": {
     "platform": "greenhouse",
     "token": "greatminds"
+  },
+  "Grist": {
+    "platform": "greenhouse",
+    "token": "grist"
   },
   "HR&A Advisors": {
     "platform": "jazzhr",
@@ -170,6 +178,10 @@
   "J-PAL North America": {
     "platform": "bamboohr",
     "token": "precisiondev"
+  },
+  "KFF": {
+    "platform": "bamboohr",
+    "token": "kff"
   },
   "Khan Academy": {
     "platform": "greenhouse",
@@ -203,6 +215,10 @@
     "platform": "pageup",
     "token": "https://careers.norc.org/en-us"
   },
+  "NPR": {
+    "platform": "greenhouse",
+    "token": "nationalpublicradioinc"
+  },
   "NYN Jobs": {
     "platform": "jobboard_rss",
     "token": "jobs.nynmedia.com"
@@ -231,6 +247,10 @@
     "platform": "greenhouse",
     "token": "centralofficecareers"
   },
+  "New York Public Radio (WNYC, Gothamist)": {
+    "platform": "jobvite",
+    "token": "newyork-public-radio"
+  },
   "Newsela": {
     "platform": "greenhouse",
     "token": "newsela"
@@ -258,6 +278,10 @@
   "Pearson": {
     "platform": "oracle",
     "token": "hccz.fa.em3.oraclecloud.com|CX_2"
+  },
+  "ProPublica": {
+    "platform": "greenhouse",
+    "token": "propublica"
   },
   "Project Evident": {
     "platform": "jazzhr",
@@ -319,6 +343,10 @@
     "platform": "statejobsny",
     "token": "all"
   },
+  "THE CITY": {
+    "platform": "breezy",
+    "token": "city-report-inc"
+  },
   "Teaching Lab": {
     "platform": "greenhouse",
     "token": "teachinglab"
@@ -326,6 +354,18 @@
   "The Education Trust": {
     "platform": "adp",
     "token": "9e2312b5-b5bd-498a-975d-1e1c12aead82|9200770504427_3"
+  },
+  "The Markup (CalMatters)": {
+    "platform": "jazzhr",
+    "token": "calmatters"
+  },
+  "The Marshall Project": {
+    "platform": "greenhouse",
+    "token": "themarshallproject"
+  },
+  "The New York Times": {
+    "platform": "greenhouse",
+    "token": "thenewyorktimes"
   },
   "The University of Arizona": {
     "platform": "csod",

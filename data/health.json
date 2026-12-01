@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T17:18:13+00:00",
+  "generated_at": "2026-12-01T18:12:25+00:00",
   "sources": [
     {
       "org": "Zearn",
@@ -328,7 +328,7 @@
       "token": "coursera",
       "found_by": "cached",
       "status": "ok",
-      "total": 35,
+      "total": 34,
       "relevant": 1
     },
     {
@@ -769,7 +769,7 @@
       "token": "anthropic",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 637,
+      "total": 640,
       "relevant": 81
     },
     {
@@ -1310,8 +1310,8 @@
       "token": "eppr.fa.us2.oraclecloud.com|CX_2",
       "found_by": "cached",
       "status": "ok",
-      "total": 275,
-      "relevant": 5
+      "total": 283,
+      "relevant": 6
     },
     {
       "org": "NewYork-Presbyterian",
@@ -1365,8 +1365,8 @@
       "token": "all",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 1711,
-      "relevant": 12
+      "total": 1718,
+      "relevant": 14
     },
     {
       "org": "CUNY (cuny.jobs)",
@@ -1650,7 +1650,7 @@
       "tier": 2,
       "platform": null,
       "token": null,
-      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x7562350961e0>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
+      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x7cabadd47bc0>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
       "status": "no supported platform found",
       "total": 0,
       "relevant": 0
@@ -1696,7 +1696,7 @@
       "token": "careers-pnnl.icims.com",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 49,
+      "total": 50,
       "relevant": 7
     },
     {
@@ -1761,7 +1761,7 @@
       "platform": "workday",
       "token": "osv-edf.wd5.myworkdayjobs.com|osv-edf|EDF_External_Careers",
       "found_by": "careers page",
-      "status": "fetch failed: HTTP 422",
+      "status": "fetch failed: HTTP 429",
       "total": 0,
       "relevant": 0
     },
@@ -1832,6 +1832,149 @@
       "relevant": 0
     },
     {
+      "org": "The New York Times",
+      "category": "News and media",
+      "tier": 2,
+      "platform": "greenhouse",
+      "token": "thenewyorktimes",
+      "found_by": "orgs.csv",
+      "status": "ok",
+      "total": 119,
+      "relevant": 15
+    },
+    {
+      "org": "ProPublica",
+      "category": "News and media",
+      "tier": 2,
+      "platform": "greenhouse",
+      "token": "propublica",
+      "found_by": "orgs.csv",
+      "status": "ok",
+      "total": 3,
+      "relevant": 1
+    },
+    {
+      "org": "THE CITY",
+      "category": "News and media",
+      "tier": 2,
+      "platform": "breezy",
+      "token": "city-report-inc",
+      "found_by": "careers page",
+      "status": "ok",
+      "total": 2,
+      "relevant": 1
+    },
+    {
+      "org": "New York Public Radio (WNYC, Gothamist)",
+      "category": "News and media",
+      "tier": 2,
+      "platform": "jobvite",
+      "token": "newyork-public-radio",
+      "found_by": "orgs.csv",
+      "status": "ok",
+      "total": 5,
+      "relevant": 0
+    },
+    {
+      "org": "NPR",
+      "category": "News and media",
+      "tier": 2,
+      "platform": "greenhouse",
+      "token": "nationalpublicradioinc",
+      "found_by": "orgs.csv",
+      "status": "ok",
+      "total": 18,
+      "relevant": 4
+    },
+    {
+      "org": "The Marshall Project",
+      "category": "News and media",
+      "tier": 2,
+      "platform": "greenhouse",
+      "token": "themarshallproject",
+      "found_by": "orgs.csv",
+      "status": "ok",
+      "total": 0,
+      "relevant": 0
+    },
+    {
+      "org": "The Markup (CalMatters)",
+      "category": "News and media",
+      "tier": 2,
+      "platform": "jazzhr",
+      "token": "calmatters",
+      "found_by": "orgs.csv",
+      "status": "ok",
+      "total": 0,
+      "relevant": 0
+    },
+    {
+      "org": "The Guardian US",
+      "category": "News and media",
+      "tier": 2,
+      "platform": "oracle",
+      "token": "saasfaprod1.fa.ocs.oraclecloud.com|CX_1",
+      "found_by": "careers page",
+      "status": "fetch failed: HTTP 503",
+      "total": 0,
+      "relevant": 0
+    },
+    {
+      "org": "Reuters",
+      "category": "News and media",
+      "tier": 2,
+      "platform": "workday",
+      "token": "thomsonreuters.wd5.myworkdayjobs.com|thomsonreuters|External_Career_Site",
+      "found_by": "orgs.csv",
+      "status": "fetch failed: HTTP 429",
+      "total": 0,
+      "relevant": 0
+    },
+    {
+      "org": "Law360",
+      "category": "News and media",
+      "tier": 2,
+      "platform": "workday",
+      "token": "relx.wd3.myworkdayjobs.com|relx|Law360",
+      "found_by": "orgs.csv",
+      "status": "fetch failed: HTTP 429",
+      "total": 0,
+      "relevant": 0
+    },
+    {
+      "org": "Grist",
+      "category": "News and media",
+      "tier": 2,
+      "platform": "greenhouse",
+      "token": "grist",
+      "found_by": "orgs.csv",
+      "status": "ok",
+      "total": 1,
+      "relevant": 0
+    },
+    {
+      "org": "KFF",
+      "category": "Research & Policy",
+      "tier": 2,
+      "platform": "bamboohr",
+      "token": "kff",
+      "found_by": "orgs.csv",
+      "status": "ok",
+      "total": 0,
+      "relevant": 0
+    },
+    {
+      "org": "Education Week (Editorial Projects in Education)",
+      "category": "Education",
+      "tier": 2,
+      "platform": "paycor",
+      "token": "8a7883c691e3132e01921f902a632cb4",
+      "found_by": "orgs.csv",
+      "status": "ok",
+      "total": 3,
+      "relevant": 0
+    },
+    {
       "org": "NYC Jobs (NYC Open Data)",
       "category": "NYC Government",
       "status": "ok",
@@ -1841,8 +1984,8 @@
     {
       "org": "USAJOBS",
       "status": "ok",
-      "total": 476,
-      "relevant": 89
+      "total": 587,
+      "relevant": 127
     },
     {
       "org": "The Muse",
@@ -1866,7 +2009,7 @@
       "category": "Discovered",
       "status": "ok",
       "total": 120,
-      "relevant": 21
+      "relevant": 22
     },
     {
       "org": "HigherEdJobs",
