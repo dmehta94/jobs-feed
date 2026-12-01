@@ -6,6 +6,8 @@ education focus, and seniority so the weekly email can show a short ranked list.
 """
 import re
 
+from .text import BRIDGE_TRIAL_TITLE
+
 # Titles that read as senior but are early-career in research organizations.
 NOT_SENIOR = re.compile(r"\b(?:senior research (?:assistant|associate i?\b)|(?:research )?data manager\b)", re.I)
 SENIOR = re.compile(
@@ -88,7 +90,16 @@ def title_gate(title):
 
 def title_priority(title):
     """0 for titles worth showing, 1 for the rest; used to spend detail-page reads where they matter."""
-    return 0 if title_gate(title) is None else 1
+    if title_gate(title) is None:
+        return 0
+    # TRIAL until Dec 22, 2026 (see text.BRIDGE_TRIAL_TERMS): trial titles such as "Operations Analyst" or
+    # "Reporting Specialist" get their descriptions read too, so pay, years, and degrees can be screened. A senior
+    # title, or an off-target word outside the trial phrase ("Operations Analyst, Finance"), still ranks low.
+    title = title or ""
+    rest = BRIDGE_TRIAL_TITLE.sub(" ", title)
+    if rest != title and not (SENIOR.search(title) and not NOT_SENIOR.search(title)) and not OFF_TARGET.search(rest):
+        return 0
+    return 1
 
 
 def score(job):

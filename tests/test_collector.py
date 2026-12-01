@@ -788,3 +788,31 @@ def test_paycor_reader_keeps_a_posting_whose_page_fails(fake):
     fake({r"CareerHome\.action": (FIX / "paycor_list.html").read_text(), r"JobIntroduction\.action": None})
     jobs = sources_extra.fetch_paycor(PAYCOR_ID)
     assert len(jobs) == 3 and jobs[0]["location"] == "" and jobs[0]["_detail"][0] == "page"
+
+
+# ---------- TRIAL: data-handling bridge titles, Dec 1 to Dec 22, 2026 ----------
+
+def test_bridge_trial_titles_pass_the_title_filter_and_get_read():
+    from collector.fit import title_priority
+    from collector.text import BRIDGE_TRIAL_TERMS
+    for term in BRIDGE_TRIAL_TERMS:
+        assert title_is_relevant(term.title()), term
+        assert title_priority(term.title()) == 0, term
+    assert title_priority("Senior Operations Analyst") == 1
+    assert title_priority("Operations Analyst, Finance") == 1
+
+
+def test_bridge_trial_terms_are_searched():
+    from collector.text import BRIDGE_TRIAL_TERMS
+    for terms in (discovery.SEARCH_TERMS, discovery.HEJ_TERMS, government.USAJOBS_KEYWORDS):
+        assert set(BRIDGE_TRIAL_TERMS) <= set(terms)
+
+
+def test_nyc_source_keeps_bridge_trial_titles(fake):
+    rows = [{"job_id": "7", "agency": "DEPT OF HEALTH/MENTAL HYGIENE", "business_title": "Reporting Specialist",
+             "civil_service_title": "COMMUNITY COORDINATOR"},
+            {"job_id": "8", "agency": "DOT", "business_title": "Reporting Specialist, Sales",
+             "civil_service_title": "COMMUNITY COORDINATOR"}]
+    fake({r"data\.cityofnewyork\.us/resource/kpav-sd4t\.json": rows})
+    _, jobs = government.fetch_nyc()
+    assert [j["extra"]["nyc_job_id"] for j in jobs] == ["7"]  # TITLE_EXCLUDE still drops sales titles

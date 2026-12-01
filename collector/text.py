@@ -79,6 +79,33 @@ NYC_GOV_TITLES = re.compile(
 )
 
 
+# ---------- TRIAL: data-handling bridge titles, Dec 1 to Dec 22, 2026 ----------
+# A three-week trial that widens the bridge track's title searches. TRIAL ENDS DEC 22, 2026: on or after that
+# date, either remove this block and its uses (discovery.SEARCH_TERMS and HEJ_TERMS, government.fetch_nyc and
+# USAJOBS_KEYWORDS, fit.title_priority, screen.flags) or make the titles permanent. The trial adds searches
+# and title matches only; every screen filter (the $60K bridge pay floor, the 5+ years and advanced-degree
+# drops, the employer and location exclusions) still applies to these postings.
+BRIDGE_TRIAL_TERMS = [
+    "data coordinator",
+    "research data coordinator",
+    "program data specialist",
+    "data quality analyst",
+    "reporting analyst",
+    "reporting specialist",
+    "data and evaluation associate",
+    "monitoring and evaluation assistant",
+    "operations analyst",
+]
+BRIDGE_TRIAL_TITLE = re.compile(
+    r"\b(data coordinator|program data specialist|data quality analyst|reporting (?:analyst|specialist)|"
+    r"data,? (?:and|&) evaluation associate|monitoring,? (?:and|&) evaluation assistant|operations analyst)\b",
+    re.I)  # "research data coordinator" is matched by "data coordinator"
+BRIDGE_TRIAL_FLAG = "data-handling bridge trial"
+
+
+def is_bridge_trial_title(title):
+    return bool(BRIDGE_TRIAL_TITLE.search(title or ""))
+
 # Teaching jobs are out, but data and research roles about teaching ("Data Scientist, Teacher Coaching") are in.
 TEACHING = re.compile(r"\b(teachers?|tutors?|paraprofessional)\b", re.I)
 DATA_WORK = re.compile(r"\b(data|research\w*|analyst|analytics|scientist|statistic\w*|evaluat\w*|psychometric\w*|"

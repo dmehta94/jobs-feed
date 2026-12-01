@@ -19,7 +19,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from .fit import CHARTER, FORCE_ORG, FORCE_TITLE
-from .text import ANYWHERE, DC_AREA, NYC_AREA, _HYBRID, _NOT_REMOTE, _SPLIT
+from .text import ANYWHERE, BRIDGE_TRIAL_FLAG, DC_AREA, NYC_AREA, _HYBRID, _NOT_REMOTE, _SPLIT, is_bridge_trial_title
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -150,6 +150,8 @@ def drop_reason(job):
 def flags(job):
     """Notes for the reader on things this screen couldn't settle."""
     out = []
+    if is_bridge_trial_title(job.get("title")):  # TRIAL until Dec 22, 2026 (see text.BRIDGE_TRIAL_TERMS)
+        out.append(BRIDGE_TRIAL_FLAG)
     top = job.get("salary_max")
     if not top:
         out.append("pay not listed")
