@@ -207,3 +207,22 @@ def test_reuters_keeps_only_reuters_news_roles():
     assert r(title="Data Journalist - Reuters", description=tr) is None  # the title names Reuters itself
     assert r(title="Data Analyst", description="") is None  # no description yet: flagged, not dropped
     assert any("Reuters News" in f for f in flags(job(org="Reuters", category="News and media", description="")))
+
+
+# ---------- TRIAL: data-handling bridge titles, Dec 1 to Dec 22, 2026 ----------
+
+def test_bridge_trial_titles_are_flagged():
+    from collector.text import BRIDGE_TRIAL_FLAG
+    for title in ("Research Data Coordinator", "Data Quality Analyst II", "Reporting Specialist",
+                  "Data & Evaluation Associate", "Monitoring and Evaluation Assistant", "Operations Analyst"):
+        assert BRIDGE_TRIAL_FLAG in flags(job(title=title)), title
+    assert BRIDGE_TRIAL_FLAG not in flags(job(title="Research Analyst"))
+
+
+def test_bridge_trial_titles_keep_every_hard_filter():
+    assert reason(title="Data Coordinator", salary_max=55000) == "pay below the $60K floor"
+    assert reason(title="Reporting Analyst", years_required=5) == "5+ years required"
+    assert reason(title="Program Data Specialist", advanced_degree_required="Master's") == "advanced degree required"
+    assert reason(title="Operations Analyst", org="Booz Allen Hamilton") == "defense contractor"
+    assert reason(title="Data Coordinator", org="New York City Police Department") is not None
+    assert reason(title="Data Quality Analyst", location="Bronx, NY") is not None

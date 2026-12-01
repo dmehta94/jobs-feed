@@ -2,7 +2,7 @@
 import os
 
 from . import http
-from .text import NYC_GOV_TITLES, TITLE_EXCLUDE, iso_date
+from .text import BRIDGE_TRIAL_TERMS, NYC_GOV_TITLES, TITLE_EXCLUDE, is_bridge_trial_title, iso_date
 
 NYC_DATASET = "https://data.cityofnewyork.us/resource/kpav-sd4t.json"
 NYC_FIELDS = ("job_id,agency,business_title,civil_service_title,title_classification,career_level,"
@@ -30,7 +30,8 @@ def fetch_nyc(limit=10000):
         cs_title = r.get("civil_service_title", "")
         if r.get("job_id") in seen_ids:
             continue
-        if not (NYC_GOV_TITLES.search(title) or NYC_GOV_TITLES.search(cs_title)):
+        if not (NYC_GOV_TITLES.search(title) or NYC_GOV_TITLES.search(cs_title)
+                or is_bridge_trial_title(title)):  # TRIAL until Dec 22, 2026 (see text.BRIDGE_TRIAL_TERMS)
             continue
         if TITLE_EXCLUDE.search(title):
             continue
@@ -66,6 +67,7 @@ def fetch_nyc(limit=10000):
 
 
 USAJOBS_KEYWORDS = ["data scientist", "statistician", "research analyst", "education program", "social science analyst"]
+USAJOBS_KEYWORDS += BRIDGE_TRIAL_TERMS  # TRIAL until Dec 22, 2026 (see text.BRIDGE_TRIAL_TERMS)
 
 
 def fetch_usajobs():

@@ -20,7 +20,7 @@ from datetime import date, timedelta
 
 from . import http
 from .fit import title_priority
-from .text import extract_salary, html_to_text, iso_date, location_is_ok, title_is_relevant
+from .text import BRIDGE_TRIAL_TERMS, extract_salary, html_to_text, iso_date, location_is_ok, title_is_relevant
 
 # Mission language, checked in the employer name, title, and the start of the description
 # (later paragraphs are mostly boilerplate like "college degree" or "equity compensation").
@@ -60,6 +60,7 @@ SEARCH_TERMS = [
     "learning engineer",
     "product analyst education",
 ]
+SEARCH_TERMS += BRIDGE_TRIAL_TERMS  # TRIAL until Dec 22, 2026 (see text.BRIDGE_TRIAL_TERMS)
 
 
 def has_mission(job):
@@ -234,6 +235,7 @@ def fetch_edtech(max_details=120):
 
 HEJ_TERMS = ["data", "research", "analyst", "assessment", "institutional research", "evaluation", "curriculum",
              "statistician", "learning analytics"]
+HEJ_TERMS += BRIDGE_TRIAL_TERMS  # TRIAL until Dec 22, 2026 (see text.BRIDGE_TRIAL_TERMS)
 _HEJ_CARD = re.compile(r'<a href="details\.cfm\?JobCode=(\d+)[^"]*">([^<]+)</a>\s*<br>\s*([^<]+?)\s*<br>\s*([^<]+?)\s*<'
                        r'(.*?)Posted ([^<]+?)<br>', re.S)
 
