@@ -28,7 +28,7 @@ The filters only drop postings that are clearly off-target, such as unrelated fi
 
 ## Schedule and the daily screen
 
-The workflow runs at 22:17 UTC Sunday to Friday and again at 05:17 UTC Monday to Saturday (GitHub schedules in UTC only, and has started scheduled runs here 7 to 14 hours late, so the main run starts the evening before a morning reader needs it). `workflow_dispatch` runs it by hand.
+Google Cloud Scheduler starts the workflow on time through `workflow_dispatch`, at 9:43 p.m. and 1:13 a.m. New York time, Sunday to Friday nights. GitHub's own cron (22:17 UTC Sunday to Friday and 05:17 UTC Monday to Saturday) stays as a fallback, since it has started runs here 5 to 14 hours late. Before collecting, `python -m collector.freshness` checks the newest `data: collection` commit: if it is less than 4 hours old, the run stops without collecting, so the 1:13 a.m. backup and late fallback runs don't repeat a fresh collection. A manual run with the `force` box checked always collects.
 
 After collecting, `python -m collector.screen` writes `data/daily_candidates.json`. It drops only clear cases: listed pay that tops out under $60,000, an advanced degree required with no experience route, 5+ years required, policing, corrections, intelligence, and military employers, defense contractors, frontier AI and big-tech AI employers (except Anthropic and Google DeepMind), charter and private schools, finance and sales titles, in-person worksites in the Bronx, Staten Island, Jersey City, or Hoboken, and fully on-site DC roles. Anything less clear passes with a flag. A reader that remembers its last run takes the candidates with `first_seen_at` after it; the seven-day window means a missed run or check is caught up rather than lost.
 
