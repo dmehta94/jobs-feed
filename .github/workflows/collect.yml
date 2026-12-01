@@ -1,14 +1,21 @@
 name: Collect jobs
 
 on:
+  # The on-time trigger is Google Cloud Scheduler, which dispatches this workflow at 9:43 p.m. and 1:13 a.m.
+  # New York time, Sunday to Friday nights. GitHub's cron below stays as a fallback: it is UTC only and has
+  # started runs here 5 to 14 hours late. The freshness check skips any run that starts within FRESH_HOURS
+  # of the last collection, so the fallback and the 1:13 a.m. backup don't collect the same night twice.
+  #   22:17 UTC Sun-Fri = 5:17 p.m. EST / 6:17 p.m. EDT
+  #   05:17 UTC Mon-Sat = 12:17 a.m. EST / 1:17 a.m. EDT
   schedule:
-    # Two runs a night, so postings land before the 4:37 a.m. (New York) daily check. GitHub cron is UTC only and
-    # has started scheduled runs 7 to 14 hours late here, so the main run starts the evening before.
-    #   22:17 UTC Sun-Fri = 5:17 p.m. EST / 6:17 p.m. EDT
-    #   05:17 UTC Mon-Sat = 12:17 a.m. EST / 1:17 a.m. EDT (backup; if it lands late, the next check picks it up)
     - cron: "17 22 * * 0-5"
     - cron: "17 5 * * 1-6"
   workflow_dispatch:
+    inputs:
+      force:
+        description: "Collect even if a collection landed within the last 4 hours"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -18,7 +25,24 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      skip: ${{ steps.fresh.outputs.skip }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50
+      - id: fresh
+        env:
+          FRESH_HOURS: "4"
+          FORCE: ${{ inputs.force }}
+        run: python3 -m collector.freshness
+
   collect:
+    needs: check
+    if: needs.check.outputs.skip != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
