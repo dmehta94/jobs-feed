@@ -171,3 +171,39 @@ def test_collect_keeps_qcc_math_postings_the_title_filter_would_drop(monkeypatch
     _, jobs = collect.collect_org(org, {}, "2026-11-26", {})
     assert [j["url"] for j in jobs] == ["https://cuny.jobs/qcc-math"]
     assert jobs[0]["teaching_lead"] is True and jobs[0]["org"] == "CUNY Queensborough Community College"
+
+
+# ---------- News and media ----------
+
+def news(**kw):
+    return job(org="ProPublica", category="News and media", **kw)
+
+
+def test_news_ad_and_subscription_roles_are_flagged_not_dropped():
+    for title in ("Advertising Data Analyst", "Subscription Growth Analyst", "Programmatic Insights Analyst"):
+        j = news(title=title)
+        assert drop_reason(j) is None
+        assert any("serves capital" in f for f in flags(j)), title
+    assert any("serves capital" in f for f in flags(news(title="Data Analyst", department="Advertising/Marketing Communications")))
+
+
+def test_news_newsroom_data_roles_are_marked_priority_and_not_flagged_for_capital():
+    f = flags(news(title="Research Analyst", department="Investigations"))
+    assert not any("serves capital" in x for x in f)
+    assert any("newsroom" in x and "priority" in x for x in f)
+    assert any("priority" in x for x in flags(news(title="Audience Insights Analyst")))
+
+
+def test_capital_flag_applies_only_to_news_and_media():
+    assert not any("serves capital" in f for f in flags(job(title="Subscription Growth Analyst")))
+
+
+def test_reuters_keeps_only_reuters_news_roles():
+    tr = "Thomson Reuters informs the way forward by bringing together trusted content and technology."
+    newsroom = "Reuters, part of Thomson Reuters, is a world leading provider of trusted journalism and news."
+    r = lambda **kw: drop_reason(job(org="Reuters", category="News and media", **kw))
+    assert r(title="Data Analyst", description=tr)[0] == "Thomson Reuters role outside Reuters News"
+    assert r(title="Data Analyst", description=newsroom + " Hybrid.") is None
+    assert r(title="Data Journalist - Reuters", description=tr) is None  # the title names Reuters itself
+    assert r(title="Data Analyst", description="") is None  # no description yet: flagged, not dropped
+    assert any("Reuters News" in f for f in flags(job(org="Reuters", category="News and media", description="")))
