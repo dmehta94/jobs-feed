@@ -51,6 +51,10 @@ FINANCE_SALES_TITLE = re.compile(
 # excluded employers are caught by FORCE_ORG.
 POLICING_TITLE = re.compile(r"\b(?:police|correction(?:s|al)?|peace|probation|parole|detention) (?:officer|sergeant|"
                             r"lieutenant|captain|cadet|aide|investigator)s?\b", re.I)
+# USAJOBS names the sub-agency as the employer ("Naval Sea Systems Command", "Missile Defense Agency") and the
+# cabinet department separately, so the department is checked too. Only military departments are matched here;
+# FORCE_ORG as a whole would also catch ordinary teams such as "Business Intelligence".
+MILITARY_DEPARTMENT = re.compile(r"\bdepartment of (?:the )?(?:army|navy|air force|defense)\b", re.I)
 # A posting that names an advanced degree but also offers another way in (federal "qualify on education alone",
 # "or an equivalent combination of education and experience") doesn't clearly require the degree.
 EXPERIENCE_ROUTE = re.compile(
@@ -125,7 +129,8 @@ def drop_reason(job):
         return "advanced degree required", job.get("advanced_degree_required") or "PhD"
     if (job.get("years_required") or 0) >= MAX_YEARS:
         return "5+ years required", f"{job['years_required']} years"
-    if FORCE_ORG.search(org) or FORCE_TITLE.search(title) or POLICING_TITLE.search(title):
+    if FORCE_ORG.search(org) or FORCE_TITLE.search(title) or POLICING_TITLE.search(title) \
+            or MILITARY_DEPARTMENT.search(job.get("department") or ""):
         return "policing, corrections, intelligence, or military employer or role", None
     if DEFENSE_CONTRACTOR.search(org):
         return "defense contractor", None

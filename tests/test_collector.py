@@ -816,3 +816,22 @@ def test_nyc_source_keeps_bridge_trial_titles(fake):
     fake({r"data\.cityofnewyork\.us/resource/kpav-sd4t\.json": rows})
     _, jobs = government.fetch_nyc()
     assert [j["extra"]["nyc_job_id"] for j in jobs] == ["7"]  # TITLE_EXCLUDE still drops sales titles
+
+
+def test_usajobs_trial_terms_keep_only_trial_titles(fake, monkeypatch):
+    monkeypatch.setenv("USAJOBS_API_KEY", "k")
+    monkeypatch.setenv("USAJOBS_EMAIL", "e@example.org")
+
+    def item(n, title):
+        return {"MatchedObjectDescriptor": {"PositionURI": f"https://usajobs.gov/job/{n}", "PositionTitle": title}}
+
+    def answer(key, _kwargs):
+        if "Keyword=research analyst" in key:
+            return {"SearchResult": {"SearchResultItems": [item(1, "Research Analyst")]}}
+        if "Keyword=operations analyst" in key:
+            return {"SearchResult": {"SearchResultItems": [item(2, "Program Analyst"), item(3, "Operations Analyst")]}}
+        return {"SearchResult": {"SearchResultItems": []}}
+
+    fake({r"data\.usajobs\.gov/api/search": answer})
+    _, jobs = government.fetch_usajobs()
+    assert sorted(j["title"] for j in jobs) == ["Operations Analyst", "Research Analyst"]

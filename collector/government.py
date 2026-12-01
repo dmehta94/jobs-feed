@@ -66,8 +66,8 @@ def fetch_nyc(limit=10000):
     return total, jobs
 
 
-USAJOBS_KEYWORDS = ["data scientist", "statistician", "research analyst", "education program", "social science analyst"]
-USAJOBS_KEYWORDS += BRIDGE_TRIAL_TERMS  # TRIAL until Dec 22, 2026 (see text.BRIDGE_TRIAL_TERMS)
+_BASE_KEYWORDS = ["data scientist", "statistician", "research analyst", "education program", "social science analyst"]
+USAJOBS_KEYWORDS = _BASE_KEYWORDS + BRIDGE_TRIAL_TERMS  # TRIAL until Dec 22, 2026 (see text.BRIDGE_TRIAL_TERMS)
 
 
 def fetch_usajobs():
@@ -88,6 +88,10 @@ def fetch_usajobs():
                 d = item.get("MatchedObjectDescriptor", {})
                 url = d.get("PositionURI")
                 if not url or url in found:
+                    continue
+                # TRIAL until Dec 22, 2026: USAJOBS matches keywords anywhere in a posting, so a trial term alone
+                # brings in generic "Program Analyst" titles. Keep a trial-term result only if its title is a trial title.
+                if kw in BRIDGE_TRIAL_TERMS and not is_bridge_trial_title(d.get("PositionTitle")):
                     continue
                 pay = (d.get("PositionRemuneration") or [{}])[0]
                 annual = pay.get("RateIntervalCode") == "PA"
