@@ -263,13 +263,40 @@ def extract_salary(text):
 _YEARS = re.compile(r"(\d{1,2})\s*\+?\s*(?:-|–|to)?\s*(?:\d{1,2}\s*)?\+?\s*years?", re.I)
 
 
+# Postings often spell the number out ("seven years of experience") or repeat it in parentheses ("two (2) years",
+# "five to seven (5-7) years"). These are rewritten to plain digits before _YEARS reads them.
+_NUMBER_WORDS = {w: i for i, w in enumerate(
+    "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen "
+    "seventeen eighteen nineteen twenty".split())}
+_PAREN_DIGITS = r"\((\d{1,2}(?:\s*(?:-|–|to)\s*\d{1,2})?\+?)\)"
+_WORD_BEFORE_PAREN = re.compile(r"\b(?:%s)\s*%s" % ("|".join(_NUMBER_WORDS), _PAREN_DIGITS), re.I)
+_PAREN_BEFORE_YEARS = re.compile(_PAREN_DIGITS + r"(?=\s*\+?\s*years?\b)", re.I)
+_WORD_BEFORE_YEARS = re.compile(r"\b(%s)\b(?=[^.;:]{0,25}?\byears?\b)" % "|".join(_NUMBER_WORDS), re.I)
+
+
+# Substitution and credit rules ("a bachelor's degree may substitute for four years", "30 credits are equated to
+# one year of experience") credit education toward experience; their year figures aren't requirements.
+_SUBSTITUTION = re.compile(r"(substitut\w*|in lieu of|equated to|on the basis of|semester credits|credit(?:ed)? (?:as|for|toward))", re.I)
+_CLAUSE_START = re.compile(r"[^.;:()\n]*$")
+
+
+def _digits_for_years(text):
+    text = _WORD_BEFORE_PAREN.sub(r"\1", text)                    # "two (2) years" -> "2 years"
+    text = _PAREN_BEFORE_YEARS.sub(r"\1", text)                    # "(5-7) years" -> "5-7 years"
+    return _WORD_BEFORE_YEARS.sub(lambda m: str(_NUMBER_WORDS[m.group(1).lower()]), text)  # "seven" -> "7"
+
+
 def years_required(text):
     """Smallest 'N years' figure mentioned near the word 'experience', or None."""
     if not text:
         return None
+    text = _digits_for_years(text)
     found = []
     for match in _YEARS.finditer(text):
         window = text[match.end():match.end() + 80].lower()
+        clause = _CLAUSE_START.search(text[max(0, match.start() - 120):match.start()]).group(0)
+        if _SUBSTITUTION.search(clause):  # a credit toward experience, not a requirement
+            continue
         if "experience" in window:
             n = int(match.group(1))
             if 0 < n <= 20:

@@ -835,3 +835,29 @@ def test_usajobs_trial_terms_keep_only_trial_titles(fake, monkeypatch):
     fake({r"data\.usajobs\.gov/api/search": answer})
     _, jobs = government.fetch_usajobs()
     assert sorted(j["title"] for j in jobs) == ["Operations Analyst", "Research Analyst"]
+
+
+@pytest.mark.parametrize("text,expected", [
+    ("Minimum Qualifications: seven years of experience* in data visualization", 7),
+    ("two (2) years of experience in research", 2),
+    ("Five to seven (5-7) years of relevant experience, required", 5),
+    ("one (1) year of specialized experience equivalent to the GS-7", 1),
+    ("a minimum of three years of professional experience", 3),
+    ("3+ years of experience", 3),
+    ("Founded seven decades ago, we value experience", None),
+])
+def test_years_written_as_words_or_in_parentheses(text, expected):
+    assert years_required(text) == expected
+
+
+@pytest.mark.parametrize("text,expected", [
+    ("seven years of experience* in data visualization. *Substitution: a bachelor's degree may substitute for four "
+     "years of general experience; a master's degree may substitute for one year of general experience.", 7),
+    ("Bachelor's degree (applicants can substitute one year of related experience for one year of education). "
+     "5+ years of relevant experience in IT business analysis", 5),
+    ("30 graduate semester credits are equated to 1 year of the required experience. 6 years of experience.", 6),
+    ("credits may be substituted on the basis of 30 graduate semester credits for 1 year of the required IT experience. "
+     "A baccalaureate degree and 4 years of experience.", 4),
+])
+def test_substitution_credits_are_not_requirements(text, expected):
+    assert years_required(text) == expected
