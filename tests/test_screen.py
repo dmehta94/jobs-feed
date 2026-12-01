@@ -226,3 +226,13 @@ def test_bridge_trial_titles_keep_every_hard_filter():
     assert reason(title="Operations Analyst", org="Booz Allen Hamilton") == "defense contractor"
     assert reason(title="Data Coordinator", org="New York City Police Department") is not None
     assert reason(title="Data Quality Analyst", location="Bronx, NY") is not None
+
+
+def test_military_departments_are_dropped_even_when_the_agency_name_isnt():
+    for org, dept in (("Naval Sea Systems Command", "Department of the Navy"),
+                      ("Missile Defense Agency", "Department of Defense"),
+                      ("HQ USAF and Support Elements", "Department of the Air Force"),
+                      ("HQDA Field Operating Agencies and Staff Support Agencies", "Department of the Army")):
+        assert reason(org=org, department=dept) == "policing, corrections, intelligence, or military employer or role"
+    assert reason(org="Library of Congress", department="Legislative Branch") is None
+    assert reason(org="MDRC", department="Business Intelligence") is None
