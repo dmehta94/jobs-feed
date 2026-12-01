@@ -753,3 +753,38 @@ def test_carry_over_skips_postings_found_again():
     health = [{"org": "Urban Institute", "status": "fetch failed: HTTP 429"}]
     assert collect.carry_over(previous, health, [{"url": "https://u/1"}], {"https://u/1": {"last_seen": "2026-11-26"}},
                               "2026-11-26") == []
+
+
+# ---------- Paycor Recruiting ----------
+
+PAYCOR_ID = "8a7883c691e3132e01921f902a632cb4"
+
+
+def test_detect_paycor_careers_link():
+    page = ('<a href="https://recruitingbypaycor.com/career/CareerHome.action?clientId=%s'
+            '&amp;utm_source=ew&amp;utm_medium=ewsitelink">See Current Openings</a>' % PAYCOR_ID)
+    assert sources.detect_in_html(page) == ("paycor", PAYCOR_ID)
+    posting = ('https://recruitingbypaycor.com/career/JobIntroduction.action?id=8a7883ac9397f1440193c1da833d2b07'
+               '&amp;clientId=%s' % PAYCOR_ID)
+    assert sources.detect_in_html(posting) == ("paycor", PAYCOR_ID)
+
+
+def test_paycor_reader_on_real_pages(fake):
+    session = fake({r"CareerHome\.action": (FIX / "paycor_list.html").read_text(),
+                    r"JobIntroduction\.action": (FIX / "paycor_detail.html").read_text()})
+    jobs = sources_extra.fetch_paycor(PAYCOR_ID)
+    assert [j["title"] for j in jobs] == ["Account Executive/Sales Development Representative",
+                                          "Chief Technology & Information Officer", "Video Producer"]
+    video = jobs[2]
+    assert video["url"] == ("https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=%s"
+                            "&id=8a7883ac9397f1440193c1da833d2b07&source=&lang=en" % PAYCOR_ID)
+    assert video["location"] == "Bethesda (Hybrid), MD"
+    assert "Visuals team" in video["description"] and video["_detail"] is None
+    assert (video["salary_min"], video["salary_max"]) == (64700, 75000)
+    assert sum("JobIntroduction" in c for c in session.calls) == 3
+
+
+def test_paycor_reader_keeps_a_posting_whose_page_fails(fake):
+    fake({r"CareerHome\.action": (FIX / "paycor_list.html").read_text(), r"JobIntroduction\.action": None})
+    jobs = sources_extra.fetch_paycor(PAYCOR_ID)
+    assert len(jobs) == 3 and jobs[0]["location"] == "" and jobs[0]["_detail"][0] == "page"

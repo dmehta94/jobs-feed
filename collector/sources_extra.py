@@ -34,6 +34,7 @@ PATTERNS = [
     ("icims", re.compile(r"((?:careers|uscareers|jobs)-[a-z0-9-]+\.icims\.com)", re.I)),
     ("jobvite", re.compile(r"jobs\.jobvite\.com/([a-z0-9-]+)", re.I)),
     ("trakstar", re.compile(r"([a-z0-9-]+)\.hire\.trakstar\.com", re.I)),
+    ("paycor", re.compile(r"recruitingbypaycor\.com/career/[A-Za-z]+\.action\?(?:[^\"'\s<>]*?&(?:amp;)?)?clientId=([0-9a-f]{32})", re.I)),
 ]
 
 MULTI_GROUP = {"adp", "ukgready", "csod", "ukgpro"}  # platforms whose token joins several captured groups with "|"
@@ -698,6 +699,48 @@ def fetch_pageup(token):
     return jobs
 
 
+# ---------- Paycor Recruiting (recruitingbypaycor.com, formerly Newton) ----------
+
+PAYCOR_BASE = "https://recruitingbypaycor.com/career"
+_PAYCOR_JOB = re.compile(r"""<li[^>]*gnewtonJobNode[^>]*>\s*<a[^>]+href=["']([^"']*JobIntroduction\.action[^"']*)["'][^>]*>(.*?)</a>""",
+                         re.I | re.S)
+PAYCOR_MAX_DETAILS = 40  # the list page has titles only; location and description come from each posting's page
+
+
+def _paycor_cell(raw, cell_id):
+    m = re.search(r"""<td[^>]*id=["']%s["'][^>]*>(.*?)</td>""" % cell_id, raw or "", re.I | re.S)
+    return html_to_text(m.group(1)) if m else ""
+
+
+def paycor_detail(url):
+    """(location, description) from a JobIntroduction page. The pay range sits in its own cell after the description."""
+    raw = http.get_text(url)
+    location = _paycor_cell(raw, "gnewtonJobLocationInfo")
+    description = " ".join(filter(None, (_paycor_cell(raw, "gnewtonJobDescriptionText"),
+                                         _paycor_cell(raw, "gnewtonJobPayRange"))))
+    return location, description[:8000]
+
+
+def fetch_paycor(client_id):
+    """token is the 32-character clientId from a recruitingbypaycor.com CareerHome link."""
+    raw = http.get_text(f"{PAYCOR_BASE}/CareerHome.action", params={"clientId": client_id})
+    jobs, seen = [], set()
+    for href, title in _PAYCOR_JOB.findall(raw):
+        url = htmllib.unescape(href)
+        if url in seen:
+            continue
+        seen.add(url)
+        location, description = "", ""
+        if len(jobs) < PAYCOR_MAX_DETAILS:
+            try:
+                location, description = paycor_detail(url)
+            except http.FetchError:
+                pass
+        jobs.append(_job(html_to_text(title), location, url, remote=("remote" in location.lower()) or None,
+                         description=description, detail=None if description else ("page", url)))
+    return jobs
+
+
 _LD_POSTING = re.compile(r"<script[^>]*application/ld\+json[^>]*>(.*?)</script>", re.S | re.I)
 
 
@@ -739,4 +782,5 @@ ADAPTERS = {
     "eightfold": fetch_eightfold,
     "trakstar": fetch_trakstar,
     "pageup": fetch_pageup,
+    "paycor": fetch_paycor,
 }
