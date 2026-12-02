@@ -1,22 +1,177 @@
 {
- "generated_at": "2026-12-02T00:07:31+00:00",
- "screened_at": "2026-12-02T00:07:36+00:00",
- "window_start": "2026-11-25T00:07:36+00:00",
- "sources_ok": 104,
- "sources_total": 186,
- "candidate_count": 185,
+ "generated_at": "2026-12-02T06:23:28+00:00",
+ "screened_at": "2026-12-02T06:23:36+00:00",
+ "window_start": "2026-11-25T06:23:36+00:00",
+ "sources_ok": 109,
+ "sources_total": 187,
+ "candidate_count": 188,
  "teaching_lead_count": 0,
  "dropped_count": 109,
  "dropped_by_reason": {
-  "5+ years required": 36,
+  "5+ years required": 38,
   "advanced degree required": 24,
-  "policing, corrections, intelligence, or military employer or role": 23,
+  "policing, corrections, intelligence, or military employer or role": 20,
   "finance or sales title": 18,
+  "pay below the $60K floor": 4,
   "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken": 4,
-  "pay below the $60K floor": 3,
   "defense contractor": 1
  },
  "candidates": [
+  {
+   "id": "a9f1225d98f6",
+   "org": "Blue Rose Research",
+   "category": "Research & Policy",
+   "tier": 2,
+   "source": "greenhouse",
+   "title": "Data Scientist - Analytics (Senior and Junior)",
+   "location": "Remote",
+   "remote": true,
+   "url": "https://job-boards.greenhouse.io/blueroseresearch/jobs/4938043004",
+   "posted": "2023-07-21",
+   "first_seen": "2026-12-02",
+   "first_seen_at": "2026-12-02T06:13:23+00:00",
+   "department": "Analytics",
+   "salary_min": 115000.0,
+   "salary_max": 155000.0,
+   "salary_text": "ave an office in NYC. The salary range for this position is $115,000 - $155,000 annually, commensur",
+   "flags": [],
+   "requirements_and_duties": "Qualified candidates ideally have: Experience with SQL and relational databases. Can quickly orient themselves to a new dataset, perform exploratory analysis, spot data quality issues, and justify decisions about how to handle imperfect data. A strong R programming background, or significant experience in python and a willingness to learn R. Used Github or other version control tools A desire to work in multi-disciplinary teams with engineers, machine learning data scientists, statisticians and political experts. Is excited about working with less-technical stakeholders and seeing how their work impacts real-world decision making. Experience pulling insights from data, building a story around them, and creating effective visualizations to communicate those findings (in ggplot, matplotlib, or similar). Strong oral and written communication skills, especially in a remote environment Is solutions-oriented, has strong attention to detail, and is a creative thinker who isn’t daunted by open-ended research questions. Is a kind person and a team player who contributes to a warm working environment. We are a remote-first company and we have an office in NYC. The salary range for this position is $115,000 - $155,000 annually, commensurate with experience.",
+   "description_chars": 4624
+  },
+  {
+   "id": "dde93c7b1b41",
+   "org": "Blue Rose Research",
+   "category": "Research & Policy",
+   "tier": 2,
+   "source": "greenhouse",
+   "title": "Machine Learning Scientist",
+   "location": "Remote",
+   "remote": true,
+   "url": "https://job-boards.greenhouse.io/blueroseresearch/jobs/5007142004",
+   "posted": "2023-10-25",
+   "first_seen": "2026-12-02",
+   "first_seen_at": "2026-12-02T06:13:23+00:00",
+   "department": "Data Science",
+   "salary_min": 140000.0,
+   "salary_max": 190000.0,
+   "salary_text": "ork on mostly East Coast hours. What We Offer Salary range: $140,000 – $190,000 annually, commensur",
+   "years_required": 4,
+   "flags": [],
+   "requirements_and_duties": "Preferred Qualifications Experience: 4+ years of professional experience in machine learning engineering or research science with applied statistics and predictive modeling OR equivalent depth from a PhD program. We're open to both paths. What matters is strong instincts for evaluating model performance, diagnosing bugs, and making principled judgment calls under uncertainty. Location This is a remote or in-person optional position. What We Offer Salary range: $140,000 – $190,000 annually, commensurate with experience We offer medical, dental, vision, 401k match, 20 weeks paid parental leave, fertility and family-building support through Maven Clinic, and unlimited PTO. Candidates must be authorized to work lawfully in the United States. *Full coverage applies to specific health plans. Different plans may require some level of employee contribution.",
+   "description_chars": 5008
+  },
+  {
+   "id": "0cc0da593413",
+   "org": "CUNY",
+   "category": "Higher Ed",
+   "tier": 2,
+   "source": "cuny_rss",
+   "title": "Business Data and Reporting Analyst  Level 1(Hourly) - Office of Human Resources - 3 Vacancies",
+   "location": "Brooklyn, NY",
+   "url": "https://cuny.jobs/7861DE1CEDCE4C60BDCF61522BC93E6425",
+   "posted": "2026-12-02",
+   "first_seen": "2026-12-02",
+   "first_seen_at": "2026-12-02T06:13:23+00:00",
+   "years_required": 1,
+   "flags": [
+    "data-handling bridge trial",
+    "pay not listed"
+   ],
+   "requirements_and_duties": "Business Data and Reporting Analyst Level 1(Hourly) - Office of Human Resources - 3 Vacancies **GENERAL DUTIES** Under supervision, provides and/or oversees expert end-user support by proficiently and accurately inputting, auditing, and reporting on information in CUNYfirst (i.e., PeopleSoft). CUNYfirst is the City University of New York's Enterprise Resource Planning (ERP) Oracle/PeopleSoft system used to capture and maintain the University's student administration, human resources and finance functions. This position differs from an Information Technology position in that an incumbent in an Medgar Evers College Job Type: Part-Time",
+   "description_chars": 6740
+  },
+  {
+   "id": "6c3e2deb4aba",
+   "org": "Federal Emergency Management Agency",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Management and Program Analyst",
+   "location": "New York, New York",
+   "url": "https://www.usajobs.gov:443/job/894639500",
+   "posted": "2026-12-02",
+   "first_seen": "2026-12-02",
+   "first_seen_at": "2026-12-02T06:13:23+00:00",
+   "employment_type": "",
+   "department": "Department of Homeland Security",
+   "salary_min": 125431.0,
+   "salary_max": 163062.0,
+   "salary_text": "$125431–$163062 Per Year",
+   "years_required": 1,
+   "flags": [],
+   "requirements_and_duties": "The ideal candidate for this position will demonstrate experience supporting Risk MAP implementation, including communicating products and standards; evaluating regulatory databases, maps, products, and costs; managing grants and contracts; ensuring compliance with NFIP flood-mapping standards; and providing technical assistance and oversight of civil engineering studies. Qualifications: Current Federal employees must have served 52 weeks at the next lower grade or equivalent grade band in the Federal service. The qualification requirements listed below must be met by the closing date of this To qualify for this position at the GS-13 level, you must possess one full year of specialized experience equivalent to at least the GS-12 level in the Federal government, which has equipped you with the skills needed to successfully perform the duties of the position. Qualifications are based on your ability to demonstrate in your resume that you possess one year of the specialized experience for this announcement at a comparable scope and responsibility. To be eligible for a VEOA appointment, the veteran must 1) be a preference eligible; or 2) be a veteran separated after 3 or more years of continuous active service performed under honorable conditions.",
+   "description_chars": 5475
+  },
+  {
+   "id": "60b3e3bd8845",
+   "org": "JoVE",
+   "category": "Discovered",
+   "tier": 3,
+   "source": "edtech.com",
+   "title": "Instructional Designer",
+   "location": "Remote",
+   "remote": true,
+   "url": "https://www.edtech.com/jobs/instructional-designer-74993",
+   "posted": "2026-12-02",
+   "first_seen": "2026-12-02",
+   "first_seen_at": "2026-12-02T06:13:23+00:00",
+   "employment_type": "FULL_TIME",
+   "years_required": 3,
+   "flags": [
+    "pay not listed"
+   ],
+   "requirements_and_duties": "The Role As an Instructional Designer within our Video Production Team, your primary focus will be on creating animated videos on Business Skills for corporate learning and training. You will translate learning objectives into compelling narratives, write scripts that simplify professional skills, and collaborate with Subject Matter Experts (SMEs), animators to ensure pedagogical integrity. Responsibilities:- Analyze learning needs and collaborate with subject matter experts to translate soft skills and business methodologies into structured, practical, and engaging learning experiences. Write Requirements Requirements:- A Master’s or Bachelor’s degree in Instructional Design, Education Technology, or a related field. 3+ years of experience in Instructional Design, specifically focused on video-based learning or digital content production.",
+   "description_chars": 2171
+  },
+  {
+   "id": "6fd46a322056",
+   "org": "Office of the Secretary of the Interior",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Wildland Firefighter (Fire Operations Analyst)",
+   "location": "Location Negotiable After Selection",
+   "url": "https://www.usajobs.gov:443/job/894723200",
+   "posted": "2026-12-02",
+   "first_seen": "2026-12-02",
+   "first_seen_at": "2026-12-02T06:13:23+00:00",
+   "employment_type": "",
+   "department": "Department of the Interior",
+   "salary_min": 97564.0,
+   "salary_max": 126835.0,
+   "salary_text": "$97564–$126835 Per Year",
+   "years_required": 1,
+   "flags": [
+    "data-handling bridge trial",
+    "location outside NYC and DC with no remote statement found; check it"
+   ],
+   "requirements_and_duties": "This is a Direct-Hire advertisement. Veterans preference is not applicable to this advertisement. Qualifications: In order to qualify for this position you must possess the Minimum Qualification requirements listed below. To receive credit for experience, your resume MUST state either \"full-time\" (or \"40 hours a week\") or \"part-time\" with the number of hours worked per week to ensure proper crediting of specialized experience. Failure to adequately provide information needed to determine number of hours worked in each positionmay result in that time not being credited when evaluating qualifying experience. For periods of time that reflect military service, the DD-214 or Statement of Service is sufficient to meet the full and/or part-time hours requirement as the service dates will be reflected. Note: an IQCS Master Record or equivalent document will not be used to determine or calculate prior primary wildland fire experience eligibility for this requirement. Minimum Qualification Requirements: To qualify for this position, you must meet the following minimum qualifications for the GW-12 level: At least one year of specialized experience equivalent to the GW-11 grade level in the Federal service. Specialized experience is defined as demonstrated experience in the following: providing analytical support to leadership, incident personnel, and program managers by collecting, organizing, and analyzing information related to fire management operations, including strategy, tactics, risk management, policy, procedures, training, and operational performance; assisting in identifying trends and preparing reports to support operational decision-making; assisting in gathering, organizing, and analyzing data from incident operations, after action reviews (AARs), incident reviews and investigations, training evaluations, and other program assessments to identify trends and support program improvement efforts. Experience refers to paid and unpaid experience, including volunteer work done through National Service programs (e.g., Peace Corps, AmeriCorps) and other organizations (e.g., professional; philanthropic; religious; spiritual; community, student, social). Volunteer work helps build critical competencies, knowledge, and skills and can provide valuable training and experience that translates directly to paid employment. You will receive credit for all qualifying experience, including volunteer experience. *Applicants must meet all minimum qualification requirements for the position of interest by the closing date of the Job Announcement. Secondary Firefighter Retirement Coverage - Applicants for this secondary administrative fire fighter position under the provisions of 5 U.S.C. 8336 (c) (CSRS) and 5 U.S.C. 8412 (d), must possess knowledge of the principles, methods, and techniques of wildland firefighting as demonstrated by direct wildland firefighting experience. In order to receive credit, you must provide a written description of your experience in wildland firefighting. Education without hands-on wildland firefighting experience does not meet this requirement. Periods of wildland firefighting experience, gained through militia and rural fire departments, can also be credited. Wildland fire is defined as any non-structure fire that occurs in the wildland. Two distinct types of wildland fire have been defined and include wildfire and prescribed fires as follows: Working Environment: The work is performed primarily in office or field …",
+   "description_chars": 6275
+  },
+  {
+   "id": "636062122f48",
+   "org": "Treasury, Departmental Offices",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "PROGRAM ANALYST",
+   "location": "Washington, District of Columbia",
+   "url": "https://www.usajobs.gov:443/job/894755900",
+   "posted": "2026-12-02",
+   "first_seen": "2026-12-02",
+   "first_seen_at": "2026-12-02T06:13:23+00:00",
+   "employment_type": "",
+   "department": "Department of the Treasury",
+   "salary_min": 121785.0,
+   "salary_max": 158322.0,
+   "salary_text": "$121785–$158322 Per Year",
+   "years_required": 1,
+   "flags": [
+    "DC area: check in-office days"
+   ],
+   "requirements_and_duties": "This position is located at Departmental Offices, Office of Terrorism and Financial Intelligence - Executive Office of Asset Forfeiture. As a PROGRAM ANALYST, you will analyze forfeiture policies relating to equity requirements, official use of forfeited property, mitigation/remission guidelines, equitable sharing criteria and any other related topics for sufficiency, consistency, and compliance with Presidential and Departmental policy. Qualifications: You must meet the following requirements within 30 days of the closing date of this announcement. SPECIALIZED EXPERIENCE: For the GS-13 grade level, you must have one year (52 full weeks) of specialized experience at a level of difficulty and responsibility equivalent to the GS-12 grade level in the Federal service. Specialized Experience for this position includes: Evaluating documentation for consistency with policies, guidelines, directives, and procedures; AND Reviewing and analyzing civil or criminal asset forfeiture activities, including investigations leading to forfeiture, the management and disposition of forfeited property, distribution of forfeiture proceeds, and processing of equitable sharing packages and related financial requests using automated systems; AND Assisting in program planning and business process improvement or project management teams; AND Participating in teams to assist with conducting research or data collection and making recommendations based on research. The experience may have been gained in either the public, private sector or volunteer service. One year of experience refers to full-time work; part-time work is considered on a prorated basis. To ensure full credit for your work experience, please indicate dates of employment by month/day/year, and indicate number of hours worked per week on your resumé.",
+   "description_chars": 2202
+  },
   {
    "id": "2814898fd1d1",
    "org": "Anthropic",
@@ -1405,6 +1560,29 @@
    "description_chars": 7161
   },
   {
+   "id": "42cd1cde0749",
+   "org": "Department of State Headquarters",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Foreign Service Regional Medical Laboratory Scientist (RMLS)",
+   "location": "Department of State Posts - Overseas and Domestic",
+   "url": "https://www.usajobs.gov:443/job/894308000",
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "first_seen_at": "2026-12-01T10:56:57+00:00",
+   "employment_type": "Full-time",
+   "department": "Department of State",
+   "salary_min": 75194.0,
+   "salary_max": 98112.0,
+   "salary_text": "$75194–$98112 Per Year",
+   "flags": [
+    "location outside NYC and DC with no remote statement found; check it"
+   ],
+   "requirements_and_duties": "The U.S. Department of State is developing a rank-ordered list of eligible hires for a limited number of Foreign Service Regional Medical Laboratory Scientist (RMLS) positions. Learn more about Foreign Service medical careers at https://careers.state.gov. There is more to joining the Foreign Service than just salary. Refer to the Benefits section for more information on total compensation. Qualifications: Knowledge, Skills, and Abilities The Department bases its hiring decisions on extensive job analysis research that identifies the Knowledge, Skills, and Abilities (KSAs) and other attributes that lead to successful performance in this position. Hiring officials will evaluate each candidate's education, work experience, and other qualifications against these KSA-based criteria. The candidate demonstrates skill in performing tests with detail and accuracy and provides information to appropriate individuals as needed. The work requires a high degree of laboratory management and technical expertise. The candidate possesses knowledge of Medical Laboratory Science, General Anatomy, Medical Terminology, Quality Control procedures, Quality Assurance plans, and the laboratory equipment used to perform a variety of laboratory tests. The candidate also demonstrates skill in performing preventive maintenance and troubleshooting on laboratory equipment and can train other medical professionals in laboratory techniques. The candidate is a skilled and experienced Medical Laboratory Scientist who can work independently. Experience performing laboratory techniques to diagnose infectious and tropical diseases is preferred. The candidate develops, coordinates, and administers food and safety programs and procedures, and teaches laboratory and safety topics to both small and large groups. The candidate organizes and supervises a varied group of health care staff with different levels of expertise, education, and English proficiency. The candidate understands the unique cultural differences related to laboratory methods and health care delivery in various countries and addresses these differences in a positive manner. The candidate builds cooperation and gains the confidence of patients, co-workers, supervisors, and subordinates. The candidate works effectively in a multidisciplinary setting and demonstrates team building, leadership, and management experience. The candidate writes and speaks clearly and presents laboratory findings in a clear and concise manner to both medical and non-medical personnel. Demonstrated ability to teach or lecture groups on laboratory issues is preferred. The candidate uses computers effectively and demonstrates proficiency with Microsoft Office. The candidate demonstrates a high degree of technical expertise and management experience. The candidate manages all administrative aspects of a health unit laboratory and copes effectively with extraordinary issues that may occur in remote and isolated settings. Previous experience as a supervisor, section chief, or in an overseas setting is advantageous. The candidate is a skilled and experienced medical laboratory scientist with excellent interpersonal skills. The candidate functions well within a complex organization, works effectively in high-stress environments, and recognizes and understands the challenges of delivering laboratory services to U.S. citizens posted in locations where local laboratory resources are limited or non-existent. The candidate objectively evaluates the …",
+   "description_chars": 6889
+  },
+  {
    "id": "1558fc0e1d1d",
    "org": "Internal Revenue Service",
    "category": "Federal Government",
@@ -1471,30 +1649,6 @@
    "description_chars": 2854
   },
   {
-   "id": "5f063ee7a075",
-   "org": "Veterans Health Administration",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Program Analyst",
-   "location": "Anywhere in the U.S. (remote job)",
-   "url": "https://www.usajobs.gov:443/job/894538900",
-   "posted": "2026-11-30",
-   "first_seen": "2026-12-01",
-   "first_seen_at": "2026-12-01T10:56:57+00:00",
-   "employment_type": "",
-   "department": "Department of Veterans Affairs",
-   "salary_min": 74678.0,
-   "salary_max": 121371.0,
-   "salary_text": "$74678–$121371 Per Year",
-   "years_required": 1,
-   "flags": [
-    "Master's named, but the posting also offers an experience route; check"
-   ],
-   "requirements_and_duties": "The employee will serve as the Program Analyst in the Peer Support Outreach Center (PSOC), Veterans Crisis Line (VCL). The VCL is a 24-hour, 7-days-a-week, 365-days-a-year service aimed at connecting callers worldwide to a caring, qualified Veterans Administration employee. The VCL's mission is to provide 24/7, world-class suicide prevention and crisis intervention services to Veterans, Service Members and their family members. Qualifications: To qualify for this position, applicants must meet all requirements by the closing date of this announcement, 12/04/2026. Time-In-Grade Requirement: Applicants who are current Federal employees and have held a GS grade any time in the past 52 weeks must also meet time-in-grade requirements by the closing date of this announcement. For a GS-11 position you must have served 52 weeks at the GS-9. The grade may have been in any occupation, but must have been held in the Federal service. An SF-50 that shows your time-in-grade eligibility must be submitted with your application materials. If the most recent SF-50 has an effective date within the past year, it may not clearly demonstrate you possess one-year time-in-grade, as required by the announcement. In this instance, you must provide an additional SF-50 that clearly demonstrates one-year time-in-grade. Specialized Experience: You must have one year of specialized experience equivalent to at least the next lower grade (GS-9) in the normal line of progression for the occupation in the organization. The specialized experience required for this position includes: Managing assigned programs, projects, or studies as the point of contact, including scheduling, coordinating, tracking, and reporting on team tasks to meet deadlines. Analyzing program data to identify trends, patterns, and discrepancies, and recommending improvements in program efficiency, effectiveness, or compliance with regulations and policies. Using tools such as Microsoft Excel, SharePoint, and Power BI to extract data and prepare reports, charts, and graphs. Communicating data findings and program information in writing and in briefings to supervisors, team members, and internal or external partners. Experience assisting in data interpretation and project management within a peer services and/or other clinical service delivery areas. OR, Education: Applicants may substitute education for the required experience. To qualify based on education for this grade level you must have a Ph.D. or equivalent doctoral degree or 3 full years of progressively higher level graduate education leading to such a degree or LL.M. if related, in a field that is directly related to the work of this position that demonstrate the knowledge, skills, and abilities necessary to do the work.. Note: A full year of work is considered to be 35-40 hours of work per week. Part-time experience will be credited on the basis of time actually spent in appropriate activities.",
-   "description_chars": 4173
-  },
-  {
    "id": "124bac69bc0b",
    "org": "Mathematica",
    "category": "Research & Policy",
@@ -1535,30 +1689,6 @@
    "flags": [],
    "requirements_and_duties": "No Telecommuting allowed? Assist contractors / consultants to identify New York State-certified MWBE and SDVOB subcontractors and suppliers. Requires exposure to weather and temperature extremes, loud noises, and other work safety hazards (chemicals, fumes, etc.) of a construction site. Minimum Qualifications Minimum Qualifications Bachelor’s degree plus three years relevant experience or Associate’s degree plus six years’ relevant experience or High School diploma or equivalent plus eight years of DASNY relevant experience. Preferred Qualifications Bachelor's degree in Business Administration or related field plus three years relevant experience strongly preferred or Associate’s degree plus six years’ experience in MWBE, SDVOB and Affirmative Action contract compliance including knowledge of Article 15A of the Executive Law and other applicable laws. The days designated as telecommute days must be consistent with operational needs as determined by DASNY division, department and/or unit management. Employees may only telecommute on up to four (4) workdays per pay period and shall be limited to no more than two (2) contiguous telecommute workdays. Limited Work from Home (LWFH) – additional telecommute days according to DASNY’s Telecommuting Program Guidelines.",
    "description_chars": 10619
-  },
-  {
-   "id": "83bf53739381",
-   "org": "Centers for Disease Control and Prevention",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Health Policy Analyst",
-   "location": "Hyattsville, Maryland",
-   "url": "https://www.usajobs.gov:443/job/893311900",
-   "posted": "2026-11-30",
-   "first_seen": "2026-11-30",
-   "first_seen_at": "2026-11-30T16:55:58+00:00",
-   "employment_type": "",
-   "department": "Department of Health and Human Services",
-   "salary_min": 143913.0,
-   "salary_max": 187093.0,
-   "salary_text": "$143913–$187093 Per Year",
-   "years_required": 1,
-   "flags": [
-    "DC area: check in-office days"
-   ],
-   "requirements_and_duties": "This position is located in the Department of Health and Human Services (HHS), Centers for Disease Control and Prevention (CDC), National Center for Health Statistics (NCHS) located in Hyattsville, Maryland. This announcement will close at 11:59 PM, on the day that 75 applications have been received or the closing date of the announcement, whichever comes first. Qualifications: WHAT WE ARE LOOKING FOR Minimum Qualifications: You must have one year specialized experience to perform successfully the duties of the position. To be creditable, specialized experience must have been equivalent to at least the GS-13 grade level in the Federal service performing ALL of the following: Conducting independent policy research and/or evaluations to advance an organization's goals and objectives; Developing annual reports and presentations to communicate agency program activities to senior officials; AND Providing guidance and direction on establishing and/or maintaining committees, work groups, and/or advisory groups. Documenting experience: IN DESCRIBING YOUR EXPERIENCE, PLEASE BE CLEAR AND SPECIFIC. WE WILL NOT MAKE ASSUMPTIONS REGARDING YOUR EXPERIENCE. Qualifications are based on breadth/level of experience. In addition to describing duties performed, applicants must provide the exact dates of each period of employment (from MM/YY to MM/YY) and the number of hours worked per week if part time. As qualification determinations cannot be made when resumes do not include the required information, failure to provide this information may result in disqualification. Applicants are encouraged to use the USAJOBS Resume Builder to develop their federal resume. Do not copy and paste the duties, specialized experience, or occupational application questionnaire from this announcement into your resume as that will not be considered a demonstration of your qualifications for this position. In accordance with Office of Personnel Management policy, federal employees are assumed to have gained experience by performing duties and responsibilities appropriate for their official series and grade level as described in their position description. Experience that would not normally be part of the employee's position is creditable, however, when documented by satisfactory evidence, such as a signed memorandum from the employee's supervisor or an SF-50 or SF-52 documenting an official detail or other official assignment. The documentation must indicate whether the duties were performed full time or, if part time, the \"percentage of times\" the other duties were performed. It is expected that this documentation is included in the employee's official personnel record. In order to receive credit for experience in your resume that is not within the official series and grade level of your official position, you must provide a copy of the appropriate documentation of such experience as indicated above. Experience refers to paid and unpaid experience, including volunteer work done through national Service programs (e.g., Peace Corps, AmeriCorps) and other organizations (e.g., professional; philanthropic; religious; community; student; social). Volunteer work helps build critical competencies, knowledge, and skills and can provide valuable training and experience that translates directly to gain employment. You will receive credit for all qualifying experience, including volunteer experience. If such experience is on a part-time basis, you must provide the average number of hours …",
-   "description_chars": 3647
   },
   {
    "id": "34c03a02bb6e",
@@ -1674,28 +1804,6 @@
    ],
    "requirements_and_duties": "The primary purpose of this Program Analyst position is to analyze and evaluate the effectiveness of program operations and systems in meeting established goals and objectives, and to advise on methods and procedures to improve program effectiveness and efficiency. Work is primarily accomplished through research, data gathering and analysis. Some positions include basic budget and financial management duties related to short- or long-range planning of programs and objectives. Qualifications: In addition to the minimum qualifications described above, you must meet the following specialized experience to be considered qualified for the position: To qualify for the SV-G Pay Band (equivalent to GS-11), you must have one year of specialized experience at the SV-F or GS-9 in the Federal service or equivalent experience in the private sector. Specialized experience is defined as experience that has equipped you with the knowledge, skills and abilities to successfully perform the duties of the position. Specialized experience is defined as: Using systems to compile, track, and analyze data for patterns and trends. Reviewing program processes and procedures to identify problems and recommend improvements. To qualify for the SV-H Pay Band (equivalent to GS-12), you must have one year of specialized experience at the SV-G or GS-11 in the Federal service or equivalent experience in the private sector. Specialized experience is defined as experience that has equipped you with the knowledge, skills and abilities to successfully perform the duties of the position. Specialized experience is defined as: Using systems to analyze data, measure program performance and recommend solutions to problems. Reviewing program processes and procedures to identify problems and recommend improvements. Preparing reports and briefings on findings and recommended solutions to managers and other stakeholders. To qualify for the SV-I Pay Band (equivalent to GS-13), you must have one year of specialized experience at the SV-H or GS-12 in the Federal service or equivalent experience in the private sector. Specialized experience is defined as experience that has equipped you with the knowledge, skills and abilities to successfully perform the duties of the position. Specialized experience is defined as: Using systems to conduct analyses and recommend actions to improve program performance. Developing policies, procedures, or project plans to address program needs or meet organizational goals. Advising managers and presenting recommendations to resolve program issues. Credit for experience is given based on a 40-hour workweek. Part-time experience is credited on a part-time ratio, i.e., working 20 hours per week for two months equals one month of experience. No additional credit is given for overtime. National Service Experience (i.e., volunteer experience): Experience refers to paid and unpaid experience, including volunteer work done through National Service programs (e.g., Peace Corps, AmeriCorps) and other organizations (e.g., professional; philanthropic; religious; spiritual; community, student, social). Volunteer work helps build critical competencies, knowledge, and skills and can provide valuable training and experience that translates directly to paid employment. You will receive credit for all qualifying experience, including volunteer experience. The Office of Personnel Management (OPM) must authorize employment offers made to current or former political …",
    "description_chars": 3861
-  },
-  {
-   "id": "29ec2a4c94ad",
-   "org": "Veterans Benefits Administration",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Program Analyst",
-   "location": "Multiple Locations",
-   "url": "https://www.usajobs.gov:443/job/894519700",
-   "posted": "2026-11-30",
-   "first_seen": "2026-11-30",
-   "first_seen_at": "2026-11-30T16:55:58+00:00",
-   "employment_type": "",
-   "department": "Department of Veterans Affairs",
-   "salary_min": 90925.0,
-   "salary_max": 118204.0,
-   "salary_text": "$90925–$118204 Per Year",
-   "years_required": 1,
-   "flags": [],
-   "requirements_and_duties": "This position is in the Veterans Benefits Administration (VBA) Compensation Service (CS), in Washington DC. This position reports to the Supervisory Veterans Claims Examiner under the Assistant Director for Pre-Discharge Programs (21C-PDP), Compensation Service. Compensation Service acts as an umbrella organization responsible for the oversight and coordination of disability benefits delivery and ensuring orderly management of claims service. Qualifications: To qualify for this position, applicants must meet all requirements by the closing date of this announcement:12/07/2026. TIME-IN-GRADE REQUIREMENT: As a current Federal, GS employee you must meet time-in-grade requirements by the closing date of this announcement. For a GS-13 position you must have served 52 weeks at the GS-12 level. If you are a current VBA employee requesting reassignment or change to lower grade via this vacancy announcement, you must currently hold the GS- 13 or higher and the promotion potential of your current position must be at least None. The grade may have been in any occupation, but must have been held in the Federal service. An SF-50 that shows your time-in-grade eligibility must be submitted with your application materials. If the most recent SF-50 has an effective date within the past year, it may not clearly demonstrate you possess one-year time-in-grade, as required by the announcement. In this instance, you must provide an additional SF-50 that clearly demonstrates one-year time-in-grade. MINIMUM QUALIFICATION REQUIREMENT: You may qualify based on your experience as described below: GS-13 Grade Level: Specialized Experience: Specialized Experience is experience that has equipped the applicant with the particular knowledge, skills, and abilities to perform successfully the duties of the position(s), and that is typically in or related to the work of the position to be filled. For the GS-13 position, the applicant must document: At least one year of experience processing Veterans' disability compensation claims to include regularly requesting disability compensation examinations and managing a workload of disability compensation claims. This experience may be gained in positions such as Veterans Service Representative, Rating Veterans Service Representative, Decision Review Officer, or Military Service Coordinator. Experience providing information to Veterans or transitioning Service members about VA benefits available to them both orally and in writing. Experience as a project manager or leading an integrated project team to include providing regular updates to senior management at the GS-15 level or above. Experience providing training to VA employees on claims processing, mentoring VA employees to improve their claims processing skills, or completing quality reviews of the completed work of other VA claims processors. Volunteer Experience: Experience refers to paid and unpaid experience, including volunteer work done through National Service programs (e.g., Peace Corps, AmeriCorps) and other organizations (e.g., professional; philanthropic; religions; spiritual; community; student; social). Volunteer work helps build critical competencies, knowledge, and skills and can provide valuable training and experience that translates directly to paid employment. You will receive credit for all qualifying experience, including volunteer experience. Full vs. Part-Time Employment: Full-time employment is considered to be at least 35 hours per week. Part-time …",
-   "description_chars": 4136
   },
   {
    "id": "4c6ffd315dc5",
@@ -4134,50 +4242,6 @@
    "description_chars": 1847
   },
   {
-   "id": "12bf216ba16c",
-   "org": "Internal Revenue Service",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Investigative Management Analyst-Sr. Investigative Mgmt. Analyst (SS) NTE 1 yr, MBE to 2 years, MBMP",
-   "location": "Multiple Locations",
-   "url": "https://www.usajobs.gov:443/job/894068400",
-   "posted": "2026-11-24",
-   "first_seen": "2026-11-26",
-   "first_seen_at": "2026-11-26T17:48:06+00:00",
-   "employment_type": "Tour of Duty: Day Shift, Monday-Friday with start and stop times between 6:00 am-6:00pm, 40 hours per week",
-   "department": "Department of the Treasury",
-   "salary_min": 106437.0,
-   "salary_max": 172980.0,
-   "salary_text": "$106437–$172980 Per Year",
-   "years_required": 1,
-   "flags": [],
-   "requirements_and_duties": "WHAT IS CRIMINAL INVESTIGATION? One year of experience refers to full-time work; part-timework is considered on a prorated basis. To ensure full credit for your work experience, please indicate dates of employment by month/day/year, and indicate number of hours worked per week, on your resume. You must meet the following requirements by the closing date of this announcement. SPECIALIZED EXPERIENCE FOR GS-13: You must have 1 year of specialized experience at a level of difficulty and responsibility equivalent to the GS-12 grade level in the Federal service. Specialized experience for this position includes: Experience using Federal tax law and/or tax codes; Managing assigned refund crimes-related program operations and procedures; Analyzing policy questions in the investigation/compliance area; Using CI and Treasury Enforcement automated systems to research and identify refund crimes-related violations and schemes, and/or trends; Incorporating use of investigative and analytical skills to independently and accurately analyze problems and initiate required corrective actions; Developing and implementing significant support strategies; Developing systems and processes that resolve identified problems; Independently establishing priorities and identifying meaningful objectives; Establishing timeframes to complete assignments timely; Exhibiting extensive oral and written communication skills sufficient to present and explain program objectives internally and externally to various audiences and/or impacted parties. AND You must also meet the following requirement(s): TIME AFTER COMPETITIVE APPOINTMENT (TACA): By the closing date (or if this is an open continuous announcement, by the cut-off date) specified in this job announcement, current civilian employees must have completed at least 90 days of federal civilian service since their latest non-temporary appointment from a competitive referral certificate, known as time after competitive appointment. For this requirement, a competitive appointment is one where you applied to and were appointed from an announcement open to \"All US Citizens\" TIME IN GRADE (TIG): For positions above the GS-05, applicants must meet applicable time-in-­grade requirements to be considered eligible. One year (52 weeks) at the next lower grade level is required to meet the time-in-grade requirements for the grade you are applying for. For positions at the GS-05, you cannot advance to the GS-05 if you have held a GS-02 in the past 52 weeks. There is no TIG restriction for GS-02, 03 or 04 positions. For more information on qualifications please refer to OPM's Qualifications Standards.",
-   "description_chars": 3062
-  },
-  {
-   "id": "f127155c124d",
-   "org": "Internal Revenue Service",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Tax Analyst",
-   "location": "Multiple Locations",
-   "url": "https://www.usajobs.gov:443/job/893936000",
-   "posted": "2026-11-24",
-   "first_seen": "2026-11-26",
-   "first_seen_at": "2026-11-26T17:48:06+00:00",
-   "employment_type": "Tour of Duty: Day Shift, Monday-Friday Starts anytime after 5:30AM and ends by 6:00PM, 40 hours per week",
-   "department": "Department of the Treasury",
-   "salary_min": 74678.0,
-   "salary_max": 145468.0,
-   "salary_text": "$74678–$145468 Per Year",
-   "years_required": 1,
-   "flags": [],
-   "requirements_and_duties": "WHAT IS TAXPAYER SERVICES? One year of experience refers to full-time work; part-timework is considered on a prorated basis. To ensure full credit for your work experience, please indicate dates of employment by month/day/year, and indicate number of hours worked per week, on your resume. You must meet the following requirements by the closing date of this announcement. QUALIIFICATION REQUIREMENTS: SPECIALIZED EXPERIENCE GS-11: You must have one year of specialized experience at a level of difficulty and responsibility equivalent to the GS-09 grade level in the Federal service. Specialized experience for this position includes: Experience with IRS functions, programs, policies, regulations, procedures, and operations of a complex all center operation to evaluate program plans and determine impact of changes on program goals; Using cross-functional programs and their interrelationship with assigned program to conduct reviews of studies/projects; Using analytical and evaluative methods in order to assess and measure effectiveness of program operations, identify gaps or conflicts in program information, consolidate findings and recommend alternatives; Recognizing significant tax issues and enforcement changes that impact assigned programs in order to recommend changes in implementing regulations; Experience with oral and written communications to conduct briefings, prepare reports, document findings and disseminate procedural and regulatory information. OR A Ph.D. or equivalent doctoral degree OR three full years of progressively higher-level graduate education leading to a Ph.D. OR equivalent doctoral degree in a related field of study, OR LL.M., if related. OR you may qualify by a combination of experience and education. GS-12 SPECIALIZED EXPERIENCE: You must have one year of specialized experience at a level of difficulty and responsibility equivalent to the GS-11 grade level in the Federal service. Specialized experience for this position includes: Experience with IRS functions, programs, policies, regulations, procedures, and operations of a complex all center operation to evaluate program plans and determine impact of changes on program goals. Using cross-functional programs and their interrelationship with assigned program to conduct reviews, studies/projects and coordinate systems and resource utilization of program operations. Using analytical and evaluative methods in order to assess and measure effectiveness of program operations, identify gaps or conflicts in program information, consolidate findings and recommend alternatives. Recognizing significant tax issues and enforcement changes that impact assigned programs in order to revise procedures or recommend changes in basic implementing regulations. Using principles of management planning, program and process analysis, management reporting procedures and available system capabilities to resolve operating problems and providing statistical data or other management information reports. Experience with oral and written communications to conduct briefings, prepare reports, document findings and disseminate procedural and regulatory information. AND You must also meet the following requirement(s): TIME AFTER COMPETITIVE APPOINTMENT (TACA): By the closing date (or if this is an open continuous announcement, by the cut-off date) specified in this job announcement, current civilian employees must have completed at least 90 days of federal civilian service since their latest …",
-   "description_chars": 4668
-  },
-  {
    "id": "0932524f20f4",
    "org": "Medline Industries, LP",
    "category": "Discovered",
@@ -4294,6 +4358,20 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498412008"
   },
   {
+   "org": "Blue Rose Research",
+   "title": "AI Economic Policy Fellow",
+   "reason": "pay below the $60K floor",
+   "detail": "tops out at $20,000",
+   "url": "https://job-boards.greenhouse.io/blueroseresearch/jobs/6238828004"
+  },
+  {
+   "org": "Blue Rose Research",
+   "title": "Product-Focused Data Scientist (LLM Products)",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://job-boards.greenhouse.io/blueroseresearch/jobs/6194289004"
+  },
+  {
    "org": "Bronx District Attorney",
    "title": "Digital Forensic Lab Analyst (DFL Analyst)",
    "reason": "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken",
@@ -4398,6 +4476,13 @@
    "reason": "5+ years required",
    "detail": "5 years",
    "url": "https://job-boards.greenhouse.io/civisanalytics/jobs/8407000"
+  },
+  {
+   "org": "College Board",
+   "title": "Senior Operations Research Analyst",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Director--Optimization-Analyst_REQ002950"
   },
   {
    "org": "Coursera",
@@ -4851,12 +4936,6 @@
   },
   {
    "org": "Customs and Border Protection",
-   "title": "Intelligence Research Specialist",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/893710500"
-  },
-  {
-   "org": "Customs and Border Protection",
    "title": "Management & Program Analyst (Workforce Management)",
    "reason": "policing, corrections, intelligence, or military employer or role",
    "url": "https://www.usajobs.gov:443/job/894174100"
@@ -4866,18 +4945,6 @@
    "title": "OPERATIONS RESEARCH ANALYST",
    "reason": "policing, corrections, intelligence, or military employer or role",
    "url": "https://www.usajobs.gov:443/job/893898400"
-  },
-  {
-   "org": "Customs and Border Protection",
-   "title": "Supervisory Intelligence Research Specialist",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/893907400"
-  },
-  {
-   "org": "Defense Counterintelligence and Security Agency",
-   "title": "DATA SCIENTIST (SENIOR DATA SCIENTIST/DATA ARCHITECT/DATA ENGINEER/AI-ML SPECIALIST)",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/894133400"
   },
   {
    "org": "Defense Information Systems Agency",
@@ -4931,6 +4998,12 @@
    "url": "https://www.usajobs.gov:443/job/894220100"
   },
   {
+   "org": "Naval Air Systems Command",
+   "title": "SUPERVISORY INTERDISCIPLINARY ENGINEER/SCIENTIST",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/894807000"
+  },
+  {
    "org": "New York City Independent Budget Office",
    "title": "Housing Budget and Policy Analyst",
    "reason": "finance or sales title",
@@ -4971,12 +5044,6 @@
    "title": "Management Analyst",
    "reason": "policing, corrections, intelligence, or military employer or role",
    "url": "https://www.usajobs.gov:443/job/893968900"
-  },
-  {
-   "org": "U.S. Army Corps of Engineers",
-   "title": "STUDENT TRAINEE (MATHEMATICS AND STATISTICS)",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/893695100"
   },
   {
    "org": "U.S. Coast Guard",

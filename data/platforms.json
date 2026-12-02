@@ -7,6 +7,10 @@
     "platform": "oracle",
     "token": "egpy.fa.us2.oraclecloud.com|JoinAbt"
   },
+  "Achievement Network": {
+    "platform": "workable",
+    "token": "stronger-consulting"
+  },
   "Advocates for Children of NY": {
     "platform": "greenhouse",
     "token": "advocatesforchildrenofnewyork"
@@ -26,6 +30,10 @@
   "Arnold Ventures": {
     "platform": "paylocity",
     "token": "17519654-d224-4f10-9a5f-2b7ad3cd5a77"
+  },
+  "Blue Rose Research": {
+    "platform": "greenhouse",
+    "token": "blueroseresearch"
   },
   "Brennan Center for Justice": {
     "platform": "jazzhr",
@@ -86,6 +94,10 @@
   "Cognia": {
     "platform": "adp",
     "token": "ebbb9e9f-4b7c-4d22-9984-b930aaf04fa6"
+  },
+  "College Board": {
+    "platform": "workday",
+    "token": "collegeboard.wd1.myworkdayjobs.com|collegeboard|Careers"
   },
   "Common Sense Media": {
     "platform": "links",
@@ -267,6 +279,10 @@
     "platform": "icims",
     "token": "careers-pnnl.icims.com"
   },
+  "Panorama Education": {
+    "platform": "workable",
+    "token": "panorama-education"
+  },
   "Pearson": {
     "platform": "oracle",
     "token": "hccz.fa.em3.oraclecloud.com|CX_2"
@@ -390,6 +406,10 @@
   "WestEd": {
     "platform": "ukgpro",
     "token": "recruiting2.ultipro.com|WES1032WSTE|e5cebb97-720c-4bb5-8a63-deffd14ff13a"
+  },
+  "Zearn": {
+    "platform": "workable",
+    "token": "zearn"
   },
   "mRelief": {
     "platform": "bamboohr",

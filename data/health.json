@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T00:07:31+00:00",
+  "generated_at": "2026-12-02T06:23:28+00:00",
   "sources": [
     {
       "org": "Zearn",
@@ -8,8 +8,8 @@
       "platform": "workable",
       "token": "zearn",
       "found_by": "orgs.csv",
-      "status": "fetch failed: HTTP 429",
-      "total": 0,
+      "status": "ok",
+      "total": 1,
       "relevant": 0
     },
     {
@@ -108,7 +108,7 @@
       "token": "careers.curriculumassociates.com|curriculumassociates.com",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 59,
+      "total": 58,
       "relevant": 1
     },
     {
@@ -130,7 +130,7 @@
       "token": "khanacademy",
       "found_by": "cached",
       "status": "ok",
-      "total": 5,
+      "total": 4,
       "relevant": 1
     },
     {
@@ -161,11 +161,10 @@
       "tier": 2,
       "platform": "workable",
       "token": "panorama-education",
-      "found_by": "cached",
-      "status": "fetch failed: HTTP 429",
-      "total": 0,
-      "relevant": 0,
-      "carried_over": 1
+      "found_by": "matched by name",
+      "status": "ok",
+      "total": 8,
+      "relevant": 1
     },
     {
       "org": "Quill.org",
@@ -228,9 +227,9 @@
       "tier": 2,
       "platform": "workable",
       "token": "stronger-consulting",
-      "found_by": "cached",
-      "status": "fetch failed: HTTP 429",
-      "total": 0,
+      "found_by": "careers page",
+      "status": "ok",
+      "total": 7,
       "relevant": 0
     },
     {
@@ -394,9 +393,9 @@
       "platform": "workday",
       "token": "collegeboard.wd1.myworkdayjobs.com|collegeboard|Careers",
       "found_by": "careers page",
-      "status": "fetch failed: HTTP 429",
-      "total": 0,
-      "relevant": 0
+      "status": "ok",
+      "total": 42,
+      "relevant": 2
     },
     {
       "org": "ETS",
@@ -770,7 +769,7 @@
       "token": "anthropic",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 636,
+      "total": 637,
       "relevant": 75
     },
     {
@@ -1079,7 +1078,7 @@
       "token": "HarvardUniversity",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 365,
+      "total": 364,
       "relevant": 3
     },
     {
@@ -1090,7 +1089,7 @@
       "token": "careersearch.stanford.edu|stanford",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 247,
+      "total": 246,
       "relevant": 4
     },
     {
@@ -1311,7 +1310,7 @@
       "token": "eppr.fa.us2.oraclecloud.com|CX_2",
       "found_by": "cached",
       "status": "ok",
-      "total": 296,
+      "total": 295,
       "relevant": 10
     },
     {
@@ -1366,7 +1365,7 @@
       "token": "all",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 1753,
+      "total": 1705,
       "relevant": 14
     },
     {
@@ -1377,8 +1376,8 @@
       "token": "https://cuny.jobs/jobs/feed/rss/",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 367,
-      "relevant": 24
+      "total": 373,
+      "relevant": 25
     },
     {
       "org": "NYN Jobs",
@@ -1651,7 +1650,7 @@
       "tier": 2,
       "platform": null,
       "token": null,
-      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x72fe72451f70>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
+      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x75ab5a2e59d0>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
       "status": "no supported platform found",
       "total": 0,
       "relevant": 0
@@ -1730,7 +1729,7 @@
       "token": "arizona|4",
       "found_by": "cached",
       "status": "ok",
-      "total": 420,
+      "total": 421,
       "relevant": 2
     },
     {
@@ -1816,7 +1815,7 @@
       "tier": 2,
       "platform": null,
       "token": null,
-      "found_by": "careers page failed (HTTP 522)",
+      "found_by": "not found on careers page",
       "status": "no supported platform found",
       "total": 0,
       "relevant": 0
@@ -1976,6 +1975,17 @@
       "relevant": 0
     },
     {
+      "org": "Blue Rose Research",
+      "category": "Research & Policy",
+      "tier": 2,
+      "platform": "greenhouse",
+      "token": "blueroseresearch",
+      "found_by": "orgs.csv",
+      "status": "ok",
+      "total": 12,
+      "relevant": 4
+    },
+    {
       "org": "NYC Jobs (NYC Open Data)",
       "category": "NYC Government",
       "status": "ok",
@@ -1985,8 +1995,8 @@
     {
       "org": "USAJOBS",
       "status": "ok",
-      "total": 472,
-      "relevant": 89
+      "total": 477,
+      "relevant": 82
     },
     {
       "org": "The Muse",
@@ -2010,7 +2020,7 @@
       "category": "Discovered",
       "status": "ok",
       "total": 120,
-      "relevant": 22
+      "relevant": 23
     },
     {
       "org": "HigherEdJobs",
