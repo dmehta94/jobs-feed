@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T06:23:28+00:00",
+  "generated_at": "2026-12-02T17:37:27+00:00",
   "sources": [
     {
       "org": "Zearn",
@@ -108,7 +108,7 @@
       "token": "careers.curriculumassociates.com|curriculumassociates.com",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 58,
+      "total": 57,
       "relevant": 1
     },
     {
@@ -161,7 +161,7 @@
       "tier": 2,
       "platform": "workable",
       "token": "panorama-education",
-      "found_by": "matched by name",
+      "found_by": "cached",
       "status": "ok",
       "total": 8,
       "relevant": 1
@@ -196,7 +196,7 @@
       "token": "commonlit",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 2,
+      "total": 3,
       "relevant": 1
     },
     {
@@ -227,7 +227,7 @@
       "tier": 2,
       "platform": "workable",
       "token": "stronger-consulting",
-      "found_by": "careers page",
+      "found_by": "cached",
       "status": "ok",
       "total": 7,
       "relevant": 0
@@ -328,7 +328,7 @@
       "token": "coursera",
       "found_by": "cached",
       "status": "ok",
-      "total": 34,
+      "total": 33,
       "relevant": 1
     },
     {
@@ -383,7 +383,7 @@
       "token": "hccz.fa.em3.oraclecloud.com|CX_2",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 198,
+      "total": 197,
       "relevant": 1
     },
     {
@@ -392,10 +392,11 @@
       "tier": 2,
       "platform": "workday",
       "token": "collegeboard.wd1.myworkdayjobs.com|collegeboard|Careers",
-      "found_by": "careers page",
-      "status": "ok",
-      "total": 42,
-      "relevant": 2
+      "found_by": "cached",
+      "status": "fetch failed: HTTP 429",
+      "total": 0,
+      "relevant": 0,
+      "carried_over": 2
     },
     {
       "org": "ETS",
@@ -505,8 +506,8 @@
       "token": "egpy.fa.us2.oraclecloud.com|JoinAbt",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 6,
-      "relevant": 1
+      "total": 5,
+      "relevant": 0
     },
     {
       "org": "Education Development Center",
@@ -615,7 +616,7 @@
       "token": "bfa63131-def5-44e4-b58b-93b120048fdf",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 5,
+      "total": 7,
       "relevant": 1
     },
     {
@@ -670,7 +671,7 @@
       "token": "963627e8-e7cc-484e-be0c-95c248a520de",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 2,
+      "total": 1,
       "relevant": 0
     },
     {
@@ -692,7 +693,7 @@
       "token": "codeforamerica",
       "found_by": "cached",
       "status": "ok",
-      "total": 11,
+      "total": 10,
       "relevant": 1
     },
     {
@@ -703,7 +704,7 @@
       "token": "navapbc",
       "found_by": "cached",
       "status": "ok",
-      "total": 18,
+      "total": 19,
       "relevant": 1
     },
     {
@@ -725,7 +726,7 @@
       "token": "propel",
       "found_by": "cached",
       "status": "ok",
-      "total": 7,
+      "total": 5,
       "relevant": 1
     },
     {
@@ -769,7 +770,7 @@
       "token": "anthropic",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 637,
+      "total": 636,
       "relevant": 75
     },
     {
@@ -1078,7 +1079,7 @@
       "token": "HarvardUniversity",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 364,
+      "total": 367,
       "relevant": 3
     },
     {
@@ -1089,7 +1090,7 @@
       "token": "careersearch.stanford.edu|stanford",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 246,
+      "total": 252,
       "relevant": 4
     },
     {
@@ -1123,7 +1124,7 @@
       "token": "wd1.myworkdaysite.com|upenn|careers-at-penn",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 312,
+      "total": 311,
       "relevant": 1
     },
     {
@@ -1310,8 +1311,8 @@
       "token": "eppr.fa.us2.oraclecloud.com|CX_2",
       "found_by": "cached",
       "status": "ok",
-      "total": 295,
-      "relevant": 10
+      "total": 302,
+      "relevant": 11
     },
     {
       "org": "NewYork-Presbyterian",
@@ -1365,7 +1366,7 @@
       "token": "all",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 1705,
+      "total": 1735,
       "relevant": 14
     },
     {
@@ -1387,7 +1388,7 @@
       "token": "jobs.nynmedia.com",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 2,
+      "total": 3,
       "relevant": 0
     },
     {
@@ -1563,7 +1564,7 @@
       "token": "figma",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 137,
+      "total": 136,
       "relevant": 14
     },
     {
@@ -1650,7 +1651,7 @@
       "tier": 2,
       "platform": null,
       "token": null,
-      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x75ab5a2e59d0>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
+      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x7391dca7d580>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
       "status": "no supported platform found",
       "total": 0,
       "relevant": 0
@@ -1663,8 +1664,8 @@
       "token": "via",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 181,
-      "relevant": 0
+      "total": 180,
+      "relevant": 1
     },
     {
       "org": "HR&A Advisors",
@@ -1696,7 +1697,7 @@
       "token": "careers-pnnl.icims.com",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 49,
+      "total": 51,
       "relevant": 7
     },
     {
@@ -1729,7 +1730,7 @@
       "token": "arizona|4",
       "found_by": "cached",
       "status": "ok",
-      "total": 421,
+      "total": 417,
       "relevant": 2
     },
     {
@@ -1761,7 +1762,7 @@
       "platform": "workday",
       "token": "osv-edf.wd5.myworkdayjobs.com|osv-edf|EDF_External_Careers",
       "found_by": "careers page",
-      "status": "fetch failed: HTTP 429",
+      "status": "fetch failed: HTTP 422",
       "total": 0,
       "relevant": 0
     },
@@ -1839,7 +1840,7 @@
       "token": "thenewyorktimes",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 120,
+      "total": 118,
       "relevant": 15
     },
     {
@@ -1883,7 +1884,7 @@
       "token": "nationalpublicradioinc",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 17,
+      "total": 16,
       "relevant": 4
     },
     {
@@ -1995,8 +1996,8 @@
     {
       "org": "USAJOBS",
       "status": "ok",
-      "total": 477,
-      "relevant": 82
+      "total": 478,
+      "relevant": 89
     },
     {
       "org": "The Muse",

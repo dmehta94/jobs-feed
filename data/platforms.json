@@ -95,10 +95,6 @@
     "platform": "adp",
     "token": "ebbb9e9f-4b7c-4d22-9984-b930aaf04fa6"
   },
-  "College Board": {
-    "platform": "workday",
-    "token": "collegeboard.wd1.myworkdayjobs.com|collegeboard|Careers"
-  },
   "Common Sense Media": {
     "platform": "links",
     "token": "https://www.commonsensemedia.org/about-us/were-hiring"

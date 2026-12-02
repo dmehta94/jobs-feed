@@ -1,16 +1,16 @@
 {
-  "postings_with_descriptions": 696,
+  "postings_with_descriptions": 704,
   "overall": {
-    "postings": 696,
+    "postings": 704,
     "term_share_pct": {
       "Writing / reports": 74,
       "Qualitative methods": 39,
       "AI / LLM tools": 32,
       "Excel": 23,
       "Master's preferred or required": 21,
-      "Data visualization / dashboards": 21,
+      "Data visualization / dashboards": 20,
       "Python": 20,
-      "SQL": 19,
+      "SQL": 18,
       "Explaining to non-technical audiences": 10,
       "R": 10,
       "Machine learning": 9,
@@ -36,13 +36,13 @@
       "Longitudinal / panel data": 0
     },
     "years_required": {
-      "postings_stating": 536,
-      "median": 2.0,
+      "postings_stating": 545,
+      "median": 2,
       "share_0_to_2": 65
     },
     "salary_max": {
-      "postings_stating": 604,
-      "median": 114544.0
+      "postings_stating": 610,
+      "median": 115000.0
     },
     "phd_required_pct": 9,
     "advanced_degree_required_pct": 14,
@@ -83,26 +83,26 @@
   },
   "families": {
     "General data analysis": {
-      "postings": 269,
+      "postings": 275,
       "term_share_pct": {
-        "Writing / reports": 77,
-        "Qualitative methods": 41,
-        "Excel": 30,
+        "Writing / reports": 76,
+        "Qualitative methods": 40,
+        "Excel": 29,
         "AI / LLM tools": 29,
         "Master's preferred or required": 23,
-        "SQL": 20,
-        "Data visualization / dashboards": 20,
-        "Python": 15,
-        "Explaining to non-technical audiences": 13,
+        "SQL": 19,
+        "Data visualization / dashboards": 19,
+        "Python": 14,
+        "Explaining to non-technical audiences": 12,
         "Power BI": 10,
         "Tableau": 9,
         "R": 7,
-        "Psychometrics (IRT, validity, reliability)": 7,
+        "Psychometrics (IRT, validity, reliability)": 6,
         "Survey methods": 6,
         "Machine learning": 5,
         "GIS": 4,
-        "AWS": 3,
         "Looker": 3,
+        "AWS": 3,
         "K-12 or school experience": 2,
         "Git/GitHub": 2,
         "SAS": 2,
@@ -116,12 +116,12 @@
         "Administrative data": 0
       },
       "years_required": {
-        "postings_stating": 223,
+        "postings_stating": 229,
         "median": 2,
-        "share_0_to_2": 65
+        "share_0_to_2": 66
       },
       "salary_max": {
-        "postings_stating": 235,
+        "postings_stating": 240,
         "median": 110000.0
       },
       "phd_required_pct": 6,
@@ -162,15 +162,15 @@
       ]
     },
     "Other": {
-      "postings": 219,
+      "postings": 220,
       "term_share_pct": {
         "Writing / reports": 70,
-        "Qualitative methods": 33,
+        "Qualitative methods": 32,
         "Master's preferred or required": 27,
-        "AI / LLM tools": 25,
-        "Excel": 21,
+        "AI / LLM tools": 24,
+        "Excel": 22,
         "Python": 13,
-        "Data visualization / dashboards": 11,
+        "Data visualization / dashboards": 10,
         "GIS": 9,
         "K-12 or school experience": 9,
         "Survey methods": 8,
@@ -193,12 +193,12 @@
         "Causal inference / quasi-experimental": 0
       },
       "years_required": {
-        "postings_stating": 168,
+        "postings_stating": 170,
         "median": 1.0,
         "share_0_to_2": 74
       },
       "salary_max": {
-        "postings_stating": 196,
+        "postings_stating": 197,
         "median": 111552.0
       },
       "phd_required_pct": 13,
@@ -239,21 +239,21 @@
       ]
     },
     "Policy & social research": {
-      "postings": 104,
+      "postings": 105,
       "term_share_pct": {
-        "Writing / reports": 81,
+        "Writing / reports": 80,
         "Qualitative methods": 44,
         "AI / LLM tools": 30,
         "Data visualization / dashboards": 24,
-        "Python": 20,
+        "Python": 21,
         "Survey methods": 18,
         "Excel": 17,
         "R": 15,
         "Master's preferred or required": 14,
-        "Explaining to non-technical audiences": 11,
-        "Psychometrics (IRT, validity, reliability)": 11,
+        "Explaining to non-technical audiences": 10,
+        "Psychometrics (IRT, validity, reliability)": 10,
         "SQL": 10,
-        "Machine learning": 8,
+        "Machine learning": 9,
         "SAS": 8,
         "Causal inference / quasi-experimental": 7,
         "GIS": 7,
@@ -271,9 +271,9 @@
         "Snowflake": 1
       },
       "years_required": {
-        "postings_stating": 69,
-        "median": 2,
-        "share_0_to_2": 54
+        "postings_stating": 70,
+        "median": 2.0,
+        "share_0_to_2": 53
       },
       "salary_max": {
         "postings_stating": 80,
@@ -319,8 +319,8 @@
     "Data science": {
       "postings": 32,
       "term_share_pct": {
-        "Python": 69,
         "AI / LLM tools": 69,
+        "Python": 69,
         "Machine learning": 56,
         "SQL": 50,
         "Writing / reports": 50,
@@ -409,8 +409,8 @@
         "Machine learning": 15,
         "dbt": 15,
         "Git/GitHub": 12,
-        "BigQuery / GCP": 12,
         "Looker": 12,
+        "BigQuery / GCP": 12,
         "Psychometrics (IRT, validity, reliability)": 8,
         "Causal inference / quasi-experimental": 8,
         "AWS": 8,
@@ -483,8 +483,8 @@
         "Data visualization / dashboards": 28,
         "Explaining to non-technical audiences": 17,
         "BigQuery / GCP": 17,
-        "Snowflake": 17,
         "Tableau": 17,
+        "Snowflake": 17,
         "Master's preferred or required": 17,
         "Power BI": 11,
         "Survey methods": 6,
@@ -547,22 +547,22 @@
         "AI / LLM tools": 21,
         "Survey methods": 21,
         "Causal inference / quasi-experimental": 21,
-        "Master's preferred or required": 21,
+        "R": 21,
         "SQL": 21,
         "SAS": 21,
-        "R": 21,
+        "Master's preferred or required": 21,
         "Python": 14,
         "Longitudinal / panel data": 14,
         "Excel": 14,
         "Regression": 7,
-        "Experiments / RCTs": 7,
         "Explaining to non-technical audiences": 7,
+        "Experiments / RCTs": 7,
         "Tableau": 7,
-        "Git/GitHub": 7,
-        "BigQuery / GCP": 7,
         "Looker": 7,
-        "Psychometrics (IRT, validity, reliability)": 7,
+        "BigQuery / GCP": 7,
+        "Git/GitHub": 7,
         "Administrative data": 7,
+        "Psychometrics (IRT, validity, reliability)": 7,
         "Stata": 7
       },
       "years_required": {
@@ -616,20 +616,20 @@
       "term_share_pct": {
         "Writing / reports": 100,
         "Data visualization / dashboards": 71,
-        "Qualitative methods": 43,
         "AI / LLM tools": 43,
-        "Psychometrics (IRT, validity, reliability)": 43,
+        "Qualitative methods": 43,
         "R": 43,
-        "SQL": 29,
+        "Psychometrics (IRT, validity, reliability)": 43,
         "Explaining to non-technical audiences": 29,
+        "SQL": 29,
         "Python": 29,
-        "Master's preferred or required": 29,
         "Survey methods": 29,
+        "Master's preferred or required": 29,
         "Tableau": 14,
         "Snowflake": 14,
         "Power BI": 14,
-        "K-12 or school experience": 14,
         "Looker": 14,
+        "K-12 or school experience": 14,
         "Administrative data": 14,
         "SAS": 14
       },
@@ -676,11 +676,11 @@
       "term_share_pct": {
         "Writing / reports": 75,
         "Survey methods": 50,
-        "Master's preferred or required": 25,
-        "Data visualization / dashboards": 25,
-        "SQL": 25,
         "Tableau": 25,
+        "SQL": 25,
         "Qualitative methods": 25,
+        "Data visualization / dashboards": 25,
+        "Master's preferred or required": 25,
         "AI / LLM tools": 25,
         "Excel": 25
       },
@@ -714,10 +714,10 @@
       "postings": 3,
       "term_share_pct": {
         "Python": 100,
-        "Psychometrics (IRT, validity, reliability)": 67,
-        "Writing / reports": 67,
-        "Machine learning": 67,
         "AI / LLM tools": 67,
+        "Machine learning": 67,
+        "Writing / reports": 67,
+        "Psychometrics (IRT, validity, reliability)": 67,
         "Survey methods": 33,
         "SQL": 33
       },
@@ -748,5 +748,5 @@
       ]
     }
   },
-  "generated_at": "2026-12-02T06:23:28+00:00"
+  "generated_at": "2026-12-02T17:37:27+00:00"
 }
