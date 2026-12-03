@@ -135,10 +135,6 @@
     "platform": "greenhouse",
     "token": "duolingo"
   },
-  "Education Analytics": {
-    "platform": "links",
-    "token": "https://www.edanalytics.org/careers"
-  },
   "Education Northwest": {
     "platform": "trakstar",
     "token": "educationnorthwest"
@@ -250,6 +246,10 @@
   "New York Public Radio (WNYC, Gothamist)": {
     "platform": "jobvite",
     "token": "newyork-public-radio"
+  },
+  "NewYork-Presbyterian": {
+    "platform": "workday",
+    "token": "nyp.wd1.myworkdayjobs.com|nyp|nypcareers"
   },
   "Newsela": {
     "platform": "greenhouse",

@@ -405,6 +405,11 @@
     "first_seen_at": "2026-11-26T17:48:06+00:00",
     "last_seen": "2026-12-03"
   },
+  "https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/stanford/job/201923": {
+    "first_seen": "2026-12-03",
+    "first_seen_at": "2026-12-03T21:35:31+00:00",
+    "last_seen": "2026-12-03"
+  },
   "https://city-report-inc.breezy.hr/p/78f4124f8f8c-senior-editor-accountability-and-investigations": {
     "first_seen": "2026-12-01",
     "first_seen_at": "2026-12-01T18:03:33+00:00",
@@ -2744,7 +2749,7 @@
   "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/160796": {
     "first_seen": "2026-11-09",
     "first_seen_at": "2026-11-09T00:00:00+00:00",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-03"
   },
   "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/188707": {
     "first_seen": "2026-11-09",
@@ -2806,6 +2811,11 @@
     "first_seen_at": "2026-12-01T10:56:57+00:00",
     "last_seen": "2026-12-03"
   },
+  "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/201793": {
+    "first_seen": "2026-12-03",
+    "first_seen_at": "2026-12-03T21:35:31+00:00",
+    "last_seen": "2026-12-03"
+  },
   "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/202063": {
     "first_seen": "2026-11-09",
     "last_seen": "2026-11-09"
@@ -2835,7 +2845,8 @@
   },
   "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/203908": {
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-23"
+    "first_seen_at": "2026-11-16T00:00:00+00:00",
+    "last_seen": "2026-12-03"
   },
   "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/204162": {
     "first_seen": "2026-11-30",
@@ -2865,9 +2876,19 @@
     "first_seen_at": "2026-12-03T02:43:29+00:00",
     "last_seen": "2026-12-03"
   },
+  "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/205263": {
+    "first_seen": "2026-12-03",
+    "first_seen_at": "2026-12-03T21:35:31+00:00",
+    "last_seen": "2026-12-03"
+  },
   "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/205348": {
     "first_seen": "2026-12-01",
     "first_seen_at": "2026-12-01T13:05:12+00:00",
+    "last_seen": "2026-12-03"
+  },
+  "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/205654": {
+    "first_seen": "2026-12-03",
+    "first_seen_at": "2026-12-03T21:35:31+00:00",
     "last_seen": "2026-12-03"
   },
   "https://finra.wd1.myworkdayjobs.com/FINRA/job/Rockville-MD-Job-Posting/Lead-Analyst--Technology_R-010216": {
@@ -4142,6 +4163,11 @@
     "first_seen_at": "2026-10-21T00:00:00+00:00",
     "last_seen": "2026-12-03"
   },
+  "https://job-boards.greenhouse.io/recidiviz/jobs/4732059006": {
+    "first_seen": "2026-12-03",
+    "first_seen_at": "2026-12-03T21:35:31+00:00",
+    "last_seen": "2026-12-03"
+  },
   "https://job-boards.greenhouse.io/schrdinger/jobs/7776872003": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T04:17:54+00:00",
@@ -4820,6 +4846,11 @@
     "first_seen_at": "2026-10-21T00:00:00+00:00",
     "last_seen": "2026-11-30"
   },
+  "https://www.edtech.com/jobs/accessibility-analyst-iii-google-education-96671": {
+    "first_seen": "2026-12-03",
+    "first_seen_at": "2026-12-03T21:35:31+00:00",
+    "last_seen": "2026-12-03"
+  },
   "https://www.edtech.com/jobs/advanced-specialist-business-analytics-57489": {
     "first_seen": "2026-10-22",
     "last_seen": "2026-10-30"
@@ -4901,6 +4932,11 @@
   "https://www.edtech.com/jobs/curriculum-design-specialist-contract-position-28429": {
     "first_seen": "2026-10-30",
     "last_seen": "2026-11-09"
+  },
+  "https://www.edtech.com/jobs/curriculum-designer-16454": {
+    "first_seen": "2026-12-03",
+    "first_seen_at": "2026-12-03T21:35:31+00:00",
+    "last_seen": "2026-12-03"
   },
   "https://www.edtech.com/jobs/curriculum-development-coordinator-5444": {
     "first_seen": "2026-10-30",
@@ -5073,6 +5109,11 @@
     "first_seen": "2026-10-22",
     "last_seen": "2026-10-22"
   },
+  "https://www.edtech.com/jobs/instructional-designer-51593": {
+    "first_seen": "2026-12-03",
+    "first_seen_at": "2026-12-03T21:35:31+00:00",
+    "last_seen": "2026-12-03"
+  },
   "https://www.edtech.com/jobs/instructional-designer-55115": {
     "first_seen": "2026-10-26",
     "last_seen": "2026-11-02"
@@ -5200,6 +5241,11 @@
     "first_seen": "2026-11-23",
     "first_seen_at": "2026-11-23T00:00:00+00:00",
     "last_seen": "2026-11-30"
+  },
+  "https://www.edtech.com/jobs/instructional-designer-ii-47625": {
+    "first_seen": "2026-12-03",
+    "first_seen_at": "2026-12-03T21:35:31+00:00",
+    "last_seen": "2026-12-03"
   },
   "https://www.edtech.com/jobs/instructional-designer-ii-60446": {
     "first_seen": "2026-10-22",
@@ -6927,6 +6973,11 @@
     "first_seen_at": "2026-12-01T18:03:33+00:00",
     "last_seen": "2026-12-01"
   },
+  "https://www.usajobs.gov:443/job/894511900": {
+    "first_seen": "2026-12-03",
+    "first_seen_at": "2026-12-03T21:35:31+00:00",
+    "last_seen": "2026-12-03"
+  },
   "https://www.usajobs.gov:443/job/894519700": {
     "first_seen": "2026-11-30",
     "first_seen_at": "2026-11-30T16:55:58+00:00",
@@ -6987,6 +7038,11 @@
     "first_seen_at": "2026-12-02T06:13:23+00:00",
     "last_seen": "2026-12-03"
   },
+  "https://www.usajobs.gov:443/job/894646600": {
+    "first_seen": "2026-12-03",
+    "first_seen_at": "2026-12-03T21:35:31+00:00",
+    "last_seen": "2026-12-03"
+  },
   "https://www.usajobs.gov:443/job/894670700": {
     "first_seen": "2026-12-01",
     "first_seen_at": "2026-12-01T17:08:24+00:00",
@@ -7015,6 +7071,11 @@
   "https://www.usajobs.gov:443/job/894807000": {
     "first_seen": "2026-12-02",
     "first_seen_at": "2026-12-02T06:13:23+00:00",
+    "last_seen": "2026-12-03"
+  },
+  "https://www.usajobs.gov:443/job/894821000": {
+    "first_seen": "2026-12-03",
+    "first_seen_at": "2026-12-03T21:35:31+00:00",
     "last_seen": "2026-12-03"
   },
   "https://www.usajobs.gov:443/job/894827500": {
@@ -7047,6 +7108,21 @@
     "first_seen_at": "2026-12-02T17:29:09+00:00",
     "last_seen": "2026-12-03"
   },
+  "https://www.usajobs.gov:443/job/894882200": {
+    "first_seen": "2026-12-03",
+    "first_seen_at": "2026-12-03T21:35:31+00:00",
+    "last_seen": "2026-12-03"
+  },
+  "https://www.usajobs.gov:443/job/894906700": {
+    "first_seen": "2026-12-03",
+    "first_seen_at": "2026-12-03T21:35:31+00:00",
+    "last_seen": "2026-12-03"
+  },
+  "https://www.usajobs.gov:443/job/894917700": {
+    "first_seen": "2026-12-03",
+    "first_seen_at": "2026-12-03T21:35:31+00:00",
+    "last_seen": "2026-12-03"
+  },
   "https://www.usajobs.gov:443/job/894922800": {
     "first_seen": "2026-12-02",
     "first_seen_at": "2026-12-02T17:29:09+00:00",
@@ -7062,6 +7138,21 @@
     "first_seen_at": "2026-12-03T02:43:29+00:00",
     "last_seen": "2026-12-03"
   },
+  "https://www.usajobs.gov:443/job/894952100": {
+    "first_seen": "2026-12-03",
+    "first_seen_at": "2026-12-03T21:35:31+00:00",
+    "last_seen": "2026-12-03"
+  },
+  "https://www.usajobs.gov:443/job/894977300": {
+    "first_seen": "2026-12-03",
+    "first_seen_at": "2026-12-03T21:35:31+00:00",
+    "last_seen": "2026-12-03"
+  },
+  "https://www.usajobs.gov:443/job/894977900": {
+    "first_seen": "2026-12-03",
+    "first_seen_at": "2026-12-03T21:35:31+00:00",
+    "last_seen": "2026-12-03"
+  },
   "https://www.usajobs.gov:443/job/894998700": {
     "first_seen": "2026-12-03",
     "first_seen_at": "2026-12-03T02:43:29+00:00",
@@ -7070,6 +7161,51 @@
   "https://www.usajobs.gov:443/job/894999800": {
     "first_seen": "2026-12-03",
     "first_seen_at": "2026-12-03T02:43:29+00:00",
+    "last_seen": "2026-12-03"
+  },
+  "https://www.usajobs.gov:443/job/895015200": {
+    "first_seen": "2026-12-03",
+    "first_seen_at": "2026-12-03T21:35:31+00:00",
+    "last_seen": "2026-12-03"
+  },
+  "https://www.usajobs.gov:443/job/895030200": {
+    "first_seen": "2026-12-03",
+    "first_seen_at": "2026-12-03T21:35:31+00:00",
+    "last_seen": "2026-12-03"
+  },
+  "https://www.usajobs.gov:443/job/895055600": {
+    "first_seen": "2026-12-03",
+    "first_seen_at": "2026-12-03T21:35:31+00:00",
+    "last_seen": "2026-12-03"
+  },
+  "https://www.usajobs.gov:443/job/895063100": {
+    "first_seen": "2026-12-03",
+    "first_seen_at": "2026-12-03T21:35:31+00:00",
+    "last_seen": "2026-12-03"
+  },
+  "https://www.usajobs.gov:443/job/895124500": {
+    "first_seen": "2026-12-03",
+    "first_seen_at": "2026-12-03T21:35:31+00:00",
+    "last_seen": "2026-12-03"
+  },
+  "https://www.usajobs.gov:443/job/895154700": {
+    "first_seen": "2026-12-03",
+    "first_seen_at": "2026-12-03T21:35:31+00:00",
+    "last_seen": "2026-12-03"
+  },
+  "https://www.usajobs.gov:443/job/895209600": {
+    "first_seen": "2026-12-03",
+    "first_seen_at": "2026-12-03T21:35:31+00:00",
+    "last_seen": "2026-12-03"
+  },
+  "https://www.usajobs.gov:443/job/895218500": {
+    "first_seen": "2026-12-03",
+    "first_seen_at": "2026-12-03T21:35:31+00:00",
+    "last_seen": "2026-12-03"
+  },
+  "https://www.usajobs.gov:443/job/895219100": {
+    "first_seen": "2026-12-03",
+    "first_seen_at": "2026-12-03T21:35:31+00:00",
     "last_seen": "2026-12-03"
   }
 }
