@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T17:37:27+00:00",
+  "generated_at": "2026-12-03T02:52:47+00:00",
   "sources": [
     {
       "org": "Zearn",
@@ -42,7 +42,7 @@
       "token": "amplify",
       "found_by": "cached",
       "status": "ok",
-      "total": 21,
+      "total": 20,
       "relevant": 1
     },
     {
@@ -130,8 +130,8 @@
       "token": "khanacademy",
       "found_by": "cached",
       "status": "ok",
-      "total": 4,
-      "relevant": 1
+      "total": 6,
+      "relevant": 2
     },
     {
       "org": "Newsela",
@@ -152,7 +152,7 @@
       "token": "donorschoose",
       "found_by": "cached",
       "status": "ok",
-      "total": 5,
+      "total": 4,
       "relevant": 0
     },
     {
@@ -207,7 +207,7 @@
       "token": "greatminds",
       "found_by": "cached",
       "status": "ok",
-      "total": 17,
+      "total": 18,
       "relevant": 2
     },
     {
@@ -229,7 +229,7 @@
       "token": "stronger-consulting",
       "found_by": "cached",
       "status": "ok",
-      "total": 7,
+      "total": 5,
       "relevant": 0
     },
     {
@@ -261,8 +261,8 @@
       "platform": "greenhouse",
       "token": "edreports",
       "found_by": "cached",
-      "status": "ok",
-      "total": 1,
+      "status": "empty: guessed board had no postings",
+      "total": 0,
       "relevant": 0
     },
     {
@@ -273,7 +273,7 @@
       "token": "digital-promise",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 2,
+      "total": 3,
       "relevant": 0
     },
     {
@@ -328,7 +328,7 @@
       "token": "coursera",
       "found_by": "cached",
       "status": "ok",
-      "total": 33,
+      "total": 36,
       "relevant": 1
     },
     {
@@ -350,7 +350,7 @@
       "token": "renaissancelearning-nam",
       "found_by": "cached",
       "status": "ok",
-      "total": 16,
+      "total": 13,
       "relevant": 0
     },
     {
@@ -372,8 +372,8 @@
       "token": "https://careers.mheducation.com",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 83,
-      "relevant": 13
+      "total": 82,
+      "relevant": 12
     },
     {
       "org": "Pearson",
@@ -384,7 +384,7 @@
       "found_by": "orgs.csv",
       "status": "ok",
       "total": 197,
-      "relevant": 1
+      "relevant": 2
     },
     {
       "org": "College Board",
@@ -392,7 +392,7 @@
       "tier": 2,
       "platform": "workday",
       "token": "collegeboard.wd1.myworkdayjobs.com|collegeboard|Careers",
-      "found_by": "cached",
+      "found_by": "careers page",
       "status": "fetch failed: HTTP 429",
       "total": 0,
       "relevant": 0,
@@ -417,8 +417,8 @@
       "token": "mathematica|4",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 31,
-      "relevant": 19
+      "total": 30,
+      "relevant": 18
     },
     {
       "org": "American Institutes for Research",
@@ -428,8 +428,8 @@
       "token": "americaninstitutesforresearch",
       "found_by": "cached",
       "status": "ok",
-      "total": 8,
-      "relevant": 5
+      "total": 11,
+      "relevant": 8
     },
     {
       "org": "RAND",
@@ -583,7 +583,7 @@
       "token": "careers-brookings.icims.com",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 5,
+      "total": 4,
       "relevant": 1
     },
     {
@@ -682,7 +682,7 @@
       "token": "recidiviz",
       "found_by": "cached",
       "status": "ok",
-      "total": 9,
+      "total": 10,
       "relevant": 4
     },
     {
@@ -770,7 +770,7 @@
       "token": "anthropic",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 636,
+      "total": 643,
       "relevant": 75
     },
     {
@@ -902,7 +902,7 @@
       "token": "ebbb9e9f-4b7c-4d22-9984-b930aaf04fa6",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 1,
+      "total": 2,
       "relevant": 0
     },
     {
@@ -1079,7 +1079,7 @@
       "token": "HarvardUniversity",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 367,
+      "total": 372,
       "relevant": 3
     },
     {
@@ -1090,7 +1090,7 @@
       "token": "careersearch.stanford.edu|stanford",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 252,
+      "total": 253,
       "relevant": 4
     },
     {
@@ -1124,7 +1124,7 @@
       "token": "wd1.myworkdaysite.com|upenn|careers-at-penn",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 311,
+      "total": 312,
       "relevant": 1
     },
     {
@@ -1289,7 +1289,7 @@
       "token": "careers-rtiinc.icims.com",
       "found_by": "cached",
       "status": "ok",
-      "total": 28,
+      "total": 32,
       "relevant": 4
     },
     {
@@ -1311,8 +1311,8 @@
       "token": "eppr.fa.us2.oraclecloud.com|CX_2",
       "found_by": "cached",
       "status": "ok",
-      "total": 302,
-      "relevant": 11
+      "total": 307,
+      "relevant": 12
     },
     {
       "org": "NewYork-Presbyterian",
@@ -1366,8 +1366,8 @@
       "token": "all",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 1735,
-      "relevant": 14
+      "total": 1785,
+      "relevant": 16
     },
     {
       "org": "CUNY (cuny.jobs)",
@@ -1410,8 +1410,8 @@
       "token": "all",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 9,
-      "relevant": 3
+      "total": 12,
+      "relevant": 5
     },
     {
       "org": "TransitCenter",
@@ -1542,7 +1542,7 @@
       "token": "schrdinger",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 37,
+      "total": 38,
       "relevant": 5
     },
     {
@@ -1564,7 +1564,7 @@
       "token": "figma",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 136,
+      "total": 137,
       "relevant": 14
     },
     {
@@ -1651,7 +1651,7 @@
       "tier": 2,
       "platform": null,
       "token": null,
-      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x7391dca7d580>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
+      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x79643c60ac30>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
       "status": "no supported platform found",
       "total": 0,
       "relevant": 0
@@ -1664,7 +1664,7 @@
       "token": "via",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 180,
+      "total": 182,
       "relevant": 1
     },
     {
@@ -1697,7 +1697,7 @@
       "token": "careers-pnnl.icims.com",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 51,
+      "total": 50,
       "relevant": 7
     },
     {
@@ -1730,7 +1730,7 @@
       "token": "arizona|4",
       "found_by": "cached",
       "status": "ok",
-      "total": 417,
+      "total": 424,
       "relevant": 2
     },
     {
@@ -1752,7 +1752,7 @@
       "token": "centralreach",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 15,
+      "total": 16,
       "relevant": 1
     },
     {
@@ -1840,8 +1840,8 @@
       "token": "thenewyorktimes",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 118,
-      "relevant": 15
+      "total": 117,
+      "relevant": 14
     },
     {
       "org": "ProPublica",
@@ -1873,7 +1873,7 @@
       "token": "newyork-public-radio",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 5,
+      "total": 4,
       "relevant": 0
     },
     {
@@ -1884,7 +1884,7 @@
       "token": "nationalpublicradioinc",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 16,
+      "total": 17,
       "relevant": 4
     },
     {
@@ -1996,8 +1996,8 @@
     {
       "org": "USAJOBS",
       "status": "ok",
-      "total": 478,
-      "relevant": 89
+      "total": 481,
+      "relevant": 92
     },
     {
       "org": "The Muse",
@@ -2021,7 +2021,7 @@
       "category": "Discovered",
       "status": "ok",
       "total": 120,
-      "relevant": 23
+      "relevant": 24
     },
     {
       "org": "HigherEdJobs",

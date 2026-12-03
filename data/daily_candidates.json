@@ -1,22 +1,249 @@
 {
- "generated_at": "2026-12-02T17:37:27+00:00",
- "screened_at": "2026-12-02T17:37:33+00:00",
- "window_start": "2026-11-25T17:37:33+00:00",
- "sources_ok": 108,
+ "generated_at": "2026-12-03T02:52:47+00:00",
+ "screened_at": "2026-12-03T02:52:54+00:00",
+ "window_start": "2026-11-26T02:52:54+00:00",
+ "sources_ok": 107,
  "sources_total": 187,
- "candidate_count": 195,
+ "candidate_count": 204,
  "teaching_lead_count": 0,
- "dropped_count": 112,
+ "dropped_count": 120,
  "dropped_by_reason": {
-  "5+ years required": 39,
+  "5+ years required": 43,
   "advanced degree required": 24,
-  "policing, corrections, intelligence, or military employer or role": 22,
-  "finance or sales title": 18,
+  "policing, corrections, intelligence, or military employer or role": 23,
+  "finance or sales title": 21,
   "pay below the $60K floor": 4,
   "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken": 4,
   "defense contractor": 1
  },
  "candidates": [
+  {
+   "id": "cc3c1e456886",
+   "org": "American Institutes for Research",
+   "category": "Research & Policy",
+   "tier": 2,
+   "source": "greenhouse",
+   "title": "Institute Fellow – Medicare & Medicaid Policy and CMMI Evaluation",
+   "location": "US-Remote",
+   "remote": true,
+   "url": "https://job-boards.greenhouse.io/americaninstitutesforresearch/jobs/5499781008",
+   "posted": "2026-12-02",
+   "first_seen": "2026-12-03",
+   "first_seen_at": "2026-12-03T02:43:29+00:00",
+   "department": "R12 - Healthcare Transformation",
+   "salary_min": 240000.0,
+   "salary_max": 300000.0,
+   "salary_text": "based in the United States. Anticipated Annual Salary Range $240,000 — $300,000 USD",
+   "flags": [],
+   "requirements_and_duties": "AIR’s Healthcare Systems, Value, & Policy (HSVP) Program is seeking a nationally recognized Medicare/Medicaid expert with deep experience designing and leading evaluations of CMS and CMMI models and programs to join AIR as an experienced Institute Fellow (IF). The IF will lead and grow AIR’s Medicare/Medicaid evaluation, policy, financing, and data analytics work to provide guidance, leadership, and technical expertise across portfolios related to program evaluation, payment models, healthcare financing and policy, quality measurement, and data systems policy priorities, with a focus on strate Responsibilities: Advance rigorous research or the application and implementation of research evidence relevant to Medicare/Medicaid, commercial, and multi-payer policy and programs. Serve as project director and/or principal investigator on high profile evaluation projects and as technical reviewer or advisor for larger/higher profile projects. Lead the design and execution of large-scale CMS/CMMI model and program evaluations, including quasi-experimental impact analyses, implementation and mixed-methods research, and rapid-cycle feedback to model participants and CMS, and translate findings into actional insights for model design, refinement, scaling, and policy decisions. Serve as a trusted senior strategic and technical advisor to federal and state clients, particularly CMS/CMMI, helping senior decision-makers navigate complex evaluation, data, model-design, and policy questions; anticipate risks; and make evidence-informed decisions. Provide executive oversight and intellectual leadership to multidisciplinary teams on analytic conceptualization, methodology, and policy-relevant reporting; strengthen methodological rigor and consistency across projects; and help teams address complex design, data, implementation, and interpretation challenges. Monitor ongoing projects to understand client expectations, anticipate needs, and identify opportunities and challenges across portfolios. Contribute to the strategic direction of HSVP Program and interdisciplinary projects. Partner with HSVP Program leadership to shape and execute a focused growth strategy for AIR’s CMS/CMMI evaluation portfolio, including identifying emerging policy and research needs, cultivating senior client and partner relationships, positioning AIR for major opportunities, and providing intellectual leadership for capture and proposal development. Cultivate relationships with key funders that including CMS/CMMI, state Medicaid agencies, other public and private payers, and foundations active in healthcare payment and delivery policy research. Meet with policymakers and key constituencies. Leverage networks to recruit and engage experts to support AIR’s work. Develop proposals that leverage existing AIR projects, experience, and data. Identify innovative questions or approaches in AIR projects and proposal that reflect cutting edge thinking and increase the potential for AIR research to influence policy, practice, or the academic discipline. Publish or edit in peer-reviewed, high impact journals to maintain the credibility of AIR. Use voice and influence through other channels such as white papers, blogs, briefs, podcasts, and social media. Provide mentorship and guidance regarding content and/or methods to emerging leaders and staff at AIR. Serve as a mentor in the US and/or International Pipeline Partnership Program (P3) funded by AIR’s Opportunity Fund. Qualifications: …",
+   "description_chars": 10714
+  },
+  {
+   "id": "32f30273f627",
+   "org": "American Institutes for Research",
+   "category": "Research & Policy",
+   "tier": 2,
+   "source": "greenhouse",
+   "title": "Senior Researcher, Military and Veteran Services",
+   "location": "US-Remote | US-VA-Arlington | US-NC-Chapel Hill | US-IL-Chicago | US-CA-Sacramento | US-TX-Austin",
+   "remote": true,
+   "url": "https://job-boards.greenhouse.io/americaninstitutesforresearch/jobs/5498547008",
+   "posted": "2026-12-02",
+   "first_seen": "2026-12-03",
+   "first_seen_at": "2026-12-03T02:43:29+00:00",
+   "department": "R50 - Human and Community Development",
+   "salary_min": 120000.0,
+   "salary_max": 150000.0,
+   "salary_text": "based in the United States. Anticipated Annual Salary Range $120,000 — $150,000 USD",
+   "years_required": 3,
+   "flags": [],
+   "requirements_and_duties": "Join AIR as a Senior Researcher with deep subject-matter expertise in military and veteran service systems and extensive business development experience with the U.S. Department of Veterans Affairs (VA), Department of War (DoW), military service branches, state veterans’ agencies, and military- and veteran-serving organizations. The ideal candidate has demonstrated success identifying and pursuing opportunities, leading capture and competitive proposal efforts, and building strategic client and partner relationships. This position will lead business development and complex applied research and Responsibilities: Military, VA, and Suicide Prevention Subject-Matter Expertise Provide subject-matter expertise in military culture, veteran transition and reintegration, suicide prevention, and the programs and service systems supporting service members, veterans, and military-connected families. Apply subject-matter expertise in human performance optimization to inform research and evaluation of programs that strengthen military readiness and resilience. Apply knowledge of VA, DoW, military service branch, and state veterans’ agency priorities to inform client solutions and new business opportunities. Monitor and synthesize policy developments, funding priorities, emerging needs, and service delivery gaps across military and veteran services. Contribute to the design, implementation, and evaluation of programs addressing suicide prevention, behavioral health, veteran transition and reintegration, access to care, housing stability, employment, and social connectedness. Translate research, policy, and program findings into actionable recommendations for clients, funders, service providers, and community partners. Business Development Develop and implement business development strategies that advance AIR’s mission and support growth in military and veteran services. Identify new business opportunities with the VA, DoW, military service branches, state veterans’ agencies, foundations, and other public and nonprofit clients. Assess requests for proposals, grants, cooperative agreements, and government consulting opportunities for strategic fit and competitiveness. Build and manage a pipeline of new business opportunities and strategic partnerships aligned with client priorities and AIR’s capabilities. Lead proposal and capture efforts and develop competitive proposal strategies, technical approaches, capability statements, and concept papers that demonstrate AIR’s value and military and VA expertise. Research and Evaluation Lead research and evaluation efforts, including literature reviews, environmental scans, needs assessments, market research, and policy analyses related to military and veteran services. Serve as a senior methodological leader, applying rigorous quantitative and qualitative approaches to identify trends, service gaps, and opportunities for program improvement. Review relevant legislation, regulations, VA and DoW policies, funding requirements, and evidence-informed practices to support research and client recommendations. Develop high-quality technical reports, research briefs, white papers, policy summaries, presentations, and other client-facing deliverables. Support program evaluation, performance measurement, outcome assessment, and continuous quality improvement across military and veteran programs, including behavioral health and suicide prevention initiatives. Ensure research methods, analyses, interpretations, and …",
+   "description_chars": 10539
+  },
+  {
+   "id": "8c1f53e9b1e6",
+   "org": "Khan Academy",
+   "category": "Education",
+   "tier": 2,
+   "source": "greenhouse",
+   "title": "Senior Quality Analyst, Khan Kids (12 month contract, 40 hours/week, $55/hour)",
+   "location": "San Mateo, CA / Remote (Continental US + Hawaii + Canada Only)",
+   "remote": true,
+   "url": "https://job-boards.greenhouse.io/khanacademy/jobs/8438617",
+   "posted": "2026-12-02",
+   "first_seen": "2026-12-03",
+   "first_seen_at": "2026-12-03T02:43:29+00:00",
+   "department": "Khan Kids",
+   "years_required": 4,
+   "flags": [
+    "pay not listed"
+   ],
+   "requirements_and_duties": "RESPONSIBILITIES: Write and maintain the test plan for each release, covering common paths, edge cases, and regression scenarios Coordinate our external QA partner’s day-to-day work: plan each test cycle, review their findings, verify issues yourself, and surface them for our Engineering team Test the program on iOS, Android, and Chromebooks as children will experience it, evaluating audio and visual quality, wrong-answer paths, and progression logic Triage and prioritize issues in Jira with clear severity and reproduction steps Work with Content, Design, and Engineering colleagues to make and verify fixes Join planning and design reviews to flag risks early WHAT YOU BRING: 4+ years in quality assurance for consumer mobile apps, ideally for children Experience using AI tools to design test plans from requirements and code changes, and the judgment to verify what they produce Experience coordinating testing done by others (e.g., external QA vendors) Ability to reproduce, isolate, investigate, and clearly describe bugs Experience testing on iOS and Android devices, and on Chromebooks Experience building templates or tools that streamline repetitive workstreams Meticulous attention to detail Strong written and verbal communication skills Motivated by the Khan Academy mission “to provide a free, world-class education for anyone, anywhere” Proven cross-cultural competency skills demonstrating self-awareness, awareness of others, and the ability to adopt inclusive perspectives, attitudes, and behaviors to drive inclusion and belonging throughout the organization NICE TO HAVE: Experience testing audio, speech recognition, or accessibility Professional fluency in a second language MORE ABOUT US Sal’s TED talk from 2011 Sal’s TED talk from 2015 Sal's TED talk from 2023 Our team: http://www.khanacademy.org/about/the-team OUR COMPANY VALUES Live & breathe learners We deeply understand and empathize with our users. We leverage user insights, research, and experience to build content, products, services, and experiences that our users trust and love. Our success is defined by the success of our learners and educators. Take a stand As a company, we have conviction in our aspirational point of view of how education will evolve. The work we do is in service to moving towards that point of view. However, we also listen, learn and flex in the face of new data, and commit to evolving this point of view as the industry and our users evolve. Embrace diverse perspectives We are a diverse community. We seek out and embrace a diversity of voices, perspectives and life experiences leading to stronger, more inclusive teams and better outcomes. As individuals, we are committed to bringing up tough topics and leaning into different points of view with curiosity. We actively listen, learn and collaborate to gain a shared understanding. When a decision is made, we commit to moving forward as a united team. Work responsibly and sustainably We understand that achieving our audacious mission is a marathon, so we set realistic timelines and we focus on delivery that also links to the bigger picture. As a non-profit, we are supported by the generosity of donors as well as strategic partners, and understand our responsibility to our finite resources. We spend every dollar as though it were our own. We are responsible for the impact we have on the world and to each other. We ensure our team and company stay healthy and financially sustainable. Bring out the joy We are …",
+   "description_chars": 7930
+  },
+  {
+   "id": "ccb110a37d06",
+   "org": "NYS Office of the Attorney General",
+   "category": "NYS Government",
+   "tier": 2,
+   "source": "nys_ag",
+   "title": "Deputy Supervising Analyst",
+   "location": "New York City, NY",
+   "url": "https://ag.ny.gov/sites/default/files/2026-12/cefc_nyc_dsa_6473-web.pdf",
+   "first_seen": "2026-12-03",
+   "first_seen_at": "2026-12-03T02:43:29+00:00",
+   "department": "Criminal Enforcement and Financial Crimes (CEFC)",
+   "post_until": "2027-01-15",
+   "flags": [
+    "pay not listed"
+   ],
+   "requirements_and_duties": "Location: New York City, NY.",
+   "description_chars": 201
+  },
+  {
+   "id": "920ecbf415e6",
+   "org": "NYS Office of the Attorney General",
+   "category": "NYS Government",
+   "tier": 2,
+   "source": "nys_ag",
+   "title": "Legal Support Analyst",
+   "location": "New York City, NY",
+   "url": "https://ag.ny.gov/sites/default/files/2026-12/cefc_nyc_lsa_6472-web_0.pdf",
+   "first_seen": "2026-12-03",
+   "first_seen_at": "2026-12-03T02:43:29+00:00",
+   "department": "Criminal Enforcement and Financial Crimes (CEFC)",
+   "post_until": "2027-01-15",
+   "flags": [
+    "pay not listed"
+   ],
+   "requirements_and_duties": "Location: New York City, NY.",
+   "description_chars": 201
+  },
+  {
+   "id": "db571b635147",
+   "org": "Northwell Health",
+   "category": "Health",
+   "tier": 2,
+   "source": "oracle",
+   "title": "Clinical Research Assistant - Neuroscience",
+   "location": "Manhasset, Nassau, United States",
+   "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/205152",
+   "posted": "2026-12-02",
+   "first_seen": "2026-12-03",
+   "first_seen_at": "2026-12-03T02:43:29+00:00",
+   "flags": [
+    "pay not listed"
+   ],
+   "requirements_and_duties": "Job Description Participates and assists in research and academic activities. Collaborates with all members of the research program as well as nursing, physician, house staff, and ancillary staff related to academic activities of the department. Job Responsibility Participates in research activities; assists the research team in identifying appropriate potential candidates for research protocols and preparation of research documents. Interfaces and collaborates with the Medical Records and the auxiliary department as necessary. Retrieves academic/research articles from library; maintains organ",
+   "description_chars": 2104
+  },
+  {
+   "id": "5032894f1d95",
+   "org": "Pearson",
+   "category": "Education",
+   "tier": 2,
+   "source": "oracle",
+   "title": "Associate, Scoring Service - Health & Physical Education",
+   "location": "United States",
+   "remote": true,
+   "url": "https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26883",
+   "posted": "2026-12-02",
+   "first_seen": "2026-12-03",
+   "first_seen_at": "2026-12-03T02:43:29+00:00",
+   "flags": [
+    "pay not listed"
+   ],
+   "requirements_and_duties": "We are the world’s learning company with more than 24,000 employees operating in 70 countries. We combine world-class educational content and assessment, powered by services and technology, to enable more effective teaching and personalized learning at scale. We believe that wherever learning flourishes so do people. Evaluation Systems of Pearson offers dynamic teacher licensing and performance assessment solutions. Our custom teacher licensure testing programs are 100 percent aligned to state standards. We also provide a wide variety of teacher licensure testing services such as test developm",
+   "description_chars": 3066
+  },
+  {
+   "id": "bd42e69e5018",
+   "org": "C5MI",
+   "category": "Discovered",
+   "tier": 3,
+   "source": "edtech.com",
+   "title": "Technical Writer & Instructional Designer",
+   "location": "Remote",
+   "remote": true,
+   "url": "https://www.edtech.com/jobs/technical-writer-instructional-designer-42932",
+   "posted": "2026-12-02",
+   "first_seen": "2026-12-03",
+   "first_seen_at": "2026-12-03T02:43:29+00:00",
+   "employment_type": "FULL_TIME",
+   "years_required": 1,
+   "flags": [
+    "pay not listed"
+   ],
+   "requirements_and_duties": "Technical Writer & Instructional Designer C5MI is not your typical consulting firm. We are a high-performance team of SAP and supply chain experts who solve complex, mission critical challenges for organizations that cannot afford failure. We hire consultants who thrive in complexity, move fast, take ownership, and deliver under pressure. At C5MI, you will not be siloed or stuck in theory. You will be hands on, client facing, and directly influencing outcomes that matter. Our culture rewards initiative, accountability, and continuous growth. This is a place where your expertise is valued, your Position Summary: The SAP Technical Writer & Instructional Designer develops clear, engaging, and effective learning materials that support SAP training and enablement for C5MI clients. Working under the guidance of an experienced instructional developer, this position partners with subject matter experts and technical teams to translate SAP business processes and system procedures into accessible content. The Technical Writer applies established instructional design methods, documentation standards, and authoring tools to produce user guides, job aids, and training materials for diverse audiences. Essential Functions & Responsibilities: Collaborates with subject matter experts (SMEs) to gather information and document requirements for instructional solutions. Communicates with team members and stakeholders to clarify technical concepts and confirm accuracy and understanding of content. Assists in developing training content, including user guides, job aids, quick reference cards, and presentation materials, that aligns with learning objectives and meets the needs of diverse audiences. Documents SAP business processes, workflows, user actions, and system procedures using established templates and standards. Captures and incorporates visual elements such as screenshots, diagrams, and process flows to enhance learning materials. Participates in the design of interactive instructional activities and exercises that engage new SAP users. Follows established style guides, version control practices, and review cycles; submits drafts for review by the lead instructional developer. Evaluates and updates documentation and training materials based on user feedback, system changes, and effectiveness reviews. Supports the preparation and logistics of training sessions, including materials, training environments, and attendee resources, as directed. Adheres to all certified processes as part of our commitment to maintaining the highest standards of quality and information security, which includes actively participating in quality assurance activities and ensuring the protection of sensitive information in accordance with our security policies. Minimum Requirements: Bachelor’s degree in English, Communications, Instructional Design, Education, or a related field, or equivalent experience. 1-3 years of relevant experience with a Bachelor’s degree, or 2-3 years of relevant experience without a Bachelor’s degree (internships, apprenticeships, and military experience count). Experience or coursework in instructional design, technical writing, or graphic design. Strong written and verbal communication skills, with attention to detail, accuracy, and consistency. Working knowledge of Microsoft Word, PowerPoint, and Excel. Ability to learn quickly and adapt to new technologies, systems, and processes. U.S. citizenship required. Must be able to obtain and maintain an …",
+   "description_chars": 7993
+  },
+  {
+   "id": "f6d4807634ff",
+   "org": "Environmental Protection Agency",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Supervisory Life Scientist / Physical Scientist / Environmental Engineer",
+   "location": "New York, New York",
+   "url": "https://www.usajobs.gov:443/job/894998700",
+   "posted": "2026-12-02",
+   "first_seen": "2026-12-03",
+   "first_seen_at": "2026-12-03T02:43:29+00:00",
+   "employment_type": "",
+   "department": "Other Agencies and Independent Organizations",
+   "salary_min": 148222.0,
+   "salary_max": 192694.0,
+   "salary_text": "$148222–$192694 Per Year",
+   "years_required": 1,
+   "flags": [],
+   "requirements_and_duties": "This position is in Region 2, Air and Radiation Division, Air Programs Branch, Permitting Section. Qualifications: NOTE: You must meet qualification requirements, including any requirements described in the Education section, by the closing date of this announcement. In addition to the basic entry education requirements, you must have specialized experience and/or directly related education as described below: To qualify for the GS-14 level, you must have 1 year of full-time* specialized experience equivalent to at least the GS-13 level defined as providing leadership, oversight or technical expertise for a clean air program; and coaching, mentoring, or leading others. You will need the following competencies in order to perform the duties of this position successfully: Administration and Management * Environmental Laws and Regulations Program/ Project Management/ Evaluation Decision Making * Supervisory and Leadership Judgment Managing Employees Organizational Awareness Leadership * Environmental Pollutants and Hazards Policy Planning and Execution Critical Thinking *You will be evaluated on these critical competencies Experience refers to paid and unpaid experience, including volunteer work done through National Service programs (e.g., Peace Corps, AmeriCorps) and other organizations (e.g., professional, philanthropic, religious, spiritual, community, student, social). Volunteer work helps build critical competencies, knowledge, and skills and can provide valuable training and experience that translates directly to paid employment. You will receive credit for all qualifying experience, including volunteer experience. *If you have part-time work experience, read this: Part-Time Experience.",
+   "description_chars": 1885
+  },
+  {
+   "id": "e1d27a36f1eb",
+   "org": "Federal Acquisition Service",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Program Data Analyst",
+   "location": "Multiple Locations",
+   "url": "https://www.usajobs.gov:443/job/894999800",
+   "posted": "2026-12-02",
+   "first_seen": "2026-12-03",
+   "first_seen_at": "2026-12-03T02:43:29+00:00",
+   "employment_type": "",
+   "department": "General Services Administration",
+   "salary_min": 90968.0,
+   "salary_max": 145468.0,
+   "salary_text": "$90968–$145468 Per Year",
+   "years_required": 1,
+   "flags": [],
+   "requirements_and_duties": "As a Program Data Analyst, you will be responsible for providing in-depth analysis on a variety of subject matter involving the evaluation of various administration programs. Location of position: This position will be located in General Services Administration, Federal Acquisition Service (FAS), Office of the Business Optimization. We are currently filling one vacancy, but additional vacancies may be filled as needed. Qualifications: To evaluate your qualifications, your resume must clearly demonstrate how you meet the specialized experience described below. Your resume must not exceed two pages. To ensure your qualifications can be fully evaluated, we recommend including the following information: Name, address, telephone number, email address; Job Title (if Federal Service, provide series and grade; if not in GS plan, provide GS equivalent grade); Relevant work experience—should include employer name, job title, start and end dates (month/year), the number of hours worked per week and descriptions that explain how you meet the required qualifications in the job announcement. Education, certifications or licensures—If the job announcement requires any education, certifications or licensures, make sure to include the required information and any required documents like transcripts. Your resume should contain enough information to make a valid determination that you fully meet experience requirements for each grade level you are applying to. If you do not provide enough information for us to determine your qualifications, you may be rated ineligible. If you have volunteered your service through a National Service program (e.g., Peace Corps, Americorps), we encourage you to apply and include this experience on your resume. The GS-12 salary range starts at $90,968 per year. To qualify, you must have at least one year of specialized experience equivalent to the GS-11 level or higher in the Federal service. Specialized experience is defined as: Experience in technical data analytics applying quantitative methods to identify problems, extract, and analyze data. This experience includes the following: Using analysis tools and /or other appropriate programming instruments to monitor the progress of the user experience. Conducting data analysis to identify key issues to provide recommendations to management for user experience improvement. Collaborating with customers to understand the changes to the information system impacting data performance and/or user experience.",
+   "description_chars": 2505
+  },
+  {
+   "id": "22892c3896c9",
+   "org": "Library of Congress",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Analyst in Emergency Management",
+   "location": "Washington, District of Columbia",
+   "url": "https://www.usajobs.gov:443/job/894943600",
+   "posted": "2026-12-02",
+   "first_seen": "2026-12-03",
+   "first_seen_at": "2026-12-03T02:43:29+00:00",
+   "employment_type": "Compflex or Flexitime",
+   "department": "Legislative Branch",
+   "salary_min": 85447.0,
+   "salary_max": 111087.0,
+   "salary_text": "$85447–$111087 Per Year",
+   "flags": [
+    "DC area: check in-office days"
+   ],
+   "requirements_and_duties": "The Library of Congress shares its vast collections of books, manuscripts, photographs, maps, audiovisual materials, and priceless artifacts to cultivate curiosity and spark imagination. We engage, inspire, and inform Congress and the American people with a universal and enduring source of knowledge and creativity. We seek highly talented professionals to join a vibrant and collaborative community. Your work here will have lasting impact on the Library and its users well into the future. Qualifications: Applicants must have had progressively responsible experience and training sufficient in sc",
+   "description_chars": 1200
+  },
   {
    "id": "e33fb65218bf",
    "org": "Northwell Health",
@@ -1314,27 +1541,6 @@
    "description_chars": 7502
   },
   {
-   "id": "5e721da941c9",
-   "org": "The New York Times",
-   "category": "News and media",
-   "tier": 2,
-   "source": "greenhouse",
-   "title": "Senior Analytics Engineer, People Data and Insights",
-   "location": "New York, NY",
-   "url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4747574005",
-   "posted": "2026-11-02",
-   "first_seen": "2026-12-01",
-   "first_seen_at": "2026-12-01T18:03:33+00:00",
-   "department": "Talent Management",
-   "salary_min": 160000.0,
-   "salary_max": 185000.0,
-   "salary_text": "rocess. The annual base pay range for this role is between: $160,000 — $185,000 USD Candidate Use o",
-   "years_required": 2,
-   "flags": [],
-   "requirements_and_duties": "The mission of The New York Times is to seek the truth and help people understand the world. That means independent journalism is at the heart of all we do as a company. It’s why we have a world-renowned newsroom that sends journalists to report on the ground from nearly 160 countries. It’s why we focus deeply on how our readers will experience our journalism, from print to audio to a world-class digital and app destination. And it’s why our business strategy centers on making journalism so good that it’s worth paying for. About the Role The New York Times is rebuilding how we use people data. Responsibilities: You will design, build, and maintain the data models and databases that our products run on. You will oversee the transformation layer from source systems into governed, tested, documented models. You will turn metric definitions from the data dictionary into executable logic, so that a definition and the number it produces cannot drift apart. You will demonstrate support and understanding of our value of journalistic independence and a strong commitment to our mission to seek the truth and help people understand the world Basic Qualifications 5+ years of experience in analytics engineering, data engineering, or an equivalent role building production data models. 5+ years of experience with a transformation framework such as dbt, and with version control and code review as part of normal practice. 5+ years of experience handling slowly changing dimensions, dated records, and point-in-time reporting. Preferred Qualifications 2+ years of experience with HR or people data, and with systems such as Workday, Greenhouse, or One Model. 2+ years of experience with AWS data services. 2+ years of experience in an organization with distinct populations operating under different rules, such as union and non-union groups. The annual base pay range for this role is between: $160,000 — $185,000 USD Candidate Use of GenAI Tools: We’re excited to learn more about you and your experience. To keep our hiring process as fair and authentic as possible, we ask that you submit your own work and not use GenAI tools to generate substantive content during the application and interview process. If you’re an engineering candidate, we’ll let you know what specific GenAI tools you are permitted to use for your technical assessment. The New York Times Company is committed to being the world’s best source of independent, reliable and quality journalism. To do so, we embrace a diverse workforce that has a broad range of backgrounds and experiences across our ranks, at all levels of the organization. We encourage people from all backgrounds to apply. We are an Equal Opportunity Employer and do not discriminate on the basis of an individual's sex, age, race, color, creed, national origin, alienage, religion, marital status, pregnancy, sexual orientation or affectional preference, gender identity and expression, disability, genetic trait or predisposition, carrier status, citizenship, veteran or military status and other personal characteristics protected by law. All applications will receive consideration for employment without regard to legally protected characteristics. The U.S. Equal Employment Opportunity Commission (EEOC)’s Know Your Rights Poster is available here . The New York Times Company will provide reasonable accommodations as required by applicable federal, state, and/or local laws. Individuals seeking an accommodation for the application or …",
-   "description_chars": 6682
-  },
-  {
    "id": "3670f2553428",
    "org": "The New York Times",
    "category": "News and media",
@@ -1715,29 +1921,6 @@
    "flags": [],
    "requirements_and_duties": "Instructional Designer, Customer Education & Enablement New York; Austin; Chicago; Los Angeles; San Francisco Employment Type Full time Location Type Remote Department Customer Experience Compensation $82K – $98K • Offers Equity Overview Application Instructional Designer, Customer Education & Enablement As CreatorIQ's first dedicated Instructional Designer on the Customer Education & Enablement team, you will build an AI-enabled learning program from the ground up. You will set the standards others build on and use generative AI to produce learning at a pace a small team normally can't match. What you will get from us: People: work with colleagues who are sharp, kind, generous with their help, and as good at the work as they are to work with. Work from home stipend: to assist you in setting up a home office that works for you (or buy a new dog leash - your choice!). Powered by the Creator Graph®, CreatorIQ's proprietary AI and intelligence foundation grounded in over 11 years of data, it’s built for teams, agents, and the entire enterprise tech stack.",
    "description_chars": 7161
-  },
-  {
-   "id": "42cd1cde0749",
-   "org": "Department of State Headquarters",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Foreign Service Regional Medical Laboratory Scientist (RMLS)",
-   "location": "Department of State Posts - Overseas and Domestic",
-   "url": "https://www.usajobs.gov:443/job/894308000",
-   "posted": "2026-12-01",
-   "first_seen": "2026-12-01",
-   "first_seen_at": "2026-12-01T10:56:57+00:00",
-   "employment_type": "Full-time",
-   "department": "Department of State",
-   "salary_min": 75194.0,
-   "salary_max": 98112.0,
-   "salary_text": "$75194–$98112 Per Year",
-   "flags": [
-    "location outside NYC and DC with no remote statement found; check it"
-   ],
-   "requirements_and_duties": "The U.S. Department of State is developing a rank-ordered list of eligible hires for a limited number of Foreign Service Regional Medical Laboratory Scientist (RMLS) positions. Learn more about Foreign Service medical careers at https://careers.state.gov. There is more to joining the Foreign Service than just salary. Refer to the Benefits section for more information on total compensation. Qualifications: Knowledge, Skills, and Abilities The Department bases its hiring decisions on extensive job analysis research that identifies the Knowledge, Skills, and Abilities (KSAs) and other attributes that lead to successful performance in this position. Hiring officials will evaluate each candidate's education, work experience, and other qualifications against these KSA-based criteria. The candidate demonstrates skill in performing tests with detail and accuracy and provides information to appropriate individuals as needed. The work requires a high degree of laboratory management and technical expertise. The candidate possesses knowledge of Medical Laboratory Science, General Anatomy, Medical Terminology, Quality Control procedures, Quality Assurance plans, and the laboratory equipment used to perform a variety of laboratory tests. The candidate also demonstrates skill in performing preventive maintenance and troubleshooting on laboratory equipment and can train other medical professionals in laboratory techniques. The candidate is a skilled and experienced Medical Laboratory Scientist who can work independently. Experience performing laboratory techniques to diagnose infectious and tropical diseases is preferred. The candidate develops, coordinates, and administers food and safety programs and procedures, and teaches laboratory and safety topics to both small and large groups. The candidate organizes and supervises a varied group of health care staff with different levels of expertise, education, and English proficiency. The candidate understands the unique cultural differences related to laboratory methods and health care delivery in various countries and addresses these differences in a positive manner. The candidate builds cooperation and gains the confidence of patients, co-workers, supervisors, and subordinates. The candidate works effectively in a multidisciplinary setting and demonstrates team building, leadership, and management experience. The candidate writes and speaks clearly and presents laboratory findings in a clear and concise manner to both medical and non-medical personnel. Demonstrated ability to teach or lecture groups on laboratory issues is preferred. The candidate uses computers effectively and demonstrates proficiency with Microsoft Office. The candidate demonstrates a high degree of technical expertise and management experience. The candidate manages all administrative aspects of a health unit laboratory and copes effectively with extraordinary issues that may occur in remote and isolated settings. Previous experience as a supervisor, section chief, or in an overseas setting is advantageous. The candidate is a skilled and experienced medical laboratory scientist with excellent interpersonal skills. The candidate functions well within a complex organization, works effectively in high-stress environments, and recognizes and understands the challenges of delivering laboratory services to U.S. citizens posted in locations where local laboratory resources are limited or non-existent. The candidate objectively evaluates the …",
-   "description_chars": 6889
   },
   {
    "id": "1558fc0e1d1d",
@@ -4495,10 +4678,10 @@
  "teaching_leads": [],
  "dropped": [
   {
-   "org": "Anthropic",
-   "title": "Accounting Analytics & BI Engineer",
+   "org": "American Institutes for Research",
+   "title": "Institute Fellow – Medicaid Policy, Financing & Analytics",
    "reason": "finance or sales title",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5471539008"
+   "url": "https://job-boards.greenhouse.io/americaninstitutesforresearch/jobs/5499736008"
   },
   {
    "org": "Anthropic",
@@ -4542,6 +4725,411 @@
   },
   {
    "org": "CUNY",
+   "title": "Data Analyst, University Budget Office",
+   "reason": "finance or sales title",
+   "url": "https://cuny.jobs/42367792C8A54AF08F6D5C01F35B08A725"
+  },
+  {
+   "org": "Civis Analytics",
+   "title": "Lead, Applied Data Scientist",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://job-boards.greenhouse.io/civisanalytics/jobs/8407000"
+  },
+  {
+   "org": "College Board",
+   "title": "Senior Operations Research Analyst",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Director--Optimization-Analyst_REQ002950"
+  },
+  {
+   "org": "Curriculum Associates",
+   "title": "Senior Benefits Analyst",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://careers.curriculumassociates.com/careers/job/1443154419716"
+  },
+  {
+   "org": "Department Of Correction",
+   "title": "Data Support Analyst",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://cityjobs.nyc.gov/jobs?q=808191"
+  },
+  {
+   "org": "Dept Of Design & Construction",
+   "title": "Capital Budget Analyst",
+   "reason": "finance or sales title",
+   "url": "https://cityjobs.nyc.gov/jobs?q=810666"
+  },
+  {
+   "org": "Dept Of Design & Construction",
+   "title": "Capital Budget Analyst",
+   "reason": "finance or sales title",
+   "url": "https://cityjobs.nyc.gov/jobs?q=808447"
+  },
+  {
+   "org": "Dept Of Environment Protection",
+   "title": "GIM Data Research Analyst",
+   "reason": "advanced degree required",
+   "detail": "PhD",
+   "url": "https://cityjobs.nyc.gov/jobs?q=803711"
+  },
+  {
+   "org": "Dept Of Health/Mental Hygiene",
+   "title": "Product Manager for Food Safety Systems, Bureau of Environmental Surveillance and Policy",
+   "reason": "advanced degree required",
+   "detail": "PhD",
+   "url": "https://cityjobs.nyc.gov/jobs?q=812979"
+  },
+  {
+   "org": "Dept Of Health/Mental Hygiene",
+   "title": "Program Coordinator, Health Care Provider Initiatives, Bureau of Alcohol and Drug Use",
+   "reason": "advanced degree required",
+   "detail": "PhD",
+   "url": "https://cityjobs.nyc.gov/jobs?q=810153"
+  },
+  {
+   "org": "District Attorney Kings County",
+   "title": "Intelligence Analyst",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://cityjobs.nyc.gov/jobs?q=812331"
+  },
+  {
+   "org": "District Attorney-Manhattan",
+   "title": "Analyst",
+   "reason": "pay below the $60K floor",
+   "detail": "tops out at $55,284",
+   "url": "https://cityjobs.nyc.gov/jobs?q=793614"
+  },
+  {
+   "org": "Figma",
+   "title": "Data & Integration Engineer, Business Systems",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://boards.greenhouse.io/figma/jobs/6233040004?gh_jid=6233040004"
+  },
+  {
+   "org": "Figma",
+   "title": "Data Scientist, Marketing",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://boards.greenhouse.io/figma/jobs/6265726004?gh_jid=6265726004"
+  },
+  {
+   "org": "Figma",
+   "title": "Product Builder, AI Insights",
+   "reason": "5+ years required",
+   "detail": "6 years",
+   "url": "https://boards.greenhouse.io/figma/jobs/6227402004?gh_jid=6227402004"
+  },
+  {
+   "org": "Figma",
+   "title": "Researcher - Rapid Research",
+   "reason": "5+ years required",
+   "detail": "7 years",
+   "url": "https://boards.greenhouse.io/figma/jobs/6204360004?gh_jid=6204360004"
+  },
+  {
+   "org": "Figma",
+   "title": "Researcher, AI Evaluations",
+   "reason": "5+ years required",
+   "detail": "7 years",
+   "url": "https://boards.greenhouse.io/figma/jobs/6242701004?gh_jid=6242701004"
+  },
+  {
+   "org": "Figma",
+   "title": "Researcher, Figma Design",
+   "reason": "5+ years required",
+   "detail": "7 years",
+   "url": "https://boards.greenhouse.io/figma/jobs/6212642004?gh_jid=6212642004"
+  },
+  {
+   "org": "HR&A Advisors",
+   "title": "Senior Analyst, Workforce Development - Tech & Society",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://hraadvisors.applytojob.com/apply/5vUtwm1SRK/Senior-Analyst-Workforce-Development-Tech-Society"
+  },
+  {
+   "org": "ICF",
+   "title": "Data Scientist",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Bethesda-MD/Data-Scientist_R2603918"
+  },
+  {
+   "org": "ICF",
+   "title": "Head Start Senior Project Analyst - On-Site/DCRemote",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Washington-DC/Head-Start-Senior-Project-Analyst---On-Site-DCRemote_R2603944"
+  },
+  {
+   "org": "ICF",
+   "title": "OCIO Senior Analyst",
+   "reason": "5+ years required",
+   "detail": "8 years",
+   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Bethesda-MD/OCIO-Senior-Analyst_R2603915"
+  },
+  {
+   "org": "ICF",
+   "title": "Senior Business Analyst, IT",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Senior-Business-Analyst--IT_R2603625"
+  },
+  {
+   "org": "ICF",
+   "title": "Senior Quantitative & Qualitative Researcher- Remote",
+   "reason": "5+ years required",
+   "detail": "7 years",
+   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Senior-Quantitative---Qualitative-Researcher--Remote_R2603957"
+  },
+  {
+   "org": "ICF",
+   "title": "Survey Team Lead",
+   "reason": "pay below the $60K floor",
+   "detail": "tops out at $58,758",
+   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Survey-Team-Lead_R2603863"
+  },
+  {
+   "org": "NYS Attorney General, Office of the",
+   "title": "Deputy Supervising Analyst, Financial Crimes Bureau (6473)",
+   "reason": "finance or sales title",
+   "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=229979"
+  },
+  {
+   "org": "NYS Attorney General, Office of the",
+   "title": "Legal Support Analyst, Financial Crimes Bureau (6472)",
+   "reason": "finance or sales title",
+   "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=229960"
+  },
+  {
+   "org": "NYS Financial Services, Department of",
+   "title": "Special Advisor to the Superintendent for Technology Policy (Special Assistant, NS)",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=229862"
+  },
+  {
+   "org": "NYS Human Rights, Division of",
+   "title": "Data Analyst 2",
+   "reason": "5+ years required",
+   "detail": "7 years",
+   "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=229866"
+  },
+  {
+   "org": "Northwell Health",
+   "title": "Lead Epic Professional Billing Applications Analyst",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/196752"
+  },
+  {
+   "org": "Nyc Housing Authority",
+   "title": "Senior Manager",
+   "reason": "advanced degree required",
+   "detail": "Master's",
+   "url": "https://cityjobs.nyc.gov/jobs?q=805919"
+  },
+  {
+   "org": "Office Of Management & Budget",
+   "title": "Analyst  Technology Budget & Management",
+   "reason": "finance or sales title",
+   "url": "https://cityjobs.nyc.gov/jobs?q=813091"
+  },
+  {
+   "org": "Pacific Northwest National Laboratory",
+   "title": "Oracle HRIS Senior Analyst",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://careers-pnnl.icims.com/jobs/12601/login"
+  },
+  {
+   "org": "Pacific Northwest National Laboratory",
+   "title": "Post Doctorate Research Associate – Advanced Lighting",
+   "reason": "advanced degree required",
+   "detail": "PhD",
+   "url": "https://postdoc-pnnl.icims.com/jobs/14540/login"
+  },
+  {
+   "org": "Pacific Northwest National Laboratory",
+   "title": "Post Doctorate Research Associate- Energy & Indoor Environmental Quality Engineer/Scientist",
+   "reason": "advanced degree required",
+   "detail": "PhD",
+   "url": "https://postdoc-pnnl.icims.com/jobs/14012/login"
+  },
+  {
+   "org": "Police Department",
+   "title": "Policy Analyst",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://cityjobs.nyc.gov/jobs?q=811295"
+  },
+  {
+   "org": "Police Department",
+   "title": "Research Assistant (Part-Time)",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://cityjobs.nyc.gov/jobs?q=812864"
+  },
+  {
+   "org": "Savvas Learning Company",
+   "title": "Curriculum Specialist (K-12 Literacy & Supplemental) - California",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://www.edtech.com/jobs/curriculum-specialist-k-12-literacy-supplemental-california-58407"
+  },
+  {
+   "org": "Savvas Learning Company",
+   "title": "Curriculum Specialist (K-12 Math & Science) - California",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://www.edtech.com/jobs/curriculum-specialist-k-12-math-science-california-96912"
+  },
+  {
+   "org": "Savvas Learning Company",
+   "title": "Curriculum Specialist (Math & Science) - New Jersey",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://www.edtech.com/jobs/curriculum-specialist-math-science-new-jersey-77634"
+  },
+  {
+   "org": "Schrödinger",
+   "title": "DMPK Scientist",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://job-boards.greenhouse.io/schrdinger/jobs/8016048003"
+  },
+  {
+   "org": "The New York Times",
+   "title": "Lead Analyst, Total Rewards",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4724759005"
+  },
+  {
+   "org": "The New York Times",
+   "title": "Manager, Measurement Analytics",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4725675005"
+  },
+  {
+   "org": "The New York Times",
+   "title": "Open Source Reporting, Graphics (Graphics Multimedia Editor)",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4737730005"
+  },
+  {
+   "org": "The New York Times",
+   "title": "Senior Accounting Analyst",
+   "reason": "finance or sales title",
+   "url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4751818005"
+  },
+  {
+   "org": "The New York Times",
+   "title": "Senior Manager, Revenue Analytics, NYT Wirecutter",
+   "reason": "finance or sales title",
+   "url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4736642005"
+  },
+  {
+   "org": "Udacity",
+   "title": "Data Technical Mentor - Independent Contractor (US Canada, Europe, MENA, India & APAC Timezones)",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://job-boards.greenhouse.io/udacity/jobs/8535755002"
+  },
+  {
+   "org": "Via",
+   "title": "Staff ML Research Scientist",
+   "reason": "5+ years required",
+   "detail": "8 years",
+   "url": "https://job-boards.greenhouse.io/via/jobs/8968561002"
+  },
+  {
+   "org": "Bureau of Prisons/Federal Prison System",
+   "title": "Education Program Specialist (Curriculum Development Specialist)",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/894922800"
+  },
+  {
+   "org": "Defense Security Cooperation Agency",
+   "title": "PROGRAM ANALYST",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/894580800"
+  },
+  {
+   "org": "Dynamis, Inc.",
+   "title": "Curriculum Design Specialist",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://www.edtech.com/jobs/curriculum-design-specialist-53098"
+  },
+  {
+   "org": "HQ USAF and Support Elements",
+   "title": "BUDGET ANALYST",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/894871300"
+  },
+  {
+   "org": "Internal Revenue Service",
+   "title": "Revenue Officer (Senior Program Analyst) Temp NTE 1yr, MBE 1yr, MBMP",
+   "reason": "finance or sales title",
+   "url": "https://www.usajobs.gov:443/job/894274000"
+  },
+  {
+   "org": "National Defense University",
+   "title": "IR ASSESSMENT AND ACCRED ASSOCIATE II",
+   "reason": "advanced degree required",
+   "detail": "Master's",
+   "url": "https://www.usajobs.gov:443/job/894263100"
+  },
+  {
+   "org": "Naval Air Systems Command",
+   "title": "INTERDISCIPLINARY OPERATIONS RESEARCH ANALYST/DATA SCIENTIST",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/894220100"
+  },
+  {
+   "org": "Naval Air Systems Command",
+   "title": "SUPERVISORY INTERDISCIPLINARY ENGINEER/SCIENTIST",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/894807000"
+  },
+  {
+   "org": "Office of the Secretary of the Army",
+   "title": "Deputy Assistant Secretary of the Army (Policy and Legislation)",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/894578600"
+  },
+  {
+   "org": "The Judge Group",
+   "title": "Instructional Designer",
+   "reason": "5+ years required",
+   "detail": "9 years",
+   "url": "https://www.edtech.com/jobs/instructional-designer-77746"
+  },
+  {
+   "org": "U.S. Coast Guard",
+   "title": "Education Services Specialist",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/894670700"
+  },
+  {
+   "org": "Washington Headquarters Services",
+   "title": "Financial Management Analyst",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/894935000"
+  },
+  {
+   "org": "Anthropic",
+   "title": "Accounting Analytics & BI Engineer",
+   "reason": "finance or sales title",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5471539008"
+  },
+  {
+   "org": "CUNY",
    "title": "Assistant Professor - Health Education",
    "reason": "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken",
    "url": "https://cuny.jobs/68985306A05F467E92DDDC92197527C525"
@@ -4573,12 +5161,6 @@
    "reason": "pay below the $60K floor",
    "detail": "tops out at $56,501",
    "url": "https://cuny.jobs/71E4817148DF4E128B83A5B8AB1D1A9B25"
-  },
-  {
-   "org": "CUNY",
-   "title": "Data Analyst, University Budget Office",
-   "reason": "finance or sales title",
-   "url": "https://cuny.jobs/42367792C8A54AF08F6D5C01F35B08A725"
   },
   {
    "org": "CUNY",
@@ -4628,32 +5210,11 @@
    "url": "https://cuny.jobs/2D4E88F29C6A4D46A2A42BB3263AA9C825"
   },
   {
-   "org": "Civis Analytics",
-   "title": "Lead, Applied Data Scientist",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://job-boards.greenhouse.io/civisanalytics/jobs/8407000"
-  },
-  {
-   "org": "College Board",
-   "title": "Senior Operations Research Analyst",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Director--Optimization-Analyst_REQ002950"
-  },
-  {
    "org": "Coursera",
    "title": "Senior GTM Workflow & Process Analyst",
    "reason": "5+ years required",
    "detail": "6 years",
    "url": "https://job-boards.greenhouse.io/coursera/jobs/6266564004"
-  },
-  {
-   "org": "Curriculum Associates",
-   "title": "Senior Benefits Analyst",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://careers.curriculumassociates.com/careers/job/1443154419716"
   },
   {
    "org": "Department For The Aging",
@@ -4676,12 +5237,6 @@
   },
   {
    "org": "Department Of Correction",
-   "title": "Data Support Analyst",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://cityjobs.nyc.gov/jobs?q=808191"
-  },
-  {
-   "org": "Department Of Correction",
    "title": "Policy Analyst",
    "reason": "policing, corrections, intelligence, or military employer or role",
    "url": "https://cityjobs.nyc.gov/jobs?q=809860"
@@ -4691,18 +5246,6 @@
    "title": "Capital Budget Analyst",
    "reason": "finance or sales title",
    "url": "https://cityjobs.nyc.gov/jobs?q=809342"
-  },
-  {
-   "org": "Dept Of Design & Construction",
-   "title": "Capital Budget Analyst",
-   "reason": "finance or sales title",
-   "url": "https://cityjobs.nyc.gov/jobs?q=810666"
-  },
-  {
-   "org": "Dept Of Design & Construction",
-   "title": "Capital Budget Analyst",
-   "reason": "finance or sales title",
-   "url": "https://cityjobs.nyc.gov/jobs?q=808447"
   },
   {
    "org": "Dept Of Environment Protection",
@@ -4761,20 +5304,6 @@
    "url": "https://cityjobs.nyc.gov/jobs?q=811000"
   },
   {
-   "org": "Dept Of Environment Protection",
-   "title": "GIM Data Research Analyst",
-   "reason": "advanced degree required",
-   "detail": "PhD",
-   "url": "https://cityjobs.nyc.gov/jobs?q=803711"
-  },
-  {
-   "org": "Dept Of Health/Mental Hygiene",
-   "title": "Product Manager for Food Safety Systems, Bureau of Environmental Surveillance and Policy",
-   "reason": "advanced degree required",
-   "detail": "PhD",
-   "url": "https://cityjobs.nyc.gov/jobs?q=812979"
-  },
-  {
    "org": "Dept Of Health/Mental Hygiene",
    "title": "Program & Data Manager, CHSC, Bureau of Harlem Neighborhood Health",
    "reason": "advanced degree required",
@@ -4783,72 +5312,10 @@
   },
   {
    "org": "Dept Of Health/Mental Hygiene",
-   "title": "Program Coordinator, Health Care Provider Initiatives, Bureau of Alcohol and Drug Use",
-   "reason": "advanced degree required",
-   "detail": "PhD",
-   "url": "https://cityjobs.nyc.gov/jobs?q=810153"
-  },
-  {
-   "org": "Dept Of Health/Mental Hygiene",
    "title": "Special Projects Manager, Office of the Deputy Commissioner",
    "reason": "advanced degree required",
    "detail": "PhD",
    "url": "https://cityjobs.nyc.gov/jobs?q=811247"
-  },
-  {
-   "org": "District Attorney Kings County",
-   "title": "Intelligence Analyst",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://cityjobs.nyc.gov/jobs?q=812331"
-  },
-  {
-   "org": "District Attorney-Manhattan",
-   "title": "Analyst",
-   "reason": "pay below the $60K floor",
-   "detail": "tops out at $55,284",
-   "url": "https://cityjobs.nyc.gov/jobs?q=793614"
-  },
-  {
-   "org": "Figma",
-   "title": "Data & Integration Engineer, Business Systems",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://boards.greenhouse.io/figma/jobs/6233040004?gh_jid=6233040004"
-  },
-  {
-   "org": "Figma",
-   "title": "Data Scientist, Marketing",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://boards.greenhouse.io/figma/jobs/6265726004?gh_jid=6265726004"
-  },
-  {
-   "org": "Figma",
-   "title": "Product Builder, AI Insights",
-   "reason": "5+ years required",
-   "detail": "6 years",
-   "url": "https://boards.greenhouse.io/figma/jobs/6227402004?gh_jid=6227402004"
-  },
-  {
-   "org": "Figma",
-   "title": "Researcher - Rapid Research",
-   "reason": "5+ years required",
-   "detail": "7 years",
-   "url": "https://boards.greenhouse.io/figma/jobs/6204360004?gh_jid=6204360004"
-  },
-  {
-   "org": "Figma",
-   "title": "Researcher, AI Evaluations",
-   "reason": "5+ years required",
-   "detail": "7 years",
-   "url": "https://boards.greenhouse.io/figma/jobs/6242701004?gh_jid=6242701004"
-  },
-  {
-   "org": "Figma",
-   "title": "Researcher, Figma Design",
-   "reason": "5+ years required",
-   "detail": "7 years",
-   "url": "https://boards.greenhouse.io/figma/jobs/6212642004?gh_jid=6212642004"
   },
   {
    "org": "Great Minds",
@@ -4863,13 +5330,6 @@
    "reason": "5+ years required",
    "detail": "5 years",
    "url": "https://greatminds.org/careers?gh_jid=4488931009"
-  },
-  {
-   "org": "HR&A Advisors",
-   "title": "Senior Analyst, Workforce Development - Tech & Society",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://hraadvisors.applytojob.com/apply/5vUtwm1SRK/Senior-Analyst-Workforce-Development-Tech-Society"
   },
   {
    "org": "Harvard University",
@@ -4892,48 +5352,6 @@
    "url": "https://cityjobs.nyc.gov/jobs?q=806397"
   },
   {
-   "org": "ICF",
-   "title": "Data Scientist",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Bethesda-MD/Data-Scientist_R2603918"
-  },
-  {
-   "org": "ICF",
-   "title": "Head Start Senior Project Analyst - On-Site/DCRemote",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Washington-DC/Head-Start-Senior-Project-Analyst---On-Site-DCRemote_R2603944"
-  },
-  {
-   "org": "ICF",
-   "title": "OCIO Senior Analyst",
-   "reason": "5+ years required",
-   "detail": "8 years",
-   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Bethesda-MD/OCIO-Senior-Analyst_R2603915"
-  },
-  {
-   "org": "ICF",
-   "title": "Senior Business Analyst, IT",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Senior-Business-Analyst--IT_R2603625"
-  },
-  {
-   "org": "ICF",
-   "title": "Senior Quantitative & Qualitative Researcher- Remote",
-   "reason": "5+ years required",
-   "detail": "7 years",
-   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Senior-Quantitative---Qualitative-Researcher--Remote_R2603957"
-  },
-  {
-   "org": "ICF",
-   "title": "Survey Team Lead",
-   "reason": "pay below the $60K floor",
-   "detail": "tops out at $58,758",
-   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Survey-Team-Lead_R2603863"
-  },
-  {
    "org": "McGraw Hill",
    "title": "Curriculum Specialist, K-12 Math and Science",
    "reason": "5+ years required",
@@ -4948,71 +5366,10 @@
    "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=227511"
   },
   {
-   "org": "NYS Financial Services, Department of",
-   "title": "Special Advisor to the Superintendent for Technology Policy (Special Assistant, NS)",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=229862"
-  },
-  {
-   "org": "NYS Human Rights, Division of",
-   "title": "Data Analyst 2",
-   "reason": "5+ years required",
-   "detail": "7 years",
-   "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=229866"
-  },
-  {
-   "org": "Northwell Health",
-   "title": "Lead Epic Professional Billing Applications Analyst",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/196752"
-  },
-  {
-   "org": "Nyc Housing Authority",
-   "title": "Senior Manager",
-   "reason": "advanced degree required",
-   "detail": "Master's",
-   "url": "https://cityjobs.nyc.gov/jobs?q=805919"
-  },
-  {
    "org": "Office Of Management & Budget",
    "title": "Analyst  Capital Financial Planning",
    "reason": "finance or sales title",
    "url": "https://cityjobs.nyc.gov/jobs?q=811795"
-  },
-  {
-   "org": "Office Of Management & Budget",
-   "title": "Analyst  Technology Budget & Management",
-   "reason": "finance or sales title",
-   "url": "https://cityjobs.nyc.gov/jobs?q=813091"
-  },
-  {
-   "org": "Pacific Northwest National Laboratory",
-   "title": "Oracle HRIS Senior Analyst",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://careers-pnnl.icims.com/jobs/12601/login"
-  },
-  {
-   "org": "Pacific Northwest National Laboratory",
-   "title": "Post Doctorate Research Associate – Advanced Lighting",
-   "reason": "advanced degree required",
-   "detail": "PhD",
-   "url": "https://postdoc-pnnl.icims.com/jobs/14540/login"
-  },
-  {
-   "org": "Pacific Northwest National Laboratory",
-   "title": "Post Doctorate Research Associate- Energy & Indoor Environmental Quality Engineer/Scientist",
-   "reason": "advanced degree required",
-   "detail": "PhD",
-   "url": "https://postdoc-pnnl.icims.com/jobs/14012/login"
-  },
-  {
-   "org": "Police Department",
-   "title": "Policy Analyst",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://cityjobs.nyc.gov/jobs?q=811295"
   },
   {
    "org": "Police Department",
@@ -5022,69 +5379,9 @@
   },
   {
    "org": "Police Department",
-   "title": "Research Assistant (Part-Time)",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://cityjobs.nyc.gov/jobs?q=812864"
-  },
-  {
-   "org": "Police Department",
    "title": "Staff Analyst",
    "reason": "policing, corrections, intelligence, or military employer or role",
    "url": "https://cityjobs.nyc.gov/jobs?q=810684"
-  },
-  {
-   "org": "Schrödinger",
-   "title": "DMPK Scientist",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://job-boards.greenhouse.io/schrdinger/jobs/8016048003"
-  },
-  {
-   "org": "The New York Times",
-   "title": "Lead Analyst, Total Rewards",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4724759005"
-  },
-  {
-   "org": "The New York Times",
-   "title": "Manager, Measurement Analytics",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4725675005"
-  },
-  {
-   "org": "The New York Times",
-   "title": "Open Source Reporting, Graphics (Graphics Multimedia Editor)",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4737730005"
-  },
-  {
-   "org": "The New York Times",
-   "title": "Senior Accounting Analyst",
-   "reason": "finance or sales title",
-   "url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4751818005"
-  },
-  {
-   "org": "The New York Times",
-   "title": "Senior Manager, Revenue Analytics, NYT Wirecutter",
-   "reason": "finance or sales title",
-   "url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4736642005"
-  },
-  {
-   "org": "Udacity",
-   "title": "Data Technical Mentor - Independent Contractor (US Canada, Europe, MENA, India & APAC Timezones)",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://job-boards.greenhouse.io/udacity/jobs/8535755002"
-  },
-  {
-   "org": "Via",
-   "title": "Staff ML Research Scientist",
-   "reason": "5+ years required",
-   "detail": "8 years",
-   "url": "https://job-boards.greenhouse.io/via/jobs/8968561002"
   },
   {
    "org": "Air Force District of Washington",
@@ -5097,12 +5394,6 @@
    "title": "Instructional Designer, Mid",
    "reason": "defense contractor",
    "url": "https://www.edtech.com/jobs/instructional-designer-mid-88607"
-  },
-  {
-   "org": "Bureau of Prisons/Federal Prison System",
-   "title": "Education Program Specialist (Curriculum Development Specialist)",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/894922800"
   },
   {
    "org": "Customs and Border Protection",
@@ -5123,19 +5414,6 @@
    "url": "https://www.usajobs.gov:443/job/894070000"
   },
   {
-   "org": "Defense Security Cooperation Agency",
-   "title": "PROGRAM ANALYST",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/894580800"
-  },
-  {
-   "org": "Dynamis, Inc.",
-   "title": "Curriculum Design Specialist",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://www.edtech.com/jobs/curriculum-design-specialist-53098"
-  },
-  {
    "org": "Ellucian",
    "title": "Solutions Specialist - Student Success & Curriculum",
    "reason": "5+ years required",
@@ -5143,41 +5421,10 @@
    "url": "https://www.edtech.com/jobs/solutions-specialist-student-success-curriculum-94081"
   },
   {
-   "org": "HQ USAF and Support Elements",
-   "title": "BUDGET ANALYST",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/894871300"
-  },
-  {
    "org": "HQDA Field Operating Agencies and Staff Support Agencies",
    "title": "Management and Program Analyst (Research Support Operations Officer)",
    "reason": "policing, corrections, intelligence, or military employer or role",
    "url": "https://www.usajobs.gov:443/job/894102400"
-  },
-  {
-   "org": "Internal Revenue Service",
-   "title": "Revenue Officer (Senior Program Analyst) Temp NTE 1yr, MBE 1yr, MBMP",
-   "reason": "finance or sales title",
-   "url": "https://www.usajobs.gov:443/job/894274000"
-  },
-  {
-   "org": "National Defense University",
-   "title": "IR ASSESSMENT AND ACCRED ASSOCIATE II",
-   "reason": "advanced degree required",
-   "detail": "Master's",
-   "url": "https://www.usajobs.gov:443/job/894263100"
-  },
-  {
-   "org": "Naval Air Systems Command",
-   "title": "INTERDISCIPLINARY OPERATIONS RESEARCH ANALYST/DATA SCIENTIST",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/894220100"
-  },
-  {
-   "org": "Naval Air Systems Command",
-   "title": "SUPERVISORY INTERDISCIPLINARY ENGINEER/SCIENTIST",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/894807000"
   },
   {
    "org": "New York City Independent Budget Office",
@@ -5190,12 +5437,6 @@
    "title": "Public Safety Budget and Policy Analyst",
    "reason": "finance or sales title",
    "url": "https://jobs.cityandstateny.com/jobs/650856151-public-safety-budget-and-policy-analyst-at-new-york-city-independent-budget-office"
-  },
-  {
-   "org": "Office of the Secretary of the Army",
-   "title": "Deputy Assistant Secretary of the Army (Policy and Legislation)",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/894578600"
   },
   {
    "org": "Treasury, Financial Crimes Enforcement Network",
@@ -5220,12 +5461,6 @@
    "title": "Management Analyst",
    "reason": "policing, corrections, intelligence, or military employer or role",
    "url": "https://www.usajobs.gov:443/job/893968900"
-  },
-  {
-   "org": "U.S. Coast Guard",
-   "title": "Education Services Specialist",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/894670700"
   },
   {
    "org": "United States Army Installation Management Command",
