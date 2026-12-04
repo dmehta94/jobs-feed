@@ -291,10 +291,6 @@
     "platform": "recruitee",
     "token": "protectdemocracy"
   },
-  "RAND": {
-    "platform": "workday",
-    "token": "rand.wd5.myworkdayjobs.com|rand|External_Career_Site"
-  },
   "RTI International": {
     "platform": "icims",
     "token": "careers-rtiinc.icims.com"
@@ -382,6 +378,10 @@
   "University of Pennsylvania": {
     "platform": "workday",
     "token": "wd1.myworkdaysite.com|upenn|careers-at-penn"
+  },
+  "Urban Institute": {
+    "platform": "workday",
+    "token": "urban.wd115.myworkdayjobs.com|urban|Urban-Careers"
   },
   "Vanderbilt University": {
     "platform": "oracle",
