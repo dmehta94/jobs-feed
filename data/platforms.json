@@ -247,10 +247,6 @@
     "platform": "jobvite",
     "token": "newyork-public-radio"
   },
-  "NewYork-Presbyterian": {
-    "platform": "workday",
-    "token": "nyp.wd1.myworkdayjobs.com|nyp|nypcareers"
-  },
   "Newsela": {
     "platform": "greenhouse",
     "token": "newsela"
@@ -294,6 +290,10 @@
   "Protect Democracy": {
     "platform": "recruitee",
     "token": "protectdemocracy"
+  },
+  "RAND": {
+    "platform": "workday",
+    "token": "rand.wd5.myworkdayjobs.com|rand|External_Career_Site"
   },
   "RTI International": {
     "platform": "icims",

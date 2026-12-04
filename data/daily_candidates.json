@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-03T21:45:07+00:00",
- "screened_at": "2026-12-03T21:45:15+00:00",
- "window_start": "2026-11-26T21:45:15+00:00",
+ "generated_at": "2026-12-04T02:53:00+00:00",
+ "screened_at": "2026-12-04T02:53:04+00:00",
+ "window_start": "2026-11-27T02:53:04+00:00",
  "sources_ok": 107,
  "sources_total": 187,
- "candidate_count": 152,
+ "candidate_count": 160,
  "teaching_lead_count": 0,
- "dropped_count": 78,
+ "dropped_count": 80,
  "dropped_by_reason": {
-  "5+ years required": 34,
+  "5+ years required": 36,
   "policing, corrections, intelligence, or military employer or role": 18,
   "finance or sales title": 13,
   "advanced degree required": 7,
@@ -17,6 +17,215 @@
   "frontier AI or big-tech AI employer": 1
  },
  "candidates": [
+  {
+   "id": "0cb7d75f6035",
+   "org": "Anthropic",
+   "category": "AI & Tech",
+   "tier": 2,
+   "source": "greenhouse",
+   "title": "Safeguards Enforcement Analyst, CBRNE Evaluations",
+   "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498583008",
+   "posted": "2026-12-03",
+   "first_seen": "2026-12-04",
+   "first_seen_at": "2026-12-04T02:43:24+00:00",
+   "department": "Safeguards (Trust & Safety)",
+   "salary_min": 245000.0,
+   "salary_max": 285000.0,
+   "salary_text": "target and annual base salary for the role. Annual Salary: $245,000 — $285,000 USD Logistics Minim",
+   "flags": [],
+   "requirements_and_duties": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the Role Anthropic's Safeguards team is responsible for enforcing our policies, protecting users, and ensuring our platform is not misused. As a Safeguards Enforcement Analyst focused on CBRNE evaluations, you'll own the Enforcement team's evaluation roadm For sales roles, the range provided is the role’s On Target Earnings (\"OTE\") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role. Annual Salary: $245,000 — $285,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training, and/or experience Required field of study: A field relevant to the role as demonstrated through coursework, training, or professional experience Minimum years of experience: Years of experience required will correlate with the internal job level requirements for the position Location-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.",
+   "description_chars": 9239
+  },
+  {
+   "id": "be2713c83856",
+   "org": "Anthropic",
+   "category": "AI & Tech",
+   "tier": 2,
+   "source": "greenhouse",
+   "title": "Safeguards Enforcement Analyst, Integrity & Authenticity Evaluations",
+   "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498585008",
+   "posted": "2026-12-03",
+   "first_seen": "2026-12-04",
+   "first_seen_at": "2026-12-04T02:43:24+00:00",
+   "department": "Safeguards (Trust & Safety)",
+   "salary_min": 245000.0,
+   "salary_max": 285000.0,
+   "salary_text": "target and annual base salary for the role. Annual Salary: $245,000 — $285,000 USD Logistics Minim",
+   "flags": [],
+   "requirements_and_duties": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the Role Anthropic's Safeguards team is responsible for enforcing our policies, protecting users, and ensuring our platform is not misused. As a Safeguards Enforcement Analyst focused on Integrity & Authenticity evaluations, you'll own the Enforcement team For sales roles, the range provided is the role’s On Target Earnings (\"OTE\") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role. Annual Salary: $245,000 — $285,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training, and/or experience Required field of study: A field relevant to the role as demonstrated through coursework, training, or professional experience Minimum years of experience: Years of experience required will correlate with the internal job level requirements for the position Location-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.",
+   "description_chars": 9285
+  },
+  {
+   "id": "c3a774e0a0da",
+   "org": "Imagine Learning",
+   "category": "Education",
+   "tier": 2,
+   "source": "edtech.com",
+   "title": "National Curriculum Consultant (STEM)",
+   "location": "Remote",
+   "remote": true,
+   "url": "https://www.edtech.com/jobs/national-curriculum-consultant-stem-50448",
+   "posted": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "first_seen_at": "2026-12-04T02:43:24+00:00",
+   "employment_type": "FULL_TIME",
+   "salary_min": 77000,
+   "salary_max": 94000,
+   "salary_text": "$77,000–$94,000",
+   "years_required": 3,
+   "flags": [],
+   "requirements_and_duties": "National Curriculum Consultant (STEM) Sales Remote, United States Description Position at Imagine Learning Great Purpose. Great People. Great Opportunities. At Imagine Learning, we Empower Potential - in students, educators, and each other. As the leading provider of digital-first K–12 curriculum solutions, we’re committed to igniting learning breakthroughs that spark curiosity, creativity, and confidence. Every day, our team designs innovative tools that help educators personalize instruction and engage students in meaningful ways. We’re shaping the future of learning through our Curriculum-I Position Information : This is a regular, full-time position, reporting to the National Curriculum Consultant Manager. Compensation : Base pay is anticipated to be between $77,000.00 and $94,000.00 per year. Eligible employees may also receive incentive/commission/annual bonus pay based on individual and/or company performance. Compensation may vary based on factors such as, but not limited to, individual skills, experience, training, education/certifications, geographic location, internal equity, and local market conditions. Location : In this US-based position your location will be remote. Candidates who reside within 50 miles of a major/international airport are highly preferred due to the travel requirements of the role. Geographic hiring need may vary based on business and sales needs. Travel : You can also expect up to approximately 50% travel (including overnights), and that would increase to up to approximately 75% travel during peak seasonal periods; so be sure you have a valid driver’s license and automobile insurance and a clean driving record for at least the preceding 39 months. Experience, education, and qualifications essential for success in this role, include: Bachelor’s degree in education, Business, Marketing, Communications, or a related field. Minimum of 3+ years of sales experience and/or education leadership experience. Minimum of 3+ years of experience teaching core curriculum. Ability to manage multiple priorities while meeting deadlines. Valid driver’s license with a clean driving record.",
+   "description_chars": 9659
+  },
+  {
+   "id": "2d303a9fc82f",
+   "org": "Mathematica",
+   "category": "Research & Policy",
+   "tier": 2,
+   "source": "csod",
+   "title": "Medicaid Researcher - Policy & Program",
+   "location": "Princeton, NJ; Washington, DC;",
+   "url": "https://mathematica.csod.com/ux/ats/careersite/4/home/requisition/415?c=mathematica",
+   "posted": "2026-12-03",
+   "first_seen": "2026-12-04",
+   "first_seen_at": "2026-12-04T02:43:24+00:00",
+   "flags": [
+    "pay not listed",
+    "DC area: check in-office days"
+   ],
+   "requirements_and_duties": "Mathematica is searching for a self-motivated professional with experience in Medicaid policy and programs at either the state or federal level. In particular, we are looking for individuals who can support current and emerging work across any number of areas related to monitoring and improving Medicaid programs such as: Medicaid eligibility and enrollment; section 1115 demonstrations; Medicaid payment and financing policies (fee-for-service base and supplemental payments, managed care capitation rates, and state approaches to provider payment); value-based purchasing and alternative payment m",
+   "description_chars": 1707
+  },
+  {
+   "id": "7c5c518e4645",
+   "org": "Northwell Health",
+   "category": "Health",
+   "tier": 2,
+   "source": "oracle",
+   "title": "Clinical Research Coordinator - Oncology research",
+   "location": "Lake Success, Nassau, United States",
+   "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/197001",
+   "posted": "2026-12-03",
+   "first_seen": "2026-12-04",
+   "first_seen_at": "2026-12-04T02:43:24+00:00",
+   "years_required": 1,
+   "flags": [
+    "pay not listed"
+   ],
+   "requirements_and_duties": "Job Description Coordinates and monitors research trials; actively oversees the recruitment of study participants. May be required to perform venipuncture on study participants; collects, processes, and ships specimens according to protocol and training requirements. Adheres to good clinical practice, and complies with regulatory and grant agency requirements, and study protocol; maintains study records and collaborates with the institutional review board as necessary. Job Responsibility Responsible for coordination of a designated study or group of studies. In research projects, oversees recr Job Qualification Bachelor's Degree required, or equivalent combination of education and related experience. 1-3 years of relevant experience, required.",
+   "description_chars": 3046
+  },
+  {
+   "id": "aaaed56dbcd7",
+   "org": "Northwell Health",
+   "category": "Health",
+   "tier": 2,
+   "source": "oracle",
+   "title": "Clinical Research Coordinator - Psychiatric research",
+   "location": "Glen Oaks, Queens, United States",
+   "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/204809",
+   "posted": "2026-12-03",
+   "first_seen": "2026-12-04",
+   "first_seen_at": "2026-12-04T02:43:24+00:00",
+   "years_required": 1,
+   "flags": [
+    "pay not listed"
+   ],
+   "requirements_and_duties": "Job Description Coordinates and monitors research trials; actively oversees the recruitment of study participants. May be required to perform venipuncture on study participants; collects, processes, and ships specimens according to protocol and training requirements. Adheres to good clinical practice, and complies with regulatory and grant agency requirements, and study protocol; maintains study records and collaborates with the institutional review board as necessary. Job Responsibility Responsible for coordination of a designated study or group of studies. In research projects, oversees recr Job Qualification Bachelor's Degree required, or equivalent combination of education and related experience. 1-3 years of relevant experience, required.",
+   "description_chars": 3191
+  },
+  {
+   "id": "3b1c7a25112f",
+   "org": "Gainwell Technologies",
+   "category": "Discovered",
+   "tier": 3,
+   "source": "edtech.com",
+   "title": "Instructional Designer",
+   "location": "Remote",
+   "remote": true,
+   "url": "https://www.edtech.com/jobs/instructional-designer-47567",
+   "posted": "2026-12-03",
+   "first_seen": "2026-12-04",
+   "first_seen_at": "2026-12-04T02:43:24+00:00",
+   "employment_type": "FULL_TIME",
+   "salary_min": 51700,
+   "salary_max": 73800,
+   "salary_text": "$51,700–$73,800",
+   "years_required": 3,
+   "flags": [
+    "pay tops out below $80K: bridge track only"
+   ],
+   "requirements_and_duties": "Instructional Designer Date: Dec 2, 2026 Location: Any city, NJ, US, 99999 Req ID: 39928 Work Mode: Virtual (Exception only) Great companies need great teams to propel their operations. Join the group that solves business challenges and enhances the way we work and grow. Working at Gainwell carries its rewards. You’ll have an incredible opportunity to grow your career in a company that values your contributions and puts a premium on work flexibility, learning, and career development. Summary Great companies need great teams to propel their operations. Join the group that solves business challe What we're looking for 3-5 years of experience in instructional design. #LI-REMOTE The pay range for this position is $51,700.00 - $73,800.00 per year, however, the base pay offered may vary depending on geographic region, internal equity, job-related knowledge, skills, and experience among other factors. All salaried, full-time candidates are eligible for our generous, flexible vacation policy, a 401(k) employer match, comprehensive health benefits , and educational assistance. Gainwell Technologies defines “wages” and “wage rates” to include “all forms of pay, including, but not limited to, salary, overtime pay, bonuses, stock, stock options, profit sharing and bonus plans, life insurance, vacation and holiday pay, cleaning or gasoline allowances, hotel accommodations, reimbursement for travel expenses, and benefits.",
+   "description_chars": 4060
+  },
+  {
+   "id": "8397ee44f8a7",
+   "org": "Gainwell Technologies",
+   "category": "Discovered",
+   "tier": 3,
+   "source": "edtech.com",
+   "title": "Professional Instructional Designer",
+   "location": "Remote",
+   "remote": true,
+   "url": "https://www.edtech.com/jobs/professional-instructional-designer-36425",
+   "posted": "2026-12-03",
+   "first_seen": "2026-12-04",
+   "first_seen_at": "2026-12-04T02:43:24+00:00",
+   "employment_type": "FULL_TIME",
+   "salary_min": 48300,
+   "salary_max": 69000,
+   "salary_text": "$48,300–$69,000",
+   "years_required": 3,
+   "flags": [
+    "pay tops out below $80K: bridge track only"
+   ],
+   "requirements_and_duties": "Professional Instructional Designer Date: Dec 2, 2026 Location: Any city, KY, US, 99999 Req ID: 39769 Work Mode: Virtual (Exception only) Great companies need great teams to propel their operations. Join the group that solves business challenges and enhances the way we work and grow. Working at Gainwell carries its rewards. You’ll have an incredible opportunity to grow your career in a company that values your contributions and puts a premium on work flexibility, learning, and career development. Summary Great companies need great teams to propel their operations. Join the group that solves bu What we're looking for Bachelor Degree or equivalent 3-5 years of experience in instructional design. Ability to manage multiple projects in a fast-paced environment Good multi-media and desktop software skills to design training materials What you should expect in this role Fully Remote (Within the U.S.) Opportunities to travel through your work up to 25% Video cameras must be used during all interviews as well as during the initial week of orientation. The deadline to submit applications for thisposting is 12/18/2026 The pay range for this position is $48,300.00 - $69,000.00 per year, however, the base pay offered may vary depending on geographic region, internal equity, job-related knowledge, skills, and experience among other factors. All salaried, full-time candidates are eligible for our generous, flexible vacation policy, a 401(k) employer match, comprehensive health benefits , and educational assistance. Gainwell Technologies defines “wages” and “wage rates” to include “all forms of pay, including, but not limited to, salary, overtime pay, bonuses, stock, stock options, profit sharing and bonus plans, life insurance, vacation and holiday pay, cleaning or gasoline allowances, hotel accommodations, reimbursement for travel expenses, and benefits.",
+   "description_chars": 4456
+  },
+  {
+   "id": "3fa2cec80ddc",
+   "org": "Southern New Hampshire University",
+   "category": "Discovered",
+   "tier": 3,
+   "source": "edtech.com",
+   "title": "Learning Insights and Impact Consultant",
+   "location": "Remote",
+   "remote": true,
+   "url": "https://www.edtech.com/jobs/learning-insights-and-impact-consultant-22127",
+   "posted": "2026-12-03",
+   "first_seen": "2026-12-04",
+   "first_seen_at": "2026-12-04T02:43:24+00:00",
+   "employment_type": "FULL_TIME",
+   "salary_min": 60209,
+   "salary_max": 96352,
+   "salary_text": "$60,209–$96,352",
+   "years_required": 3,
+   "flags": [],
+   "requirements_and_duties": "Southern New Hampshire University is a team of innovators. World changers. Individuals who believe in progress with purpose. Since 1932, our people-centered strategy has defined us — and helped us grow a team that now serves over 180,000 learners worldwide. Our mission to transform lives is made possible by talented people who bring diverse industry experience, backgrounds and skills to the university. And today, we're ready to expand our reach. All we need is you. Make an impact — from near or far At SNHU, you'll have the option to work remotely in the following states: Alabama, Arizona, Arka Primary Duties and Responsibilities: Support the implementation and continuous improvement of learning insights (to include intake and needs assessments), evaluation, reporting, and operational effectiveness practices across Talent Capability and Learning, leveraging approved artificial intelligence (AI) tools where appropriate. Partners with TCL Learning Experience leaders and TCL Center of Excellence team members to support needs assessment, learning evaluation, and reporting activities that inform learning effectiveness and organizational priorities. Collect, evaluate, and synthesize qualitative and quantitative data to identify trends, risks, and opportunities for improvement, including the responsible use of artificial intelligence (AI) to support analysis and synthesis. Support the application and design of established learning evaluation methodologies (e.g., Kirkpatrick Model, Phillips ROI Methodology) to measure learning effectiveness and inform continuous improvement Support the maintenance of evaluation approaches, surveys, reports, dashboards, and insight summaries. Develop and deliver recurring reports and visualizations that provide visibility into learning performance, engagement, and outcomes. Serve as a point of contact for key platforms, including Qualtrics and Workday, and support reporting and learning system capabilities across Power BI and Brightspace (and other LMS). Translate data into clear insights and recommendations that support decision-making and continuous improvement. Apply systems-thinking to understand the relationships between learning initiatives, processes, and stakeholder needs, and to identify improvement opportunities. Contribute to the development and maintenance of standardized processes, documentation, and reporting practices. Support operational activities related to learning systems, reporting tools, and evaluation processes. Partner with cross-functional teams, including People Analytics, People Team Technology and Business Analytics, to support data integrity and reporting alignment. Identify and communicate opportunities to improve processes, reporting, and stakeholder experience. Support Talent Capability and Learning initiatives, university priorities, and cross-functional projects as assigned. Foster collaborative relationships and contribute to a culture of continuous improvement, operational excellence, and data-informed decision-making. Attendance, punctuality, and reliability are essential functions of this role. Other duties and responsibilities as assigned. Minimum Qualifications: Bachelor's degree Minimum of three years of experience in learning and development, analytics, reporting, organizational support, or related areas. Experience collecting, evaluating, and interpreting data to support insights and decision-making. Strong organizational, communication, and collaboration skills. …",
+   "description_chars": 6749
+  },
+  {
+   "id": "14929167a7e3",
+   "org": "Stride",
+   "category": "Discovered",
+   "tier": 3,
+   "source": "edtech.com",
+   "title": "Curriculum Quality Assurance Specialist - Contractor",
+   "location": "Remote",
+   "remote": true,
+   "url": "https://www.edtech.com/jobs/curriculum-quality-assurance-specialist-contractor-77715",
+   "posted": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "first_seen_at": "2026-12-04T02:43:24+00:00",
+   "employment_type": "CONTRACTOR",
+   "flags": [
+    "pay not listed"
+   ],
+   "requirements_and_duties": "Job Description Residency Requirements: Florida Certification Requirement: Florida 5 Year Professional Educational Media Specialist (Grades PK-12) Certificate This is a temporary, part time contract position that will pay $25.00 per hour. Start Date - ASAP K12, a Stride Company, believes in Education for ANY ONE. We provide families with an online option for a high-quality, personalized education experience. Students can thrive, find their passion, and learn in an environment that encourages discovery at their own pace. Passionate Educators are needed at the Stride K12 partner school, Digital Academy of Florida (DAOF). We want you to be a part of our talented team! The mission of Digital Academy of Florida (DAOF) is to provide an exemplary individualized and engaging educational experience for students by incorporating school and community/family partnerships coupled with a rigorous curriculum along with a data-driven and student-centered instructional model. Student success will be measured by valid and reliable assessment data, parent and student satisfaction, and continued institutional growth within the academic community. Join us! Key Responsibilities: Review newly developed and revised curriculum materials for quality, accuracy, and alignment with standards. Ensure content aligns with learning objectives, state or organizational requirements, and instructional best practices. Provide detailed, constructive feedback to curriculum developers and stakeholders. Identify gaps, inconsistencies, and opportunities for improvement within curriculum content. Verify accuracy of assessments, instructional resources, and learner activities. Monitor curriculum consistency across courses, grade levels, or programs. Document findings and track revisions through completion. Participate in curriculum review committees and quality assurance processes. Qualifications: Bachelor's degree in Education, Curriculum & Instruction, or related field. Experience in curriculum development, instructional design, teaching, or educational content review. Strong written communication and editing skills. Knowledge of educational standards and instructional best practices. Attention to detail and ability to provide objective, actionable feedback.",
+   "description_chars": 3919
+  },
   {
    "id": "cf36af26f3a3",
    "org": "Northwell Health",
@@ -34,25 +243,6 @@
    ],
    "requirements_and_duties": "Clinical Assessment RN Manager (Temp-to-Hire) – Brooklyn, NY. Are you an exceptional Registered Nurse with a passion for delivering holistic care and a natural talent for leadership? If you're ready to make a profound impact on the health and well-being of our frail and elderly participants, then seize this exhilarating Temp-to-Hire opportunity! FlexStaff is seeking a dynamic and compassionate Clinical Assessment RN Manager to lead and optimize our client’s critical clinical assessment process within a supportive PACE organization. This isn't just a management role; it's a chance to be the cor Job Description: As a Clinical Assessment RN Manager, you won't just manage; you'll transform how we assess and care for our participants in Brooklyn. Master the UAS-NY: Become the trusted expert for UAS-NY completion, driving accuracy and compliance in every assessment. Active NYS Registered Nurse (RN) license – ready to make a difference! Valid NYS Driver’s License and a reliable vehicle – ready to navigate Brooklyn's vibrant communities. Qualifications: We're looking for a highly skilled RN with a compassionate heart and an unparalleled linguistic advantage. *Additional Salary Detail The salary range and/or hourly rate listed is a good faith determination of potential base compensation that may be offered to a successful applicant for this position at the time of this job advertisement and may be modified in the future. When determining a team member's base salary and/or rate, several factors may be considered as applicable (e.g., location, specialty, service line, years of relevant experience, education, credentials, negotiated contracts,",
    "description_chars": 3029
-  },
-  {
-   "id": "25c6878fe5a0",
-   "org": "Northwell Health",
-   "category": "Health",
-   "tier": 2,
-   "source": "oracle",
-   "title": "Clinical Research Coordinator",
-   "location": "New Hyde Park, Queens, United States",
-   "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/201793",
-   "posted": "2026-12-03",
-   "first_seen": "2026-12-03",
-   "first_seen_at": "2026-12-03T21:35:31+00:00",
-   "years_required": 1,
-   "flags": [
-    "pay not listed"
-   ],
-   "requirements_and_duties": "Job Description Coordinates and monitors research trials; actively oversees the recruitment of study participants. May be required to perform venipuncture on study participants; collects, processes, and ships specimens according to protocol and training requirements. Adheres to good clinical practice, and complies with regulatory and grant agency requirements, and study protocol; maintains study records and collaborates with the institutional review board as necessary. Job Responsibility Responsible for coordination of a designated study or group of studies. In research projects, oversees recr Job Qualification Bachelor's Degree required, or equivalent combination of education and related experience. 1-3 years of relevant experience, required.",
-   "description_chars": 3088
   },
   {
    "id": "535a73a99bcd",
@@ -1892,28 +2082,6 @@
    "description_chars": 6808
   },
   {
-   "id": "5eafd8226747",
-   "org": "Absorb Software",
-   "category": "Discovered",
-   "tier": 3,
-   "source": "edtech.com",
-   "title": "Billing Operations Analyst",
-   "location": "Remote",
-   "remote": true,
-   "url": "https://www.edtech.com/jobs/billing-operations-analyst-15673",
-   "posted": "2026-11-20",
-   "first_seen": "2026-12-01",
-   "first_seen_at": "2026-12-01T18:03:33+00:00",
-   "employment_type": "TEMPORARY",
-   "years_required": 2,
-   "flags": [
-    "data-handling bridge trial",
-    "pay not listed"
-   ],
-   "requirements_and_duties": "Billing Operations Analyst (Temporary) Location Remote CAN Employment Type Temporary Location Type Remote Department Operations Overview Application “What makes Absorb special is how genuinely we show up for each other. You’ll find smart, kind people who collaborate without ego, celebrate wins together, and step in quickly when someone needs support. That energy, paired with a shared drive to build something meaningful, is what makes this team such a great place to grow.” – Kim Jorgensen, Director, Financial Operations Successful candidates for this position will be subject to pre-employment b What you’ll do: Prepare, review, and process customer invoices accurately and on schedule. Validate billing data against contracts, orders, usage records, pricing terms, and internal approvals. Maintain billing schedules, customer account setup details, and invoice records. Research and resolve billing discrepancies, invoice questions, and account adjustments. Partner with Account Management, Sales, Customer Support, Corporate Services, and Operations to ensure billing accuracy. Support contract interpretation as it relates to invoicing, renewals, amendments, and pricing changes. Monitor billing exceptions and identify root causes of recurring invoice issues. Perform reconciliations related to billed revenue, account activity, credits, and adjustments. Generate billing reports and assist with month-end close activities as needed. Recommend process improvements to enhance billing accuracy, efficiency, and internal controls. Maintain documentation of billing procedures and support audit requests when required. Conduct and participate in meetings with customers to clarify invoicing inquiries and resolve issues. Assist with other accounting duties/projects as required. What you’ll bring: 2+ years of experience in a Billings role. High degree of accuracy and attention to detail Exemplary interpersonal skills and exceptional verbal and written communication skills Excellent time management and organizational skills Well organized and able to handle multiple tasks quickly and accurately High energy, flexible and has a willingness to take initiative Demonstrates creativity and ability to rely on experience and knowledge to successfully collect receivables balances Technologies we use: AbsorbLMS, Zendesk, Zuora, Salesforce Are you ready to become an Absorber?",
-   "description_chars": 6794
-  },
-  {
    "id": "84e2817b5675",
    "org": "Office of the Inspector General for Tax Administration",
    "category": "Federal Government",
@@ -3470,13 +3638,6 @@
    "url": "https://cuny.jobs/42367792C8A54AF08F6D5C01F35B08A725"
   },
   {
-   "org": "Civis Analytics",
-   "title": "Lead, Applied Data Scientist",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://job-boards.greenhouse.io/civisanalytics/jobs/8407000"
-  },
-  {
    "org": "College Board",
    "title": "Senior Operations Research Analyst",
    "reason": "5+ years required",
@@ -3543,48 +3704,6 @@
    "url": "https://cityjobs.nyc.gov/jobs?q=793614"
   },
   {
-   "org": "Figma",
-   "title": "Data & Integration Engineer, Business Systems",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://boards.greenhouse.io/figma/jobs/6233040004?gh_jid=6233040004"
-  },
-  {
-   "org": "Figma",
-   "title": "Data Scientist, Marketing",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://boards.greenhouse.io/figma/jobs/6265726004?gh_jid=6265726004"
-  },
-  {
-   "org": "Figma",
-   "title": "Product Builder, AI Insights",
-   "reason": "5+ years required",
-   "detail": "6 years",
-   "url": "https://boards.greenhouse.io/figma/jobs/6227402004?gh_jid=6227402004"
-  },
-  {
-   "org": "Figma",
-   "title": "Researcher - Rapid Research",
-   "reason": "5+ years required",
-   "detail": "7 years",
-   "url": "https://boards.greenhouse.io/figma/jobs/6204360004?gh_jid=6204360004"
-  },
-  {
-   "org": "Figma",
-   "title": "Researcher, AI Evaluations",
-   "reason": "5+ years required",
-   "detail": "7 years",
-   "url": "https://boards.greenhouse.io/figma/jobs/6242701004?gh_jid=6242701004"
-  },
-  {
-   "org": "Figma",
-   "title": "Researcher, Figma Design",
-   "reason": "5+ years required",
-   "detail": "7 years",
-   "url": "https://boards.greenhouse.io/figma/jobs/6212642004?gh_jid=6212642004"
-  },
-  {
    "org": "Google",
    "title": "Accessibility Analyst III, Google Education",
    "reason": "frontier AI or big-tech AI employer",
@@ -3596,48 +3715,6 @@
    "reason": "5+ years required",
    "detail": "5 years",
    "url": "https://hraadvisors.applytojob.com/apply/5vUtwm1SRK/Senior-Analyst-Workforce-Development-Tech-Society"
-  },
-  {
-   "org": "ICF",
-   "title": "Data Scientist",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Bethesda-MD/Data-Scientist_R2603918"
-  },
-  {
-   "org": "ICF",
-   "title": "Head Start Senior Project Analyst - On-Site/DCRemote",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Washington-DC/Head-Start-Senior-Project-Analyst---On-Site-DCRemote_R2603944"
-  },
-  {
-   "org": "ICF",
-   "title": "OCIO Senior Analyst",
-   "reason": "5+ years required",
-   "detail": "8 years",
-   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Bethesda-MD/OCIO-Senior-Analyst_R2603915"
-  },
-  {
-   "org": "ICF",
-   "title": "Senior Business Analyst, IT",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Senior-Business-Analyst--IT_R2603625"
-  },
-  {
-   "org": "ICF",
-   "title": "Senior Quantitative & Qualitative Researcher- Remote",
-   "reason": "5+ years required",
-   "detail": "7 years",
-   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Senior-Quantitative---Qualitative-Researcher--Remote_R2603957"
-  },
-  {
-   "org": "ICF",
-   "title": "Survey Team Lead",
-   "reason": "pay below the $60K floor",
-   "detail": "tops out at $58,758",
-   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Survey-Team-Lead_R2603863"
   },
   {
    "org": "NYS Attorney General, Office of the",
@@ -3686,27 +3763,6 @@
    "url": "https://cityjobs.nyc.gov/jobs?q=813091"
   },
   {
-   "org": "Pacific Northwest National Laboratory",
-   "title": "Oracle HRIS Senior Analyst",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://careers-pnnl.icims.com/jobs/12601/login"
-  },
-  {
-   "org": "Pacific Northwest National Laboratory",
-   "title": "Post Doctorate Research Associate – Advanced Lighting",
-   "reason": "advanced degree required",
-   "detail": "PhD",
-   "url": "https://postdoc-pnnl.icims.com/jobs/14540/login"
-  },
-  {
-   "org": "Pacific Northwest National Laboratory",
-   "title": "Post Doctorate Research Associate- Energy & Indoor Environmental Quality Engineer/Scientist",
-   "reason": "advanced degree required",
-   "detail": "PhD",
-   "url": "https://postdoc-pnnl.icims.com/jobs/14012/login"
-  },
-  {
    "org": "Police Department",
    "title": "Policy Analyst",
    "reason": "policing, corrections, intelligence, or military employer or role",
@@ -3738,13 +3794,6 @@
    "reason": "5+ years required",
    "detail": "5 years",
    "url": "https://www.edtech.com/jobs/curriculum-specialist-math-science-new-jersey-77634"
-  },
-  {
-   "org": "Schrödinger",
-   "title": "DMPK Scientist",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://job-boards.greenhouse.io/schrdinger/jobs/8016048003"
   },
   {
    "org": "Stanford University",
@@ -3786,13 +3835,6 @@
    "url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4736642005"
   },
   {
-   "org": "Udacity",
-   "title": "Data Technical Mentor - Independent Contractor (US Canada, Europe, MENA, India & APAC Timezones)",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://job-boards.greenhouse.io/udacity/jobs/8535755002"
-  },
-  {
    "org": "Via",
    "title": "Staff ML Research Scientist",
    "reason": "5+ years required",
@@ -3828,13 +3870,6 @@
    "title": "PROGRAM ANALYST",
    "reason": "policing, corrections, intelligence, or military employer or role",
    "url": "https://www.usajobs.gov:443/job/894580800"
-  },
-  {
-   "org": "Dynamis, Inc.",
-   "title": "Curriculum Design Specialist",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://www.edtech.com/jobs/curriculum-design-specialist-53098"
   },
   {
    "org": "HQ USAF and Support Elements",
@@ -3902,6 +3937,13 @@
    "title": "Instructional Designer II",
    "reason": "5+ years required",
    "detail": "8 years",
+   "url": "https://www.edtech.com/jobs/instructional-designer-ii-31148"
+  },
+  {
+   "org": "Ryder System, Inc.",
+   "title": "Instructional Designer II",
+   "reason": "5+ years required",
+   "detail": "8 years",
    "url": "https://www.edtech.com/jobs/instructional-designer-ii-47625"
   },
   {
@@ -3918,6 +3960,13 @@
    "url": "https://www.usajobs.gov:443/job/894977300"
   },
   {
+   "org": "Tufts Medicine",
+   "title": "Instructional Designer",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://www.edtech.com/jobs/instructional-designer-84522"
+  },
+  {
    "org": "U.S. Coast Guard",
    "title": "Education Services Specialist",
    "reason": "policing, corrections, intelligence, or military employer or role",
@@ -3928,6 +3977,139 @@
    "title": "Financial Management Analyst",
    "reason": "policing, corrections, intelligence, or military employer or role",
    "url": "https://www.usajobs.gov:443/job/894935000"
+  },
+  {
+   "org": "Civis Analytics",
+   "title": "Lead, Applied Data Scientist",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://job-boards.greenhouse.io/civisanalytics/jobs/8407000"
+  },
+  {
+   "org": "Figma",
+   "title": "Data & Integration Engineer, Business Systems",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://boards.greenhouse.io/figma/jobs/6233040004?gh_jid=6233040004"
+  },
+  {
+   "org": "Figma",
+   "title": "Data Scientist, Marketing",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://boards.greenhouse.io/figma/jobs/6265726004?gh_jid=6265726004"
+  },
+  {
+   "org": "Figma",
+   "title": "Product Builder, AI Insights",
+   "reason": "5+ years required",
+   "detail": "6 years",
+   "url": "https://boards.greenhouse.io/figma/jobs/6227402004?gh_jid=6227402004"
+  },
+  {
+   "org": "Figma",
+   "title": "Researcher - Rapid Research",
+   "reason": "5+ years required",
+   "detail": "7 years",
+   "url": "https://boards.greenhouse.io/figma/jobs/6204360004?gh_jid=6204360004"
+  },
+  {
+   "org": "Figma",
+   "title": "Researcher, AI Evaluations",
+   "reason": "5+ years required",
+   "detail": "7 years",
+   "url": "https://boards.greenhouse.io/figma/jobs/6242701004?gh_jid=6242701004"
+  },
+  {
+   "org": "Figma",
+   "title": "Researcher, Figma Design",
+   "reason": "5+ years required",
+   "detail": "7 years",
+   "url": "https://boards.greenhouse.io/figma/jobs/6212642004?gh_jid=6212642004"
+  },
+  {
+   "org": "ICF",
+   "title": "Data Scientist",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Bethesda-MD/Data-Scientist_R2603918"
+  },
+  {
+   "org": "ICF",
+   "title": "Head Start Senior Project Analyst - On-Site/DCRemote",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Washington-DC/Head-Start-Senior-Project-Analyst---On-Site-DCRemote_R2603944"
+  },
+  {
+   "org": "ICF",
+   "title": "OCIO Senior Analyst",
+   "reason": "5+ years required",
+   "detail": "8 years",
+   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Bethesda-MD/OCIO-Senior-Analyst_R2603915"
+  },
+  {
+   "org": "ICF",
+   "title": "Senior Business Analyst, IT",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Senior-Business-Analyst--IT_R2603625"
+  },
+  {
+   "org": "ICF",
+   "title": "Senior Quantitative & Qualitative Researcher- Remote",
+   "reason": "5+ years required",
+   "detail": "7 years",
+   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Senior-Quantitative---Qualitative-Researcher--Remote_R2603957"
+  },
+  {
+   "org": "ICF",
+   "title": "Survey Team Lead",
+   "reason": "pay below the $60K floor",
+   "detail": "tops out at $58,758",
+   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Survey-Team-Lead_R2603863"
+  },
+  {
+   "org": "Pacific Northwest National Laboratory",
+   "title": "Oracle HRIS Senior Analyst",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://careers-pnnl.icims.com/jobs/12601/login"
+  },
+  {
+   "org": "Pacific Northwest National Laboratory",
+   "title": "Post Doctorate Research Associate – Advanced Lighting",
+   "reason": "advanced degree required",
+   "detail": "PhD",
+   "url": "https://postdoc-pnnl.icims.com/jobs/14540/login"
+  },
+  {
+   "org": "Pacific Northwest National Laboratory",
+   "title": "Post Doctorate Research Associate- Energy & Indoor Environmental Quality Engineer/Scientist",
+   "reason": "advanced degree required",
+   "detail": "PhD",
+   "url": "https://postdoc-pnnl.icims.com/jobs/14012/login"
+  },
+  {
+   "org": "Schrödinger",
+   "title": "DMPK Scientist",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://job-boards.greenhouse.io/schrdinger/jobs/8016048003"
+  },
+  {
+   "org": "Udacity",
+   "title": "Data Technical Mentor - Independent Contractor (US Canada, Europe, MENA, India & APAC Timezones)",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://job-boards.greenhouse.io/udacity/jobs/8535755002"
+  },
+  {
+   "org": "Dynamis, Inc.",
+   "title": "Curriculum Design Specialist",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://www.edtech.com/jobs/curriculum-design-specialist-53098"
   }
  ]
 }
