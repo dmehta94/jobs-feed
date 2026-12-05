@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T02:52:43+00:00",
+  "generated_at": "2026-12-05T14:31:52+00:00",
   "sources": [
     {
       "org": "Zearn",
@@ -383,7 +383,7 @@
       "token": "hccz.fa.em3.oraclecloud.com|CX_2",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 200,
+      "total": 201,
       "relevant": 1
     },
     {
@@ -450,8 +450,8 @@
       "platform": "workday",
       "token": "urban.wd115.myworkdayjobs.com|urban|Urban-Careers",
       "found_by": "cached",
-      "status": "ok",
-      "total": 6,
+      "status": "fetch failed: HTTP 429",
+      "total": 0,
       "relevant": 0
     },
     {
@@ -658,7 +658,7 @@
       "tier": 2,
       "platform": "greenhouse",
       "token": "datasocietyresearchinstitute",
-      "found_by": "careers page",
+      "found_by": "cached",
       "status": "ok",
       "total": 1,
       "relevant": 0
@@ -770,7 +770,7 @@
       "token": "anthropic",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 666,
+      "total": 668,
       "relevant": 79
     },
     {
@@ -978,7 +978,7 @@
       "platform": "adp",
       "token": "672697df-5c45-42d2-9198-e958445cada6",
       "found_by": "orgs.csv",
-      "status": "ok",
+      "status": "fetch failed: HTTP 429",
       "total": 0,
       "relevant": 0
     },
@@ -1078,7 +1078,7 @@
       "token": "HarvardUniversity",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 376,
+      "total": 377,
       "relevant": 3
     },
     {
@@ -1089,7 +1089,7 @@
       "token": "careersearch.stanford.edu|stanford",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 253,
+      "total": 251,
       "relevant": 5
     },
     {
@@ -1310,7 +1310,7 @@
       "token": "eppr.fa.us2.oraclecloud.com|CX_2",
       "found_by": "cached",
       "status": "ok",
-      "total": 312,
+      "total": 316,
       "relevant": 18
     },
     {
@@ -1331,9 +1331,9 @@
       "platform": "workday",
       "token": "msk.wd108.myworkdayjobs.com|msk|MSKCC_Careers_Primary",
       "found_by": "careers page",
-      "status": "fetch failed: HTTP 429",
-      "total": 0,
-      "relevant": 0
+      "status": "ok",
+      "total": 114,
+      "relevant": 9
     },
     {
       "org": "Hartford HealthCare",
@@ -1365,8 +1365,8 @@
       "token": "all",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 1831,
-      "relevant": 16
+      "total": 1742,
+      "relevant": 15
     },
     {
       "org": "CUNY (cuny.jobs)",
@@ -1376,8 +1376,8 @@
       "token": "https://cuny.jobs/jobs/feed/rss/",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 375,
-      "relevant": 25
+      "total": 368,
+      "relevant": 24
     },
     {
       "org": "NYN Jobs",
@@ -1649,7 +1649,7 @@
       "tier": 2,
       "platform": null,
       "token": null,
-      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x7ed15ff54aa0>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
+      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x77525384aae0>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
       "status": "no supported platform found",
       "total": 0,
       "relevant": 0
@@ -1882,8 +1882,8 @@
       "token": "nationalpublicradioinc",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 14,
-      "relevant": 3
+      "total": 13,
+      "relevant": 2
     },
     {
       "org": "The Marshall Project",
@@ -1994,8 +1994,8 @@
     {
       "org": "USAJOBS",
       "status": "ok",
-      "total": 492,
-      "relevant": 109
+      "total": 483,
+      "relevant": 105
     },
     {
       "org": "The Muse",
@@ -2006,7 +2006,7 @@
       "org": "Remotive",
       "category": "Discovered",
       "status": "ok",
-      "total": 30,
+      "total": 28,
       "relevant": 0
     },
     {
@@ -2019,7 +2019,7 @@
       "category": "Discovered",
       "status": "ok",
       "total": 120,
-      "relevant": 30
+      "relevant": 35
     },
     {
       "org": "HigherEdJobs",

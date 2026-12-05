@@ -211,6 +211,10 @@
     "platform": "site_links",
     "token": "https://www.measurementinc.com/careers/"
   },
+  "Memorial Sloan Kettering Cancer Center": {
+    "platform": "workday",
+    "token": "msk.wd108.myworkdayjobs.com|msk|MSKCC_Careers_Primary"
+  },
   "NORC at the University of Chicago": {
     "platform": "pageup",
     "token": "https://careers.norc.org/en-us"
@@ -311,10 +315,6 @@
     "platform": "links",
     "token": "https://steinhardt.nyu.edu/research-alliance/about-research-alliance-new-york-city-schools/careers"
   },
-  "Research for Action": {
-    "platform": "adp",
-    "token": "672697df-5c45-42d2-9198-e958445cada6"
-  },
   "Robin Hood": {
     "platform": "adp",
     "token": "5690b998-5a2d-4792-b2de-97f5fca569c2"
@@ -382,10 +382,6 @@
   "University of Pennsylvania": {
     "platform": "workday",
     "token": "wd1.myworkdaysite.com|upenn|careers-at-penn"
-  },
-  "Urban Institute": {
-    "platform": "workday",
-    "token": "urban.wd115.myworkdayjobs.com|urban|Urban-Careers"
   },
   "Vanderbilt University": {
     "platform": "oracle",

@@ -1,22 +1,118 @@
 {
- "generated_at": "2026-12-05T02:52:43+00:00",
- "screened_at": "2026-12-05T02:52:49+00:00",
- "window_start": "2026-11-28T02:52:49+00:00",
- "sources_ok": 108,
+ "generated_at": "2026-12-05T14:31:52+00:00",
+ "screened_at": "2026-12-05T14:31:58+00:00",
+ "window_start": "2026-11-28T14:31:58+00:00",
+ "sources_ok": 107,
  "sources_total": 187,
- "candidate_count": 126,
+ "candidate_count": 129,
  "teaching_lead_count": 0,
- "dropped_count": 74,
+ "dropped_count": 84,
  "dropped_by_reason": {
+  "5+ years required": 30,
   "policing, corrections, intelligence, or military employer or role": 25,
-  "5+ years required": 24,
-  "finance or sales title": 15,
+  "finance or sales title": 19,
   "advanced degree required": 5,
   "pay below the $60K floor": 2,
   "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken": 2,
   "frontier AI or big-tech AI employer": 1
  },
  "candidates": [
+  {
+   "id": "55db8858965f",
+   "org": "Memorial Sloan Kettering Cancer Center",
+   "category": "Health",
+   "tier": 2,
+   "source": "workday",
+   "title": "Adult Psycho-Oncology Psychologist in Rehabilitation Clinician-Researcher Faculty Position, Department of Psychiatry and Behavioral Sciences",
+   "location": "New York, NY",
+   "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Adult-Psycho-Oncology-Psychologist-in-Rehabilitation-Clinician-Researcher-Faculty-Position--Department-of-Psychiatry-and-Behavioral-Sciences_104121",
+   "posted": "2026-11-13",
+   "first_seen": "2026-12-05",
+   "first_seen_at": "2026-12-05T14:23:16+00:00",
+   "salary_min": 105000.0,
+   "salary_max": 347000.0,
+   "salary_text": "e direct: (646) 227-2171 Email: nunezs@mskcc.org Pay Range: $105,000 – $347,000 Helpful links: MSK",
+   "flags": [],
+   "requirements_and_duties": "Exciting Opportunity at MSK: Adult Psycho-Oncology Psychologist in Rehabilitation MSK invites applications from PhD and PsyD degree holders for a full-time clinician-researcher faculty position in Manhattan. Mentor predoctoral and postdoctoral research fellows supported by the department’s longstanding psycho-oncology research training program. The Department of Psychiatry and Behavioral Sciences includes over forty-five full-time faculty with interests in psycho-oncology clinical care, teaching, and research. Learn more about the Department of Psychiatry and Behavioral Sciences Key Requirements: Doctoral degree in psychology, such as a PhD or PsyD. Full and unrestricted license to practice clinically in New York State, or licensure in another jurisdiction and eligibility for licensure in New York and New Jersey. Core Skills: Exceptional interpersonal skills and emotional intelligence. Excellent communication skills and a passion for teaching. Ability to work effectively in a team environment. Respect for diversity. Professional competence, high ethical standards, and the ability to serve as a role model for faculty, fellows, and resident clinicians. Submit C.V., cover letter, and contact information for at least three references to: Scarlinig Sanchez, Assistant to Chairman, Memorial Sloan Kettering Cancer Center Department of Psychiatry and Behavioral Sciences Office direct: (646) 227-2171 Email: nunezs@mskcc.org Pay Range: $105,000 – $347,000 Helpful links: MSK Compensation Philosophy Review Our Great Benefits Offerings Physician compensation is based on multiple variables. This range represents annual salary only and does not include supplemental performance-based pay or any one-time payments that eligible candidates may be offered at the time of hire. Pay Range: $0.00 - $10,000,000.00 FSLA Status:",
+   "description_chars": 4572
+  },
+  {
+   "id": "7702a8ab001a",
+   "org": "Memorial Sloan Kettering Cancer Center",
+   "category": "Health",
+   "tier": 2,
+   "source": "workday",
+   "title": "Application Analyst I - Epic Ambulatory",
+   "location": "New York, NY",
+   "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Application-Analyst-I---Epic-Systems_102924-1",
+   "posted": "2026-12-04",
+   "first_seen": "2026-12-05",
+   "first_seen_at": "2026-12-05T14:23:16+00:00",
+   "salary_min": 102800.0,
+   "salary_max": 164500.0,
+   "salary_text": "y Helpful Links Compensation Philosophy Benefits Pay Range: $102,800.00 - $164,500.00 FSLA Status: Exempt",
+   "years_required": 2,
+   "flags": [],
+   "requirements_and_duties": "Key Qualifications Current EpicCare Ambulatory certification is required. At least two years of professional experience supporting Epic Ambulatory applications and workflows. Additional Information Schedule: Monday through Friday, 37.5 hours per week. Three consecutive on-site days per month Location: Hybrid, based at 885 Third Avenue (Lipstick) in New York, NY On-call: Periodic on-call coverage is required Reporting to: Application Manager - Epic Ambulatory Helpful Links Compensation Philosophy Benefits Pay Range: $102,800.00 - $164,500.00 FSLA Status:",
+   "description_chars": 4951
+  },
+  {
+   "id": "f7738942d9b9",
+   "org": "Memorial Sloan Kettering Cancer Center",
+   "category": "Health",
+   "tier": 2,
+   "source": "workday",
+   "title": "Clinical Research Coordinator Psych - Spanish Fluency",
+   "location": "New York, NY",
+   "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Clinical-Research-Coordinator-Psych---Spanish-Fluency_104444",
+   "posted": "2026-12-04",
+   "first_seen": "2026-12-05",
+   "first_seen_at": "2026-12-05T14:23:16+00:00",
+   "flags": [
+    "pay not listed"
+   ],
+   "requirements_and_duties": "Key Qualifications: Fluency in written and spoken Spanish is required (a language assessment will be part of the interview process). A bachelor’s degree or higher. A demonstrated interest in psychology, behavioral health, neuroscience, or clinical research. Experience in a healthcare, research, or patient-facing setting is preferred. Experience with human subjects research, participant recruitment, and/or data collection is preferred. Experience using data entry tools such as REDCap is a plus. Core Skills: Decision-making: Ability to make timely, effective decisions that support organizational progress. This is a hybrid role, 4 days onsite/week (subject to change per departmental needs) Reporting to the Research Project Associate Helpful Links: Compensation Philosophy Benefits Pay Range: $26.77 - $40.05 FSLA Status:",
+   "description_chars": 4761
+  },
+  {
+   "id": "7d3a9dd620af",
+   "org": "Memorial Sloan Kettering Cancer Center",
+   "category": "Health",
+   "tier": 2,
+   "source": "workday",
+   "title": "Research Assistant",
+   "location": "New York, NY",
+   "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Assistant_104423",
+   "posted": "2026-11-24",
+   "first_seen": "2026-12-05",
+   "first_seen_at": "2026-12-05T14:23:16+00:00",
+   "salary_min": 77100.0,
+   "salary_max": 119400.0,
+   "salary_text": "fferent pediatric cancer types; and tissue culture. SALARY: $77,100 - $119,400/year LOCATION: 417",
+   "years_required": 2,
+   "flags": [],
+   "requirements_and_duties": "Serve as a consultant with other on-going research for peers and research personnel in the laboratory by completing projects within the deadline specified. REQUIREMENTS: Master’s degree or equivalent in Biology, Chemistry, Pharmacology & Toxicology or a closely related field and 5 years of experience in the position offered or related. Alternatively, employer will accept a Bachelor’s degree or equivalent in Biology, Chemistry, Pharmacology & Toxicology or a closely related field and 7 years of experience in the position offered or related. Requires 5 years of experience with all of the following: patient derived xenograft (PDX) model development and maintenance; animal handling, restraint, husbandry and health checks; tumor implantation and tumor dissociation; and tumor burden assessment. Requires 2 years of experience with all of the following: expertise in generating PDX models across different pediatric cancer types; and tissue culture. SALARY: $77,100 - $119,400/year LOCATION: 417 East 68th Street, New York, NY 10065 Apply for the Research Assistant position at https://careers.mskcc.org . #LI-DNI Pay Range: $77,100.00 - $119,400.00 FSLA Status:",
+   "description_chars": 4903
+  },
+  {
+   "id": "71d6142383ed",
+   "org": "Memorial Sloan Kettering Cancer Center",
+   "category": "Health",
+   "tier": 2,
+   "source": "workday",
+   "title": "Scientific Research Manager, Lowe Lab",
+   "location": "New York, NY",
+   "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Scientific-Research-Manager--Lowe-Lab_102923-1",
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-05",
+   "first_seen_at": "2026-12-05T14:23:16+00:00",
+   "salary_min": 92700.0,
+   "salary_max": 148400.0,
+   "salary_text": "Helpful Links : Compensation Philosophy Benefits Pay Range: $92,700.00 - $148,400.00 FSLA Status: Exempt",
+   "flags": [],
+   "requirements_and_duties": "Schedule: Monday – Friday, 37.5 hours Location: Hybrid, primarily remote if desired Helpful Links : Compensation Philosophy Benefits Pay Range: $92,700.00 - $148,400.00 FSLA Status:",
+   "description_chars": 4073
+  },
   {
    "id": "c0918416b970",
    "org": "American Institutes for Research",
@@ -292,6 +388,30 @@
    "flags": [],
    "requirements_and_duties": "This position is located in the Department of Health & Human Services (HHS), Centers for Medicare & Medicaid Services (CMS), Center for Medicaid and CHIP Services (CMCS), Managed Care Group (MCG). As a Social Science Research Analyst, GS-0101-14, you will conduct complex social science research, quantitative and qualitative analyses and program evaluations to assess Medicaid managed care program performance, financial accountability, and potential vulnerabilities. Qualifications: ALL QUALIFICATION REQUIREMENTS MUST BE MET WITHIN 30 DAYS OF THE CLOSING DATE OF THIS ANNOUNCEMENT. Your resume (limited to no more than 2 pages) must include detailed information as it relates to the responsibilities and specialized experience for this position. Evidence of copying and pasting directly from the vacancy announcement without clearly documenting supplemental information to describe your experience will result in an ineligible rating. This will prevent you from being considered further. In order to qualify for the GS-14, you must meet the following: You must demonstrate in your resume at least one year (52 weeks) of qualifying specialized experience equivalent to the GS-13 grade level in the Federal government, obtained in either the private or public sector, to include: 1. Applying statistical, trend, or variance analysis to Medicaid managed care or comparable health care program data to identify gaps, unusual patterns, or potential program risks, AND 2. Analyzing Medicaid managed care data, such as claims, encounter, payment, rate-setting, audit, or operational data to identify program integrity vulnerabilities and assess compliance with federal requirements., AND 3. Translating analytical findings or results into documented recommendations, briefings, or reports that support program oversight, policy development, and decision-making. Experience refers to paid and unpaid experience, including volunteer work done through National Service programs (e.g., Peace Corps, AmeriCorps) and other organizations (e.g., professional, philanthropic, religious, spiritual, community, student, social). Volunteer work helps build critical competencies, knowledge, and skills, and can provide valuable training and experience that translates directly to paid employment. You will receive credit for all qualifying experience, including volunteer experience. Time-in-Grade: To be eligible, current Federal employees must have served at least 52 weeks (one year) at the next lower grade level from the position/grade level(s) to which they are applying.",
    "description_chars": 2561
+  },
+  {
+   "id": "fcac783255f9",
+   "org": "DHS Headquarters",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Supervisory Management and Program Analyst",
+   "location": "Springfield, Virginia",
+   "url": "https://www.usajobs.gov:443/job/895097100",
+   "posted": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "first_seen_at": "2026-12-04T11:04:38+00:00",
+   "employment_type": "",
+   "department": "Department of Homeland Security",
+   "salary_min": 169279.0,
+   "salary_max": 197200.0,
+   "salary_text": "$169279–$197200 Per Year",
+   "years_required": 1,
+   "flags": [
+    "DC area: check in-office days"
+   ],
+   "requirements_and_duties": "This position is located in the Department of Homeland Security (DHS), Office of Biometric Identity Management (OBIM). The primary purpose of this position is to direct the branch's execution of mission-critical biometric services across fingerprint, latent print, face, iris, and emerging biometric modalities. The position is responsible for ensuring continuous delivery of reliable, timely, accurate, and operationally biometric services. Qualifications: Specialized Experience: You qualify for the GS-15 grade level if you possess one (1) year of specialized experience, equivalent to the GS-14 grade level in the Federal government or equivalent private/public sector experience. For this position, specialized experience is defined as: Leading and supervising complex biometric identity-service operations, including biometric examination, biometric adjudication, identity resolution, data-quality, or related 24/7 mission-support functions. Analyzing biometric-system accuracy, matcher performance, data quality, operational trends, and service-level performance to identify risks and implement improvements. Managing a multidisciplinary Federal and contractor workforce through subordinate supervisors, including performance management, staffing, workload allocation, training, and continuity planning. Directing contracts, budgets, stakeholder coordination, and strategic initiatives supporting mission-critical biometric or identity-management programs. The SPF for this position is: Demonstrated experience leading enterprise biometric identity-service operations involving biometric examination, identity resolution, biometric accuracy analysis, or biometric-system performance management. All qualifications and eligibility requirements must be met by the closing date of the announcement. Note: Current or former Federal employees MUST submit a copy of their SF-50 Form which shows competitive service appointment (\"position occupied\" block 34 on the SF-50 should show a \"1\"), tenure group (block 24 should show a 1 or 2), grade, and salary. If you are applying for a higher grade, please provide the SF-50 Form which shows the length of time you have been in your current/highest grade (examples of appropriate SF-50s include promotions, With-in Grade/Range Increases, and SF-50s dated a year apart within the same grade/job). National Service Experience: Experience refers to paid and unpaid experience, including volunteer work done through National Service programs (e.g., Peace Corps, AmeriCorps) and other organizations (e.g., professional, philanthropic, religious, spiritual, community, student, social). Volunteer work helps build critical competencies, knowledge, and skills and can provide valuable training and experience that translates directly to paid employment. You will receive credit for all qualifying experience, including volunteer experience. If you are currently, or have been within the last 5 years, a political Schedule A, Schedule C, Non-career SES or Presidential Appointee employee in the Executive Branch, you must disclose this information to the Human Resources Office.",
+   "description_chars": 4705
   },
   {
    "id": "66c02f794656",
@@ -2041,29 +2161,6 @@
    "description_chars": 8766
   },
   {
-   "id": "901febf343db",
-   "org": "NPR",
-   "category": "News and media",
-   "tier": 2,
-   "source": "greenhouse",
-   "title": "Temporary Business Analyst, NPR+",
-   "location": "Remote",
-   "remote": true,
-   "url": "https://job-boards.greenhouse.io/nationalpublicradioinc/jobs/4753509005",
-   "posted": "2026-11-17",
-   "first_seen": "2026-12-01",
-   "first_seen_at": "2026-12-01T18:03:33+00:00",
-   "department": "Network Growth - NETG",
-   "salary_min": 115000.0,
-   "salary_max": 125000.0,
-   "salary_text": "U.S.-based anticipated salary range for this opportunity is $115,000-$125,000 plus benefits. The",
-   "flags": [
-    "News and media: advertising, marketing, or subscription-growth role; check the 'serves capital' hard filter"
-   ],
-   "requirements_and_duties": "OVERVIEW A thriving, mission-driven multimedia organization, NPR produces award-winning news, information, and music programming in partnership with hundreds of independent public radio stations across the nation. The NPR audience values information, creativity, curiosity, and social responsibility – and our employees do too. We are innovators and leaders in diverse fields, from journalism and digital media to IT and development. Every day, our employees and member stations touch the lives of millions worldwide. Across our organization, we’re building a workplace where collaboration is essenti Application Deadline: Please submit your application by 11:59 pm EST, Friday December 4th, 2026 Intro to Position We are looking for a strategic NPR+ Analyst who goes beyond technical SQL expertise to provide deep perspective and storytelling through data. Education Requirements Bachelor's degree or equivalent work experience Work Location & Requirements NPR Remote-Permitted : This is a remote-permitted role. office, but the employee may choose to work on a remote basis from a location that NPR approves. You will have the option of working (a) remotely from a location of your choosing within the United States that is supported by NPR; (b) on-site at an NPR facility, based on the availability of desks and approval from NPR; or (c) a combination of both. Work Type This is a temporary (12-month) full-time position. Compensation Salary Range : The U.S.-based anticipated salary range for this opportunity is $115,000-$125,000 plus benefits. The range displayed reflects the minimum and maximum salaries NPR expects to provide for new hires for the position across all US locations. Regular, full-time employees scheduled to work 30 hours or more per week are eligible to enroll in NPR’s benefits options. #LI-REMOTE The range displayed reflects the minimum and maximum salaries NPR expects to provide for new hires for the position across all US locations. NPR Pay Range $115,000 — $125,000 USD NPR is an Equal Opportunity Employer .",
-   "description_chars": 7124
-  },
-  {
    "id": "d84b5f7abe0d",
    "org": "NPR",
    "category": "News and media",
@@ -2860,50 +2957,6 @@
    ],
    "requirements_and_duties": "Online Instructional Designer Office of the SVC and Provost - Pennsylvania-Pittsburgh - (26005280) Pitt EDGE is the University of Pittsburgh’s central hub for digital education, housed within the Office of the Provost. This inaugural Center advances the University’s strategic vision for online, hybrid, and continuing education by partnering with Pitt’s 16 schools to expand access and improve quality for diverse learners. Pitt EDGE supports the full lifecycle of digital learning through services such as instructional design, technology integration, market analysis, academic planning, recruitmen Essential Functions Consults individually with faculty and subject matter experts on the design and development of instructional content and the integration of instructional technologies for new online and hybrid courses/programs. Conducts needs assessments for online and hybrid course design. Develops or transitions curricula for new online or hybrid programs utilizing appropriate instructional technologies, authoring tools, and features of the learning management system (LMS). Builds and reviews online and hybrid courses within the LMS. Designs, develops, and edits text-based and multimedia content for online and hybrid courses. Recommends teaching methods for online and hybrid learning modalities and implements pedagogical improvements for online and hybrid courses. Conducts training programs related to online and hybrid pedagogy or technology. Conducts quality assurance and digital accessibility reviews on instructional content for online and hybrid courses. Assignment Category: Full-time regular Bargaining Unit Eligibility: This position is bargaining unit eligible Job Classification: Staff. Master's Degree Minimum Years of Experience Required: 3 Will this position accept substitution in lieu of education or experience? Combination of education and relevant experience will be considered in lieu of education and/ or experience requirement. Work Schedule: Monday- Friday, 8:30 a.m. - 5:00 p.m. Work Arrangement: Remote: Teams working from different locations (off-campus). No Visa Sponsorship Provided: No Background Check: For position finalists, employment with the University will require successful completion of a background check Child Protection Clearances: Not Applicable Required Documents: Resume, Cover Letter, Media Sample Optional Documents: Not Applicable",
    "description_chars": 3701
-  },
-  {
-   "id": "2d9190f5c319",
-   "org": "Office of the Inspector General, USPS",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Student Cooperative for the Research and Insights Solution Center (RISC) (PAID)",
-   "location": "Arlington, Virginia",
-   "url": "https://www.usajobs.gov:443/job/893983700",
-   "posted": "2026-11-23",
-   "first_seen": "2026-11-28",
-   "first_seen_at": "2026-11-28T14:13:37+00:00",
-   "employment_type": "",
-   "department": "Other Agencies and Independent Organizations",
-   "salary_text": "$22.41–$26.99 Per Hour",
-   "flags": [
-    "pay not listed",
-    "DC area: check in-office days"
-   ],
-   "requirements_and_duties": "The United States Postal Service, Office of Inspector General's Research and Insights Solution Center (RISC) is seeking passionate, driven, and creative students enrolled in college/university programs to fill our paid Student Cooperative position located in Arlington, Virginia. The position is potentially ongoing, evaluated quarterly, until graduation from an academic institution. Bring your skills and voice to our team! This is not a summer job. Qualifications: MINIMUM REQUIREMENTS You must meet ALL of the minimum requirements. Students must be currently enrolled full or half-time in an accredited college or university program, classified or academically ranked by semester hours as a Sophomore, Junior, Senior or Graduate student, graduating after May 2027. (MUST SUBMIT TRANSCRIPT STATING CURRENT ENROLLMENT STATUS, GPA AND IN GOOD STANDING). AND Must be in academic good standing as defined by the college or university, earning at least a 2.75 GPA on a 4.0 GPA scale. AND Must be able to report to work year-round in the USPS OIG Arlington, VA, office a minimum of 10 hours per week (Monday-Friday) during core business hours.",
-   "description_chars": 3554
-  },
-  {
-   "id": "ed4d2aa8bfc9",
-   "org": "Internal Revenue Service",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Program Analyst",
-   "location": "Multiple Locations",
-   "url": "https://www.usajobs.gov:443/job/894431600",
-   "posted": "2026-11-27",
-   "first_seen": "2026-11-28",
-   "first_seen_at": "2026-11-28T03:55:56+00:00",
-   "employment_type": "Monday - Friday, 8:00 AM - 4:30 PM",
-   "department": "Department of the Treasury",
-   "salary_min": 125776.0,
-   "salary_max": 192694.0,
-   "salary_text": "$125776–$192694 Per Year",
-   "years_required": 1,
-   "flags": [],
-   "requirements_and_duties": "WHAT IS TAX EXEMPT & GOVERNMENT ENTITIES? One year of experience refers to full-time work; part-timework is considered on a prorated basis. To ensure full credit for your work experience, please indicate dates of employment by month/day/year, and indicate number of hours worked per week, on your resume. You must meet the following requirements by the closing date of this announcement. QUALIFICATION REQUIREMENTS: SPECIALIZED EXPERIENCE GS-14: You must have one year of specialized experience at a level of difficulty and responsibility equivalent to the GS-13 grade level in the Federal service. Specialized experience for this position includes: Experience with a wide range of analytical and evaluative methods and techniques sufficient to coordinate complex programs and solutions of related issues pertaining to Exempt Organizations and Government Entities (EO/GE) customer segment (organizations exempt from income tax under IRC 501, Tax Exempt Bonds, Federal State and Local Governments, and Indian Tribal Governments); Experience with a full range of Federal laws, policies, regulations, and precedents applicable to the segment(s) of the Service's program affected by the assigned project or study, specifically EO/GE; Experience with the overall mission, objectives, functions, policies, and organizational structure of the Internal Revenue Service and in particular, EO/GE; Experience with management principles and processes to perform project management duties and to effectively coordinate and integrate project objectives and recommendations both inside EO/GE and with other BODs; Experience working with others and to maintain harmonious relationships with all parties; Experience with oral and written communication. AND You must also meet the following requirement(s): TIME AFTER COMPETITIVE APPOINTMENT (TACA): By the closing date (or if this is an open continuous announcement, by the cut-off date) specified in this job announcement, current civilian employees must have completed at least 90 days of federal civilian service since their latest non-temporary appointment from a competitive referral certificate, known as time after competitive appointment. For this requirement, a competitive appointment is one where you applied to and were appointed from an announcement open to \"All US Citizens\" TIME IN GRADE (TIG): For positions above the GS-05, applicants must meet applicable time-in-­grade requirements to be considered eligible. One year (52 weeks) at the next lower grade level is required to meet the time-in-grade requirements for the grade you are applying for. For positions at the GS-05, you cannot advance to the GS-05 if you have held a GS-02 in the past 52 weeks. There is no TIG restriction for GS-02, 03 or 04 positions. For more information on qualifications please refer to OPM's Qualifications Standards.",
-   "description_chars": 3408
   }
  ],
  "teaching_leads": [],
@@ -2976,6 +3029,41 @@
   },
   {
    "org": "Curriculum Associates",
+   "title": "Impact Specialist, Curriculum and Instruction (Biliterate) - California",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://www.edtech.com/jobs/impact-specialist-curriculum-and-instruction-biliterate-california-71271"
+  },
+  {
+   "org": "Curriculum Associates",
+   "title": "Impact Specialist, Curriculum and Instruction (Biliterate) - New Jersey",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://www.edtech.com/jobs/impact-specialist-curriculum-and-instruction-biliterate-new-jersey-95014"
+  },
+  {
+   "org": "Curriculum Associates",
+   "title": "Impact Specialist, Curriculum and Instruction - Georgia/North Carolina",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://www.edtech.com/jobs/impact-specialist-curriculum-and-instruction-georgianorth-carolina-22329"
+  },
+  {
+   "org": "Curriculum Associates",
+   "title": "Impact Specialist, Curriculum and Instruction - Michigan/Missouri",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://www.edtech.com/jobs/impact-specialist-curriculum-and-instruction-michiganmissouri-42312"
+  },
+  {
+   "org": "Curriculum Associates",
+   "title": "Impact Specialist, Curriculum and Instruction - New York/Pennsylvania/Maryland",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://www.edtech.com/jobs/impact-specialist-curriculum-and-instruction-new-yorkpennsylvaniamaryland-32891"
+  },
+  {
+   "org": "Curriculum Associates",
    "title": "Senior Benefits Analyst",
    "reason": "5+ years required",
    "detail": "5 years",
@@ -3045,6 +3133,31 @@
    "reason": "5+ years required",
    "detail": "5 years",
    "url": "https://hraadvisors.applytojob.com/apply/5vUtwm1SRK/Senior-Analyst-Workforce-Development-Tech-Society"
+  },
+  {
+   "org": "Memorial Sloan Kettering Cancer Center",
+   "title": "Analyst, Investment Strategy",
+   "reason": "finance or sales title",
+   "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Analyst--Investment-Strategy_104055"
+  },
+  {
+   "org": "Memorial Sloan Kettering Cancer Center",
+   "title": "Financial Analyst III - Clinical Finance",
+   "reason": "finance or sales title",
+   "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Financial-Analyst-III---Clinical-Finance_104390"
+  },
+  {
+   "org": "Memorial Sloan Kettering Cancer Center",
+   "title": "Financial Analyst III: Non-Clinical Operations",
+   "reason": "finance or sales title",
+   "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Financial-Analyst-III---Real-Estate-and-Operations-_102748"
+  },
+  {
+   "org": "Memorial Sloan Kettering Cancer Center",
+   "title": "Senior Financial Analyst – Research Finance",
+   "reason": "5+ years required",
+   "detail": "6 years",
+   "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Senior-Financial-Analyst---Research-Finance-_104190"
   },
   {
    "org": "NYS Attorney General, Office of the",
@@ -3249,6 +3362,12 @@
    "title": "Program Analyst, Health Operations Plans and Programs (O-5 Billet) Non-Supervisory",
    "reason": "policing, corrections, intelligence, or military employer or role",
    "url": "https://www.usajobs.gov:443/job/895063100"
+  },
+  {
+   "org": "Internal Revenue Service",
+   "title": "Internal Revenue Agent (Sr Program Analyst)",
+   "reason": "finance or sales title",
+   "url": "https://www.usajobs.gov:443/job/895372500"
   },
   {
    "org": "Internal Revenue Service",
