@@ -115,6 +115,10 @@
     "platform": "eightfold",
     "token": "careers.curriculumassociates.com|curriculumassociates.com"
   },
+  "Data & Society": {
+    "platform": "greenhouse",
+    "token": "datasocietyresearchinstitute"
+  },
   "DataKind": {
     "platform": "greenhouse",
     "token": "datakindinc"
