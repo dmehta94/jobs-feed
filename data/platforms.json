@@ -315,6 +315,10 @@
     "platform": "links",
     "token": "https://steinhardt.nyu.edu/research-alliance/about-research-alliance-new-york-city-schools/careers"
   },
+  "Research for Action": {
+    "platform": "adp",
+    "token": "672697df-5c45-42d2-9198-e958445cada6"
+  },
   "Robin Hood": {
     "platform": "adp",
     "token": "5690b998-5a2d-4792-b2de-97f5fca569c2"

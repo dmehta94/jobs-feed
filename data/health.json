@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:31:52+00:00",
+  "generated_at": "2026-12-07T02:52:50+00:00",
   "sources": [
     {
       "org": "Zearn",
@@ -108,7 +108,7 @@
       "token": "careers.curriculumassociates.com|curriculumassociates.com",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 62,
+      "total": 61,
       "relevant": 1
     },
     {
@@ -328,7 +328,7 @@
       "token": "coursera",
       "found_by": "cached",
       "status": "ok",
-      "total": 34,
+      "total": 33,
       "relevant": 0
     },
     {
@@ -449,7 +449,7 @@
       "tier": 2,
       "platform": "workday",
       "token": "urban.wd115.myworkdayjobs.com|urban|Urban-Careers",
-      "found_by": "cached",
+      "found_by": "careers page",
       "status": "fetch failed: HTTP 429",
       "total": 0,
       "relevant": 0
@@ -506,7 +506,7 @@
       "token": "egpy.fa.us2.oraclecloud.com|JoinAbt",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 6,
+      "total": 5,
       "relevant": 0
     },
     {
@@ -770,7 +770,7 @@
       "token": "anthropic",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 668,
+      "total": 666,
       "relevant": 79
     },
     {
@@ -876,7 +876,7 @@
       "org": "ISTE+ASCD",
       "category": "Education",
       "tier": 2,
-      "platform": "unsupported:paycom",
+      "platform": null,
       "token": null,
       "found_by": "not found on careers page",
       "status": "no supported platform found",
@@ -978,7 +978,7 @@
       "platform": "adp",
       "token": "672697df-5c45-42d2-9198-e958445cada6",
       "found_by": "orgs.csv",
-      "status": "fetch failed: HTTP 429",
+      "status": "ok",
       "total": 0,
       "relevant": 0
     },
@@ -1078,7 +1078,7 @@
       "token": "HarvardUniversity",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 377,
+      "total": 379,
       "relevant": 3
     },
     {
@@ -1089,7 +1089,7 @@
       "token": "careersearch.stanford.edu|stanford",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 251,
+      "total": 250,
       "relevant": 5
     },
     {
@@ -1101,8 +1101,7 @@
       "found_by": "linked page http://www.brown.edu/careers",
       "status": "fetch failed: HTTP 429",
       "total": 0,
-      "relevant": 0,
-      "carried_over": 1
+      "relevant": 0
     },
     {
       "org": "University of Chicago",
@@ -1288,7 +1287,7 @@
       "token": "careers-rtiinc.icims.com",
       "found_by": "cached",
       "status": "ok",
-      "total": 31,
+      "total": 29,
       "relevant": 4
     },
     {
@@ -1310,8 +1309,8 @@
       "token": "eppr.fa.us2.oraclecloud.com|CX_2",
       "found_by": "cached",
       "status": "ok",
-      "total": 316,
-      "relevant": 18
+      "total": 313,
+      "relevant": 16
     },
     {
       "org": "NewYork-Presbyterian",
@@ -1330,9 +1329,9 @@
       "tier": 2,
       "platform": "workday",
       "token": "msk.wd108.myworkdayjobs.com|msk|MSKCC_Careers_Primary",
-      "found_by": "careers page",
+      "found_by": "cached",
       "status": "ok",
-      "total": 114,
+      "total": 111,
       "relevant": 9
     },
     {
@@ -1365,7 +1364,7 @@
       "token": "all",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 1742,
+      "total": 1717,
       "relevant": 15
     },
     {
@@ -1376,7 +1375,7 @@
       "token": "https://cuny.jobs/jobs/feed/rss/",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 368,
+      "total": 363,
       "relevant": 24
     },
     {
@@ -1398,7 +1397,7 @@
       "token": "jobs.cityandstateny.com",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 16,
+      "total": 15,
       "relevant": 2
     },
     {
@@ -1649,7 +1648,7 @@
       "tier": 2,
       "platform": null,
       "token": null,
-      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x77525384aae0>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
+      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x7268413ee480>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
       "status": "no supported platform found",
       "total": 0,
       "relevant": 0
@@ -1994,8 +1993,8 @@
     {
       "org": "USAJOBS",
       "status": "ok",
-      "total": 483,
-      "relevant": 105
+      "total": 484,
+      "relevant": 106
     },
     {
       "org": "The Muse",
@@ -2006,7 +2005,7 @@
       "org": "Remotive",
       "category": "Discovered",
       "status": "ok",
-      "total": 28,
+      "total": 26,
       "relevant": 0
     },
     {
@@ -2019,7 +2018,7 @@
       "category": "Discovered",
       "status": "ok",
       "total": 120,
-      "relevant": 35
+      "relevant": 38
     },
     {
       "org": "HigherEdJobs",
