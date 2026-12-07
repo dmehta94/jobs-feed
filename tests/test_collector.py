@@ -861,3 +861,16 @@ def test_years_written_as_words_or_in_parentheses(text, expected):
 ])
 def test_substitution_credits_are_not_requirements(text, expected):
     assert years_required(text) == expected
+
+
+def test_links_reader_finds_nyc_doe_central_office_vacancies():
+    raw = ('<tr><td><a href="/guest/ShowVacancyDetails.do?vacancyId=26703">Data Analyst Consultant, Systems and '
+           'Data (DCP) - 26703</a></td></tr><tr><td><a href="/guest/ShowVacancyDetails.do?vacancyId=27402">'
+           'Call Center Representative, BERS - 27402</a></td></tr>')
+    base = "https://nychb.teacherssupportnetwork.com/guest/ShowVacancies.do?externalOnly=yes"
+    assert sources_extra.has_job_links(raw)
+    jobs = sources_extra.fetch_links(base, raw=raw)
+    assert [j["url"] for j in jobs] == [
+        "https://nychb.teacherssupportnetwork.com/guest/ShowVacancyDetails.do?vacancyId=26703",
+        "https://nychb.teacherssupportnetwork.com/guest/ShowVacancyDetails.do?vacancyId=27402"]
+    assert jobs[0]["title"] == "Data Analyst Consultant, Systems and Data (DCP) - 26703"

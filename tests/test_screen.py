@@ -236,3 +236,11 @@ def test_military_departments_are_dropped_even_when_the_agency_name_isnt():
         assert reason(org=org, department=dept) == "policing, corrections, intelligence, or military employer or role"
     assert reason(org="Library of Congress", department="Legislative Branch") is None
     assert reason(org="MDRC", department="Business Intelligence") is None
+
+
+def test_remote_only_employers_drop_on_site_roles():
+    assert reason(org="UnityPoint Health", location="Des Moines, IA") == "not remote at an employer outside NYC and DC"
+    assert reason(org="Hartford HealthCare", location="Hartford, CT") is not None
+    assert reason(org="UnityPoint Health", location="Remote - Iowa") is None
+    assert reason(org="UnityPoint Health", location="Des Moines, IA", remote=True) is None
+    assert reason(org="MDRC", location="Des Moines, IA") is None  # other employers: flagged, not dropped
