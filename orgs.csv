@@ -4,7 +4,7 @@ New Classrooms,Education,1,https://newclassrooms.org/careers/,links,https://newc
 New Visions for Public Schools,Education,1,https://www.newvisions.org/pages/careers,,,
 Amplify,Education,1,https://amplify.com/careers/,,,Includes Desmos
 Illustrative Mathematics,Education,1,https://illustrativemathematics.org/jobs/,jazzhr,illustrativemathematics,
-Carnegie Learning,Education,1,https://www.carnegielearning.com/company/careers/,,,Paycom; not readable yet. Its postings also reach Edtech.com and are ranked tier 1 from there
+Carnegie Learning,Education,1,https://www.carnegielearning.com/company/careers/,links,https://www.paycomonline.net/v4/ats/web.php/jobs?clientkey=CDD5880F7074A7DA04A1A00A3B0CD380,Paycom; not readable yet. Its postings also reach Edtech.com and are ranked tier 1 from there
 MDRC,Research & Policy,1,https://www.mdrc.org/about/careers,ukgready,secure6.saashr.com|6162152,
 Overdeck Family Foundation,Education,1,https://overdeck.org/about/careers/,,,
 Research Alliance for NYC Schools (NYU),Research & Policy,1,https://steinhardt.nyu.edu/research-alliance/about-research-alliance-new-york-city-schools/careers,links,https://steinhardt.nyu.edu/research-alliance/about-research-alliance-new-york-city-schools/careers,
@@ -95,7 +95,7 @@ Teachers College Columbia,Higher Ed,2,https://employment.tc.columbia.edu/,,,Rese
 CUNY Research Foundation,Higher Ed,2,https://www.rfcuny.org/rfwebsite/careers/,,,Grant-funded research staff across CUNY
 CUNY Central Office,Higher Ed,2,https://www.cuny.edu/about/administration/offices/transformation/careers-across-disciplines/,,,Institutional research and analytics
 NYU,Higher Ed,2,https://uscareers-nyu.icims.com/jobs,icims,uscareers-nyu.icims.com,"All NYU staff roles, including Steinhardt research centers"
-NYC Public Schools Central Office,Education,1,https://www.schools.nyc.gov/careers,,,Research and policy offices
+NYC Public Schools Central Office,Education,1,https://nychb.teacherssupportnetwork.com/guest/ShowVacancies.do?externalOnly=yes,links,https://nychb.teacherssupportnetwork.com/guest/ShowVacancies.do?externalOnly=yes,Research and policy offices
 Harvard University,Higher Ed,2,https://careers.harvard.edu/jobs,smartrecruiters,HarvardUniversity,"HGSE, CEPR, Strategic Data Project; many roles remote"
 Stanford University,Higher Ed,2,https://careersearch.stanford.edu/,oracle,careersearch.stanford.edu|stanford,"GSE, CEPA, CREDO, SCALE"
 Brown University,Higher Ed,2,https://www.brown.edu/about/administration/human-resources/careers,,,Annenberg Institute
@@ -127,21 +127,21 @@ CUNY (cuny.jobs),Higher Ed,2,https://cuny.jobs/,cuny_rss,https://cuny.jobs/jobs/
 NYN Jobs,Discovered,3,https://jobs.nynmedia.com/,jobboard_rss,jobs.nynmedia.com,NY nonprofit board; RSS lists only the newest postings
 City & State New York Jobs,Discovered,3,https://jobs.cityandstateny.com/,jobboard_rss,jobs.cityandstateny.com,NY government and nonprofit board; RSS lists only the newest postings
 NYS Office of the Attorney General,NYS Government,2,https://ag.ny.gov/job-postings,nys_ag,all,Postings are PDFs; title and deadline only
-TransitCenter,Research & Policy,1,https://transitcenter.org/careers/,,,LAMP list; NYC transit research and advocacy
-Regional Plan Association,Research & Policy,1,https://rpa.org/,,,LAMP list; NYC-region planning and transit
-ACLU,Research & Policy,1,https://www.aclu.org/careers,,,LAMP list; data and analytics team
+TransitCenter,Research & Policy,1,https://transitcenter.org/careersattransitcenter/,site_links,https://transitcenter.org/careersattransitcenter/,LAMP list; NYC transit research and advocacy
+Regional Plan Association,Research & Policy,1,https://rpa.org/about/join,site_links,https://rpa.org/about/join,LAMP list; NYC-region planning and transit
+ACLU,Research & Policy,1,https://www.aclu.org/careers,greenhouse,aclu,LAMP list; data and analytics team
 Brennan Center for Justice,Research & Policy,2,https://www.brennancenter.org/careers,jazzhr,brennancenter,LAMP list; NYC-based
 Center for Policing Equity,Research & Policy,2,https://policingequity.org/careers,,,"LAMP list; research on bias in policing, not a police employer"
 Protect Democracy,Civic Tech,2,https://protectdemocracy.org/careers/,recruitee,protectdemocracy,LAMP list; remote-friendly
 DrivenData,Civic Tech,2,https://www.drivendata.co/careers/,workable,drivendata,LAMP list; social-impact data science
 Civis Analytics,Civic Tech,2,https://www.civisanalytics.com/careers/,greenhouse,civisanalytics,LAMP list
-Replica,Civic Tech,1,https://www.replicahq.com/careers,,,LAMP list; urban mobility data
+Replica,Civic Tech,1,https://www.replicahq.com/careers,site_links,https://www.replicahq.com/careers,LAMP list; urban mobility data
 Swiftly,Civic Tech,1,https://www.goswift.ly/careers,,,LAMP list; transit data platform
 Skylight,Civic Tech,2,https://skylight.digital/careers/,greenhouse,skylighthq,LAMP list; verify comp
 Schrödinger,AI & Tech,2,https://www.schrodinger.com/careers/,greenhouse,schrdinger,LAMP list; NYC office; scientific computing
 Wikimedia Foundation,Civic Tech,2,https://wikimediafoundation.org/about/jobs/,,,LAMP list; remote
 Figma,AI & Tech,2,https://www.figma.com/careers/,greenhouse,figma,LAMP list; data scientist and research titles only
-Headway,Health,2,https://headway.co/careers,,,LAMP list; NYC office plus remote
+Headway,Health,2,https://headway.co/careers,ashby,headway,LAMP list; NYC office plus remote
 FINRA,Research & Policy,2,https://www.finra.org/about/careers,workday,finra.wd1.myworkdayjobs.com|finra|FINRA,LAMP list; market regulation analytics
 Natural Resources Defense Council,Research & Policy,2,https://www.nrdc.org/careers,icims,careers-nrdc.icims.com,LAMP list; NYC office
 Chapin Hall,Research & Policy,2,https://www.chapinhall.org/careers,,,LAMP list

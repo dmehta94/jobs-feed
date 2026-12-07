@@ -88,6 +88,9 @@ def _reuters_news(job):
 
 EXCLUDED_PLACE = re.compile(r"\b(bronx|staten island|jersey city|hoboken)\b", re.I)
 
+# Employers far outside NYC and DC whose only usable roles are fully remote (see orgs.csv notes).
+REMOTE_ONLY_ORG = re.compile(r"^(Hartford HealthCare|UnityPoint Health)$", re.I)
+
 # Section headings inside descriptions (they arrive as one line, e.g. "Responsibilities: ...").
 HEADING = re.compile(r"(?:(?<=[.!?:•])|^)\s*([A-Z][A-Za-z&/'’ ,()-]{2,60}):\s")
 KEEP_HEADING = re.compile(
@@ -142,6 +145,9 @@ def drop_reason(job):
         return "Thomson Reuters role outside Reuters News", None
     if FINANCE_SALES_TITLE.search(title):
         return "finance or sales title", None
+    if REMOTE_ONLY_ORG.search(org) and not job.get("remote") \
+            and not re.search(r"\b(remote|work from home|telecommut)", f"{job.get('location') or ''} {title}", re.I):
+        return "not remote at an employer outside NYC and DC", None
     if not job.get("remote"):
         places = _places(job.get("location"))
         if places and all(EXCLUDED_PLACE.search(p) for p in places):

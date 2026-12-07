@@ -53,9 +53,12 @@ JOB_LINK = re.compile(
 
 TALENTBREW_JOB = re.compile(r"""href=["'](/job/[^"']+/\d+/\d+)["']""", re.I)
 
+# NYC Public Schools central-office vacancies (Teachers Support Network), linked by relative path.
+TSN_JOB = re.compile(r"""<a\b[^>]*href=["'](/guest/ShowVacancyDetails\.do\?vacancyId=\d+)["'][^>]*>(.*?)</a>""", re.I | re.S)
+
 
 def has_job_links(page):
-    return bool(JOB_LINK.search(page or ""))
+    return bool(JOB_LINK.search(page or "") or TSN_JOB.search(page or ""))
 
 
 # ---------- shared helpers ----------
@@ -603,6 +606,13 @@ def fetch_links(url, raw=None, limit=60):
         jobs.append(_job(label if 3 <= len(label) <= 120 else "", "", link, detail=("page", link)))
         if len(jobs) >= limit:
             break
+    for path, label in TSN_JOB.findall(raw):
+        link = urljoin(url, htmllib.unescape(path))
+        if link in seen:
+            continue
+        seen.add(link)
+        text = html_to_text(label)
+        jobs.append(_job(text if 3 <= len(text) <= 120 else "", "", link, detail=("page", link)))
     return jobs
 
 
