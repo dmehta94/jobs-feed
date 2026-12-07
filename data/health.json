@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T02:52:50+00:00",
+  "generated_at": "2026-12-07T17:12:59+00:00",
   "sources": [
     {
       "org": "Zearn",
@@ -60,10 +60,10 @@
       "org": "Carnegie Learning",
       "category": "Education",
       "tier": 1,
-      "platform": "unsupported:paycom",
-      "token": null,
-      "found_by": "not found on careers page",
-      "status": "no supported platform found",
+      "platform": "links",
+      "token": "https://www.paycomonline.net/v4/ats/web.php/jobs?clientkey=CDD5880F7074A7DA04A1A00A3B0CD380",
+      "found_by": "orgs.csv",
+      "status": "ok",
       "total": 0,
       "relevant": 0
     },
@@ -261,8 +261,8 @@
       "platform": "greenhouse",
       "token": "edreports",
       "found_by": "matched by name",
-      "status": "empty: guessed board had no postings",
-      "total": 0,
+      "status": "ok",
+      "total": 1,
       "relevant": 0
     },
     {
@@ -317,7 +317,7 @@
       "token": "duolingo",
       "found_by": "cached",
       "status": "ok",
-      "total": 58,
+      "total": 59,
       "relevant": 7
     },
     {
@@ -328,7 +328,7 @@
       "token": "coursera",
       "found_by": "cached",
       "status": "ok",
-      "total": 33,
+      "total": 34,
       "relevant": 0
     },
     {
@@ -372,7 +372,7 @@
       "token": "https://careers.mheducation.com",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 88,
+      "total": 87,
       "relevant": 13
     },
     {
@@ -383,7 +383,7 @@
       "token": "hccz.fa.em3.oraclecloud.com|CX_2",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 201,
+      "total": 199,
       "relevant": 1
     },
     {
@@ -450,8 +450,8 @@
       "platform": "workday",
       "token": "urban.wd115.myworkdayjobs.com|urban|Urban-Careers",
       "found_by": "careers page",
-      "status": "fetch failed: HTTP 429",
-      "total": 0,
+      "status": "ok",
+      "total": 6,
       "relevant": 0
     },
     {
@@ -616,7 +616,7 @@
       "token": "bfa63131-def5-44e4-b58b-93b120048fdf",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 8,
+      "total": 7,
       "relevant": 1
     },
     {
@@ -704,7 +704,7 @@
       "token": "navapbc",
       "found_by": "cached",
       "status": "ok",
-      "total": 18,
+      "total": 17,
       "relevant": 2
     },
     {
@@ -770,7 +770,7 @@
       "token": "anthropic",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 666,
+      "total": 677,
       "relevant": 79
     },
     {
@@ -847,7 +847,7 @@
       "token": "precisiondev",
       "found_by": "cached",
       "status": "ok",
-      "total": 6,
+      "total": 7,
       "relevant": 0
     },
     {
@@ -1063,12 +1063,12 @@
       "org": "NYC Public Schools Central Office",
       "category": "Education",
       "tier": 1,
-      "platform": null,
-      "token": null,
-      "found_by": "not found on careers page",
-      "status": "no supported platform found",
-      "total": 0,
-      "relevant": 0
+      "platform": "links",
+      "token": "https://nychb.teacherssupportnetwork.com/guest/ShowVacancies.do?externalOnly=yes",
+      "found_by": "orgs.csv",
+      "status": "ok",
+      "total": 79,
+      "relevant": 6
     },
     {
       "org": "Harvard University",
@@ -1078,7 +1078,7 @@
       "token": "HarvardUniversity",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 379,
+      "total": 373,
       "relevant": 3
     },
     {
@@ -1089,7 +1089,7 @@
       "token": "careersearch.stanford.edu|stanford",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 250,
+      "total": 248,
       "relevant": 5
     },
     {
@@ -1155,7 +1155,7 @@
       "token": "ecsr.fa.us2.oraclecloud.com|CX_1",
       "found_by": "cached",
       "status": "ok",
-      "total": 120,
+      "total": 123,
       "relevant": 4
     },
     {
@@ -1309,7 +1309,7 @@
       "token": "eppr.fa.us2.oraclecloud.com|CX_2",
       "found_by": "cached",
       "status": "ok",
-      "total": 313,
+      "total": 300,
       "relevant": 16
     },
     {
@@ -1332,7 +1332,7 @@
       "found_by": "cached",
       "status": "ok",
       "total": 111,
-      "relevant": 9
+      "relevant": 10
     },
     {
       "org": "Hartford HealthCare",
@@ -1364,7 +1364,7 @@
       "token": "all",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 1717,
+      "total": 1733,
       "relevant": 15
     },
     {
@@ -1375,7 +1375,7 @@
       "token": "https://cuny.jobs/jobs/feed/rss/",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 363,
+      "total": 355,
       "relevant": 24
     },
     {
@@ -1415,10 +1415,10 @@
       "org": "TransitCenter",
       "category": "Research & Policy",
       "tier": 1,
-      "platform": null,
-      "token": null,
-      "found_by": "not found on careers page",
-      "status": "no supported platform found",
+      "platform": "site_links",
+      "token": "https://transitcenter.org/careersattransitcenter/",
+      "found_by": "orgs.csv",
+      "status": "ok",
       "total": 0,
       "relevant": 0
     },
@@ -1426,10 +1426,10 @@
       "org": "Regional Plan Association",
       "category": "Research & Policy",
       "tier": 1,
-      "platform": null,
-      "token": null,
-      "found_by": "not found on careers page",
-      "status": "no supported platform found",
+      "platform": "site_links",
+      "token": "https://rpa.org/about/join",
+      "found_by": "orgs.csv",
+      "status": "ok",
       "total": 0,
       "relevant": 0
     },
@@ -1437,12 +1437,12 @@
       "org": "ACLU",
       "category": "Research & Policy",
       "tier": 1,
-      "platform": null,
-      "token": null,
-      "found_by": "not found on careers page",
-      "status": "no supported platform found",
-      "total": 0,
-      "relevant": 0
+      "platform": "greenhouse",
+      "token": "aclu",
+      "found_by": "orgs.csv",
+      "status": "ok",
+      "total": 15,
+      "relevant": 1
     },
     {
       "org": "Brennan Center for Justice",
@@ -1503,10 +1503,10 @@
       "org": "Replica",
       "category": "Civic Tech",
       "tier": 1,
-      "platform": null,
-      "token": null,
-      "found_by": "not found on careers page",
-      "status": "no supported platform found",
+      "platform": "site_links",
+      "token": "https://www.replicahq.com/careers",
+      "found_by": "orgs.csv",
+      "status": "ok",
       "total": 0,
       "relevant": 0
     },
@@ -1540,7 +1540,7 @@
       "token": "schrdinger",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 39,
+      "total": 38,
       "relevant": 5
     },
     {
@@ -1569,12 +1569,12 @@
       "org": "Headway",
       "category": "Health",
       "tier": 2,
-      "platform": null,
-      "token": null,
-      "found_by": "careers page failed (HTTP 403)",
-      "status": "no supported platform found",
-      "total": 0,
-      "relevant": 0
+      "platform": "ashby",
+      "token": "headway",
+      "found_by": "orgs.csv",
+      "status": "ok",
+      "total": 79,
+      "relevant": 6
     },
     {
       "org": "FINRA",
@@ -1648,7 +1648,7 @@
       "tier": 2,
       "platform": null,
       "token": null,
-      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x7268413ee480>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
+      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x77e59d262660>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
       "status": "no supported platform found",
       "total": 0,
       "relevant": 0
@@ -1661,7 +1661,7 @@
       "token": "via",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 179,
+      "total": 176,
       "relevant": 1
     },
     {
@@ -1694,7 +1694,7 @@
       "token": "careers-pnnl.icims.com",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 64,
+      "total": 66,
       "relevant": 8
     },
     {
@@ -1727,7 +1727,7 @@
       "token": "arizona|4",
       "found_by": "cached",
       "status": "ok",
-      "total": 443,
+      "total": 444,
       "relevant": 2
     },
     {
@@ -1737,9 +1737,9 @@
       "platform": "workday",
       "token": "pcg.wd1.myworkdayjobs.com|pcg|PCG_External_Careers",
       "found_by": "careers page",
-      "status": "fetch failed: HTTP 429",
-      "total": 0,
-      "relevant": 0
+      "status": "ok",
+      "total": 52,
+      "relevant": 10
     },
     {
       "org": "CentralReach",
@@ -1837,7 +1837,7 @@
       "token": "thenewyorktimes",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 118,
+      "total": 119,
       "relevant": 14
     },
     {
@@ -1881,8 +1881,8 @@
       "token": "nationalpublicradioinc",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 13,
-      "relevant": 2
+      "total": 11,
+      "relevant": 1
     },
     {
       "org": "The Marshall Project",
@@ -1993,8 +1993,8 @@
     {
       "org": "USAJOBS",
       "status": "ok",
-      "total": 484,
-      "relevant": 106
+      "total": 493,
+      "relevant": 117
     },
     {
       "org": "The Muse",

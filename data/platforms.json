@@ -1,4 +1,8 @@
 {
+  "ACLU": {
+    "platform": "greenhouse",
+    "token": "aclu"
+  },
   "AE Studio": {
     "platform": "greenhouse",
     "token": "aestudio"
@@ -54,6 +58,10 @@
   "Carnegie Foundation for the Advancement of Teaching": {
     "platform": "trakstar",
     "token": "carnegiefoundationcareers"
+  },
+  "Carnegie Learning": {
+    "platform": "links",
+    "token": "https://www.paycomonline.net/v4/ats/web.php/jobs?clientkey=CDD5880F7074A7DA04A1A00A3B0CD380"
   },
   "Center for Justice Innovation": {
     "platform": "jazzhr",
@@ -139,6 +147,10 @@
     "platform": "greenhouse",
     "token": "duolingo"
   },
+  "EdReports": {
+    "platform": "greenhouse",
+    "token": "edreports"
+  },
   "Education Northwest": {
     "platform": "trakstar",
     "token": "educationnorthwest"
@@ -166,6 +178,10 @@
   "Harvard University": {
     "platform": "smartrecruiters",
     "token": "HarvardUniversity"
+  },
+  "Headway": {
+    "platform": "ashby",
+    "token": "headway"
   },
   "Illustrative Mathematics": {
     "platform": "jazzhr",
@@ -222,6 +238,10 @@
   "NPR": {
     "platform": "greenhouse",
     "token": "nationalpublicradioinc"
+  },
+  "NYC Public Schools Central Office": {
+    "platform": "links",
+    "token": "https://nychb.teacherssupportnetwork.com/guest/ShowVacancies.do?externalOnly=yes"
   },
   "NYN Jobs": {
     "platform": "jobboard_rss",
@@ -299,6 +319,10 @@
     "platform": "recruitee",
     "token": "protectdemocracy"
   },
+  "Public Consulting Group": {
+    "platform": "workday",
+    "token": "pcg.wd1.myworkdayjobs.com|pcg|PCG_External_Careers"
+  },
   "RTI International": {
     "platform": "icims",
     "token": "careers-rtiinc.icims.com"
@@ -307,9 +331,17 @@
     "platform": "greenhouse",
     "token": "recidiviz"
   },
+  "Regional Plan Association": {
+    "platform": "site_links",
+    "token": "https://rpa.org/about/join"
+  },
   "Renaissance Learning": {
     "platform": "greenhouse",
     "token": "renaissancelearning-nam"
+  },
+  "Replica": {
+    "platform": "site_links",
+    "token": "https://www.replicahq.com/careers"
   },
   "Research Alliance for NYC Schools (NYU)": {
     "platform": "links",
@@ -375,6 +407,10 @@
     "platform": "csod",
     "token": "arizona|4"
   },
+  "TransitCenter": {
+    "platform": "site_links",
+    "token": "https://transitcenter.org/careersattransitcenter/"
+  },
   "U.S. Digital Response": {
     "platform": "breezy",
     "token": "us-digital-response"
@@ -386,6 +422,10 @@
   "University of Pennsylvania": {
     "platform": "workday",
     "token": "wd1.myworkdaysite.com|upenn|careers-at-penn"
+  },
+  "Urban Institute": {
+    "platform": "workday",
+    "token": "urban.wd115.myworkdayjobs.com|urban|Urban-Careers"
   },
   "Vanderbilt University": {
     "platform": "oracle",
