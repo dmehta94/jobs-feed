@@ -1,0 +1,386 @@
+[
+  {
+    "org": "Carnegie Learning",
+    "raw_sample": [],
+    "platform": "links",
+    "token": "https://www.paycomonline.net/v4/ats/web.php/jobs?clientkey=CDD5880F7074A7DA04A1A00A3B0CD380",
+    "found_by": "orgs.csv",
+    "status": "ok",
+    "total": 0,
+    "relevant": 0,
+    "samples": []
+  },
+  {
+    "org": "NYC Public Schools Central Office",
+    "raw_sample": [
+      {
+        "title": "Call Center Representative, BERS - 27402",
+        "location": "",
+        "remote": null
+      },
+      {
+        "title": "Fiscal Operations Associate, BERS - 27210",
+        "location": "",
+        "remote": null
+      },
+      {
+        "title": "Retirement System Associate, BERS - 27209",
+        "location": "",
+        "remote": null
+      },
+      {
+        "title": "Deputy Director of Internal Audit, BERS - 27106",
+        "location": "",
+        "remote": null
+      },
+      {
+        "title": "Associate Director, Contract Registration, DCP - 27006",
+        "location": "",
+        "remote": null
+      },
+      {
+        "title": "Contract Registration Coordinator, DCP - 27005",
+        "location": "",
+        "remote": null
+      },
+      {
+        "title": "Contract Registration Consultant, DCP - 26705",
+        "location": "",
+        "remote": null
+      },
+      {
+        "title": "Data Analyst Consultant, Systems and Data (DCP) - 26703",
+        "location": "",
+        "remote": null
+      },
+      {
+        "title": "Strategic Planning Consultant, DCP - 26702",
+        "location": "",
+        "remote": null
+      },
+      {
+        "title": "Cost Price Consultant, DCP - 26701",
+        "location": "",
+        "remote": null
+      },
+      {
+        "title": "Director, School Based Procurement, DCP - 26312",
+        "location": "",
+        "remote": null
+      },
+      {
+        "title": "Deputy Executive Director, Facilities Procurement Strategy, DCP - 26310",
+        "location": "",
+        "remote": null
+      }
+    ],
+    "platform": "links",
+    "token": "https://nychb.teacherssupportnetwork.com/guest/ShowVacancies.do?externalOnly=yes",
+    "found_by": "orgs.csv",
+    "status": "ok",
+    "total": 79,
+    "relevant": 6,
+    "samples": [
+      {
+        "title": "Data Analyst Consultant, Systems and Data (DCP) - 26703",
+        "location": "",
+        "url": "https://nychb.teacherssupportnetwork.com/guest/ShowVacancyDetails.do?vacancyId=26703",
+        "desc_len": 7625,
+        "remote_why": null
+      },
+      {
+        "title": "Data and Research Coordinator, Survey Initiatives, OSP - 27414",
+        "location": "",
+        "url": "https://nychb.teacherssupportnetwork.com/guest/ShowVacancyDetails.do?vacancyId=27414",
+        "desc_len": 8000,
+        "remote_why": null
+      },
+      {
+        "title": "Early Childhood Education Services Coordinator, DCP - 26209",
+        "location": "",
+        "url": "https://nychb.teacherssupportnetwork.com/guest/ShowVacancyDetails.do?vacancyId=26209",
+        "desc_len": 7909,
+        "remote_why": null
+      },
+      {
+        "title": "School Budget Systems Financial Analyst, DFO - 27112",
+        "location": "",
+        "url": "https://nychb.teacherssupportnetwork.com/guest/ShowVacancyDetails.do?vacancyId=27112",
+        "desc_len": 8000,
+        "remote_why": null
+      },
+      {
+        "title": "Special Education Case Management Legal Intern, OGC - 26711",
+        "location": "",
+        "url": "https://nychb.teacherssupportnetwork.com/guest/ShowVacancyDetails.do?vacancyId=26711",
+        "desc_len": 6863,
+        "remote_why": null
+      },
+      {
+        "title": "Special Education Legal Coordinator - 24608",
+        "location": "",
+        "url": "https://nychb.teacherssupportnetwork.com/guest/ShowVacancyDetails.do?vacancyId=24608",
+        "desc_len": 6581,
+        "remote_why": null
+      }
+    ]
+  },
+  {
+    "org": "TransitCenter",
+    "raw_sample": [],
+    "platform": "site_links",
+    "token": "https://transitcenter.org/careersattransitcenter/",
+    "found_by": "orgs.csv",
+    "status": "ok",
+    "total": 0,
+    "relevant": 0,
+    "samples": []
+  },
+  {
+    "org": "Regional Plan Association",
+    "raw_sample": [],
+    "platform": "site_links",
+    "token": "https://rpa.org/about/join",
+    "found_by": "orgs.csv",
+    "status": "ok",
+    "total": 0,
+    "relevant": 0,
+    "samples": []
+  },
+  {
+    "org": "ACLU",
+    "raw_sample": [
+      {
+        "title": "Associate, Nationwide Portfolio Strategy & Prospect Development",
+        "location": "New York, New York, United States",
+        "remote": null
+      },
+      {
+        "title": "Deputy Director, Development Systems Support, Business Intelligence and Analysis.",
+        "location": "New York, New York, United States",
+        "remote": null
+      },
+      {
+        "title": "Deputy Director, National Organizing",
+        "location": "New York, New York, United States",
+        "remote": null
+      },
+      {
+        "title": "Director, Ballot Initiatives",
+        "location": "Remote - National",
+        "remote": true
+      },
+      {
+        "title": "Fall 2027 National Security Fellowship, National Security Project",
+        "location": "New York, New York, United States",
+        "remote": null
+      },
+      {
+        "title": "Financial Systems Analyst and Systems Administrator",
+        "location": "New York, New York, United States",
+        "remote": null
+      },
+      {
+        "title": "NPAD Assistant, State Campaigns",
+        "location": "New York, New York, United States",
+        "remote": null
+      },
+      {
+        "title": "Paralegal, Disability Rights Program",
+        "location": "San Francisco, California, United States; Washington, District of Columbia, United States",
+        "remote": null
+      },
+      {
+        "title": "Program Associate",
+        "location": "Washington, District of Columbia, United States",
+        "remote": null
+      },
+      {
+        "title": "Racial Justice Center Director",
+        "location": "New York, NY",
+        "remote": null
+      },
+      {
+        "title": "Senior Advisor, Affiliate Legal Programs",
+        "location": "New York, New York, United States; San Francisco, California, United States; Washington, District of Columbia, United States",
+        "remote": null
+      },
+      {
+        "title": "Senior Campaign Lead, Democracy",
+        "location": "Washington, District of Columbia, United States",
+        "remote": null
+      }
+    ],
+    "platform": "greenhouse",
+    "token": "aclu",
+    "found_by": "orgs.csv",
+    "status": "ok",
+    "total": 17,
+    "relevant": 1,
+    "samples": [
+      {
+        "title": "Financial Systems Analyst and Systems Administrator",
+        "location": "New York, New York, United States",
+        "url": "https://job-boards.greenhouse.io/aclu/jobs/8941758002",
+        "desc_len": 10218,
+        "remote_why": null
+      }
+    ]
+  },
+  {
+    "org": "Replica",
+    "raw_sample": [],
+    "platform": "site_links",
+    "token": "https://www.replicahq.com/careers",
+    "found_by": "orgs.csv",
+    "status": "ok",
+    "total": 0,
+    "relevant": 0,
+    "samples": []
+  },
+  {
+    "org": "Headway",
+    "raw_sample": [
+      {
+        "title": "Staff Product Marketing Manager (PMM), Patient Growth",
+        "location": "Remote",
+        "remote": true
+      },
+      {
+        "title": "Staff Product Marketing Manager (PMM), Provider Growth",
+        "location": "Remote",
+        "remote": true
+      },
+      {
+        "title": "Staff Product Marketing Manager (PMM), Provider Experience",
+        "location": "Remote",
+        "remote": true
+      },
+      {
+        "title": "Senior Product Designer, Provider Acquisition",
+        "location": "New York City",
+        "remote": true
+      },
+      {
+        "title": "Licensed Mental Health Therapist",
+        "location": "Remote",
+        "remote": true
+      },
+      {
+        "title": "Licensed Psychiatric Nurse Practitioner",
+        "location": "Remote",
+        "remote": true
+      },
+      {
+        "title": "Licensed Psychiatrist",
+        "location": "Remote",
+        "remote": true
+      },
+      {
+        "title": "Licensed Professional Counselor",
+        "location": "Remote",
+        "remote": true
+      },
+      {
+        "title": "Licensed Clinical Social Worker",
+        "location": "Remote",
+        "remote": true
+      },
+      {
+        "title": "Licensed Clinical Psychologist",
+        "location": "Remote",
+        "remote": true
+      },
+      {
+        "title": "Licensed Marriage and Family Therapist",
+        "location": "Remote",
+        "remote": true
+      },
+      {
+        "title": "Licensed Mental Health Counselor",
+        "location": "Remote",
+        "remote": true
+      }
+    ],
+    "platform": "ashby",
+    "token": "headway",
+    "found_by": "orgs.csv",
+    "status": "ok",
+    "total": 78,
+    "relevant": 6,
+    "samples": [
+      {
+        "title": "Staff Quantitative Researcher (Market Research)",
+        "location": "New York, NY",
+        "url": "https://jobs.ashbyhq.com/headway/2abd5bdf-365f-48ef-9adc-e00ad19dddd7",
+        "desc_len": 5876,
+        "remote_why": null
+      },
+      {
+        "title": "Senior Data Engineer",
+        "location": "New York City",
+        "url": "https://jobs.ashbyhq.com/headway/75017946-1062-40fb-a78f-9e1edf5424a7",
+        "desc_len": 6085,
+        "remote_why": null
+      },
+      {
+        "title": "Senior Manager, Data Engineering",
+        "location": "New York City",
+        "url": "https://jobs.ashbyhq.com/headway/c2fe7b67-15bc-44fc-b6bf-c57ad648a671",
+        "desc_len": 5977,
+        "remote_why": null
+      },
+      {
+        "title": "Senior Data Scientist",
+        "location": "New York, NY",
+        "url": "https://jobs.ashbyhq.com/headway/307f5c55-2e9d-44c0-85e8-3cdfe09e0bb6",
+        "desc_len": 8828,
+        "remote_why": null
+      },
+      {
+        "title": "Senior Manager, Data Science - Provider Growth Product",
+        "location": "New York City",
+        "url": "https://jobs.ashbyhq.com/headway/560d7685-82a5-4c5b-b17d-ff79c94258fe",
+        "desc_len": 5635,
+        "remote_why": null
+      },
+      {
+        "title": "Staff Data Scientist, SEO & AEO",
+        "location": "New York, NY",
+        "url": "https://jobs.ashbyhq.com/headway/6c392811-80da-44cb-a54e-630914cdb6da",
+        "desc_len": 6743,
+        "remote_why": null
+      }
+    ]
+  },
+  {
+    "org": "Hospital for Special Surgery",
+    "raw_sample": [
+      {
+        "error": "HTTP 429"
+      }
+    ],
+    "platform": "workday",
+    "token": "hss.wd1.myworkdayjobs.com|hss|HSS_Careers",
+    "found_by": "orgs.csv",
+    "status": "fetch failed: HTTP 429",
+    "total": 0,
+    "relevant": 0,
+    "samples": []
+  },
+  {
+    "org": "UnityPoint Health",
+    "raw_sample": [
+      {
+        "error": "HTTP 400"
+      }
+    ],
+    "platform": "icims",
+    "token": "careers-unitypoint.icims.com",
+    "found_by": "orgs.csv",
+    "status": "fetch failed: HTTP 400",
+    "total": 0,
+    "relevant": 0,
+    "samples": []
+  }
+]
