@@ -1,22 +1,134 @@
 {
- "generated_at": "2026-12-08T02:51:55+00:00",
- "screened_at": "2026-12-08T02:52:02+00:00",
- "window_start": "2026-12-01T02:52:02+00:00",
- "sources_ok": 116,
+ "generated_at": "2026-12-08T07:54:37+00:00",
+ "screened_at": "2026-12-08T07:54:42+00:00",
+ "window_start": "2026-12-01T07:54:42+00:00",
+ "sources_ok": 117,
  "sources_total": 187,
- "candidate_count": 156,
+ "candidate_count": 161,
  "teaching_lead_count": 0,
- "dropped_count": 106,
+ "dropped_count": 105,
  "dropped_by_reason": {
   "5+ years required": 38,
-  "policing, corrections, intelligence, or military employer or role": 34,
-  "finance or sales title": 20,
+  "policing, corrections, intelligence, or military employer or role": 31,
+  "finance or sales title": 22,
   "advanced degree required": 6,
   "pay below the $60K floor": 4,
   "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken": 3,
   "frontier AI or big-tech AI employer": 1
  },
  "candidates": [
+  {
+   "id": "a63d8e4bd615",
+   "org": "Department of State Headquarters",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Policy Analyst",
+   "location": "Washington, District of Columbia",
+   "url": "https://www.usajobs.gov:443/job/895590300",
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "first_seen_at": "2026-12-08T07:44:42+00:00",
+   "employment_type": "",
+   "department": "Department of State",
+   "salary_min": 143913.0,
+   "salary_max": 187093.0,
+   "salary_text": "$143913–$187093 Per Year",
+   "years_required": 1,
+   "flags": [
+    "DC area: check in-office days"
+   ],
+   "requirements_and_duties": "This position is in the Visa Services Office, Bureau of Consular Affairs (CA/VO). CA/VO functions and responsibilities encompass all aspects of visa policy, procedures and information related to U.S. visa issuance to foreign citizens, who are applying at U.S. Embassies and Consulates worldwide seeking to come to the United States. Qualifications: Applicants must meet all the required qualification requirements described below by the closing date of this announcement. NOTE: Applicants must meet time-in-grade and time after competitive appointment requirements, by the closing date of this announcement. Time-In-Grade Requirements: Federal applicants must have served 52 weeks at the next lower grade to satisfy time-in-grade restrictions, per 5CFR 300, Subpart F. Applicants must have 1 year of specialized experience equivalent to the GS-13 level in the Federal service which provided the applicant with the particular knowledge, skills and abilities to perform the duties of the position. Qualifying specialized experience must demonstrate the following: Experience drafting, coordinating, and reviewing proposed and final rules, regulatory documents, and Federal Register notices to ensure compliance with applicable laws and procedures. Experience managing information collections, preparing Federal Register notices and supporting documentation, coordinating OMB approvals, and ensuring compliance with PRA requirements. Experience analyzing laws, regulations, executive orders, and proposed legislation to develop policy recommendations, regulatory guidance, and briefing materials for leadership. Experience coordinating regulatory actions and information collections with federal agencies, resolving issues, and facilitating the review and clearance process. There is no substitute of education for specialized experience for the GS-14 position.",
+   "description_chars": 1858
+  },
+  {
+   "id": "89c13a6965b4",
+   "org": "Library of Congress",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Analyst in U.S. Defense Policy",
+   "location": "Washington, District of Columbia",
+   "url": "https://www.usajobs.gov:443/job/895615600",
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "first_seen_at": "2026-12-08T07:44:42+00:00",
+   "employment_type": "Flexitime, Compflex",
+   "department": "Legislative Branch",
+   "salary_min": 121785.0,
+   "salary_max": 158322.0,
+   "salary_text": "$121785–$158322 Per Year",
+   "flags": [
+    "DC area: check in-office days"
+   ],
+   "requirements_and_duties": "The Library of Congress shares its vast collections of books, manuscripts, photographs, maps, audiovisual materials, and priceless artifacts to cultivate curiosity and spark imagination. We engage, inspire, and inform Congress and the American people with a universal and enduring source of knowledge and creativity. We seek highly talented professionals to join a vibrant and collaborative community. Your work here will have lasting impact on the Library and its users well into the future. Qualifications: Applicants must have had progressively responsible experience and training sufficient in sc",
+   "description_chars": 1197
+  },
+  {
+   "id": "77a7bf5ace2e",
+   "org": "Office of Inspector General",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Supervisory Social Science Analyst (DRIG)",
+   "location": "Multiple Locations",
+   "url": "https://www.usajobs.gov:443/job/895588600",
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "first_seen_at": "2026-12-08T07:44:42+00:00",
+   "employment_type": "",
+   "department": "Department of Health and Human Services",
+   "salary_min": 125776.0,
+   "salary_max": 197200.0,
+   "salary_text": "$125776–$197200 Per Year",
+   "years_required": 1,
+   "flags": [],
+   "requirements_and_duties": "This position is located in the Department of Health and Human Services, Office of Inspector General, Office of Evaluation and Inspections. Resumes must be no more than 2-pages in length. Qualifications: Applicants must meet all the qualification requirements, including education, and any selective placement factors described below within 30 days of the closing date of this announcement. Education used as part of an application package will only be considered if complete transcripts are submitted and must be from an accredited institution as recognized by the U.S. Department of Education. To see if your institution is accredited, please follow this link: Database of Accredited Postsecondary Institutions and Programs. Positive Education Requirement: This position has a position education requirement, as indicated below. A complete transcript showing relevant coursework and degrees must be submitted with your application package. A list of completed courses or incomplete transcripts will not be accepted. Basic Requirements: Applicants must have completed a 4-year course of study in an accredited college or university leading to a bachelor's or higher degree in a behavioral or social science; or related discipline appropriate to this position (must submit copy of unofficial transcripts) OR; Must have 4 years of appropriate experience that demonstrates you have acquired knowledge of one or more of the behavioral or social sciences equivalent to a major in the field OR; Must have a combination of the education and experience described above (must submit a copy of unofficial transcripts) Applicants must have 1 year of specialized experience equivalent to the next lower grade level in the Federal service which provided the applicant with the knowledge, skills and abilities to perform the duties of the position. Qualifying specialized experience must demonstrate the following: 1) developing, planning, and directing comprehensive, data-driven evaluations of public health and human services programs (e.g., Medicare, Medicaid, and Public Health Services); 2) identifying complex programmatic and systemic issues and appropriate criteria; 3) performing complex analytical studies and synthesizing results to recommend program improvements; 4) utilizing qualitative and quantitative analytical techniques (including statistical analyses software such as R, SAS, SPSS, SQL, and Python); 5) managing and producing reports and other products in a timely manner, consistently meeting established deadlines and ensuring effective coordination to keep work on schedule; 6) communicating technical and non-technical information, orally and in writing, to diverse audiences (e.g., internal teams, senior leaders, and external stakeholders) in a clear and concise manner; and 7) leading teams and coaching others in skill and professional development. Experience refers to paid and unpaid experience, including volunteer work done through National Service programs (e.g., Peace Corps, AmeriCorps) and other organizations (e.g., professional; philanthropic; religious; spiritual; community, student, social). Volunteer work helps build critical competencies, knowledge, and skills and can provide valuable training and experience that translates directly to paid employment. You will receive credit for all qualifying experience, including volunteer experience. Your resume should include the dates of all qualifying experience (from month/year to month/year) and the number of hours …",
+   "description_chars": 3915
+  },
+  {
+   "id": "a330730b060f",
+   "org": "WesBanco",
+   "category": "Discovered",
+   "tier": 3,
+   "source": "edtech.com",
+   "title": "L&D Instructional Design Officer - Learning & Development",
+   "location": "Remote (Bowie, MD)",
+   "remote": true,
+   "url": "https://www.edtech.com/jobs/ld-instructional-design-officer-learning-development-70845",
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "first_seen_at": "2026-12-08T07:44:42+00:00",
+   "employment_type": "FULL_TIME",
+   "salary_min": 60000,
+   "salary_max": 80000,
+   "salary_text": "$60,000–$80,000",
+   "years_required": 2,
+   "flags": [],
+   "requirements_and_duties": "L&D Instructional Design Officer - Learning & Development #51-10102 Bowie, Maryland, United States Location This position is 100% remote within the Bank's footprint. Employee will work full time remote outside of a WesBanco location (may occasionally attend in person meetings, although primary functions of the role are performed remotely) Market Mid-Atlantic Work Hours per Week 40 Requirements Bachelor’s or Master’s degree in Instructional Design or related field preferred. Minimum of two years of experience as an Instructional Designer in a corporate setting, preferably within the banking or Job Description SUMMARY: Designs, develops, delivers and evaluates high-quality, engaging learning solutions to enhance the knowledge and skills of our employees. Collaborates closely with subject matter experts, facilitators, Learning & Development Consultants, and other stakeholders to design, develop, and maintain training programs that align with WesBanco’s Mission, Vision and Pledge. ESSENTIAL DUTIES AND RESPONSIBILITIES: To perform this job successfully, an individual must be able to perform each essential duty satisfactorily. The requirements listed below are representative of the knowledge, skill, and/or ability required. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions. Uses the operating model and scope document to guide the design, development, implementation and evaluation of learning solutions, including (but not limited to) e-learning modules, instructor-led materials, videos, and job aids, ensuring content is engaging, accurate, and aligned with learning objectives. Apply instructional design methodologies (ADDIE, SAM) and adult learning theory to create engaging and measurable learning experiences. Uses performance objectives and data-driven insights to influence the best learning solution and inform the design and development of training programs. Develops comprehensive storyboards, scripts, training curricula and learning paths to support employee development and compliance with banking regulations. Designs and implements a variety of learning delivery methods, such as e-learning, instructor-led training (ILT), virtual instructor-led training (VILT), and blended learning solutions to accommodate diverse learning styles. Creates assessments and evaluation tools to measure the effectiveness of training programs and deliverables. Analyzes data to make continuous improvements to training content and delivery methods. Leverages learning management systems (LMS) and other technology tools to deliver, track, and manage training programs efficiently. Collaborates with subject matter experts, facilitators, and other internal stakeholders to gather input, review content, and ensure training materials meet the needs of the business line to ultimately best serve the learner. Stays current and proficient in new products and services introduced at the bank, and maintains the ability to convey these in a learnable format. Stays up-to-date with banking regulations and industry trends to ensure that training materials are in compliance and reflect industry best practices. Ensure learning content is inclusive, accessible and aligned with company branding and standards. Manage multiple projects, timelines, and stakeholders simultaneously, while also proactively escalating risks and blockers with leadership. OTHER REQUIREMENTS: Employee needs a willingness to work flexible hours. This …",
+   "description_chars": 5965
+  },
+  {
+   "id": "18f2fdb93a89",
+   "org": "WesBanco",
+   "category": "Discovered",
+   "tier": 3,
+   "source": "edtech.com",
+   "title": "L&D Instructional Design Officer - Learning & Development",
+   "location": "Remote",
+   "remote": true,
+   "url": "https://www.edtech.com/jobs/ld-instructional-design-officer-learning-development-41305",
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "first_seen_at": "2026-12-08T07:44:42+00:00",
+   "employment_type": "FULL_TIME",
+   "years_required": 2,
+   "flags": [
+    "pay not listed"
+   ],
+   "requirements_and_duties": "L&D Instructional Design Officer - Learning & Development #51-10073 Multiple Locations Location This position is 100% remote within the Bank's footprint. Employee will work full time remote outside of a WesBanco location (may occasionally attend in person meetings, although primary functions of the role are performed remotely) Market Wheeling Work Hours per Week 37.5 Requirements Bachelor’s or Master’s degree in Instructional Design or related field preferred. Minimum of two years of experience as an Instructional Designer in a corporate setting, preferably within the banking or financial indu Job Description SUMMARY: Designs, develops, delivers and evaluates high-quality, engaging learning solutions to enhance the knowledge and skills of our employees. Collaborates closely with subject matter experts, facilitators, Learning & Development Consultants, and other stakeholders to design, develop, and maintain training programs that align with WesBanco’s Mission, Vision and Pledge. ESSENTIAL DUTIES AND RESPONSIBILITIES: To perform this job successfully, an individual must be able to perform each essential duty satisfactorily. The requirements listed below are representative of the knowledge, skill, and/or ability required. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions. Uses the operating model and scope document to guide the design, development, implementation and evaluation of learning solutions, including (but not limited to) e-learning modules, instructor-led materials, videos, and job aids, ensuring content is engaging, accurate, and aligned with learning objectives. Apply instructional design methodologies (ADDIE, SAM) and adult learning theory to create engaging and measurable learning experiences. Uses performance objectives and data-driven insights to influence the best learning solution and inform the design and development of training programs. Develops comprehensive storyboards, scripts, training curricula and learning paths to support employee development and compliance with banking regulations. Designs and implements a variety of learning delivery methods, such as e-learning, instructor-led training (ILT), virtual instructor-led training (VILT), and blended learning solutions to accommodate diverse learning styles. Creates assessments and evaluation tools to measure the effectiveness of training programs and deliverables. Analyzes data to make continuous improvements to training content and delivery methods. Leverages learning management systems (LMS) and other technology tools to deliver, track, and manage training programs efficiently. Collaborates with subject matter experts, facilitators, and other internal stakeholders to gather input, review content, and ensure training materials meet the needs of the business line to ultimately best serve the learner. Stays current and proficient in new products and services introduced at the bank, and maintains the ability to convey these in a learnable format. Stays up-to-date with banking regulations and industry trends to ensure that training materials are in compliance and reflect industry best practices. Ensure learning content is inclusive, accessible and aligned with company branding and standards. Manage multiple projects, timelines, and stakeholders simultaneously, while also proactively escalating risks and blockers with leadership. OTHER REQUIREMENTS: Employee needs a willingness to work flexible hours. This …",
+   "description_chars": 6041
+  },
   {
    "id": "f0183a8c59db",
    "org": "Amplify",
@@ -1333,30 +1445,6 @@
    "description_chars": 3481
   },
   {
-   "id": "7ed36520d1c6",
-   "org": "Administration for Children and Families",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Supervisory Data Scientist",
-   "location": "Washington, District of Columbia",
-   "url": "https://www.usajobs.gov:443/job/895097400",
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-04",
-   "first_seen_at": "2026-12-04T11:04:38+00:00",
-   "employment_type": "",
-   "department": "Department of Health and Human Services",
-   "salary_min": 169279.0,
-   "salary_max": 197200.0,
-   "salary_text": "$169279–$197200 Per Year",
-   "years_required": 1,
-   "flags": [
-    "DC area: check in-office days"
-   ],
-   "requirements_and_duties": "This position is located in the Department of Health and Human Services, Administration for Children and Families, headquartered in Washington, District of Columbia. This announcement will close at 11:59 PM, on the day that 50 applications have been received or the closing date of the announcement, whichever comes first. Qualifications: WHAT WE ARE LOOKING FOR Basic Qualifications: Degree: Mathematics, statistics, computer science, data science or field directly related to the position. The degree must be in a major field of study (at least at the baccalaureate level) that is appropriate for the position. or Combination of education and experience: Courses equivalent to a major field of study (30 semester hours) as shown in paragraph A above, plus additional education or appropriate experience. AND Minimum Qualifications: You must have one year specialized experience to perform successfully the duties of the position. To be creditable, specialized experience must have been equivalent to at least the GS-14 grade level in the Federal service performing of the ALL following: Providing technical leadership in the use of advanced statistical, mathematical, or computational methods to support programmatic, financial, or policy decisions. Evaluating data quality and improving data collection, integration, or management, to support reliable analysis and organizational decision-making. Translating complex analytical findings into clear reports, graphs, and presentations, and briefing senior leadership on findings and recommendations to improve program performance, financial oversight, or organizational policies. Leading analytical teams or supervising staff, including planning and assigning work, establishing priorities, reviewing work products, and providing technical guidance. Documenting experience: IN DESCRIBING YOUR EXPERIENCE, PLEASE BE CLEAR AND SPECIFIC. WE WILL NOT MAKE ASSUMPTIONS REGARDING YOUR EXPERIENCE. Qualifications are based on breadth/level of experience. In addition to describing duties performed, applicants must provide the exact dates of each period of employment (from MM/YY to MM/YY) and the number of hours worked per week if part time. As qualification determinations cannot be made when resumes do not include the required information, failure to provide this information may result in disqualification. Applicants are encouraged to use the USAJOBS Resume Builder to develop their federal resume. Do not copy and paste the duties, specialized experience, or occupational application questionnaire from this announcement into your resume as that will not be considered a demonstration of your qualifications for this position. In accordance with Office of Personnel Management policy, federal employees are assumed to have gained experience by performing duties and responsibilities appropriate for their official series and grade level as described in their position description. Experience that would not normally be part of the employee's position is creditable, however, when documented by satisfactory evidence, such as a signed memorandum from the employee's supervisor or an SF-50 or SF-52 documenting an official detail or other official assignment. The documentation must indicate whether the duties were performed full time or, if part time, the \"percentage of times\" the other duties were performed. It is expected that this documentation is included in the employee's official personnel record. In order to receive credit for …",
-   "description_chars": 4428
-  },
-  {
    "id": "6615b9638a79",
    "org": "Centers for Medicare & Medicaid Services",
    "category": "Federal Government",
@@ -1377,6 +1465,30 @@
    "flags": [],
    "requirements_and_duties": "This position is located in the Department of Health & Human Services (HHS), Centers for Medicare & Medicaid Services (CMS), Center for Medicaid and CHIP Services (CMCS), Managed Care Group (MCG). As a Social Science Research Analyst, GS-0101-14, you will conduct complex social science research, quantitative and qualitative analyses and program evaluations to assess Medicaid managed care program performance, financial accountability, and potential vulnerabilities. Qualifications: ALL QUALIFICATION REQUIREMENTS MUST BE MET WITHIN 30 DAYS OF THE CLOSING DATE OF THIS ANNOUNCEMENT. Your resume (limited to no more than 2 pages) must include detailed information as it relates to the responsibilities and specialized experience for this position. Evidence of copying and pasting directly from the vacancy announcement without clearly documenting supplemental information to describe your experience will result in an ineligible rating. This will prevent you from being considered further. In order to qualify for the GS-14, you must meet the following: You must demonstrate in your resume at least one year (52 weeks) of qualifying specialized experience equivalent to the GS-13 grade level in the Federal government, obtained in either the private or public sector, to include: 1. Applying statistical, trend, or variance analysis to Medicaid managed care or comparable health care program data to identify gaps, unusual patterns, or potential program risks, AND 2. Analyzing Medicaid managed care data, such as claims, encounter, payment, rate-setting, audit, or operational data to identify program integrity vulnerabilities and assess compliance with federal requirements., AND 3. Translating analytical findings or results into documented recommendations, briefings, or reports that support program oversight, policy development, and decision-making. Experience refers to paid and unpaid experience, including volunteer work done through National Service programs (e.g., Peace Corps, AmeriCorps) and other organizations (e.g., professional, philanthropic, religious, spiritual, community, student, social). Volunteer work helps build critical competencies, knowledge, and skills, and can provide valuable training and experience that translates directly to paid employment. You will receive credit for all qualifying experience, including volunteer experience. Time-in-Grade: To be eligible, current Federal employees must have served at least 52 weeks (one year) at the next lower grade level from the position/grade level(s) to which they are applying.",
    "description_chars": 2561
+  },
+  {
+   "id": "fcac783255f9",
+   "org": "DHS Headquarters",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Supervisory Management and Program Analyst",
+   "location": "Springfield, Virginia",
+   "url": "https://www.usajobs.gov:443/job/895097100",
+   "posted": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "first_seen_at": "2026-12-04T11:04:38+00:00",
+   "employment_type": "",
+   "department": "Department of Homeland Security",
+   "salary_min": 169279.0,
+   "salary_max": 197200.0,
+   "salary_text": "$169279–$197200 Per Year",
+   "years_required": 1,
+   "flags": [
+    "DC area: check in-office days"
+   ],
+   "requirements_and_duties": "This position is located in the Department of Homeland Security (DHS), Office of Biometric Identity Management (OBIM). The primary purpose of this position is to direct the branch's execution of mission-critical biometric services across fingerprint, latent print, face, iris, and emerging biometric modalities. The position is responsible for ensuring continuous delivery of reliable, timely, accurate, and operationally biometric services. Qualifications: Specialized Experience: You qualify for the GS-15 grade level if you possess one (1) year of specialized experience, equivalent to the GS-14 grade level in the Federal government or equivalent private/public sector experience. For this position, specialized experience is defined as: Leading and supervising complex biometric identity-service operations, including biometric examination, biometric adjudication, identity resolution, data-quality, or related 24/7 mission-support functions. Analyzing biometric-system accuracy, matcher performance, data quality, operational trends, and service-level performance to identify risks and implement improvements. Managing a multidisciplinary Federal and contractor workforce through subordinate supervisors, including performance management, staffing, workload allocation, training, and continuity planning. Directing contracts, budgets, stakeholder coordination, and strategic initiatives supporting mission-critical biometric or identity-management programs. The SPF for this position is: Demonstrated experience leading enterprise biometric identity-service operations involving biometric examination, identity resolution, biometric accuracy analysis, or biometric-system performance management. All qualifications and eligibility requirements must be met by the closing date of the announcement. Note: Current or former Federal employees MUST submit a copy of their SF-50 Form which shows competitive service appointment (\"position occupied\" block 34 on the SF-50 should show a \"1\"), tenure group (block 24 should show a 1 or 2), grade, and salary. If you are applying for a higher grade, please provide the SF-50 Form which shows the length of time you have been in your current/highest grade (examples of appropriate SF-50s include promotions, With-in Grade/Range Increases, and SF-50s dated a year apart within the same grade/job). National Service Experience: Experience refers to paid and unpaid experience, including volunteer work done through National Service programs (e.g., Peace Corps, AmeriCorps) and other organizations (e.g., professional, philanthropic, religious, spiritual, community, student, social). Volunteer work helps build critical competencies, knowledge, and skills and can provide valuable training and experience that translates directly to paid employment. You will receive credit for all qualifying experience, including volunteer experience. If you are currently, or have been within the last 5 years, a political Schedule A, Schedule C, Non-career SES or Presidential Appointee employee in the Executive Branch, you must disclose this information to the Human Resources Office.",
+   "description_chars": 4705
   },
   {
    "id": "66c02f794656",
@@ -1769,6 +1881,28 @@
    "description_chars": 5573
   },
   {
+   "id": "58b66b48e229",
+   "org": "Internal Revenue Service",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "MANAGEMENT AND PROGRAM ANALYST",
+   "location": "IRS Nationwide Locations",
+   "url": "https://www.usajobs.gov:443/job/894646600",
+   "posted": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "first_seen_at": "2026-12-03T21:35:31+00:00",
+   "employment_type": "Day Shift, Monday-Friday 7:00am to 4:30pm, 40 hours per week.",
+   "department": "Department of the Treasury",
+   "salary_min": 106437.0,
+   "salary_max": 172980.0,
+   "salary_text": "$106437–$172980 Per Year",
+   "years_required": 1,
+   "flags": [],
+   "requirements_and_duties": "WHAT IS HUMAN CAPITAL OFFICE? One year of experience refers to full-time work; part-timework is considered on a prorated basis. To ensure full credit for your work experience, please indicate dates of employment by month/day/year, and indicate number of hours worked per week, on your resume. You must meet the following requirements by the closing date of this announcement. QUALIFICATION REQUIREMENTS: To qualify for this position, you must meet the qualification requirements outlined below: Specialized Experience GS-13 Level: You must have one (1) year of specialized experience at a level of difficulty and responsibility equivalent to the next lower grade level (GS-12) in the Federal government. Specialized experience is experience that is directly related to the work of this position and has provided you with the competencies required for successful job performance. Specialized experience must include: Conducting management studies of Human Capital Office (HCO) programs to identify risks, process vulnerabilities, and/or operational deficiencies and recommend improvements across multiple functional areas. Applying HR laws, policies, regulations, functional directives, instructions, guidance, and precedents to advise and assist management and stakeholders in conducting risk assessments and/or internal controls evaluations. Developing integrated solutions to management issues that balance operational effectiveness, organizational risks, and mission priorities. Conducting various analytical studies and projects, gathering and analyzing data, and preparing briefings, papers, and/or reports to document results and develop recommendations. Evaluating program risks and identifying vulnerabilities to present findings, deliver briefings, facilitate training for employees and/or managers, provide recommendations and negotiate solutions. AND You must also meet the following requirement(s): TIME AFTER COMPETITIVE APPOINTMENT (TACA): By the closing date (or if this is an open continuous announcement, by the cut-off date) specified in this job announcement, current civilian employees must have completed at least 90 days of federal civilian service since their latest non-temporary appointment from a competitive referral certificate, known as time after competitive appointment. For this requirement, a competitive appointment is one where you applied to and were appointed from an announcement open to \"All US Citizens\" TIME IN GRADE (TIG): For positions above the GS-05, applicants must meet applicable time-in-­grade requirements to be considered eligible. One year (52 weeks) at the next lower grade level is required to meet the time-in-grade requirements for the grade you are applying for. For positions at the GS-05, you cannot advance to the GS-05 if you have held a GS-02 in the past 52 weeks. There is no TIG restriction for GS-02, 03 or 04 positions. For more information on qualifications please refer to OPM's Qualifications Standards.",
+   "description_chars": 3533
+  },
+  {
    "id": "1926679ba150",
    "org": "National Oceanic and Atmospheric Administration",
    "category": "Federal Government",
@@ -2093,25 +2227,6 @@
    "description_chars": 1200
   },
   {
-   "id": "e33fb65218bf",
-   "org": "Northwell Health",
-   "category": "Health",
-   "tier": 2,
-   "source": "oracle",
-   "title": "Senior Product Services & Management Analyst - Salesforce",
-   "location": "Lake Success, Nassau, United States",
-   "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/200699",
-   "posted": "2026-12-02",
-   "first_seen": "2026-12-02",
-   "first_seen_at": "2026-12-02T17:29:09+00:00",
-   "years_required": 3,
-   "flags": [
-    "pay not listed"
-   ],
-   "requirements_and_duties": "Job Description This product position supports the Salesforce Health Cloud, Data Cloud, Mulesoft, Marketing Cloud and TableauNext intersection for our ecosystem. Partnering across technology teams to deliver next generation capabilities that include AI empowered solutions. Supports and enhances products on larger, more complex or multiple products for enterprise resource planning, budgeting, data warehousing, and financial reporting. Collaborates with Finance and vendors to ensure products and solutions are properly supported. Provides support to ensure all products are functioning optimally, Participates in implementing or enhancing products and solutions following the hybrid product/project development and implementation lifecycle. Implements or enhances systems, following the software and solution delivery lifecycle and hybrid project management methods. Job Qualification Bachelor's Degree required, or equivalent combination of education and related experience. Master's degree in Computer Science, Business, or Engineering, preferred. 3-5 years of relevant experience, required. HIGHLY PREFERRED Salesforce Health Cloud or Service Cloud Experience 100 Salesforce Trailhead Badges *Additional Salary Detail The salary range and/or hourly rate listed is a good faith determination of potential base compensation that may be offered to a successful applicant for this position at the time of this job advertisement and may be modified in the future. When determining a team member's base salary and/or rate, several factors may be considered as applicable (e.g., location, specialty, service line, years of relevant experience, education, credentials, negotiated contracts, budget and internal equity).",
-   "description_chars": 3994
-  },
-  {
    "id": "20fc8200e543",
    "org": "Economic Development Administration",
    "category": "Federal Government",
@@ -2158,6 +2273,50 @@
    ],
    "requirements_and_duties": "This vacancy is for a Program Analyst in the Office of the Assistant Secretary in the Economic Development Administration within the Department of Commerce. Qualifications: Qualification requirements in the vacancy announcements are based on the U.S. Office of Personnel Management (OPM) Qualification Standards Handbook, which contains federal qualification standards. This handbook is available on the Office of Personnel Management's website located at: https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/#url=Occupational-Series Applicants must possess one year of specialized experience equivalent in difficulty and responsibility to the next lower grade level in the Federal Service. Specialized experience is experience that has equipped the applicant with the particular competencies/knowledge, skills and abilities to successfully perform the duties of the position. This experience need not have been in the federal government. Experience refers to paid and unpaid experience, including volunteer work done through National Service programs (e.g., Peace Corps, AmeriCorps) and other organizations e.g., professional; philanthropic, religious; spiritual; community, student, social). Volunteer work helps build critical competencies; knowledge, and skills and can provide valuable training and experience that translates directly to paid employment. You will receive credit for all qualifying experience, including volunteer experience. To qualify at the GS-14 level: SPECIALIZED EXPERIENCE: You must possess one full year (52 weeks) of specialized experience equivalent to the GS-13 in the Federal service. Specialized experience is defined as experience: Applying and synthesizing one or more types of analytical information, including economic data, research findings, and other evidence, to inform economic development program decisions and strategic direction. Managing programs that advance one or more activities, including research, technical assistance, and data-related activities, to support economic development outcomes. Providing technical expertise on the interpretation and use of economic trend data through activities such as advising stakeholders, developing guidance, creating training materials, or producing knowledge-sharing products for organizational use. Coordinating with government and external partners on economic development initiatives through activities such as developing or managing interagency agreements, representing an organization in interagency forums, or leading stakeholder engagement.",
    "description_chars": 2599
+  },
+  {
+   "id": "ab413ca23a74",
+   "org": "Internal Revenue Service",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Management and Program Analyst",
+   "location": "Multiple Locations",
+   "url": "https://www.usajobs.gov:443/job/894827500",
+   "posted": "2026-12-02",
+   "first_seen": "2026-12-02",
+   "first_seen_at": "2026-12-02T17:29:09+00:00",
+   "employment_type": "Tour of Duty: Day Shift, Monday-Friday 8:00AM- 4:30PM, 40 hours per week",
+   "department": "Department of the Treasury",
+   "salary_min": 125776.0,
+   "salary_max": 197200.0,
+   "salary_text": "$125776–$197200 Per Year",
+   "years_required": 1,
+   "flags": [],
+   "requirements_and_duties": "WHAT IS HUMAN CAPITAL OFFICE? One year of experience refers to full-time work; part-timework is considered on a prorated basis. To ensure full credit for your work experience, please indicate dates of employment by month/day/year, and indicate number of hours worked per week, on your resume. You must meet the following requirements by the closing date of this announcement. SPECIALIZED EXPERIENCE: You must have one (1) year of specialized experience at a level of difficulty and responsibility equivalent to the GS-13 grade level in the Federal service. Specialized experience for this position includes: Experience performing a wide range of analytical and evaluative methods and techniques, both qualitative and quantitative, sufficient to accomplish complex projects or studies broad in scope and magnitude. Experience applying management principles and processes to perform project or program management duties and coordinating objectives and recommendations. Experience planning, organizing, and conducting analytical studies and projects to evaluate program effectiveness and implement improvements in program operations. AND You must also meet the following requirement(s): TIME AFTER COMPETITIVE APPOINTMENT (TACA): By the closing date (or if this is an open continuous announcement, by the cut-off date) specified in this job announcement, current civilian employees must have completed at least 90 days of federal civilian service since their latest non-temporary appointment from a competitive referral certificate, known as time after competitive appointment. For this requirement, a competitive appointment is one where you applied to and were appointed from an announcement open to \"All US Citizens\" TIME IN GRADE (TIG): For positions above the GS-05, applicants must meet applicable time-in-­grade requirements to be considered eligible. One year (52 weeks) at the next lower grade level is required to meet the time-in-grade requirements for the grade you are applying for. For positions at the GS-05, you cannot advance to the GS-05 if you have held a GS-02 in the past 52 weeks. There is no TIG restriction for GS-02, 03 or 04 positions. For more information on qualifications please refer to OPM's Qualifications Standards.",
+   "description_chars": 2649
+  },
+  {
+   "id": "3578d7ce2f68",
+   "org": "Internal Revenue Service",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Senior Tax Analyst",
+   "location": "IRS Nationwide Locations",
+   "url": "https://www.usajobs.gov:443/job/894846400",
+   "posted": "2026-12-02",
+   "first_seen": "2026-12-02",
+   "first_seen_at": "2026-12-02T17:29:09+00:00",
+   "employment_type": "Monday -Friday, Day Shift, between 6:00 am and 6:00 pm",
+   "department": "Department of the Treasury",
+   "salary_min": 125776.0,
+   "salary_max": 197200.0,
+   "salary_text": "$125776–$197200 Per Year",
+   "years_required": 1,
+   "flags": [],
+   "requirements_and_duties": "WHAT IS SMALL BUSINESS/SELF EMPLOYED (SB/SE)? One year of experience refers to full-time work; part-timework is considered on a prorated basis. To ensure full credit for your work experience, please indicate dates of employment by month/day/year, and indicate number of hours worked per week, on your resume. You must meet the following requirements by the closing date of this announcement. Specialized Experience Grade-14: You must have 1 year of specialized experience at a level of difficulty and responsibility equivalent to the GS-13 grade level in the Federal service. Specialized experience for this position must include: Negotiating cooperation and reconciling conflicting interests or views to secure buy-in; justifying or settling matters involving controversial issues that affect national programs. Utilizing tax administering functions and programs to shape, influence, and resolve issues affecting broad operations and multiple programs. Developing long-term plans and/or timetables that reflect needed resources for new or modified requirements that affect the operating units; recommend and implement new or revised policies and procedures that impact program areas. Communicating both orally and in writing to present plans and proposals, including top-level managers and professional organizations, to prepare guidelines, comprehensive reports, and document findings and conclusions. Revising policies and operating procedures as an authoritative resource for subordinate activities. AND You must also meet the following requirement(s): TIME AFTER COMPETITIVE APPOINTMENT (TACA): By the closing date (or if this is an open continuous announcement, by the cut-off date) specified in this job announcement, current civilian employees must have completed at least 90 days of federal civilian service since their latest non-temporary appointment from a competitive referral certificate, known as time after competitive appointment. For this requirement, a competitive appointment is one where you applied to and were appointed from an announcement open to \"All US Citizens\" TIME IN GRADE (TIG): For positions above the GS-05, applicants must meet applicable time-in-­grade requirements to be considered eligible. One year (52 weeks) at the next lower grade level is required to meet the time-in-grade requirements for the grade you are applying for. For positions at the GS-05, you cannot advance to the GS-05 if you have held a GS-02 in the past 52 weeks. There is no TIG restriction for GS-02, 03 or 04 positions. For more information on qualifications please refer to OPM's Qualifications Standards.",
+   "description_chars": 3210
   },
   {
    "id": "898264531a85",
@@ -2243,6 +2402,28 @@
    ],
    "requirements_and_duties": "Business Data and Reporting Analyst Level 1(Hourly) - Office of Human Resources - 3 Vacancies **GENERAL DUTIES** Under supervision, provides and/or oversees expert end-user support by proficiently and accurately inputting, auditing, and reporting on information in CUNYfirst (i.e., PeopleSoft). CUNYfirst is the City University of New York's Enterprise Resource Planning (ERP) Oracle/PeopleSoft system used to capture and maintain the University's student administration, human resources and finance functions. This position differs from an Information Technology position in that an incumbent in an Medgar Evers College Job Type: Part-Time",
    "description_chars": 6740
+  },
+  {
+   "id": "6c3e2deb4aba",
+   "org": "Federal Emergency Management Agency",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Management and Program Analyst",
+   "location": "New York, New York",
+   "url": "https://www.usajobs.gov:443/job/894639500",
+   "posted": "2026-12-02",
+   "first_seen": "2026-12-02",
+   "first_seen_at": "2026-12-02T06:13:23+00:00",
+   "employment_type": "",
+   "department": "Department of Homeland Security",
+   "salary_min": 125431.0,
+   "salary_max": 163062.0,
+   "salary_text": "$125431–$163062 Per Year",
+   "years_required": 1,
+   "flags": [],
+   "requirements_and_duties": "The ideal candidate for this position will demonstrate experience supporting Risk MAP implementation, including communicating products and standards; evaluating regulatory databases, maps, products, and costs; managing grants and contracts; ensuring compliance with NFIP flood-mapping standards; and providing technical assistance and oversight of civil engineering studies. Qualifications: Current Federal employees must have served 52 weeks at the next lower grade or equivalent grade band in the Federal service. The qualification requirements listed below must be met by the closing date of this To qualify for this position at the GS-13 level, you must possess one full year of specialized experience equivalent to at least the GS-12 level in the Federal government, which has equipped you with the skills needed to successfully perform the duties of the position. Qualifications are based on your ability to demonstrate in your resume that you possess one year of the specialized experience for this announcement at a comparable scope and responsibility. To be eligible for a VEOA appointment, the veteran must 1) be a preference eligible; or 2) be a veteran separated after 3 or more years of continuous active service performed under honorable conditions.",
+   "description_chars": 5475
   },
   {
    "id": "60b3e3bd8845",
@@ -2979,24 +3160,6 @@
    "description_chars": 8585
   },
   {
-   "id": "96ea4f479927",
-   "org": "Northwell Health",
-   "category": "Health",
-   "tier": 2,
-   "source": "oracle",
-   "title": "Associate Product Services & Management Analyst",
-   "location": "Lake Success, Nassau, United States",
-   "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/204617",
-   "posted": "2026-12-01",
-   "first_seen": "2026-12-01",
-   "first_seen_at": "2026-12-01T18:03:33+00:00",
-   "flags": [
-    "pay not listed"
-   ],
-   "requirements_and_duties": "Job Description Assists in the analysis, verification, tracking and development of implementation plans for system development and implementation of project access. Assists in consultation with departments to provide customer support during and post implementation. Job Responsibility Assists in the analysis, verification, tracking and development of implementation plans for system development and implementation of project access which may include discovery, design, conversion, testing, and/or any other components of the project plan cycle. Helps in ensuring processes are compliant with system Job Qualification Bachelor's Degree required, or equivalent combination of education and related experience. 0-1 years of relevant experience, required.",
-   "description_chars": 1929
-  },
-  {
    "id": "ef24ec4da1d2",
    "org": "ProPublica",
    "category": "News and media",
@@ -3513,50 +3676,6 @@
    "description_chars": 7161
   },
   {
-   "id": "1558fc0e1d1d",
-   "org": "Internal Revenue Service",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Tax Analyst",
-   "location": "Multiple Locations",
-   "url": "https://www.usajobs.gov:443/job/894563800",
-   "posted": "2026-11-30",
-   "first_seen": "2026-12-01",
-   "first_seen_at": "2026-12-01T10:56:57+00:00",
-   "employment_type": "Tour of Duty: Day shift, Monday-Friday Start and Stop times between 6:00am - 6:00pm, 40 hours per week.",
-   "department": "Department of the Treasury",
-   "salary_min": 106437.0,
-   "salary_max": 158322.0,
-   "salary_text": "$106437–$158322 Per Year",
-   "years_required": 1,
-   "flags": [],
-   "requirements_and_duties": "WHAT IS CHIEF FINANCIAL OFFICER? One year of experience refers to full-time work; part-timework is considered on a prorated basis. To ensure full credit for your work experience, please indicate dates of employment by month/day/year, and indicate number of hours worked per week, on your resume. You must meet the following requirements by the closing date of this announcement. SPECIALIZED EXPERIENCE GS-13: To be eligible for this position, you must have one (1) year of specialized experience at a level of difficulty and responsibility equivalent to the GS-12 grade level in the Federal service. Specialized experience includes: Experience evaluating Internal Revenue Service (IRS) programs, policies, procedures, and operational requirements to determine effects on program goals, resources, and work processes. Experience conducting program reviews and studies by collecting and validating data, comparing results with established measures, identifying trends, and documenting findings. Experience applying management planning, program analysis, and process analysis methods to develop or revise program procedures and operating approaches. Experience developing recommendations from program findings and coordinating implementation with program officials and cross-functional stakeholders. Experience interpreting and applying tax administration laws, regulations, rulings, and agency guidance to program issues and recommending implementation actions. AND You must also meet the following requirement(s): TIME AFTER COMPETITIVE APPOINTMENT (TACA): By the closing date (or if this is an open continuous announcement, by the cut-off date) specified in this job announcement, current civilian employees must have completed at least 90 days of federal civilian service since their latest non-temporary appointment from a competitive referral certificate, known as time after competitive appointment. For this requirement, a competitive appointment is one where you applied to and were appointed from an announcement open to \"All US Citizens\" TIME IN GRADE (TIG): For positions above the GS-05, applicants must meet applicable time-in-­grade requirements to be considered eligible. One year (52 weeks) at the next lower grade level is required to meet the time-in-grade requirements for the grade you are applying for. For positions at the GS-05, you cannot advance to the GS-05 if you have held a GS-02 in the past 52 weeks. There is no TIG restriction for GS-02, 03 or 04 positions. For more information on qualifications please refer to OPM's Qualifications Standards.",
-   "description_chars": 3122
-  },
-  {
-   "id": "7ed16f8bace3",
-   "org": "Internal Revenue Service",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Tax Policy Analyst",
-   "location": "IRS Nationwide Locations",
-   "url": "https://www.usajobs.gov:443/job/894087400",
-   "posted": "2026-12-01",
-   "first_seen": "2026-12-01",
-   "first_seen_at": "2026-12-01T10:56:57+00:00",
-   "employment_type": "Tour of Duty: Monday - Friday, Day Shift, between 6:00am-6:00pm.",
-   "department": "Department of the Treasury",
-   "salary_min": 74678.0,
-   "salary_max": 145468.0,
-   "salary_text": "$74678–$145468 Per Year",
-   "years_required": 1,
-   "flags": [],
-   "requirements_and_duties": "WHAT IS SMALL BUSINESS/SELF-EMPLOYED (SB/SE)? One year of experience refers to full-time work; part-timework is considered on a prorated basis. To ensure full credit for your work experience, please indicate dates of employment by month/day/year, and indicate number of hours worked per week, on your resume. You must meet the following requirements by the closing date of this announcement. QUALIFICATION REQUIREMENTS: SPECIALIZED EXPERIENCE GS-11: You must have 1 year of specialized experience at a level of difficulty and responsibility equivalent to the GS-9 grade level in the Federal service. Specialized experience for this position must include at least four (4) of the following: Assisting with the evaluation of mission critical tax compliance by being responsible for an assigned area, including system implementation, problem detection, or conducting analytical studies. Serving as a liaison between customers and other government entities which includes sensitive and/or confidential information. Assisting senior tax analysts by making determination and recommendations to influence the development of programs and/or procedures. Assisting with the development of resource guidance for subordinate activities. Communicating both orally and in writing to present plans/proposals to individuals and groups, which includes written reports, disseminating information, and documenting recommendations. OR A Ph.D. or equivalent doctoral degree in a related field of study that demonstrated the knowledge, skills, and abilities necessary to do the work. OR 3 full years of progressively higher level graduate education leading to a Ph.D. or equivalent doctoral degree in a related field of study that demonstrated the knowledge, skills, and abilities necessary to do the work. OR LL.M., if related. OR You may qualify by a combination of experience and education. SPECIALIZED EXPERIENCE GRADE-12: You must have 1 year of specialized experience at a level of difficulty and responsibility equivalent to the GS-11 level in the Federal service. Specialized experience for this position must include the following: Leading the evaluation of mission critical tax compliance by being responsible for an assigned area, including system implementation, problem detection, and conducting analytical studies. Acting as a primary liaison between customers and other government entities which includes sensitive and/or confidential information. Leveraging management planning, program analysis, and process analysis to implement new or revised procedures to assigned area. Assisting in coordinating the organization's position on industry issues and assisting in reconciling inconsistent positions with taxpayer interactions, protests, or appeals. Sets precedent and influences guidance, procedures, and actions for compliance specialty, or compliance related programs. Communicating both orally and in writing to present plans/proposals to individuals and groups, which includes written reports, disseminating information, and documenting recommendations. AND You must also meet the following requirement(s): TIME AFTER COMPETITIVE APPOINTMENT (TACA): Current civilian employees must have completed at least 90 days of federal civilian service since their latest non-temporary appointment from a competitive referral certificate, known as time after competitive appointment. For this requirement, a competitive appointment is one where you applied to and were appointed from an announcement open to …",
-   "description_chars": 4599
-  },
-  {
    "id": "69c77c1ad495",
    "org": "Office of the Secretary of the Interior",
    "category": "Federal Government",
@@ -3626,6 +3745,12 @@
    "reason": "5+ years required",
    "detail": "5 years",
    "url": "https://job-boards.greenhouse.io/blueroseresearch/jobs/6194289004"
+  },
+  {
+   "org": "CUNY",
+   "title": "Finance Reporting Analyst",
+   "reason": "finance or sales title",
+   "url": "https://cuny.jobs/0C8B8600FEA74801819E1A5EADE2B09625"
   },
   {
    "org": "CUNY",
@@ -3834,12 +3959,6 @@
   },
   {
    "org": "Customs and Border Protection",
-   "title": "Management and Program Analyst",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/895378200"
-  },
-  {
-   "org": "Customs and Border Protection",
    "title": "Supervisory Budget Analyst",
    "reason": "policing, corrections, intelligence, or military employer or role",
    "url": "https://www.usajobs.gov:443/job/894511900"
@@ -3899,16 +4018,22 @@
    "url": "https://www.usajobs.gov:443/job/895063100"
   },
   {
+   "org": "Internal Revenue Service",
+   "title": "Internal Revenue Agent (Sr Program Analyst)",
+   "reason": "finance or sales title",
+   "url": "https://www.usajobs.gov:443/job/895372500"
+  },
+  {
+   "org": "Internal Revenue Service",
+   "title": "Revenue Officer (Senior Program Analyst)",
+   "reason": "finance or sales title",
+   "url": "https://www.usajobs.gov:443/job/895467500"
+  },
+  {
    "org": "Military Treatment Facilities under DHA",
    "title": "Clinical Laboratory Scientist",
    "reason": "policing, corrections, intelligence, or military employer or role",
    "url": "https://www.usajobs.gov:443/job/894977900"
-  },
-  {
-   "org": "Missile Defense Agency",
-   "title": "Management and Program Analyst",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/895055600"
   },
   {
    "org": "National Reconnaissance Office",
@@ -4046,6 +4171,12 @@
    "url": "https://www.usajobs.gov:443/job/895146300"
   },
   {
+   "org": "U.S. Marine Corps",
+   "title": "MILITARY OPERATIONS ANALYST (USMC DECEPTION PLANNER)",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/895539700"
+  },
+  {
    "org": "US Army Civilian Human Resources Agency",
    "title": "Operations Research Analyst",
    "reason": "policing, corrections, intelligence, or military employer or role",
@@ -4056,12 +4187,6 @@
    "title": "Lead Clinical Laboratory Scientist",
    "reason": "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken",
    "url": "https://www.usajobs.gov:443/job/895598400"
-  },
-  {
-   "org": "Washington Headquarters Services",
-   "title": "Financial Management Analyst",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/894935000"
   },
   {
    "org": "Anthropic",
@@ -4088,12 +4213,6 @@
    "title": "Research and Analysis of Digital Evidence (RADE)",
    "reason": "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken",
    "url": "https://cityjobs.nyc.gov/jobs?q=812352"
-  },
-  {
-   "org": "CUNY",
-   "title": "Data Analyst, University Budget Office",
-   "reason": "finance or sales title",
-   "url": "https://cuny.jobs/42367792C8A54AF08F6D5C01F35B08A725"
   },
   {
    "org": "Curriculum Associates",
@@ -4239,12 +4358,6 @@
    "title": "Senior Manager, Revenue Analytics, NYT Wirecutter",
    "reason": "finance or sales title",
    "url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4736642005"
-  },
-  {
-   "org": "Defense Security Cooperation Agency",
-   "title": "PROGRAM ANALYST",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/894580800"
   },
   {
    "org": "National Defense University",

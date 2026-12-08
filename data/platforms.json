@@ -163,6 +163,10 @@
     "platform": "greenhouse",
     "token": "figma"
   },
+  "Gates Foundation": {
+    "platform": "workday",
+    "token": "gatesfoundation.wd1.myworkdayjobs.com|gatesfoundation|Gates"
+  },
   "Great Minds": {
     "platform": "greenhouse",
     "token": "greatminds"
@@ -418,6 +422,10 @@
   "University of Pennsylvania": {
     "platform": "workday",
     "token": "wd1.myworkdaysite.com|upenn|careers-at-penn"
+  },
+  "Urban Institute": {
+    "platform": "workday",
+    "token": "urban.wd115.myworkdayjobs.com|urban|Urban-Careers"
   },
   "Vanderbilt University": {
     "platform": "oracle",
