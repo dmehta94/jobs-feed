@@ -2758,6 +2758,11 @@
     "first_seen_at": "2026-12-01T10:56:57+00:00",
     "last_seen": "2026-12-08"
   },
+  "https://ecsr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10009206": {
+    "first_seen": "2026-12-08",
+    "first_seen_at": "2026-12-08T16:44:42+00:00",
+    "last_seen": "2026-12-08"
+  },
   "https://egpy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/JoinAbt/job/107348": {
     "first_seen": "2026-11-09",
     "last_seen": "2026-11-23"
@@ -7884,6 +7889,26 @@
   "https://www.usajobs.gov:443/job/895622800": {
     "first_seen": "2026-12-08",
     "first_seen_at": "2026-12-08T02:43:25+00:00",
+    "last_seen": "2026-12-08"
+  },
+  "https://www.usajobs.gov:443/job/895653200": {
+    "first_seen": "2026-12-08",
+    "first_seen_at": "2026-12-08T16:44:42+00:00",
+    "last_seen": "2026-12-08"
+  },
+  "https://www.usajobs.gov:443/job/895655000": {
+    "first_seen": "2026-12-08",
+    "first_seen_at": "2026-12-08T16:44:42+00:00",
+    "last_seen": "2026-12-08"
+  },
+  "https://www.usajobs.gov:443/job/895666800": {
+    "first_seen": "2026-12-08",
+    "first_seen_at": "2026-12-08T16:44:42+00:00",
+    "last_seen": "2026-12-08"
+  },
+  "https://www.usajobs.gov:443/job/895674200": {
+    "first_seen": "2026-12-08",
+    "first_seen_at": "2026-12-08T16:44:42+00:00",
     "last_seen": "2026-12-08"
   }
 }
