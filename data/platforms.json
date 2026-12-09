@@ -347,10 +347,6 @@
     "platform": "adp",
     "token": "672697df-5c45-42d2-9198-e958445cada6"
   },
-  "Reuters": {
-    "platform": "workday",
-    "token": "thomsonreuters.wd5.myworkdayjobs.com|thomsonreuters|External_Career_Site"
-  },
   "Robin Hood": {
     "platform": "adp",
     "token": "5690b998-5a2d-4792-b2de-97f5fca569c2"

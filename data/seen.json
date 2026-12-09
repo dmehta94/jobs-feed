@@ -39,6 +39,11 @@
     "first_seen_at": "2026-12-01T10:56:57+00:00",
     "last_seen": "2026-12-09"
   },
+  "https://arizona.csod.com/ux/ats/careersite/4/home/requisition/27940?c=arizona": {
+    "first_seen": "2026-12-09",
+    "first_seen_at": "2026-12-09T18:58:36+00:00",
+    "last_seen": "2026-12-09"
+  },
   "https://ats.rippling.com/digital-promise/jobs/b37d1ff2-f1d0-4bbf-bfd5-f6e39a1def11": {
     "first_seen": "2026-10-30",
     "last_seen": "2026-11-02"
@@ -3016,6 +3021,11 @@
     "first_seen_at": "2026-12-08T16:44:42+00:00",
     "last_seen": "2026-12-09"
   },
+  "https://egpy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/JoinAbt/job/107249": {
+    "first_seen": "2026-12-09",
+    "first_seen_at": "2026-12-09T18:58:36+00:00",
+    "last_seen": "2026-12-09"
+  },
   "https://egpy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/JoinAbt/job/107348": {
     "first_seen": "2026-11-09",
     "last_seen": "2026-11-23"
@@ -4495,7 +4505,7 @@
   "https://job-boards.greenhouse.io/nationalpublicradioinc/jobs/4754364005": {
     "first_seen": "2026-12-01",
     "first_seen_at": "2026-12-01T18:03:33+00:00",
-    "last_seen": "2026-12-07"
+    "last_seen": "2026-12-09"
   },
   "https://job-boards.greenhouse.io/navapbc/jobs/4140877009": {
     "first_seen": "2026-10-21",
@@ -4944,6 +4954,11 @@
     "first_seen_at": "2026-12-04T02:43:24+00:00",
     "last_seen": "2026-12-09"
   },
+  "https://mathematica.csod.com/ux/ats/careersite/4/home/requisition/417?c=mathematica": {
+    "first_seen": "2026-12-09",
+    "first_seen_at": "2026-12-09T18:58:36+00:00",
+    "last_seen": "2026-12-09"
+  },
   "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Adult-Psycho-Oncology-Psychologist-in-Rehabilitation-Clinician-Researcher-Faculty-Position--Department-of-Psychiatry-and-Behavioral-Sciences_104121": {
     "first_seen": "2026-12-05",
     "first_seen_at": "2026-12-05T14:23:16+00:00",
@@ -5106,6 +5121,11 @@
     "first_seen_at": "2026-11-27T04:17:54+00:00",
     "last_seen": "2026-12-07"
   },
+  "https://precisiondev.bamboohr.com/careers/213": {
+    "first_seen": "2026-12-09",
+    "first_seen_at": "2026-12-09T18:58:36+00:00",
+    "last_seen": "2026-12-09"
+  },
   "https://projectevident.applytojob.com/apply/YMmrnlk3xg/Associate-II-Education-Agency-Practice": {
     "first_seen": "2026-10-21",
     "last_seen": "2026-10-21"
@@ -5249,6 +5269,21 @@
   "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=230268": {
     "first_seen": "2026-12-08",
     "first_seen_at": "2026-12-08T02:43:25+00:00",
+    "last_seen": "2026-12-09"
+  },
+  "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=230373": {
+    "first_seen": "2026-12-09",
+    "first_seen_at": "2026-12-09T18:58:36+00:00",
+    "last_seen": "2026-12-09"
+  },
+  "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=230401": {
+    "first_seen": "2026-12-09",
+    "first_seen_at": "2026-12-09T18:58:36+00:00",
+    "last_seen": "2026-12-09"
+  },
+  "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=230402": {
+    "first_seen": "2026-12-09",
+    "first_seen_at": "2026-12-09T18:58:36+00:00",
     "last_seen": "2026-12-09"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Australia-Pyrmont-New-South-Wales/Senior-Specialist-Legal-Editor--Data-Privacy-and-Cybersecurity-_JREQ205071": {
@@ -8058,7 +8093,7 @@
   "https://www.usajobs.gov:443/job/894431600": {
     "first_seen": "2026-11-28",
     "first_seen_at": "2026-11-28T03:55:56+00:00",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-09"
   },
   "https://www.usajobs.gov:443/job/894460300": {
     "first_seen": "2026-12-01",
@@ -8153,7 +8188,7 @@
   "https://www.usajobs.gov:443/job/894646600": {
     "first_seen": "2026-12-03",
     "first_seen_at": "2026-12-03T21:35:31+00:00",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-09"
   },
   "https://www.usajobs.gov:443/job/894670700": {
     "first_seen": "2026-12-01",
@@ -8318,7 +8353,7 @@
   "https://www.usajobs.gov:443/job/895097100": {
     "first_seen": "2026-12-04",
     "first_seen_at": "2026-12-04T11:04:38+00:00",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-09"
   },
   "https://www.usajobs.gov:443/job/895097400": {
     "first_seen": "2026-12-04",
@@ -8628,6 +8663,56 @@
   "https://www.usajobs.gov:443/job/895740300": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
+    "last_seen": "2026-12-09"
+  },
+  "https://www.usajobs.gov:443/job/895742000": {
+    "first_seen": "2026-12-09",
+    "first_seen_at": "2026-12-09T18:58:36+00:00",
+    "last_seen": "2026-12-09"
+  },
+  "https://www.usajobs.gov:443/job/895767900": {
+    "first_seen": "2026-12-09",
+    "first_seen_at": "2026-12-09T18:58:36+00:00",
+    "last_seen": "2026-12-09"
+  },
+  "https://www.usajobs.gov:443/job/895796700": {
+    "first_seen": "2026-12-09",
+    "first_seen_at": "2026-12-09T18:58:36+00:00",
+    "last_seen": "2026-12-09"
+  },
+  "https://www.usajobs.gov:443/job/895806000": {
+    "first_seen": "2026-12-09",
+    "first_seen_at": "2026-12-09T18:58:36+00:00",
+    "last_seen": "2026-12-09"
+  },
+  "https://www.usajobs.gov:443/job/895851900": {
+    "first_seen": "2026-12-09",
+    "first_seen_at": "2026-12-09T18:58:36+00:00",
+    "last_seen": "2026-12-09"
+  },
+  "https://www.usajobs.gov:443/job/895862400": {
+    "first_seen": "2026-12-09",
+    "first_seen_at": "2026-12-09T18:58:36+00:00",
+    "last_seen": "2026-12-09"
+  },
+  "https://www.usajobs.gov:443/job/895878800": {
+    "first_seen": "2026-12-09",
+    "first_seen_at": "2026-12-09T18:58:36+00:00",
+    "last_seen": "2026-12-09"
+  },
+  "https://www.usajobs.gov:443/job/895882000": {
+    "first_seen": "2026-12-09",
+    "first_seen_at": "2026-12-09T18:58:36+00:00",
+    "last_seen": "2026-12-09"
+  },
+  "https://www.usajobs.gov:443/job/895886200": {
+    "first_seen": "2026-12-09",
+    "first_seen_at": "2026-12-09T18:58:36+00:00",
+    "last_seen": "2026-12-09"
+  },
+  "https://www.usajobs.gov:443/job/895889200": {
+    "first_seen": "2026-12-09",
+    "first_seen_at": "2026-12-09T18:58:36+00:00",
     "last_seen": "2026-12-09"
   }
 }
