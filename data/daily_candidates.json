@@ -1,24 +1,269 @@
 {
- "generated_at": "2026-12-10T10:38:10+00:00",
- "screened_at": "2026-12-10T10:38:17+00:00",
- "window_start": "2026-12-03T10:38:17+00:00",
+ "generated_at": "2026-12-10T21:04:33+00:00",
+ "screened_at": "2026-12-10T21:04:43+00:00",
+ "window_start": "2026-12-03T21:04:43+00:00",
  "sources_ok": 119,
  "sources_total": 187,
- "candidate_count": 200,
+ "candidate_count": 205,
  "teaching_lead_count": 0,
- "dropped_count": 110,
+ "dropped_count": 116,
  "dropped_by_reason": {
-  "5+ years required": 43,
-  "policing, corrections, intelligence, or military employer or role": 24,
-  "advanced degree required": 21,
-  "finance or sales title": 10,
+  "5+ years required": 47,
+  "policing, corrections, intelligence, or military employer or role": 25,
+  "advanced degree required": 22,
+  "finance or sales title": 9,
   "pay below the $60K floor": 6,
+  "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken": 3,
   "Thomson Reuters role outside Reuters News": 2,
-  "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken": 2,
   "defense contractor": 1,
   "frontier AI or big-tech AI employer": 1
  },
  "candidates": [
+  {
+   "id": "fc644cb6101a",
+   "org": "NYC Public Schools Central Office",
+   "category": "Education",
+   "tier": 1,
+   "source": "links",
+   "title": "Data & Business Analyst - 27426",
+   "location": "",
+   "remote": true,
+   "url": "https://nychb.teacherssupportnetwork.com/guest/ShowVacancyDetails.do?vacancyId=27426",
+   "first_seen": "2026-12-10",
+   "first_seen_at": "2026-12-10T20:54:02+00:00",
+   "years_required": 3,
+   "flags": [
+    "pay not listed"
+   ],
+   "requirements_and_duties": "Vacancy Details Home | Customer Support Vacancy Details Applicants Please login using your personal email address Are you a recruiter or hiring manager? Please log in with your LAN ID (first part of your email before @schools.nyc.gov) Password: For Candidates Trouble logging in? For Hiring Managers & Recruiters Trouble logging in? Connect with Us Vacancy Details Position Type: Administrative and Central Office Office Title/Functional Title: Data & Business Analyst - 27426 Civil Service Title: Please Note: This is a temporary, part-time position. Position Summary: Teaching students to take care of their minds and their bodies builds a foundation for lifelong learning and ensures they have the skills needed to be physically, mentally, socially, and emotionally healthy. The New York City Department of Education’s Office of School Wellness Programs (OSWP) supports school communities in building strong structures and rich environments where Health Education and Physical Education (PE) thrive, and guides schools in teaching 1.1 million students what they need to know to make healthy, informed choices now and throughout their lives. The Office of School Wellness Programs (OSWP) is seeking a Data & Business Analyst to serve as a part-time consultant supporting enterprise reporting, data analysis, business intelligence initiatives, and process improvement efforts. This role combines technical data analysis capabilities with business analysis responsibilities to help drive informed decision-making across the organization. Working closely with the Senior Lead Data Architect, Business Intelligence & Analytics, the analyst will contribute to reporting modernization, data quality initiatives and investigations, dashboard development, requirements gathering, and business process optimization. The ideal candidate demonstrates strong analytical thinking, effective stakeholder communication, and the ability to translate data into meaningful business insights. This position is well-suited for an intermediate-level professional seeking to expand expertise in data analytics, business intelligence, and business analysis while contributing to enterprise-level reporting and strategic initiatives. Responsibilities: Data Analytics & Reporting (Primary Focus) Develop, maintain, and optimize SQL queries to support reporting, analysis, and operational decision-making. Analyze structured datasets to identify trends, anomalies, data quality issues, and opportunities for process improvement. Design, develop, and maintain dashboards, reports, and visualizations using Power BI, Tableau, or comparable business intelligence platforms. Translate analytical findings into actionable recommendations that support systems and business operations and strategic objectives. Ensure the integrity, consistency, and accuracy of reporting outputs and data sources. Support data governance efforts through maintenance of data definitions, business rules, documentation, and data dictionaries. Collaborate with the Senior Lead Data Architect to support enterprise reporting standards, scalable analytics solutions, and ongoing data initiatives. Assist with validation, testing, and quality assurance activities related to reporting and analytics deliverables. Business Analysis & Process Improvement (Supporting Focus) Gather, document, and validate business requirements for reporting, analytics, and operational improvement initiatives. Translate business objectives into technical specifications, …",
+   "description_chars": 8000
+  },
+  {
+   "id": "0e6c643f3cbf",
+   "org": "ICF",
+   "category": "Research & Policy",
+   "tier": 2,
+   "source": "workday",
+   "title": "AI Delivery Lead – Scrum Master & Business Analyst- Remote",
+   "location": "Reston, VA",
+   "remote": true,
+   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/AI-Delivery-Lead---Scrum-Master---Business-Analyst--Remote_R2603905-1",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-10",
+   "first_seen_at": "2026-12-10T20:54:02+00:00",
+   "salary_min": 81499.0,
+   "salary_max": 138549.0,
+   "salary_text": "y range for this position based on full-time employment is: $81,499.00 - $138,549.00 Nationwide Remote O",
+   "years_required": 3,
+   "flags": [],
+   "requirements_and_duties": "We are seeking an experienced AI Delivery Lead – Scrum Master & Business Analyst to lead Agile delivery across two software development teams while driving the adoption of AI-enabled practices throughout the software development lifecycle (SDLC). This hands-on position combines Scrum Master, Business Analyst, and proxy Product Owner responsibilities with leadership in AI-assisted software delivery. The ideal candidate will demonstrate advanced proficiency in Claude Code, Jira, and Confluence, leveraging AI to improve requirements analysis, user story development, acceptance criteria, estimatio Job Location: This position requires that the job be performed in the United States. If you accept this position, you should note that ICF does monitor employee work locations and blocks access from foreign locations/foreign IP addresses, and also prohibits personal VPN connections. What You Will Do: AI-Enabled SDLC Leadership & Coaching Serve as a hands-on subject matter expert in Claude Code, applying AI capabilities across requirements analysis, user story generation, acceptance criteria, estimation, technical documentation, and testing workflows. Lead the implementation and adoption of AI-assisted SDLC practices across client teams, identifying opportunities to improve delivery efficiency, requirements quality, and team productivity. Develop and maintain a shared AI-enabled SDLC playbook, reusable templates, prompts, and best practices to promote consistent adoption across teams. Design and facilitate training sessions, workshops, and hands-on coaching to build AI proficiency among client Product Owners, Business Analysts, Scrum Masters, UX professionals, and development teams. Coach client Product and UX teams on an integrated workflow connecting user journeys, prototypes, user stories, and backlog refinement, leveraging AI to improve collaboration and requirements development. Conduct dedicated Product and UX coaching sessions outside regular backlog refinement ceremonies to support adoption without disrupting delivery activities. Help client teams independently apply AI-enabled workflows while maintaining appropriate human oversight, quality controls, and organizational governance standards. Scrum Master & Agile Delivery Leadership Serve as Scrum Master for two Agile development teams, facilitating sprint planning, daily standups, backlog refinement, sprint reviews, retrospectives, and other Agile ceremonies. Coordinate team capacity, estimates, sprint commitments, and delivery milestones to ensure alignment with established project timelines. Partner with technical leads and developers to support AI-assisted estimation, validate assumptions, and improve planning accuracy. Track sprint progress, manage dependencies, identify delivery risks, and proactively resolve impediments. Utilize Jira and Confluence to maintain delivery transparency, monitor team performance, document decisions, and communicate progress to stakeholders. Apply SAFe principles and practices to support alignment with program-level planning, cross-team coordination, and broader delivery objectives. Drive continuous improvement through Agile metrics, retrospectives, and actionable process enhancements. Business Analysis, Backlog Management & Proxy Product Ownership Take full ownership of creating, documenting, and maintaining all user stories for two development teams in Jira, ensuring each story is complete, actionable, appropriately sized, and ready for development. …",
+   "description_chars": 12000
+  },
+  {
+   "id": "2881a997e08c",
+   "org": "ICF",
+   "category": "Research & Policy",
+   "tier": 2,
+   "source": "workday",
+   "title": "Project Analyst, SETA 1 (Future Opportunity)",
+   "location": "Alexandria, VA",
+   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Alexandria-VA/Manager--Research-and-Development--SETA-1-_R2600587",
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-10",
+   "first_seen_at": "2026-12-10T20:54:02+00:00",
+   "salary_min": 61232.0,
+   "salary_max": 125954.0,
+   "salary_text": "y range for this position based on full-time employment is: $61,232.00 - $125,954.00 Virginia Remote Off",
+   "flags": [],
+   "requirements_and_duties": "Job Location: This role is hybrid in Alexandria, VA. What you will do: Support and implement a wide range of technology, research and development, and programmatic tasks. Manage grants, cooperative agreements, acquisitions, and award management, including coordination of review processes. Support and improve administrative business processes. Coordinate meetings between various participants involved in programmatic tasks. Demonstrate proficiency with project management tools, scheduling tools, and data analytic tools and processes. Coordinate and manage tasks, schedule programmatic meetings, and share data with program members and the data analytics team. Draw meaningful connections and information to inform business analysis decisions, improve processes, and support programmatic recommendations and goals. What You Will Bring With You: Minimum of 5 years of research and development expertise in grants management, project management, and supporting research projects. BS/BA degree or equivalent education and/or experience. Ability to obtain a Public Trust clearance What We Would Like You To Bring With You: Master’s or PHD degree in equivalent education Preferred experience working in the innovation ecosystem and/or familiarity with a federal government funding research agency in a Science, Engineering, and Technical Assistance (SETA) role. Preferred familiarity with NSF's partnerships landscape study. High proficiency using Microsoft Office tools. Demonstrated technical and analytical skills, including managing research projects, data analysis and visualization, survey implementation, project strategy and management. Proficiency in interpreting and executing industry-standard project management tools, technical note capture and reporting, and other administrative duties such as scheduling meetings and coordinating deliverable feedback. Professional Skills Excellent communication skills, with the ability to maintain effective communication channels with federal technical staff and programmatic contractor personnel. Strong multitasking abilities, familiar with a fast-paced environment. Working at ICF ICF is a global advisory and technology services provider, but we’re not your typical consultants. We combine unmatched expertise with cutting-edge technology to help clients solve their most complex challenges, navigate change, and shape the future. We can only solve the world's toughest challenges by building a workplace that allows everyone to thrive. We are an equal opportunity employer. Together, our employees are empowered to share their expertise and collaborate with others to achieve personal and professional goals. For more information, please read our EEO policy. We will consider for employment qualified applicants with arrest and conviction records. Work Authorization and Sponsorship All candidates must be authorized to work in the United States. This position is not eligible for new H-1B visa sponsorship by ICF. Candidates who currently hold valid work authorization may be considered for a change of employer petition, subject to company policy and applicable immigration requirements. Reasonable Accommodations Reasonable Accommodations are available, including, but not limited to, for disabled veterans, individuals with disabilities, and individuals with sincerely held religious beliefs, in all phases of the application and employment process. To request an accommodation, please email Candidateaccommodation@icf.com and we will be …",
+   "description_chars": 5879
+  },
+  {
+   "id": "d4e597ab2d30",
+   "org": "ICF",
+   "category": "Research & Policy",
+   "tier": 2,
+   "source": "workday",
+   "title": "Salesforce Business Analyst, Housing and Community Development (REMOTE ROLE)",
+   "location": "Reston, VA",
+   "remote": true,
+   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Salesforce-Business-Analyst--Housing-and-Community-Development--REMOTE-ROLE-_R2603985-1",
+   "posted": "2026-12-03",
+   "first_seen": "2026-12-10",
+   "first_seen_at": "2026-12-10T20:54:02+00:00",
+   "salary_min": 89649.0,
+   "salary_max": 152404.0,
+   "salary_text": "y range for this position based on full-time employment is: $89,649.00 - $152,404.00 Nationwide Remote O",
+   "years_required": 3,
+   "flags": [],
+   "requirements_and_duties": "Salesforce Business Analyst, Housing and Community Development Working at ICF means applying a passion for meaningful work with intellectual rigor to help solve the leading issues of our day. Smart, compassionate, innovative, and committed, ICF employees tackle challenges that benefit people, businesses, and governments around the globe. We believe in collaboration, mutual respect, open communication, and opportunities for growth. ICF is seeking a Salesforce Business Analyst to support the U.S. Department of Housing and Urban Development (HUD) in building an enterprise grants management platfo Job Location: Remote, within the U.S. Must support U.S. Eastern Time working hours. If you accept this position, please note that ICF monitors employee work locations, blocks access from foreign locations and foreign IP addresses, and prohibits personal VPN connections . What You Will Do: Plan and facilitate discovery and requirements sessions with HUD staff and program subject matter experts to document current-state processes, pain points, business rules, user roles, data needs, and future-state requirements across the grants lifecycle Translate validated needs into user stories and clear, testable acceptance criteria that support a configuration-first Salesforce approach Develop process maps, data models, field-level form mappings, wireframes, decision logs, and requirements traceability artifacts that create a shared understanding across program and technical audiences Define business, data, reporting, security, and integration requirements for exchanges with federal financial, identity, analytics, and legacy systems Partner with product leadership to refine and prioritize the backlog; collaborate with architects, Salesforce administrators, engineers, integration specialists, quality assurance analysts, and subject matter experts; and participate in Agile ceremonies Review Salesforce configurations, workflows, integrations, reports, dashboards, and role-based access against approved requirements and acceptance criteria Work with quality assurance analysts to develop test scenarios, support system and regression testing, and triage defects through resolution Plan and support solution demonstrations and user acceptance testing with HUD staff; synthesize feedback and translate approved changes into backlog items Produce clear client-facing deliverables, including requirements packages, decision summaries, review materials, user guides, release notes, and training content Support training, release readiness, adoption, and post-release validation as new functionality is deployed Contribute to security, privacy, records management, Section 508, and Authority to Operate (ATO) documentation Required Qualifications: Minimum 3 years of information technology or business analysis experience, including at least one Salesforce implementation Minimum 3 years gathering and documenting requirements, writing user stories and acceptance criteria, mapping business processes, and supporting backlog refinement Proficiency using Jira and Confluence, process mapping tools such as Visio and Lucidchart, collaboration tools such as Mural, and Microsoft Office (Word, PowerPoint, Outlook, Excel, Teams) Ability to obtain and maintain a federal Public Trust clearance Preferred Qualifications: Bachelor's degree Experience supporting HUD programs or federal housing and community development initiatives, including grants management, program operations, or technical …",
+   "description_chars": 10222
+  },
+  {
+   "id": "99af71aa389f",
+   "org": "ICF",
+   "category": "Research & Policy",
+   "tier": 2,
+   "source": "workday",
+   "title": "Senior Data Engineer - Remote (USA)",
+   "location": "Reston, VA",
+   "remote": true,
+   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Senior-Data-Engineer---Remote--USA-_R2604053",
+   "posted": "2026-12-09",
+   "first_seen": "2026-12-10",
+   "first_seen_at": "2026-12-10T20:54:02+00:00",
+   "salary_min": 98614.0,
+   "salary_max": 167644.0,
+   "salary_text": "y range for this position based on full-time employment is: $98,614.00 - $167,644.00 Nationwide Remote O",
+   "years_required": 4,
+   "flags": [],
+   "requirements_and_duties": "ICF is a mission-driven company filled with people who care deeply about improving the lives of others and making the world a better place. Our core values include Embracing Difference; we seek candidates who are passionate about building a culture that encourages, embraces, and hires dimensions of difference. Our Health Engineering Systems (HES) team works side by side with customers to articulate a vision for success, and then make it happen. We know success doesn't happen by accident. It takes the right team of people, working together on the right solutions for the customer. We are looking Responsibilities: Design, develop, and maintain scalable data pipelines using Spark, Hive, and Airflow Develop and deploy data processing workflows on the Databricks platform Develop API services to facilitate data access and integration Create interactive data visualizations and reports using AWS QuickSight Builds required infrastructure for optimal extraction, transformation and loading of data from various data sources using AWS and SQL technologies Monitor and optimize the performance of data infrastructure and processes Develop data quality and validation jobs Assembles large, complex sets of data that meet non-functional and functional business requirements Write unit and integration tests for all data processing code Work with DevOps engineers on CI, CD, and IaC Read specs and translate them into code and design documents Perform code reviews and develop processes for improving code quality Improve data availability and timeliness by implementing more frequent refreshes, tiered data storage, and optimizations of existing datasets Maintain security and privacy for data at rest and while in transit Other duties as assigned Minimum Qualifications: Bachelor's degree 7+ years of hands-on software development experience 4+ years of experience building data pipelines using Python, Java, and cloud technologies, with hands-on experience leveraging Spark and Hive for large-scale data processing. Candidate must be able to obtain and maintain a Public Trust clearance Candidate must reside in the US, be authorized to work in the US, and work must be performed in the US Must have lived in the US 3 full years out of the last 5 years Preferred Qualifications: Experience building job workflows with the Databricks platform Strong understanding of AWS products including S3, Redshift, RDS, EMR, AWS Glue, AWS Glue DataBrew, Jupyter Notebooks, Athena, QuickSight, EMR, and Amazon SNS Familiar with work to build processes that support data transformation, workload management, data structures, dependency and metadata Experienced in data governance process to ingest (batch, stream), curate, and share data with upstream and downstream data users. Experienced in data pipeline builder and data wrangler who enjoys optimizing data systems and building them from the ground up. Demonstrated understanding using software and tools including relational NoSQL and SQL databases including Cassandra and Postgres; workflow management and pipeline tools such as Airflow, Luigi and Azkaban; stream-processing systems like Spark-Streaming and Storm; and object function/object-oriented scripting languages including Scala, C++, Java and Python. Familiar with DevOps methodologies, including CI/CD pipelines (Github Actions) and IaC (Terraform) Ability to obtain and maintain a Public Trust; residing in the United States Experience with Agile methodology, using test-driven development. Job …",
+   "description_chars": 7185
+  },
+  {
+   "id": "5333ae0a8fb1",
+   "org": "NYS Office of the Attorney General",
+   "category": "NYS Government",
+   "tier": 2,
+   "source": "nys_ag",
+   "title": "Briefings and Research Coordinator",
+   "location": "New York City, NY",
+   "url": "https://ag.ny.gov/sites/default/files/2026-12/exec_nyc_brc_6469-web.pdf",
+   "first_seen": "2026-12-10",
+   "first_seen_at": "2026-12-10T20:54:02+00:00",
+   "department": "Executive",
+   "post_until": "2027-01-15",
+   "flags": [
+    "pay not listed"
+   ],
+   "requirements_and_duties": "Location: New York City, NY.",
+   "description_chars": 162
+  },
+  {
+   "id": "46a6ded3bc8d",
+   "org": "Northwell Health",
+   "category": "Health",
+   "tier": 2,
+   "source": "oracle",
+   "title": "Clinical Research Coordinator - Hepatology research",
+   "location": "Manhasset, Nassau, United States",
+   "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/204269",
+   "posted": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "first_seen_at": "2026-12-10T20:54:02+00:00",
+   "years_required": 1,
+   "flags": [
+    "pay not listed"
+   ],
+   "requirements_and_duties": "Job Description Coordinates and monitors research trials; actively oversees the recruitment of study participants. May be required to perform venipuncture on study participants; collects, processes, and ships specimens according to protocol and training requirements. Adheres to good clinical practice, and complies with regulatory and grant agency requirements, and study protocol; maintains study records and collaborates with the institutional review board as necessary. Job Responsibility Responsible for coordination of a designated study or group of studies. In research projects, oversees recr Job Qualification Bachelor's Degree required, or equivalent combination of education and related experience.",
+   "description_chars": 3136
+  },
+  {
+   "id": "9488b043a0e3",
+   "org": "Northwell Health",
+   "category": "Health",
+   "tier": 2,
+   "source": "oracle",
+   "title": "Data Analyst (Pharmacy)",
+   "location": "Manhasset, Nassau, United States",
+   "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/194411",
+   "posted": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "first_seen_at": "2026-12-10T20:54:02+00:00",
+   "years_required": 1,
+   "flags": [
+    "pay not listed"
+   ],
+   "requirements_and_duties": "Job Description Analyzes, verifies, tracks and reports on department related databases and software. Serves as a liaison between department’s analytical needs and technical data storage systems and files; collaborates with stakeholders to document requirements for reporting. Develop analytic reports and dashboards utilizing various databases and third party data files. Job Responsibility Analyzes, verifies, tracks and reports on department related databases and software. Identifies strategies for evaluation of key performance indicators (KPI’s), quality metrics, outcomes evaluation, population Job Qualification Bachelor's Degree required, or equivalent combination of education and related experience. 1-3 years of relevant experience, required.",
+   "description_chars": 2361
+  },
+  {
+   "id": "02214fac11ab",
+   "org": "Northwell Health",
+   "category": "Health",
+   "tier": 2,
+   "source": "oracle",
+   "title": "Senior Epic Applications Analyst - Women's Health",
+   "location": "Lake Success, Nassau, United States",
+   "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/203200",
+   "posted": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "first_seen_at": "2026-12-10T20:54:02+00:00",
+   "years_required": 3,
+   "flags": [
+    "pay not listed"
+   ],
+   "requirements_and_duties": "Highly preferred Epic certificate: Ambulatory/ Stork Job Description Leads the comprehensive analysis, configuration, implementation, and optimization of complex Epic EHR applications. Independently resolves advanced, often cross-functional issues, driving significant enhancements and process improvements within specific application areas. Provides technical guidance and mentorship to junior team members, collaborating with diverse stakeholders to deliver advanced technical solutions that strategically align with business objectives. Job Responsibility 1.Leads the comprehensive analysis of cur Job Qualification 1.Bachelor's Degree required, or equivalent combination of education and related experience. 2.Three to five (3-5) years of relevant experience, required. 3.Epic certification, required.",
+   "description_chars": 2736
+  },
+  {
+   "id": "c9904ad5ea2e",
+   "org": "Department of Energy Headquarters",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Physical Scientist",
+   "location": "Multiple Locations",
+   "url": "https://www.usajobs.gov:443/job/896110900",
+   "posted": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "first_seen_at": "2026-12-10T20:54:02+00:00",
+   "employment_type": "",
+   "department": "Department of Energy",
+   "salary_min": 106437.0,
+   "salary_max": 187093.0,
+   "salary_text": "$106437–$187093 Per Year",
+   "years_required": 1,
+   "flags": [],
+   "requirements_and_duties": "This position is part of the CMEI Assistant Secretary for Office of Critical Minerals and Energy Innovation, Department of Energy. As a Physical Scientist, you will develop competitive solicitations that align with program objectives and long-range work plans. Qualifications: You must meet both the Basic Requirement and the Specialized Experience to qualify for this series as described below. 1301-BASIC REQUIREMENT: A. Degree: physical science, engineering, or mathematics that included 24 semester hours in physical science and/or related engineering science such as mechanics, dynamics, properties of materials, and electronics. OR B. Combination of education and experience: education equivalent to one of the majors shown in A above that included at least 24 semester hours in physical science and/or related engineering science, plus appropriate experience or additional education. GS-13 SPECIALIZED EXPERIENCE REQUIREMENTS: A qualified candidate's online application and resume must demonstrate at least one year of specialized experience equivalent to the next lower grade level GS-12 in the Federal service. Specialized experience for this position is defined as meeting 2 of the 3 of the following: Applying advanced theories, concepts, and methods of engineering or physical sciences to analyze technical data, evaluate system performance, and solve novel or unconventional problems. Serving as a technical resource or advisor to management, colleagues, or external partners on specialized engineering or scientific matters, and presenting technical findings or recommendations to diverse audiences. Coordinating technical activities, resolving operational conflicts, and communicating project objectives with multidisciplinary teams, contractors, industry partners, or regulatory bodies. GS-14 SPECIALIZED EXPERIENCE REQUIREMENTS: A qualified candidate's online application and resume must demonstrate at least one year of specialized experience equivalent to the next lower grade level GS-13 in the Federal service. Specialized experience for this position is defined as meeting 2 of the 3 of the following: Applying specialized engineering or physical science principles, theories, and methods to analyze technical data, evaluate system performance, and solve novel or unconventional problems where standard precedents are insufficient. Serving as a technical advisor to management, colleagues, or external stakeholders on complex engineering or scientific matters, and presenting technical findings or recommendations through briefings or written reports. Coordinating technical activities, resolving operational conflicts, and communicating project objectives with multidisciplinary teams, contractors, industry partners, or regulatory bodies. \"Experience\" refers to paid and unpaid experience. Examples of qualifying unpaid experience may include: volunteer work done through National Service programs (such as Peace Corps and AmeriCorps); as well as work for other community-based philanthropic and social organizations. Volunteer work helps build critical competencies, knowledge, and skills; and can provide valuable training and experience that translates directly to paid employment. You will receive credit for all qualifying experience, including volunteer experience. You must meet all qualifications and eligibility requirements by the closing date of this announcement.",
+   "description_chars": 4722
+  },
+  {
+   "id": "1ea9a428c17f",
+   "org": "Veterans Benefits Administration",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Lead Management & Program Analyst",
+   "location": "Multiple Locations",
+   "url": "https://www.usajobs.gov:443/job/896090100",
+   "posted": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "first_seen_at": "2026-12-10T20:54:02+00:00",
+   "employment_type": "",
+   "department": "Department of Veterans Affairs",
+   "salary_min": 107446.0,
+   "salary_max": 139684.0,
+   "salary_text": "$107446–$139684 Per Year",
+   "years_required": 1,
+   "flags": [],
+   "requirements_and_duties": "This position is in Compensation Service, Consistency and Oversight Review Staff. This position serves as the non-supervisory lead to the Consistency and Oversight Review Staff for Compensation Service. The incumbent is responsible for providing a variety of management support services essential to the operation of the Consistency and Oversight Review Staff. The incumbent will also serve as a mentor, trainer, and provide oversight in the absence of the supervisor, and other duties. Qualifications: To qualify for this position, applicants must meet all requirements by the closing date of this announcement:12/14/2026. TIME-IN-GRADE REQUIREMENT: As a current Federal, GS employee you must meet time-in-grade requirements by the closing date of this announcement. For a GS-14 position you must have served 52 weeks at the GS-13 level. If you are a current VBA employee requesting reassignment or change to lower grade via this vacancy announcement, you must currently hold the GS- 14 or higher and the promotion potential of your current position must be at least GS-14. The grade may have been in any occupation, but must have been held in the Federal service. An SF-50 that shows your time-in-grade eligibility must be submitted with your application materials. If the most recent SF-50 has an effective date within the past year, it may not clearly demonstrate you possess one-year time-in-grade, as required by the announcement. In this instance, you must provide an additional SF-50 that clearly demonstrates one-year time-in-grade. MINIMUM QUALIFICATION REQUIREMENT: You may qualify based on your experience as described below: GS-14 Grade Level: applicants must have one year of specialized experience equivalent to at least the next lower grade (GS-13) in the normal line of progression for the occupation in the organization. Specialized Experience: is experience that has equipped the applicant with the particular knowledge, skills, and abilities to successfully perform the duties of the position(s), and that is typically IN OR RELATED TO the work of the position to be filled. The applicant must document knowledge of a complex field of laws, regulations and Federal legislation pertaining to the full range of veterans benefits and a comprehensive and thorough knowledge of state, federal and local benefit programs in order to be able to explain them, both orally and in writing, to individuals of all educational backgrounds. Volunteer Experience: Experience refers to paid and unpaid experience, including volunteer work done through National Service programs (e.g., Peace Corps, AmeriCorps) and other organizations (e.g., professional; philanthropic; religions; spiritual; community; student; social). Volunteer work helps build critical competencies, knowledge, and skills and can provide valuable training and experience that translates directly to paid employment. You will receive credit for all qualifying experience, including volunteer experience. Full vs. Part-Time Employment: Full-time employment is considered to be at least 35 hours per week. Part-time experience will be credited on a pro-rated basis; when including part-time employment in your resume you must specify the average hours worked per week. Physical Requirements: Work is primarily sedentary but involves use of a personal computer so a degree of manual dexterity and visual acuity sufficient to use these tools is required. Occasional standing, bending, walking, and stooping are also necessary. …",
+   "description_chars": 3901
+  },
+  {
+   "id": "1e8423e7456f",
+   "org": "Veterans Health Administration",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Lead Clinical Lab Scientist (Generalist)",
+   "location": "Kings, New York",
+   "url": "https://www.usajobs.gov:443/job/896113800",
+   "posted": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "first_seen_at": "2026-12-10T20:54:02+00:00",
+   "employment_type": "",
+   "department": "Department of Veterans Affairs",
+   "salary_min": 128687.0,
+   "salary_max": 167297.0,
+   "salary_text": "$128687–$167297 Per Year",
+   "years_required": 1,
+   "flags": [
+    "location outside NYC and DC with no remote statement found; check it"
+   ],
+   "requirements_and_duties": "The position is located in Pathology and Laboratory Medicine Service at the VA New York Harbor Healthcare System. The incumbent serves as Lead Clinical Laboratory Scientist. He or she facilitates team or unit processes by working in collaboration with team members to ensure that task, priorities, goals, and achievements are coordinated with management. Qualifications: Applicants pending the completion of educational or certification/licensure requirements may be referred and tentatively selected but may not be hired until all requirements are met. Basic Requirements: United States Citizenship: Non-citizens may only be appointed when it is not possible to recruit qualified citizens in accordance with VA Policy. English Language Proficiency. Candidates must be proficient in spoken and written English in accordance with 38 U.S.C. § 7403 (f). Education. A bachelor's degree or higher from an accredited college or university. Foreign Education. To be creditable, education completed outside the U.S. must be deemed at least equivalent to that gained in a conventional U.S. program by a private organization specializing in the interpretation of foreign educational credentials. Graduates of foreign baccalaureate degree programs meet the educational requirements if they meet either of the following: (1) Foreign transcripts are evaluated by an acceptable evaluation agency, and the degree is found to be equivalent to a NAACLS-approved U.S. clinical laboratory science degree program. OR (2) The applicant submits a letter from ASCP BOC or AMT stating the individual is eligible to take the certification examination. NOTE: Possession of a certification identified in 4c above automatically determines the foreign education as creditable and no further documentation or proof of equivalency is needed. Certification: Candidates must meet one of the certification options below. (a) Generalist certification as an MLS given by ASCP BOC or AMT. (b) Generalist certification as an MT given by ASCP BOR or AMT. (c) Categorical certification or Specialist certification by ASCP or AMT. NOTE: Categorical and specialist certifications are not acceptable for CLS Generalist positions or lab sections unrelated to the categorical or specialist certification held. One year of creditable experience equivalent to the next lower grade level is required for all GS-12 assignments. Preferred Experience: Two years of experience as Lead Tech. Physical Requirements: See VA Directive and Handbook 5019, Employee Occupational Health Service for requirements.",
+   "description_chars": 4497
+  },
   {
    "id": "29dc8f379452",
    "org": "Advocates for Children of NY",
@@ -59,30 +304,6 @@
    "description_chars": 3770
   },
   {
-   "id": "69e003711b3d",
-   "org": "DHS Headquarters",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Supervisory Policy Analyst",
-   "location": "Washington, District of Columbia",
-   "url": "https://www.usajobs.gov:443/job/895919700",
-   "posted": "2026-12-10",
-   "first_seen": "2026-12-10",
-   "first_seen_at": "2026-12-10T10:27:52+00:00",
-   "employment_type": "",
-   "department": "Department of Homeland Security",
-   "salary_min": 169279.0,
-   "salary_max": 197200.0,
-   "salary_text": "$169279–$197200 Per Year",
-   "years_required": 1,
-   "flags": [
-    "DC area: check in-office days"
-   ],
-   "requirements_and_duties": "This position is located in the Department of Homeland Security (DHS), Office of Strategy, Policy, and Plans (PLCY), Counterterrorism & Homeland Threats (CTHT). The primary purpose of this position is to serve as a Supervisory Policy Analyst directing policy development related to DHS's use of biometrics and other identity verifcation and management techniques and technologies. Qualifications: Specialized Experience: To qualify for the GS-15, you must possess one year of specialized experience equivalent to the GS-14 level in the Federal service, or comparable experience not gained through federal service. For this position, specialized experience is defined as: Serving in a leadership role for a team or organization responsible for terrorism watchlisting, screening and vetting procedures and/or biometrics, identity management or credentialing programs. Working with federal departments and agencies providing expertise on screening and vetting programs, including biometrics programs, and serve as the primary liaison for interagency screening and vetting efforts. Developing policies, goals, and objectives of biometrics, identity management and/or credentialing programs, and criteria for evaluating the effectiveness of the programs. Substitution of education in lieu of specialized experience may not be used for this grade level. All qualifications and eligibility requirements must be met by the closing date of the announcement. Note: Current or former Federal employees MUST submit a copy of their SF-50 Form which shows competitive service appointment (\"position occupied\" block 34 on the SF-50 should show a \"1\"), tenure group (block 24 should show a 1 or 2), grade, and salary. If you are applying for a higher grade, please provide the SF-50 Form which shows the length of time you have been in your current/highest grade (examples of appropriate SF-50s include promotions, With-in Grade/Range Increases, and SF-50s dated a year apart within the same grade/job). If you are currently, or have been within the last 5 years, a political Schedule A, Schedule C, Non-career SES or Presidential Appointee employee in the Executive Branch, you must disclose this information to the Human Resources Office.",
-   "description_chars": 3551
-  },
-  {
    "id": "25d440037f60",
    "org": "Ellucian",
    "category": "Discovered",
@@ -102,50 +323,6 @@
    ],
    "requirements_and_duties": "About Ellucian Ellucian powers innovation for higher education, partnering with approximately 3,000 customers across 50 countries, serving more than 21 million students. Ellucian's AI-powered platform, trained on the richest dataset available in higher education, drives efficiency, personalized experiences, and strengthened engagement for all students, faculty and staff. Fueled by decades of experience with a singular focus on the unique needs of learning institutions, the Ellucian platform features best-in-class SaaS capabilities and delivers insights needed now and into the future. These sol",
    "description_chars": 5558
-  },
-  {
-   "id": "b88a398e4ed9",
-   "org": "Internal Revenue Service",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Management and Program Analyst (Technical Advisor)",
-   "location": "Multiple Locations",
-   "url": "https://www.usajobs.gov:443/job/895926300",
-   "posted": "2026-12-09",
-   "first_seen": "2026-12-10",
-   "first_seen_at": "2026-12-10T10:27:52+00:00",
-   "employment_type": "Monday through Friday 8:00 am -4:30 pm",
-   "department": "Department of the Treasury",
-   "salary_min": 147945.0,
-   "salary_max": 197200.0,
-   "salary_text": "$147945–$197200 Per Year",
-   "years_required": 1,
-   "flags": [],
-   "requirements_and_duties": "WHAT IS CHIEF RISK AND CONTROL OFFICER DIVISION? One year of experience refers to full-time work; part-timework is considered on a prorated basis. To ensure full credit for your work experience, please indicate dates of employment by month/day/year, and indicate number of hours worked per week, on your resume. You must meet the following requirements by the closing date of this announcement. SPECIALIZED EXPERIENCE FOR GS-15: To be eligible for this position at this grade level, you must have one (1) year of specialized experience at a level of difficulty and responsibility equivalent to the GS-14 grade level in the Federal service. Specialized experience for this position must include: Advising senior leadership on enterprise audit and/or risk-related matters, significant findings, systemic control deficiencies, and organizational risks; developing strategic alternatives and authoritative recommendations to strengthen audit and/or risk-related oversight, accountability, and organizational performance. Conducting comprehensive studies and analyses to evaluate enterprise audit and/or risk-related management processes, findings, recommendations, and corrective actions, including interpreting and applying applicable laws, regulations, Internal Revenue Manual (IRM) provisions, federal audit and/or risk-related standards, to identify deficiencies and recommend improvements. Applying audit and/or risk-related management, organizational governance, and internal control principles to coordinate and evaluate enterprise programs and oversight processes; identify recurring or systemic deficiencies; and develop recommendations that strengthen audit and/or risk-related resolution, organizational accountability, and sustained corrective action effectiveness across multiple organizational components. Applying structured analytical, program management, and process improvement methodologies to evaluate audit and/or risk-related management workflows, identify operational inefficiencies, assess audit and/or risk-related performance measures, and recommend improvements to audit and/or risk-related coordination, reporting, timeliness, and oversight effectiveness. Providing authoritative technical guidance and coordinating with senior executives, external oversight organizations, including for example, the Treasury Inspector General for Tax Administration (TIGTA) and Government Accountability Office (GAO), business unit leadership, and cross-functional stakeholders to resolve audit and/or risk-related matters, reconcile competing organizational priorities, and influence management decisions concerning audit strategies, management responses, and enterprise accountability. AND You must also meet the following requirement(s): TIME AFTER COMPETITIVE APPOINTMENT (TACA): By the closing date (or if this is an open continuous announcement, by the cut-off date) specified in this job announcement, current civilian employees must have completed at least 90 days of federal civilian service since their latest non-temporary appointment from a competitive referral certificate, known as time after competitive appointment. For this requirement, a competitive appointment is one where you applied to and were appointed from an announcement open to \"All US Citizens\" TIME IN GRADE (TIG): For positions above the GS-05, applicants must meet applicable time-in-­grade requirements to be considered eligible. One year (52 weeks) at the next lower grade level is required to meet the …",
-   "description_chars": 4323
-  },
-  {
-   "id": "feb37ed19958",
-   "org": "Internal Revenue Service",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Supervisory Management and Program Analyst",
-   "location": "IRS Nationwide Locations",
-   "url": "https://www.usajobs.gov:443/job/895651900",
-   "posted": "2026-12-09",
-   "first_seen": "2026-12-10",
-   "first_seen_at": "2026-12-10T10:27:52+00:00",
-   "employment_type": "Monday-Friday, Day Shift, between 6:00 am and 6:00 pm",
-   "department": "Department of the Treasury",
-   "salary_min": 106437.0,
-   "salary_max": 172980.0,
-   "salary_text": "$106437–$172980 Per Year",
-   "years_required": 1,
-   "flags": [],
-   "requirements_and_duties": "WHAT IS Small Business/Self-Employed (SB/SE) Division? One year of experience refers to full-time work; part-timework is considered on a prorated basis. To ensure full credit for your work experience, please indicate dates of employment by month/day/year, and indicate number of hours worked per week, on your resume. You must meet the following requirements by the closing date of this announcement. TIME AFTER COMPETITIVE APPOINTMENT (TACA): By the closing date (or if this is an open continuous announcement, by the cut-off date) specified in this job announcement, current civilian employees must have completed at least 90 days of federal civilian service since their latest non-temporary appointment from a competitive referral certificate, known as time after competitive appointment.",
-   "description_chars": 3583
   },
   {
    "id": "1660464ca3e5",
@@ -674,26 +851,6 @@
    ],
    "requirements_and_duties": "The U.S. International Trade Commission is an independent Federal agency that provides the President and Congress with high-quality analysis and technical support on international trade, tariff and competitiveness issues; investigates and makes determinations in proceedings involving imports claimed to injure a domestic industry or violate U.S. intellectual property rights; and maintains the U.S. Harmonized Tariff Schedule. Qualifications: You must meet all the requirements below by the closing date of the announcement and they must be clearly identified in your application, resume, or supporting documents. This includes any general and specialized experience, education, and/or selective placement factors mentioned. These are used to determine if you possess the knowledge, skills, and/or abilities to successfully perform in this position. BASIC REQUIREMENT: To qualify at the GS-15 level, you must have one year of specialized experience comparable in scope and responsibility at, or equivalent to, the GS-14 level obtained in the Federal service or in the private or non-profit sector. Specialized experience would include experience in four or more of the following: (a) providing expertise and advice identifying economic issues related to cross-cutting trade issues affecting the goods and services industries covered by the Office, including but not limited to investment, labor, environment, standards, customs and trade facilitation, international regulatory and tax practices, and/or complex government policies; (b) writing on complex assignments supporting the Office's factfinding investigations related to international competition, trade, and/or investment; (c) representing the agency before other federal agencies, foreign governments, industry representatives, and other stakeholders for the purpose of obtaining information, securing cooperation, or developing and negotiating agreements; (d) experience developing elements of continuing work programs, with particular attention to how policies and issues affect U.S. trade and competitiveness; (e) experience providing leadership and authoritative direction to Commission staff, mentoring those staff gathering, analyzing, interpreting, and publishing on an array of economic data and issues, and reviewing written and statistical products for quality control; and (f) working on the most complex issues arising in international trade flows and investment, solving technical, theoretical, and empirical problems, and using a practical knowledge of microeconomic and macroeconomic theory, industrial organization, statistics, industry and country data, international treaties, and/or domestic laws to identify and analyze impacts on U.S. industries and the U.S. economy.",
    "description_chars": 2749
-  },
-  {
-   "id": "03e04417dce4",
-   "org": "Anthropic",
-   "category": "AI & Tech",
-   "tier": 2,
-   "source": "greenhouse",
-   "title": "Data Center Mechanical Engineer",
-   "location": "Remote-Friendly (Travel Required), United States",
-   "remote": true,
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5447795008",
-   "posted": "2026-12-08",
-   "first_seen": "2026-12-09",
-   "first_seen_at": "2026-12-09T02:43:36+00:00",
-   "department": "Compute",
-   "flags": [
-    "pay not listed"
-   ],
-   "requirements_and_duties": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the team We're a small team building the physical infrastructure that Anthropic's frontier AI runs on, including new kinds of hardware that we design ourselves. We build and test real hardware early, we move fast, and we hold a very high bar. What we're looking for 5+ years of hands-on mechanical engineering on demanding hardware, such as aerospace, EVs and batteries, consumer electronics, robotics or semiconductor tools. A track record that speaks for itself matters more than years. A degree in mechanical engineering or equivalent, or a body of work that makes the degree beside the point. A PE license. Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training, and/or experience Required field of study: A field relevant to the role as demonstrated through coursework, training, or professional experience Minimum years of experience: Years of experience required will correlate with the internal job level requirements for the position Location-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.",
-   "description_chars": 8919
   },
   {
    "id": "9994d4297bfd",
@@ -2682,27 +2839,6 @@
    "description_chars": 6050
   },
   {
-   "id": "d581bfc33fac",
-   "org": "The New York Times",
-   "category": "News and media",
-   "tier": 2,
-   "source": "greenhouse",
-   "title": "Asset Manager Analyst",
-   "location": "New York, NY",
-   "url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4761451005",
-   "posted": "2026-12-08",
-   "first_seen": "2026-12-09",
-   "first_seen_at": "2026-12-09T02:43:36+00:00",
-   "department": "Systems Software Development and Support",
-   "salary_min": 85000.0,
-   "salary_max": 100000.0,
-   "salary_text": "rocess. The annual base pay range for this role is between: $85,000 — $100,000 USD Candidate Use o",
-   "years_required": 1,
-   "flags": [],
-   "requirements_and_duties": "The mission of The New York Times is to seek the truth and help people understand the world. That means independent journalism is at the heart of all we do as a company. It’s why we have a world-renowned newsroom that sends journalists to report on the ground from nearly 160 countries. It’s why we focus deeply on how our readers will experience our journalism, from print to audio to a world-class digital and app destination. And it’s why our business strategy centers on making journalism so good that it’s worth paying for. About the Role: Our End User Services team keeps employees productive, connected, and secure across the globe. As our Asset Manager Analyst, you will develop and implement our IT Asset Management (ITAM) strategy across the entire hardware lifecycle. You will ensure that we treat every device as an important business resource that supports productivity, efficiency, security, and overall organizational goals . You will report to our Manager, End User Platforms. This role is hybrid out of the New York, NY office. Responsibilities Manage the hardware lifecycle: You will guide every stage of a device's journey—from planning and procurement through deployment, maintenance, and secure disposal. Basic Qualifications 3+ years of experience in IT support, technology operations, procurement, or inventory management—giving you the foundational skills to manage device lifecycles globally. 2+ years of experience provisioning, troubleshooting, or tracking computers, mobile devices, software, and peripherals. 2+ years of hands-on experience using reporting tools to organize inventory records, reconcile numbers, and analyze spending trends. You can move, lift, carry, push, pull, and place objects up to 25 pounds without assistance Preferred Qualifications 2+ years of direct experience managing hardware asset records, CMDB entries, or stockroom inventory in ServiceNow. 1+ years of experience reviewing quotes, tracking equipment orders, or reconciling invoices. 1+ years of hands-on experience using automation for reporting and streamlining recurring processes and tasks. The annual base pay range for this role is between: $85,000 — $100,000 USD Candidate Use of GenAI Tools: We’re excited to learn more about you and your experience. To keep our hiring process as fair and authentic as possible, we ask that you submit your own work and not use GenAI tools to generate substantive content during the application and interview process. If you’re an engineering candidate, we’ll let you know what specific GenAI tools you are permitted to use for your technical assessment. The New York Times Company is committed to being the world’s best source of independent, reliable and quality journalism. To do so, we embrace a diverse workforce that has a broad range of backgrounds and experiences across our ranks, at all levels of the organization. We encourage people from all backgrounds to apply. We are an Equal Opportunity Employer and do not discriminate on the basis of an individual's sex, age, race, color, creed, national origin, alienage, religion, marital status, pregnancy, sexual orientation or affectional preference, gender identity and expression, disability, genetic trait or predisposition, carrier status, citizenship, veteran or military status and other personal characteristics protected by law. All applications will receive consideration for employment without regard to legally protected characteristics. The U.S. Equal Employment Opportunity …",
-   "description_chars": 6466
-  },
-  {
    "id": "236c3162f819",
    "org": "Office of the Inspector General, USPS",
    "category": "Federal Government",
@@ -2981,7 +3117,7 @@
    "category": "Education",
    "tier": 1,
    "source": "ashby",
-   "title": "Manager, T&D Data & Special Projects",
+   "title": "Manager, T&D Reporting & Special Projects",
    "location": "Remote - United States",
    "remote": true,
    "url": "https://jobs.ashbyhq.com/amplify/85e979f1-95fb-4db4-aecd-b14445d6b120",
@@ -2994,8 +3130,8 @@
    "salary_max": 95000,
    "salary_text": "$85K – $95K",
    "flags": [],
-   "requirements_and_duties": "About Amplify Amplify helps teachers bring delight and rigor to students every day. We have become a leader in K–12 literacy, biliteracy, math, and science by building inspiring teaching and learning experiences based on research. The Amplify Classroom platform combines curriculum, assessment, and supplemental learning into one coherent high-quality instructional system. A pioneer in education since 2000, Amplify has developed deep relationships in states and districts by partnering with educators to drive implementation quality and improved outcomes. Today, Amplify serves more than 18 million Job Description: We are seeking a detail-oriented, execution-focused operations professional to join our Training & Development Data & Operations team. This role develops and manages data and reporting for the Training team, maintains and improves training calendars across servicing teams, and leads the planning and execution for major Training initiatives, including annual contractor onboarding and recertification, Professional Learning Specialist onsites, and other cross-functional projects. Role Overview As a Manager, T&D Data & Special Projects within the Customer Experience department at Amplify, you'll spend part of your time digging into data - building reports, troubleshooting discrepancies, and making sure training calendars reflect what teams are actually planning. The rest of your time will focus on supporting the project management of major Training initiatives, from annual contractor onboarding and recertification to large-scale onsite trainings. Essential Responsibilities: Data & Operations (~50%) Day-to-Day Operations - Lead the design, creation, and continuous maintenance of separate, up-to-date training calendars for full-time and contractor teams, ensuring calendars are accessible to both T&D and servicing teams, and proactively identifying overlapping initiatives, capacity constraints, and periods of elevated risk. - Consistently implement quality control measures, including regular audits of training calendar entries, spot-checks of data inputs, and reviews of onboarding completion records, to maintain high standards across all operational systems and processes. Data Development, Management and Analysis - Data quality assurance — Establish and regularly execute procedures to ensure the accuracy, completeness, and integrity of all data. - Data development — Design, build, maintain, and improve data and reporting solutions that address the Training team's operational and business needs. - Data analysis and reporting — Develop and engage in data analysis routines to extract insights, identify trends, and support strategic decision-making across the team. Generate regular reports and dashboards and communicate key findings to stakeholders. - Database management — Oversee and directly execute database administration tasks, including inputting, updating, and troubleshooting data. - Continuous improvement — Stay current with industry trends, emerging technologies, and best practices in data management. Identify opportunities for process improvement and innovation to enhance data capabilities and drive operational efficiency. Operational Process Development & Improvement - Lead the design, documentation, and optimization of new processes that accelerate the T&D team's work, ensuring each effort directly targets high-priority inefficiencies, removes bottlenecks, and addresses the areas of greatest operational need. - Measure the impact …",
-   "description_chars": 10306
+   "requirements_and_duties": "About Amplify Amplify helps teachers bring delight and rigor to students every day. We have become a leader in K–12 literacy, biliteracy, math, and science by building inspiring teaching and learning experiences based on research. The Amplify Classroom platform combines curriculum, assessment, and supplemental learning into one coherent high-quality instructional system. A pioneer in education since 2000, Amplify has developed deep relationships in states and districts by partnering with educators to drive implementation quality and improved outcomes. Today, Amplify serves more than 18 million Job Description: We are seeking a detail-oriented, execution-focused operations professional to join our Training & Development Data & Operations team. This role develops and manages data and reporting for the Training team, maintains and improves training calendars across servicing teams, and leads the planning and execution for major Training initiatives, including annual contractor onboarding and recertification, Professional Learning Specialist onsites, and other cross-functional projects. Role Overview As a Manager, T&D Reporting & Special Projects within the Customer Experience department at Amplify, you'll spend part of your time digging into data - building reports, troubleshooting discrepancies, and making sure training calendars reflect what teams are actually planning. The rest of your time will focus on supporting the project management of major Training initiatives, from annual contractor onboarding and recertification to large-scale onsite trainings. Essential Responsibilities: Data & Operations (~50%) Day-to-Day Operations - Lead the design, creation, and continuous maintenance of separate, up-to-date training calendars for full-time and contractor teams, ensuring calendars are accessible to both T&D and servicing teams, and proactively identifying overlapping initiatives, capacity constraints, and periods of elevated risk. - Consistently implement quality control measures, including regular audits of training calendar entries, spot-checks of data inputs, and reviews of onboarding completion records, to maintain high standards across all operational systems and processes. Data Development, Management and Analysis - Data quality assurance — Establish and regularly execute procedures to ensure the accuracy, completeness, and integrity of all data. - Data development — Design, build, maintain, and improve data and reporting solutions that address the Training team's operational and business needs. - Data analysis and reporting — Develop and engage in data analysis routines to extract insights, identify trends, and support strategic decision-making across the team. Generate regular reports and dashboards and communicate key findings to stakeholders. - Database management — Oversee and directly execute database administration tasks, including inputting, updating, and troubleshooting data. - Continuous improvement — Stay current with industry trends, emerging technologies, and best practices in data management. Identify opportunities for process improvement and innovation to enhance data capabilities and drive operational efficiency. Operational Process Development & Improvement - Lead the design, documentation, and optimization of new processes that accelerate the T&D team's work, ensuring each effort directly targets high-priority inefficiencies, removes bottlenecks, and addresses the areas of greatest operational need. - Measure the …",
+   "description_chars": 10311
   },
   {
    "id": "c5530404b7ee",
@@ -3855,27 +3991,6 @@
    "description_chars": 3937
   },
   {
-   "id": "c1ec53fd2ddc",
-   "org": "1199SEIU Benefit and Pension Funds",
-   "category": "Discovered",
-   "tier": 3,
-   "source": "edtech.com",
-   "title": "Curriculum Development Specialist",
-   "location": "New York, NY",
-   "url": "https://www.edtech.com/jobs/curriculum-development-specialist-1912",
-   "posted": "2026-12-06",
-   "first_seen": "2026-12-07",
-   "first_seen_at": "2026-12-07T02:43:25+00:00",
-   "employment_type": "FULL_TIME",
-   "salary_min": 76600,
-   "salary_max": 95700,
-   "salary_text": "$76,600–$95,700",
-   "years_required": 3,
-   "flags": [],
-   "requirements_and_duties": "Curriculum Development Specialist Department TEF - Skills Enhancement, Occupational Training & Ciriculum Deveopment Location New York, NY Pay Range $76,600 - $95,700 Requisition #: 7554TEF # of openings: 1 Employment Type: Full time Position Status: Permanent Category: Qualifications · Bachelor’s degree in Adult Education, Curriculum Development, Instructional Design, Instructional Technologies, or related field. · Minimum four (4) years’ equivalent work-related experience required. · Excellent facilitation and presentation skills and at least three years’ experience in a similar position working with diverse adult learners. · Intermediate skill level in Office 365 including One Drive, SharePoint, Teams, Excel, and PowerPoint required. · Strong project management skills, including the ability to manage multiple projects and competing deadlines required.",
-   "description_chars": 3465
-  },
-  {
    "id": "f186186759d1",
    "org": "Catalyst Education",
    "category": "Discovered",
@@ -3985,10 +4100,10 @@
    "category": "Health",
    "tier": 2,
    "source": "workday",
-   "title": "Scientific Research Manager, Lowe Lab",
+   "title": "Scientific Editor/Scientific Research Manager",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Scientific-Research-Manager--Lowe-Lab_102923-1",
-   "posted": "2026-12-01",
+   "posted": "2026-12-10",
    "first_seen": "2026-12-05",
    "first_seen_at": "2026-12-05T14:23:16+00:00",
    "salary_min": 92700.0,
@@ -3996,7 +4111,7 @@
    "salary_text": "Helpful Links : Compensation Philosophy Benefits Pay Range: $92,700.00 - $148,400.00 FSLA Status: Exempt",
    "flags": [],
    "requirements_and_duties": "Schedule: Monday – Friday, 37.5 hours Location: Hybrid, primarily remote if desired Helpful Links : Compensation Philosophy Benefits Pay Range: $92,700.00 - $148,400.00 FSLA Status:",
-   "description_chars": 4073
+   "description_chars": 4082
   },
   {
    "id": "eaaa5a4e3665",
@@ -4226,30 +4341,6 @@
    "flags": [],
    "requirements_and_duties": "This position is located in the Department of Health & Human Services (HHS), Centers for Medicare & Medicaid Services (CMS), Center for Medicaid and CHIP Services (CMCS), Managed Care Group (MCG). As a Social Science Research Analyst, GS-0101-14, you will conduct complex social science research, quantitative and qualitative analyses and program evaluations to assess Medicaid managed care program performance, financial accountability, and potential vulnerabilities. Qualifications: ALL QUALIFICATION REQUIREMENTS MUST BE MET WITHIN 30 DAYS OF THE CLOSING DATE OF THIS ANNOUNCEMENT. Your resume (limited to no more than 2 pages) must include detailed information as it relates to the responsibilities and specialized experience for this position. Evidence of copying and pasting directly from the vacancy announcement without clearly documenting supplemental information to describe your experience will result in an ineligible rating. This will prevent you from being considered further. In order to qualify for the GS-14, you must meet the following: You must demonstrate in your resume at least one year (52 weeks) of qualifying specialized experience equivalent to the GS-13 grade level in the Federal government, obtained in either the private or public sector, to include: 1. Applying statistical, trend, or variance analysis to Medicaid managed care or comparable health care program data to identify gaps, unusual patterns, or potential program risks, AND 2. Analyzing Medicaid managed care data, such as claims, encounter, payment, rate-setting, audit, or operational data to identify program integrity vulnerabilities and assess compliance with federal requirements., AND 3. Translating analytical findings or results into documented recommendations, briefings, or reports that support program oversight, policy development, and decision-making. Experience refers to paid and unpaid experience, including volunteer work done through National Service programs (e.g., Peace Corps, AmeriCorps) and other organizations (e.g., professional, philanthropic, religious, spiritual, community, student, social). Volunteer work helps build critical competencies, knowledge, and skills, and can provide valuable training and experience that translates directly to paid employment. You will receive credit for all qualifying experience, including volunteer experience. Time-in-Grade: To be eligible, current Federal employees must have served at least 52 weeks (one year) at the next lower grade level from the position/grade level(s) to which they are applying.",
    "description_chars": 2561
-  },
-  {
-   "id": "fcac783255f9",
-   "org": "DHS Headquarters",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Supervisory Management and Program Analyst",
-   "location": "Springfield, Virginia",
-   "url": "https://www.usajobs.gov:443/job/895097100",
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-04",
-   "first_seen_at": "2026-12-04T11:04:38+00:00",
-   "employment_type": "",
-   "department": "Department of Homeland Security",
-   "salary_min": 169279.0,
-   "salary_max": 197200.0,
-   "salary_text": "$169279–$197200 Per Year",
-   "years_required": 1,
-   "flags": [
-    "DC area: check in-office days"
-   ],
-   "requirements_and_duties": "This position is located in the Department of Homeland Security (DHS), Office of Biometric Identity Management (OBIM). The primary purpose of this position is to direct the branch's execution of mission-critical biometric services across fingerprint, latent print, face, iris, and emerging biometric modalities. The position is responsible for ensuring continuous delivery of reliable, timely, accurate, and operationally biometric services. Qualifications: Specialized Experience: You qualify for the GS-15 grade level if you possess one (1) year of specialized experience, equivalent to the GS-14 grade level in the Federal government or equivalent private/public sector experience. For this position, specialized experience is defined as: Leading and supervising complex biometric identity-service operations, including biometric examination, biometric adjudication, identity resolution, data-quality, or related 24/7 mission-support functions. Analyzing biometric-system accuracy, matcher performance, data quality, operational trends, and service-level performance to identify risks and implement improvements. Managing a multidisciplinary Federal and contractor workforce through subordinate supervisors, including performance management, staffing, workload allocation, training, and continuity planning. Directing contracts, budgets, stakeholder coordination, and strategic initiatives supporting mission-critical biometric or identity-management programs. The SPF for this position is: Demonstrated experience leading enterprise biometric identity-service operations involving biometric examination, identity resolution, biometric accuracy analysis, or biometric-system performance management. All qualifications and eligibility requirements must be met by the closing date of the announcement. Note: Current or former Federal employees MUST submit a copy of their SF-50 Form which shows competitive service appointment (\"position occupied\" block 34 on the SF-50 should show a \"1\"), tenure group (block 24 should show a 1 or 2), grade, and salary. If you are applying for a higher grade, please provide the SF-50 Form which shows the length of time you have been in your current/highest grade (examples of appropriate SF-50s include promotions, With-in Grade/Range Increases, and SF-50s dated a year apart within the same grade/job). National Service Experience: Experience refers to paid and unpaid experience, including volunteer work done through National Service programs (e.g., Peace Corps, AmeriCorps) and other organizations (e.g., professional, philanthropic, religious, spiritual, community, student, social). Volunteer work helps build critical competencies, knowledge, and skills and can provide valuable training and experience that translates directly to paid employment. You will receive credit for all qualifying experience, including volunteer experience. If you are currently, or have been within the last 5 years, a political Schedule A, Schedule C, Non-career SES or Presidential Appointee employee in the Executive Branch, you must disclose this information to the Human Resources Office.",
-   "description_chars": 4705
   },
   {
    "id": "66c02f794656",
@@ -4514,7 +4605,7 @@
    "category": "Civic Tech",
    "tier": 2,
    "source": "greenhouse",
-   "title": "Policy Analytics Lead",
+   "title": "Policy Strategy & Analytics Lead",
    "location": "Remote, New York City, or Oakland",
    "remote": true,
    "url": "https://job-boards.greenhouse.io/recidiviz/jobs/4732059006",
@@ -4638,6 +4729,19 @@
    "url": "https://nychb.teacherssupportnetwork.com/guest/ShowVacancyDetails.do?vacancyId=26703"
   },
   {
+   "org": "NYC Public Schools Central Office",
+   "title": "District Planning Analyst, ODP - 27260",
+   "reason": "advanced degree required",
+   "detail": "PhD",
+   "url": "https://nychb.teacherssupportnetwork.com/guest/ShowVacancyDetails.do?vacancyId=27260"
+  },
+  {
+   "org": "NYC Public Schools Central Office",
+   "title": "School Budget Systems Financial Analyst, DFO - 27112",
+   "reason": "finance or sales title",
+   "url": "https://nychb.teacherssupportnetwork.com/guest/ShowVacancyDetails.do?vacancyId=27112"
+  },
+  {
    "org": "Abt Global",
    "title": "Business Systems Analyst 4",
    "reason": "5+ years required",
@@ -4684,6 +4788,12 @@
    "reason": "5+ years required",
    "detail": "8 years",
    "url": "https://cuny.jobs/01828D5C5DB345ADAD73D615188B62DE25"
+  },
+  {
+   "org": "Center for Justice Innovation",
+   "title": "Youth Impact Manager",
+   "reason": "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken",
+   "url": "https://innovatingjustice.applytojob.com/apply/sNdXE5wBNh/Youth-Impact-Manager"
   },
   {
    "org": "Curriculum Associates",
@@ -4811,6 +4921,27 @@
    "url": "https://jobs.ashbyhq.com/headway/75017946-1062-40fb-a78f-9e1edf5424a7"
   },
   {
+   "org": "ICF",
+   "title": "Senior Data Scientist",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Bethesda-MD/Senior-Data-Scientist_R2603971"
+  },
+  {
+   "org": "ICF",
+   "title": "Senior SAS Programmer/Data Manager (Remote)",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Senior-SAS-Programmer-Data-Manager--Remote-_R2604015-1"
+  },
+  {
+   "org": "ICF",
+   "title": "Senior Workforce Research and Program Support Specialist ON-CALL PART-TIME (REMOTE ROLE)",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Senior-Workforce-Research-and-Program-Support-Specialist-ON-CALL-PART-TIME--REMOTE-ROLE-_R2603984"
+  },
+  {
    "org": "Memorial Sloan Kettering Cancer Center",
    "title": "Analyst, Investment Strategy",
    "reason": "finance or sales title",
@@ -4855,6 +4986,13 @@
    "title": "Position Title Investment Analyst",
    "reason": "finance or sales title",
    "url": "https://uscareers-nyu.icims.com/jobs/18239/investment-analyst/job"
+  },
+  {
+   "org": "Northwell Health",
+   "title": "Lead Data Engineer - Hybrid Onsite 2 days/week",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/202696"
   },
   {
    "org": "Pearson",
@@ -5179,16 +5317,10 @@
    "url": "https://www.usajobs.gov:443/job/895183500"
   },
   {
-   "org": "Internal Revenue Service",
-   "title": "Internal Revenue Agent (Sr Program Analyst)",
-   "reason": "finance or sales title",
-   "url": "https://www.usajobs.gov:443/job/895372500"
-  },
-  {
-   "org": "Internal Revenue Service",
-   "title": "Revenue Officer (Senior Program Analyst)",
-   "reason": "finance or sales title",
-   "url": "https://www.usajobs.gov:443/job/895467500"
+   "org": "Missile Defense Agency",
+   "title": "Budget Analyst",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/896177200"
   },
   {
    "org": "National Reconnaissance Office",

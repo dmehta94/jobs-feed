@@ -24,6 +24,11 @@
     "first_seen_at": "2026-12-03T02:43:29+00:00",
     "last_seen": "2026-12-10"
   },
+  "https://ag.ny.gov/sites/default/files/2026-12/exec_nyc_brc_6469-web.pdf": {
+    "first_seen": "2026-12-10",
+    "first_seen_at": "2026-12-10T20:54:02+00:00",
+    "last_seen": "2026-12-10"
+  },
   "https://apply.workable.com/panorama-education/j/CB3A9C7F24/": {
     "first_seen": "2026-10-26",
     "first_seen_at": "2026-10-26T00:00:00+00:00",
@@ -126,7 +131,7 @@
   "https://brown.wd5.myworkdayjobs.com/staff-careers-brown/job/RT---Massachusetts/Research-Assistant_REQ212010": {
     "first_seen": "2026-11-09",
     "first_seen_at": "2026-11-09T00:00:00+00:00",
-    "last_seen": "2026-11-28"
+    "last_seen": "2026-12-10"
   },
   "https://careers-brookings.icims.com/jobs/3892/senior-research-assistant%2c-the-hamilton-project-%28job-id%3a-2026-3892%29/job": {
     "first_seen": "2026-10-21",
@@ -3085,6 +3090,11 @@
     "first_seen_at": "2026-11-26T17:48:06+00:00",
     "last_seen": "2026-11-27"
   },
+  "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/194411": {
+    "first_seen": "2026-12-10",
+    "first_seen_at": "2026-12-10T20:54:02+00:00",
+    "last_seen": "2026-12-10"
+  },
   "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/195307": {
     "first_seen": "2026-11-23",
     "last_seen": "2026-11-23"
@@ -3149,6 +3159,11 @@
     "first_seen": "2026-11-09",
     "last_seen": "2026-11-09"
   },
+  "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/202696": {
+    "first_seen": "2026-12-10",
+    "first_seen_at": "2026-12-10T20:54:02+00:00",
+    "last_seen": "2026-12-10"
+  },
   "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/202783": {
     "first_seen": "2026-12-01",
     "first_seen_at": "2026-12-01T23:54:23+00:00",
@@ -3157,6 +3172,11 @@
   "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/203083": {
     "first_seen": "2026-11-09",
     "first_seen_at": "2026-11-09T00:00:00+00:00",
+    "last_seen": "2026-12-10"
+  },
+  "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/203200": {
+    "first_seen": "2026-12-10",
+    "first_seen_at": "2026-12-10T20:54:02+00:00",
     "last_seen": "2026-12-10"
   },
   "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/203370": {
@@ -3186,6 +3206,11 @@
   "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/204259": {
     "first_seen": "2026-11-23",
     "last_seen": "2026-11-23"
+  },
+  "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/204269": {
+    "first_seen": "2026-12-10",
+    "first_seen_at": "2026-12-10T20:54:02+00:00",
+    "last_seen": "2026-12-10"
   },
   "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/204536": {
     "first_seen": "2026-11-23",
@@ -3398,6 +3423,11 @@
     "first_seen_at": "2026-11-27T04:17:54+00:00",
     "last_seen": "2026-12-10"
   },
+  "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Alexandria-VA/Manager--Research-and-Development--SETA-1-_R2600587": {
+    "first_seen": "2026-12-10",
+    "first_seen_at": "2026-12-10T20:54:02+00:00",
+    "last_seen": "2026-12-10"
+  },
   "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Alexandria-VA/Project-Analyst---SETA-1----Hybrid-Work-Schedule--Future-Need-_R2602397": {
     "first_seen": "2026-11-09",
     "first_seen_at": "2026-11-09T00:00:00+00:00",
@@ -3411,12 +3441,17 @@
   "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Bethesda-MD/OCIO-Analyst_R2603912": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T04:17:54+00:00",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-10"
   },
   "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Bethesda-MD/OCIO-Senior-Analyst_R2603915": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T04:17:54+00:00",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-10"
+  },
+  "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Bethesda-MD/Senior-Data-Scientist_R2603971": {
+    "first_seen": "2026-12-10",
+    "first_seen_at": "2026-12-10T20:54:02+00:00",
+    "last_seen": "2026-12-10"
   },
   "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Nationwide-Remote-Office-US99/Public-Health-Data-Analyst_R2603699": {
     "first_seen": "2026-10-30",
@@ -3425,6 +3460,11 @@
   "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Nationwide-Remote-Office-US99/Senior-Research-Analyst---REMOTE_R2602977": {
     "first_seen": "2026-10-21",
     "last_seen": "2026-11-02"
+  },
+  "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/AI-Delivery-Lead---Scrum-Master---Business-Analyst--Remote_R2603905-1": {
+    "first_seen": "2026-12-10",
+    "first_seen_at": "2026-12-10T20:54:02+00:00",
+    "last_seen": "2026-12-10"
   },
   "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Application-Support-Analyst--AOS-Application-Services--HYBRID-_R2603351": {
     "first_seen": "2026-11-09",
@@ -3441,12 +3481,12 @@
   "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Cloud-Data-Migration-Specialist--Remote_R2603455": {
     "first_seen": "2026-10-21",
     "first_seen_at": "2026-10-21T00:00:00+00:00",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-10"
   },
   "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Data-Analyst_R2603404": {
     "first_seen": "2026-10-22",
     "first_seen_at": "2026-10-22T00:00:00+00:00",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-10"
   },
   "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Data-Engineer--Python----Remote-USA_R2603475": {
     "first_seen": "2026-10-26",
@@ -3456,17 +3496,17 @@
   "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Data-Engineer--Remote_R2603056": {
     "first_seen": "2026-11-09",
     "first_seen_at": "2026-11-09T00:00:00+00:00",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-10"
   },
   "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Data-Engineer_R2603342": {
     "first_seen": "2026-11-09",
     "first_seen_at": "2026-11-09T00:00:00+00:00",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-10"
   },
   "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Data-Quality-Analyst_R2603403": {
     "first_seen": "2026-10-22",
     "first_seen_at": "2026-10-22T00:00:00+00:00",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-10"
   },
   "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Data-Scientist---Remote-USA_R2603453": {
     "first_seen": "2026-10-22",
@@ -3476,7 +3516,7 @@
   "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Energy-Consultant-for-Interconnection_R2602930": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T04:17:54+00:00",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-10"
   },
   "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Enterprise-Data---AI-Lead---Remote_R2603360": {
     "first_seen": "2026-10-21",
@@ -3494,32 +3534,37 @@
   "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Logistics-Analyst_R2603663": {
     "first_seen": "2026-11-09",
     "first_seen_at": "2026-11-09T00:00:00+00:00",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-10"
   },
   "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Maximo-Functional-Support-Analyst--Remote_R2603804": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T04:17:54+00:00",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-10"
   },
   "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/On-Call-Research-Associate_R2602075": {
     "first_seen": "2026-11-09",
     "first_seen_at": "2026-11-09T00:00:00+00:00",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-10"
   },
   "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Quality-Assurance-Analyst--Remote---US-_R2603762": {
     "first_seen": "2026-11-09",
     "first_seen_at": "2026-11-09T00:00:00+00:00",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-10"
   },
   "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Quality-Assurance-Analyst_R2603796": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T04:17:54+00:00",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-10"
+  },
+  "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Salesforce-Business-Analyst--Housing-and-Community-Development--REMOTE-ROLE-_R2603985-1": {
+    "first_seen": "2026-12-10",
+    "first_seen_at": "2026-12-10T20:54:02+00:00",
+    "last_seen": "2026-12-10"
   },
   "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Salesforce-Business-Analyst_R2603899": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T04:17:54+00:00",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-10"
   },
   "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Salesforce-Quality-Assurance-Analyst_R2603284": {
     "first_seen": "2026-11-09",
@@ -3528,22 +3573,27 @@
   "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Seasonal-Associate--Public-Policy--Reston--VA-or-Remote-_R2603046": {
     "first_seen": "2026-10-21",
     "first_seen_at": "2026-10-21T00:00:00+00:00",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-10"
   },
   "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Senior-Business-Analyst--IT_R2603625": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T04:17:54+00:00",
     "last_seen": "2026-11-27"
   },
+  "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Senior-Data-Engineer---Remote--USA-_R2604053": {
+    "first_seen": "2026-12-10",
+    "first_seen_at": "2026-12-10T20:54:02+00:00",
+    "last_seen": "2026-12-10"
+  },
   "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Senior-Data-Engineer--Clearance-Required----Remote-US_R2603746-1": {
     "first_seen": "2026-11-09",
     "first_seen_at": "2026-11-09T00:00:00+00:00",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-10"
   },
   "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Senior-Data-Scientist--Remote_R2603958": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T04:17:54+00:00",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-10"
   },
   "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Senior-Environmental-Engineer--REMOTE-ROLE-_R2602557": {
     "first_seen": "2026-10-21",
@@ -3556,12 +3606,22 @@
   "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Senior-Quantitative---Qualitative-Researcher--Remote_R2603957": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T04:17:54+00:00",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-10"
+  },
+  "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Senior-SAS-Programmer-Data-Manager--Remote-_R2604015-1": {
+    "first_seen": "2026-12-10",
+    "first_seen_at": "2026-12-10T20:54:02+00:00",
+    "last_seen": "2026-12-10"
+  },
+  "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Senior-Workforce-Research-and-Program-Support-Specialist-ON-CALL-PART-TIME--REMOTE-ROLE-_R2603984": {
+    "first_seen": "2026-12-10",
+    "first_seen_at": "2026-12-10T20:54:02+00:00",
+    "last_seen": "2026-12-10"
   },
   "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Support-Scientist_R2603512": {
     "first_seen": "2026-11-09",
     "first_seen_at": "2026-11-09T00:00:00+00:00",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-10"
   },
   "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Survey-Manager--Survey-Research-Science-and-Operations--Remote-_R2603192": {
     "first_seen": "2026-10-21",
@@ -3570,17 +3630,17 @@
   "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Survey-Manager--Survey-Research-Science-and-Operations--Remote-_R2603775-1": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T04:17:54+00:00",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-10"
   },
   "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Survey-Team-Lead_R2603863": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T04:17:54+00:00",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-10"
   },
   "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/UX-Researcher_R2603464-1": {
     "first_seen": "2026-10-22",
     "first_seen_at": "2026-10-22T00:00:00+00:00",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-10"
   },
   "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/XMLNAME-2027-Summer-Intern--Data-Analytics--Reston--VA-or-Remote-_R2603382-1": {
     "first_seen": "2026-10-21",
@@ -3597,22 +3657,22 @@
   "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Rockville-MD/Global-Senior-Data-Processing-Specialist_R2603760": {
     "first_seen": "2026-11-09",
     "first_seen_at": "2026-11-09T00:00:00+00:00",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-10"
   },
   "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Rockville-MD/Global-Survey-Manager_R2603758": {
     "first_seen": "2026-11-09",
     "first_seen_at": "2026-11-09T00:00:00+00:00",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-10"
   },
   "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/San-Juan-PR/Business-Analyst--Remote---Puerto-Rico-_R2603358": {
     "first_seen": "2026-10-21",
     "first_seen_at": "2026-10-21T00:00:00+00:00",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-10"
   },
   "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Washington-DC/Head-Start-Senior-Project-Analyst---On-Site-DCRemote_R2603944": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T04:17:54+00:00",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-10"
   },
   "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Washington-DC/Junior-International-Labor-Analyst--On-site--DC-_R2603618": {
     "first_seen": "2026-11-09",
@@ -3622,7 +3682,7 @@
   "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Washington-DC/Marketing-Research-Manager--Top-Secret-cleared-_R2601400": {
     "first_seen": "2026-11-09",
     "first_seen_at": "2026-11-09T00:00:00+00:00",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-10"
   },
   "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Washington-DC/Marketing-and-Communications-Data-Analyst--Top-Secret-cleared-_R2601401": {
     "first_seen": "2026-11-09",
@@ -3637,6 +3697,11 @@
     "first_seen": "2026-10-21",
     "first_seen_at": "2026-10-21T00:00:00+00:00",
     "last_seen": "2026-12-09"
+  },
+  "https://innovatingjustice.applytojob.com/apply/sNdXE5wBNh/Youth-Impact-Manager": {
+    "first_seen": "2026-12-10",
+    "first_seen_at": "2026-12-10T20:54:02+00:00",
+    "last_seen": "2026-12-10"
   },
   "https://job-boards.greenhouse.io/aclu/jobs/8941758002": {
     "first_seen": "2026-12-07",
@@ -5079,9 +5144,19 @@
     "first_seen_at": "2026-12-07T17:00:28+00:00",
     "last_seen": "2026-12-10"
   },
+  "https://nychb.teacherssupportnetwork.com/guest/ShowVacancyDetails.do?vacancyId=27260": {
+    "first_seen": "2026-12-10",
+    "first_seen_at": "2026-12-10T20:54:02+00:00",
+    "last_seen": "2026-12-10"
+  },
   "https://nychb.teacherssupportnetwork.com/guest/ShowVacancyDetails.do?vacancyId=27414": {
     "first_seen": "2026-12-07",
     "first_seen_at": "2026-12-07T17:00:28+00:00",
+    "last_seen": "2026-12-10"
+  },
+  "https://nychb.teacherssupportnetwork.com/guest/ShowVacancyDetails.do?vacancyId=27426": {
+    "first_seen": "2026-12-10",
+    "first_seen_at": "2026-12-10T20:54:02+00:00",
     "last_seen": "2026-12-10"
   },
   "https://nyp.wd1.myworkdayjobs.com/nypcareers/job/NYPBrooklyn-Methodist-Hospital/Analyst-Implant-Inventory---Procedural-Area-Supply-Chain---Evening-Shift-Including-Flexibility-to-Cover-Weekends-And-Holidays-On-An-As-Needed-Basis_00889541": {
@@ -8818,6 +8893,26 @@
   "https://www.usajobs.gov:443/job/896014500": {
     "first_seen": "2026-12-10",
     "first_seen_at": "2026-12-10T02:43:30+00:00",
+    "last_seen": "2026-12-10"
+  },
+  "https://www.usajobs.gov:443/job/896090100": {
+    "first_seen": "2026-12-10",
+    "first_seen_at": "2026-12-10T20:54:02+00:00",
+    "last_seen": "2026-12-10"
+  },
+  "https://www.usajobs.gov:443/job/896110900": {
+    "first_seen": "2026-12-10",
+    "first_seen_at": "2026-12-10T20:54:02+00:00",
+    "last_seen": "2026-12-10"
+  },
+  "https://www.usajobs.gov:443/job/896113800": {
+    "first_seen": "2026-12-10",
+    "first_seen_at": "2026-12-10T20:54:02+00:00",
+    "last_seen": "2026-12-10"
+  },
+  "https://www.usajobs.gov:443/job/896177200": {
+    "first_seen": "2026-12-10",
+    "first_seen_at": "2026-12-10T20:54:02+00:00",
     "last_seen": "2026-12-10"
   }
 }
