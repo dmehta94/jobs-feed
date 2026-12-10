@@ -15,10 +15,6 @@
     "platform": "workable",
     "token": "stronger-consulting"
   },
-  "Advocates for Children of NY": {
-    "platform": "greenhouse",
-    "token": "advocatesforchildrenofnewyork"
-  },
   "American Institutes for Research": {
     "platform": "greenhouse",
     "token": "americaninstitutesforresearch"
@@ -346,6 +342,10 @@
   "Research for Action": {
     "platform": "adp",
     "token": "672697df-5c45-42d2-9198-e958445cada6"
+  },
+  "Reuters": {
+    "platform": "workday",
+    "token": "thomsonreuters.wd5.myworkdayjobs.com|thomsonreuters|External_Career_Site"
   },
   "Robin Hood": {
     "platform": "adp",

@@ -1,24 +1,238 @@
 {
- "generated_at": "2026-12-09T19:08:09+00:00",
- "screened_at": "2026-12-09T19:08:19+00:00",
- "window_start": "2026-12-02T19:08:19+00:00",
+ "generated_at": "2026-12-10T02:52:41+00:00",
+ "screened_at": "2026-12-10T02:52:48+00:00",
+ "window_start": "2026-12-03T02:52:48+00:00",
  "sources_ok": 116,
  "sources_total": 187,
- "candidate_count": 198,
+ "candidate_count": 199,
  "teaching_lead_count": 0,
- "dropped_count": 122,
+ "dropped_count": 112,
  "dropped_by_reason": {
-  "5+ years required": 49,
+  "5+ years required": 43,
   "policing, corrections, intelligence, or military employer or role": 25,
   "advanced degree required": 21,
-  "finance or sales title": 15,
+  "finance or sales title": 11,
   "pay below the $60K floor": 6,
   "Thomson Reuters role outside Reuters News": 2,
   "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken": 2,
-  "frontier AI or big-tech AI employer": 1,
-  "defense contractor": 1
+  "defense contractor": 1,
+  "frontier AI or big-tech AI employer": 1
  },
  "candidates": [
+  {
+   "id": "4f42221c3835",
+   "org": "Abt Global",
+   "category": "Research & Policy",
+   "tier": 2,
+   "source": "oracle",
+   "title": "Data Engineer 3",
+   "location": "United States",
+   "remote": true,
+   "url": "https://egpy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/JoinAbt/job/107420",
+   "posted": "2026-12-09",
+   "first_seen": "2026-12-10",
+   "first_seen_at": "2026-12-10T02:43:30+00:00",
+   "salary_min": 96000.0,
+   "salary_max": 109000.0,
+   "salary_text": "rs an anticipated annual base salary range of approximately $96,000 to $109,000 and may vary by ten",
+   "years_required": 3,
+   "flags": [],
+   "requirements_and_duties": "The Opportunity The Data Engineer III will design, develop, maintain, and validate scalable data pipelines, database structures, and integration workflows supporting enterprise data migration, modernization, and analytics initiatives for the Department of Veterans Affairs (VA). This role will support the extraction, transformation, validation, and integration of data across legacy and modernized systems to ensure reliable, accurate, and secure data operations. This position will work within an AI-enabled environment utilizing Driftless, an AI-powered platform that leverages autonomous agents t citizens or lawful permanent residents and be able to obtain and maintain the required Department of Veterans Affairs (VA) Public Trust eligibility. This position offers an anticipated annual base salary range of approximately $96,000 to $109,000 and may vary by ten percent depending on candidate geographic location. Salary offers are made based on internal equity and market analysis.",
+   "description_chars": 5387
+  },
+  {
+   "id": "333f82fa077d",
+   "org": "Abt Global",
+   "category": "Research & Policy",
+   "tier": 2,
+   "source": "oracle",
+   "title": "Data Migration Lead",
+   "location": "United States",
+   "remote": true,
+   "url": "https://egpy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/JoinAbt/job/107423",
+   "posted": "2026-12-09",
+   "first_seen": "2026-12-10",
+   "first_seen_at": "2026-12-10T02:43:30+00:00",
+   "salary_min": 96000.0,
+   "salary_max": 119000.0,
+   "salary_text": "rs an anticipated annual base salary range of approximately $96,000 to $119,000 and may vary by ten",
+   "years_required": 3,
+   "flags": [],
+   "requirements_and_duties": "The Opportunity The Data Migration Lead will provide senior-level technical leadership in data architecture, migration strategy, and enterprise data integration supporting the Department of Veterans Affairs (VA). This role will lead the design, planning, and oversight of data migration solutions supporting the transition of legacy enterprise applications into modernized VA systems, ensuring data integrity, security, interoperability, and alignment with enterprise architecture standards. This position will work within an AI-enabled environment utilizing Driftless, an AI-powered platform that le This position offers an anticipated annual base salary range of approximately $96,000 to $119,000 and may vary by ten percent depending on candidate geographic location. Salary offers are made based on internal equity and market analysis.",
+   "description_chars": 6718
+  },
+  {
+   "id": "c9d2492b38d0",
+   "org": "Abt Global",
+   "category": "Research & Policy",
+   "tier": 2,
+   "source": "oracle",
+   "title": "Functional Specification Analyst 3",
+   "location": "United States",
+   "remote": true,
+   "url": "https://egpy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/JoinAbt/job/107425",
+   "posted": "2026-12-09",
+   "first_seen": "2026-12-10",
+   "first_seen_at": "2026-12-10T02:43:30+00:00",
+   "salary_min": 73000.0,
+   "salary_max": 95000.0,
+   "salary_text": "rs an anticipated annual base salary range of approximately $73,000 to $95,000 and may vary by ten",
+   "years_required": 3,
+   "flags": [],
+   "requirements_and_duties": "The Opportunity The Functional Specification Analyst III will develop and validate detailed functional specifications for enterprise application modernization and system integration initiatives supporting the Department of Veterans Affairs (VA). This role translates business requirements into system functionality, workflows, and acceptance criteria that meet business, operational, and technical objectives. You will work in an AI-enabled development environment using Driftless, an AI-powered platform where autonomous agents accelerate requirements analysis, specification development, and softwa citizen or lawful permanent resident able to complete the VA background investigation and badging process Preferred Qualifications Experience supporting the Department of Veterans Affairs or other federal government IT modernization programs Existing Department of Veterans Affairs (VA) Public Trust preferred What We Offer We foster an environment where you can Thrive Your Way. This position offers an anticipated annual base salary range of approximately $73,000 to $95,000 and may vary by ten percent depending on candidate geographic location. Salary offers are made based on internal equity and market analysis.",
+   "description_chars": 4954
+  },
+  {
+   "id": "9c030e20ac09",
+   "org": "Anthropic",
+   "category": "AI & Tech",
+   "tier": 2,
+   "source": "greenhouse",
+   "title": "Safeguards Enforcement Analyst, Conventional Weapons",
+   "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503554008",
+   "posted": "2026-12-09",
+   "first_seen": "2026-12-10",
+   "first_seen_at": "2026-12-10T02:43:30+00:00",
+   "department": "Safeguards (Trust & Safety)",
+   "salary_min": 245000.0,
+   "salary_max": 285000.0,
+   "salary_text": "target and annual base salary for the role. Annual Salary: $245,000 — $285,000 USD Logistics Minim",
+   "flags": [],
+   "requirements_and_duties": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role As a Safeguards Enforcement Analyst focused on Conventional Weapons, your work spans detecting and mitigating attempts to misuse Anthropic's AI systems to facilitate real-world harm, specifically utilizing conventional weapons and dangerous techno For sales roles, the range provided is the role’s On Target Earnings (\"OTE\") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role. Annual Salary: $245,000 — $285,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training, and/or experience Required field of study: A field relevant to the role as demonstrated through coursework, training, or professional experience Minimum years of experience: Years of experience required will correlate with the internal job level requirements for the position Location-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.",
+   "description_chars": 8711
+  },
+  {
+   "id": "5276a918ba74",
+   "org": "Newsela",
+   "category": "Education",
+   "tier": 2,
+   "source": "greenhouse",
+   "title": "Senior FP&A Analyst, GTM (Remote, US)",
+   "location": "Remote - US",
+   "remote": true,
+   "url": "https://job-boards.greenhouse.io/newsela/jobs/8463782",
+   "posted": "2026-12-09",
+   "first_seen": "2026-12-10",
+   "first_seen_at": "2026-12-10T02:43:30+00:00",
+   "department": "FP&A",
+   "salary_min": 82600.0,
+   "salary_max": 105000.0,
+   "salary_text": "centive stock options and benefits. Base Compensation Range $82,600 — $105,000 USD",
+   "years_required": 4,
+   "flags": [],
+   "requirements_and_duties": "What You'll Do: Own budgeting, forecasting and variance analysis for Sales, Marketing and services expenses (Customer Success, Professional Development, Support, Onboarding and Operations), including headcount, the commission model and accruals, and run the expense reviews with budget owners yourself. Build and maintain the unit cost and gross margin model for our Core curriculum business, track vendor costs against budget, and support pricing and inventory decisions. Partner with leaders on our eCommerce business, with a focus on new bookings, expansion and gross revenue retention (GRR): forecast each, explain what drives it, and flag risks early. Help prepare the board deck, contributing forecast, expense, ecommerce and printing margin content and the commentary behind the numbers. Support business reviews with analysis, KPI reporting and dashboards where needed. What You'll Be Doing: Own budgeting, forecasting, and variance analysis for Sales, Marketing and services expenses (Customer Success, Professional Development, Support, Onboarding and Operations), including headcount, the commission model and accruals, and run the expense reviews with budget owners yourself. Build and maintain the unit cost and gross margin model for our Core curriculum business, track vendor costs against budget, and support pricing and inventory decisions. Partner with leaders on our eCommerce business, with a focus on new bookings, expansion and gross revenue retention (GRR): forecast each, explain what drives it, and flag risks early. Help prepare the board deck, contributing forecast, expense, ecommerce and printing margin content and the commentary behind the numbers. Support business reviews with analysis, KPI reporting, and dashboards where needed. About You: You have 4-7 years of FP&A experience, including owning expense budgets and forecasts end to end and running the reviews with budget owners yourself, preferably supporting Sales organizations in a B2B SaaS or subscription environment. Experience with unit costing is a plus. You have built forecasts, bookings and revenue bridges, and retention (GRR) analysis, and you understand budgeting, close and accruals You have managed a Sales or go-to-market P&L, and you have experience with capacity or headcount modeling You have built cost or margin models, ideally for physical products, fulfillment or print (education publishing experience is a plus) You have advanced Excel skills and technical depth with Adaptive, Tableau and Salesforce; SQL is a plus. You are curious about AI and/or have used tools like Claude and Gemini to speed up analysis, commentary and everyday workflows. You are analytical by nature and approach analysis with curiosity: you connect the dots, question assumptions, and flag risks and opportunities before they surface You are detail-oriented, a strong communicator, and able to explain finance to non-finance partners All offers of employment are contingent upon the successful completion of a background check as part of our pre-employment process. Work From Home: We are a fully remote company. We provide a monthly tech stipend to support your WFH needs! #LI-Remote Final compensation will be determined based on the candidate’s individual skills, qualifications, and experience. Base Compensation Range $82,600 — $105,000 USD",
+   "description_chars": 5884
+  },
+  {
+   "id": "786982fa9567",
+   "org": "The University of Arizona",
+   "category": "Higher Ed",
+   "tier": 2,
+   "source": "csod",
+   "title": "Postdoctoral Research Associate I (Experimental Particle Physics) (College of Science)",
+   "location": "",
+   "url": "https://arizona.csod.com/ux/ats/careersite/4/home/requisition/28017?c=arizona",
+   "posted": "2026-12-09",
+   "first_seen": "2026-12-10",
+   "first_seen_at": "2026-12-10T02:43:30+00:00",
+   "flags": [
+    "pay not listed",
+    "worksite not stated"
+   ],
+   "requirements_and_duties": "Assume a leading role in the UA physics program pursuing Exotic physics on ATLAS. Contribute to ongoing HL-LHC upgrade activities of common interest. Develop a small program to contribute to ATLAS performance or operations activities. Significant expertise in jet physics exists at UA. Develop and implement research initiatives, collaborations, publications, and/or conference talks as needed and relevant to research agendas. Collaborate with faculty and scholars in support of a welcoming and positive academic environment (including organizing collaborative meetings and mentoring graduate and un",
+   "description_chars": 782
+  },
+  {
+   "id": "4fda9f081425",
+   "org": "Bureau of Land Management",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Management and Program Analyst (Audit)",
+   "location": "Location Negotiable After Selection",
+   "url": "https://www.usajobs.gov:443/job/896014500",
+   "posted": "2026-12-09",
+   "first_seen": "2026-12-10",
+   "first_seen_at": "2026-12-10T02:43:30+00:00",
+   "employment_type": "",
+   "department": "Department of the Interior",
+   "salary_min": 106437.0,
+   "salary_max": 138370.0,
+   "salary_text": "$106437–$138370 Per Year",
+   "years_required": 1,
+   "flags": [
+    "location outside NYC and DC with no remote statement found; check it"
+   ],
+   "requirements_and_duties": "Location may be negotiable and must be report to work at a BLM office. This position serves as a Management and Program Analyst in a Bureau of Land Management (BLM) office, typically at a national level. Work assignments have national, BLM-wide scope, are unique and unprecedented, and require performance of many forms of management and/or program analysis, including organizational study, communications analysis, and project implementation. Qualifications: All qualifications must be met by the closing date of this announcement - 12/23/2026-unless otherwise stated in this vacancy announcement. Competitive candidates must also meet Time-in-Grade requirements as defined in 5 CFR 300, Subpart F. For current Federal employees, if hours worked per week are not included on your resume, you must submit a non-award SF-50 as part of your application to be used to validate your work schedule and determine the amount of specialized experience that you will be granted. An award SF-50 will not be acceptable documentation for which to consider your amount of qualifying experience. For periods of time that reflect military service, the DD-214 or Statement of Service is sufficient to meet the work schedule requirement as the service dates will be reflected. For all other applicants who are not current federal employees, your resume must state either \"full-time\" (or \"40 hours a week\") or \"part-time\" with the number of hours worked per week to ensure proper crediting of specialized experience. Minimum Qualification Requirements: To qualify for this position, you must meet the following minimum qualifications Specialized Experience: To qualify for this position at the GS-13 grade level: one (1) year of specialized experience equivalent to the GS-13. Examples of specialized experience may include: tracking and closing audit findings, including management responses and follow-up actions; understanding of federal audit authorities (e.g., GAO Act, Inspector General Act, OMB Circulars) and agency-specific audit follow-up policies; managing sensitive information and maintaining confidentiality; technical and executive-level communication to explain audit results, recommendations, and implementation plans; and negotiation and conflict resolution. Volunteer Experience: Experience refers to paid and unpaid experience, including volunteer work done through National Service programs (e.g., Peace Corps, AmeriCorps) and other organizations (e.g., professional; philanthropic; religious; spiritual; community, student, social). Volunteer work helps build critical competencies, knowledge, and skills and can provide valuable training and experience that translates directly to paid employment. You will receive credit for all qualifying experience, including volunteer experience. Applicants must meet both eligibility and qualification requirements for the position of interest by the closing date of the announcement. Federal employees in the competitive service are also subject to the Time-In-Grade requirement in accordance with 5 CFR 300.604. If you are a current Federal employee in the General Schedule (GS) pay plan and applying for a promotion opportunity, you must have completed a minimum of 52 weeks at the next lower grade level.",
+   "description_chars": 3252
+  },
+  {
+   "id": "c5e4da5415d8",
+   "org": "Helen Keller Services (HKS)",
+   "category": "Discovered",
+   "tier": 3,
+   "source": "edtech.com",
+   "title": "Curriculum Content Specialist",
+   "location": "Remote",
+   "remote": true,
+   "url": "https://www.edtech.com/jobs/curriculum-content-specialist-31510",
+   "posted": "2026-12-09",
+   "first_seen": "2026-12-10",
+   "first_seen_at": "2026-12-10T02:43:30+00:00",
+   "employment_type": "FULL_TIME",
+   "salary_min": 65000,
+   "salary_max": 75000,
+   "salary_text": "$65,000–$75,000",
+   "years_required": 3,
+   "flags": [
+    "pay tops out below $80K: bridge track only"
+   ],
+   "requirements_and_duties": "Curriculum Content Specialist Other Full-Time Professional REMOTE, REMOTE, US Salary Range: $65,000.00 To $75,000.00 Annually Are you ready to make a difference in your community? Do YOU want to work on a team that is committed to empowering individuals? At Helen Keller Services, our employees work in an environment that is more than just a workplace, it’s a community. Since 1967, Helen Keller National Center (HKNC) has been committed to improving the lives of individuals who are DeafBlind or have a combined hearing and vision loss. HKNC is dedicated to working with each person to achieve thei We currently have an exciting career opportunity available to join the HKNC team as a full-time Curriculum Content Specialist supporting our NEXUS Program. This is a time- limited position expected to be active for at least one year. Pay Rate: $65-75k annually ESSENTIAL DUTIES AND RESPONSIBILITIES Research, design, and build training programs and instructional resources related to indicated needs of professionals to build their capacity to work with and for DeafBlind individuals. EDUCATION and/or EXPERIENCE Master's degree in Rehabilitation Teaching, Adult Learning or Special Education - preferably of the Deaf, blind or DeafBlind - or related degree. At least 3 years’ experience providing professional development in-person and through distance learning, especially with Learning Management Systems; developing curricula and providing training or mentoring to other professionals. CERTIFICATES, LICENSES, REGISTRATIONS Teaching degree preferred.",
+   "description_chars": 5607
+  },
+  {
+   "id": "5a2bd058d861",
+   "org": "Southern New Hampshire University",
+   "category": "Discovered",
+   "tier": 3,
+   "source": "edtech.com",
+   "title": "Data Scientist",
+   "location": "Remote",
+   "remote": true,
+   "url": "https://www.edtech.com/jobs/data-scientist-35337",
+   "posted": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "first_seen_at": "2026-12-10T02:43:30+00:00",
+   "employment_type": "FULL_TIME",
+   "salary_min": 88130,
+   "salary_max": 141036,
+   "salary_text": "$88,130–$141,036",
+   "years_required": 2,
+   "flags": [],
+   "requirements_and_duties": "Southern New Hampshire University is a team of innovators. World changers. Individuals who believe in progress with purpose. Since 1932, our people-centered strategy has defined us — and helped us grow a team that now serves over 180,000 learners worldwide. Our mission to transform lives is made possible by talented people who bring diverse industry experience, backgrounds and skills to the university. And today, we're ready to expand our reach. All we need is you. Make an impact — from near or far At SNHU, you'll have the option to work remotely in the following states: Alabama, Arizona, Arka #LI-Remote What you'll do: Turn business problems into clear analytical plans (data, approach, timelines, outputs) and align partners before building. What we're looking for: Bachelor's degree and a minimum of 4+ years of relevant experience, or a master's degree and a minimum of 2+ years of relevant experience, in statistics, applied mathematics, computer science, economics, or another quantitative field. As a full-time employee at SNHU, you'll get: High-quality, low-deductible medical insurance Low to no-cost dental and vision plans 5 weeks of paid time off (plus almost a dozen paid holidays) Employer-funded retirement Free tuition program Parental leave Mental health and wellbeing resources",
+   "description_chars": 4739
+  },
+  {
+   "id": "9dfd0f8887b4",
+   "org": "Teaching Strategies",
+   "category": "Discovered",
+   "tier": 3,
+   "source": "edtech.com",
+   "title": "Associate Instructional Designer and Technical Writer (Remote)",
+   "location": "Remote",
+   "remote": true,
+   "url": "https://www.edtech.com/jobs/associate-instructional-designer-and-technical-writer-remote-44893",
+   "posted": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "first_seen_at": "2026-12-10T02:43:30+00:00",
+   "employment_type": "FULL_TIME",
+   "flags": [
+    "pay not listed"
+   ],
+   "requirements_and_duties": "Be a Part of our Team! Teaching Strategies is an innovative EdTech organization focused on connecting teachers, children, and families. As front runners in the early childhood education market, we build dynamic, top-quality digital products that integrate all of the essential elements of a high-quality solution: curriculum, assessment, professional development, and family engagement. Our team is made up of mission-driven, results-oriented individuals who will thrive in a collaborative, work-hard/play-hard culture. We pride ourselves on the impact we have on the early childhood field through su",
+   "description_chars": 1633
+  },
   {
    "id": "370e7af55416",
    "org": "J-PAL North America",
@@ -824,30 +1038,6 @@
    "description_chars": 7962
   },
   {
-   "id": "030fd32ae36f",
-   "org": "McGraw Hill",
-   "category": "Education",
-   "tier": 2,
-   "source": "jibe",
-   "title": "Senior Academic Designer, Literacy/Assessment",
-   "location": "United States",
-   "remote": true,
-   "url": "https://careers-mheducation.icims.com/jobs/8828/login",
-   "posted": "2026-12-08",
-   "first_seen": "2026-12-09",
-   "first_seen_at": "2026-12-09T02:43:36+00:00",
-   "department": "",
-   "salary_min": 54500.0,
-   "salary_max": 70000.0,
-   "salary_text": "greater heights. The pay range for this position is between $54,500-$70,000 annually, however,",
-   "years_required": 2,
-   "flags": [
-    "pay tops out below $80K: bridge track only"
-   ],
-   "requirements_and_duties": "Overview Impact the Moment At McGraw Hill we create best-in-class, next-generation learning platforms that are used by millions of students and educators worldwide from kindergarten through graduate school. Our goal is to accelerate student success through intuitive and effective learning tools and content that maximize a teacher’s time and a student’s learning experience. We do all of this in a supportive, collaborative environment where you can grow your career in a way that fits into your life. How can you make an impact? We are looking for a Senior Academic Designer for the K-6 Spanish Lit What you will be doing: Planning and developing content for Spanish literacy materials, delivered both in digital and print formats. Assisting in the development of prototypes, exemplars, guidelines, project proposals, and project scope documentation, as needed. Working in digital platform to author content and tag metadata. Acting as point of contact between vendors, internal engineering teams, internal cross functional teams, and Academic Design teams. Demonstrating a strong understanding of elementary (Grades K-5) Spanish, Reading/Language Arts and English Language Development pedagogical issues. Producing accurate, error-free, high-quality products that assess program goals, align with curriculum standards, measure student growth, and recommend instructional options. Overview and providing feedback to the work of colleagues and vendors. Problem solving, identifying risks related to an assignment and ensuring they are solved, including suggestions to improve processes. We’re looking for someone with: A bachelor’s degree, preferably in Spanish elementary education, Spanish literacy, Spanish linguistics, or related field. 2+ years of experience in literacy curriculum development and educational publishing, preferably with a focus on assessment. The pay range for this position is between $54,500-$70,000 annually, however, base pay offered may vary depending on job-related knowledge, skills, experience, and location.",
-   "description_chars": 4216
-  },
-  {
    "id": "65ec2c3e7687",
    "org": "Northwell Health",
    "category": "Health",
@@ -1393,27 +1583,6 @@
    "description_chars": 12000
   },
   {
-   "id": "bc3a14d2b70e",
-   "org": "Reuters",
-   "category": "News and media",
-   "tier": 2,
-   "source": "workday",
-   "title": "Analyst",
-   "location": "",
-   "remote": true,
-   "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-McLean-Virginia/Analyst_JREQ204419-1",
-   "posted": "2026-12-02",
-   "first_seen": "2026-12-09",
-   "first_seen_at": "2026-12-09T02:43:36+00:00",
-   "salary_min": 85500.0,
-   "salary_max": 85500.0,
-   "salary_text": "ompensation range for the role in any of those locations is $85,500 USD - $158,700 USD.",
-   "years_required": 3,
-   "flags": [],
-   "requirements_and_duties": "*PLEASE NOTE: THIS ROLE REQUIRES WORK TO BE PERFORMED ONSITE, FULL-TIME. REMOTE & HYBRID WORK IS NOT AN OPTION FOR THIS ROLE.* Job Description Are you passionate about the chance to bring your analysis experience to a world class organization that is leading the way in both content and technology to serve and protect our citizens home and abroad? Do you have the skills necessary to provide research and expertise to the national security community, the US military, law enforcement, and the private sector? Then Thomson Reuters Special Services (TRSS) is looking for you! Key Responsibilities In t Hybrid Work Model: We’ve adopted a flexible hybrid working environment for our office-based roles while delivering a seamless experience that is digitally and physically connected. This builds upon our flexible work arrangements, including work from anywhere for up to 8 weeks per year, empowering employees to achieve a better work-life balance. The base compensation range for the role in any of those locations is $85,500 USD - $158,700 USD. For any eligible US locations, unless otherwise noted, the base compensation range for this role is $74,200 USD - $137,800 USD.",
-   "description_chars": 11467
-  },
-  {
    "id": "7388aa5b3f14",
    "org": "Reuters",
    "category": "News and media",
@@ -1887,7 +2056,7 @@
    "location": "",
    "remote": true,
    "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Poland-Gdansk/Lead-Data-Governance---Quality-Analyst_JREQ198463",
-   "posted": "2026-11-09",
+   "posted": "2026-11-10",
    "first_seen": "2026-12-09",
    "first_seen_at": "2026-12-09T02:43:36+00:00",
    "flags": [
@@ -2054,7 +2223,7 @@
    "location": "",
    "remote": true,
    "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Research-Scientist-Intern_JREQ205119",
-   "posted": "2026-11-09",
+   "posted": "2026-11-10",
    "first_seen": "2026-12-09",
    "first_seen_at": "2026-12-09T02:43:36+00:00",
    "flags": [
@@ -2095,7 +2264,7 @@
    "location": "",
    "remote": true,
    "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-New-York-New-York/Senior-Data-Platform-Engineer_JREQ203778-2",
-   "posted": "2026-11-09",
+   "posted": "2026-11-10",
    "first_seen": "2026-12-09",
    "first_seen_at": "2026-12-09T02:43:36+00:00",
    "salary_min": 136000.0,
@@ -2727,7 +2896,7 @@
    "location": "3535 Market",
    "remote": true,
    "url": "https://wd1.myworkdaysite.com/recruiting/upenn/careers-at-penn/job/3535-Market/Part-time-Clinical-Research-Coordinator-A_JR00131182-2",
-   "posted": "2026-12-07",
+   "posted": "2026-12-08",
    "first_seen": "2026-12-08",
    "first_seen_at": "2026-12-08T02:43:25+00:00",
    "years_required": 1,
@@ -3520,7 +3689,7 @@
    "title": "Research Regulatory Associate, Early Drug Development",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Regulatory-Associate--Early-Drug-Development_103022-1",
-   "posted": "2026-12-06",
+   "posted": "2026-12-07",
    "first_seen": "2026-12-07",
    "first_seen_at": "2026-12-07T02:43:25+00:00",
    "salary_min": 69400.0,
@@ -3606,7 +3775,7 @@
    "title": "Adult Psycho-Oncology Psychologist in Rehabilitation Clinician-Researcher Faculty Position, Department of Psychiatry and Behavioral Sciences",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Adult-Psycho-Oncology-Psychologist-in-Rehabilitation-Clinician-Researcher-Faculty-Position--Department-of-Psychiatry-and-Behavioral-Sciences_104121",
-   "posted": "2026-11-13",
+   "posted": "2026-11-14",
    "first_seen": "2026-12-05",
    "first_seen_at": "2026-12-05T14:23:16+00:00",
    "salary_min": 105000.0,
@@ -3625,7 +3794,7 @@
    "title": "Application Analyst I - Epic Ambulatory",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Application-Analyst-I---Epic-Systems_102924-1",
-   "posted": "2026-12-04",
+   "posted": "2026-12-05",
    "first_seen": "2026-12-05",
    "first_seen_at": "2026-12-05T14:23:16+00:00",
    "salary_min": 102800.0,
@@ -3645,7 +3814,7 @@
    "title": "Research Assistant",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Assistant_104423",
-   "posted": "2026-11-24",
+   "posted": "2026-11-25",
    "first_seen": "2026-12-05",
    "first_seen_at": "2026-12-05T14:23:16+00:00",
    "salary_min": 77100.0,
@@ -3665,7 +3834,7 @@
    "title": "Scientific Research Manager, Lowe Lab",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Scientific-Research-Manager--Lowe-Lab_102923-1",
-   "posted": "2026-12-01",
+   "posted": "2026-12-02",
    "first_seen": "2026-12-05",
    "first_seen_at": "2026-12-05T14:23:16+00:00",
    "salary_min": 92700.0,
@@ -4439,153 +4608,6 @@
    ],
    "requirements_and_duties": "The Supervisory Health Care Education Specialist serves as the Director of Learning and Development (DLD) and is the senior education and workforce development authority for the VISN, responsible for the overall leadership, strategic direction, and supervision of the VISN's learning and education programs. Qualifications: To qualify for this position, applicants must meet all requirements by the closing date of this announcement, 12/09/2026. Time-In-Grade Requirement: Applicants who are current Federal employees and have held a GS grade any time in the past 52 weeks must also meet time-in-grade requirements by the closing date of this announcement. For a GS-14 position you must have served 52 weeks at the GS-13. The grade may have been in any occupation, but must have been held in the Federal service. An SF-50 that shows your time-in-grade eligibility must be submitted with your application materials. If the most recent SF-50 has an effective date within the past year, it may not clearly demonstrate you possess one-year time-in-grade, as required by the announcement. In this instance, you must provide an additional SF-50 that clearly demonstrates one-year time-in-grade. Specialized Experience: You must have one year of specialized experience equivalent to at least the next lower grade GS-13 in the normal line of progression for the occupation in the organization. Examples of specialized experience would typically include, but are not limited to: extensive experience in healthcare education, talent management, workforce development, and organizational learning within the Veterans Health Administration or a similarly complex integrated healthcare system. Experience needed also includes developing and implementing leadership development programs, managing mandatory training requirements, overseeing accreditation and continuing education activities, applying adult learning principles and instructional design methodologies, and evaluating training effectiveness across large and diverse workforces. Must be able to demonstrate success in advising executive leadership, building collaborative partnerships with internal and external stakeholders, managing large-scale education initiatives, and supporting workforce readiness and succession planning efforts at the organizational or enterprise level are strongly preferred. Your qualifications will be evaluated based on your application materials (e.g., resume, supporting documents), your responses on the application questionnaire, and your responses to all assessments required for this position. You will be assessed on the following Competencies for this position: Leadership Strategic Thinking Education and Training Budget Administration Partnering Supervisory Situational Judgment Test. Applicants will be required to complete a Supervisory Situational Judgment Test (SSJT) as part of the assessment process for this position. The SSJT evaluates judgment and decision-making skills that align with relevant competencies, organizational values, and best practices. Assessment results may be used as part of the evaluation, ranking and referral process. This is not a timed test, however, the assessment is expected to take approximately 45 minutes or less to complete. The assessment for this application does not include a cut score for a minimum level of required proficiency in these critical general competencies. However, you must answer each item in the assessment. Note: A full year of work is considered …",
    "description_chars": 5788
-  },
-  {
-   "id": "cc3c1e456886",
-   "org": "American Institutes for Research",
-   "category": "Research & Policy",
-   "tier": 2,
-   "source": "greenhouse",
-   "title": "Institute Fellow – Medicare & Medicaid Policy and CMMI Evaluation",
-   "location": "US-Remote",
-   "remote": true,
-   "url": "https://job-boards.greenhouse.io/americaninstitutesforresearch/jobs/5499781008",
-   "posted": "2026-12-02",
-   "first_seen": "2026-12-03",
-   "first_seen_at": "2026-12-03T02:43:29+00:00",
-   "department": "R12 - Healthcare Transformation",
-   "salary_min": 240000.0,
-   "salary_max": 300000.0,
-   "salary_text": "based in the United States. Anticipated Annual Salary Range $240,000 — $300,000 USD",
-   "flags": [],
-   "requirements_and_duties": "AIR’s Healthcare Systems, Value, & Policy (HSVP) Program is seeking a nationally recognized Medicare/Medicaid expert with deep experience designing and leading evaluations of CMS and CMMI models and programs to join AIR as an experienced Institute Fellow (IF). The IF will lead and grow AIR’s Medicare/Medicaid evaluation, policy, financing, and data analytics work to provide guidance, leadership, and technical expertise across portfolios related to program evaluation, payment models, healthcare financing and policy, quality measurement, and data systems policy priorities, with a focus on strate Responsibilities: Advance rigorous research or the application and implementation of research evidence relevant to Medicare/Medicaid, commercial, and multi-payer policy and programs. Serve as project director and/or principal investigator on high profile evaluation projects and as technical reviewer or advisor for larger/higher profile projects. Lead the design and execution of large-scale CMS/CMMI model and program evaluations, including quasi-experimental impact analyses, implementation and mixed-methods research, and rapid-cycle feedback to model participants and CMS, and translate findings into actional insights for model design, refinement, scaling, and policy decisions. Serve as a trusted senior strategic and technical advisor to federal and state clients, particularly CMS/CMMI, helping senior decision-makers navigate complex evaluation, data, model-design, and policy questions; anticipate risks; and make evidence-informed decisions. Provide executive oversight and intellectual leadership to multidisciplinary teams on analytic conceptualization, methodology, and policy-relevant reporting; strengthen methodological rigor and consistency across projects; and help teams address complex design, data, implementation, and interpretation challenges. Monitor ongoing projects to understand client expectations, anticipate needs, and identify opportunities and challenges across portfolios. Contribute to the strategic direction of HSVP Program and interdisciplinary projects. Partner with HSVP Program leadership to shape and execute a focused growth strategy for AIR’s CMS/CMMI evaluation portfolio, including identifying emerging policy and research needs, cultivating senior client and partner relationships, positioning AIR for major opportunities, and providing intellectual leadership for capture and proposal development. Cultivate relationships with key funders that including CMS/CMMI, state Medicaid agencies, other public and private payers, and foundations active in healthcare payment and delivery policy research. Meet with policymakers and key constituencies. Leverage networks to recruit and engage experts to support AIR’s work. Develop proposals that leverage existing AIR projects, experience, and data. Identify innovative questions or approaches in AIR projects and proposal that reflect cutting edge thinking and increase the potential for AIR research to influence policy, practice, or the academic discipline. Publish or edit in peer-reviewed, high impact journals to maintain the credibility of AIR. Use voice and influence through other channels such as white papers, blogs, briefs, podcasts, and social media. Provide mentorship and guidance regarding content and/or methods to emerging leaders and staff at AIR. Serve as a mentor in the US and/or International Pipeline Partnership Program (P3) funded by AIR’s Opportunity Fund. Qualifications: …",
-   "description_chars": 10714
-  },
-  {
-   "id": "32f30273f627",
-   "org": "American Institutes for Research",
-   "category": "Research & Policy",
-   "tier": 2,
-   "source": "greenhouse",
-   "title": "Senior Researcher, Military and Veteran Services",
-   "location": "US-Remote | US-VA-Arlington | US-NC-Chapel Hill | US-IL-Chicago | US-CA-Sacramento | US-TX-Austin",
-   "remote": true,
-   "url": "https://job-boards.greenhouse.io/americaninstitutesforresearch/jobs/5498547008",
-   "posted": "2026-12-02",
-   "first_seen": "2026-12-03",
-   "first_seen_at": "2026-12-03T02:43:29+00:00",
-   "department": "R50 - Human and Community Development",
-   "salary_min": 120000.0,
-   "salary_max": 150000.0,
-   "salary_text": "based in the United States. Anticipated Annual Salary Range $120,000 — $150,000 USD",
-   "years_required": 3,
-   "flags": [],
-   "requirements_and_duties": "Join AIR as a Senior Researcher with deep subject-matter expertise in military and veteran service systems and extensive business development experience with the U.S. Department of Veterans Affairs (VA), Department of War (DoW), military service branches, state veterans’ agencies, and military- and veteran-serving organizations. The ideal candidate has demonstrated success identifying and pursuing opportunities, leading capture and competitive proposal efforts, and building strategic client and partner relationships. This position will lead business development and complex applied research and Responsibilities: Military, VA, and Suicide Prevention Subject-Matter Expertise Provide subject-matter expertise in military culture, veteran transition and reintegration, suicide prevention, and the programs and service systems supporting service members, veterans, and military-connected families. Apply subject-matter expertise in human performance optimization to inform research and evaluation of programs that strengthen military readiness and resilience. Apply knowledge of VA, DoW, military service branch, and state veterans’ agency priorities to inform client solutions and new business opportunities. Monitor and synthesize policy developments, funding priorities, emerging needs, and service delivery gaps across military and veteran services. Contribute to the design, implementation, and evaluation of programs addressing suicide prevention, behavioral health, veteran transition and reintegration, access to care, housing stability, employment, and social connectedness. Translate research, policy, and program findings into actionable recommendations for clients, funders, service providers, and community partners. Business Development Develop and implement business development strategies that advance AIR’s mission and support growth in military and veteran services. Identify new business opportunities with the VA, DoW, military service branches, state veterans’ agencies, foundations, and other public and nonprofit clients. Assess requests for proposals, grants, cooperative agreements, and government consulting opportunities for strategic fit and competitiveness. Build and manage a pipeline of new business opportunities and strategic partnerships aligned with client priorities and AIR’s capabilities. Lead proposal and capture efforts and develop competitive proposal strategies, technical approaches, capability statements, and concept papers that demonstrate AIR’s value and military and VA expertise. Research and Evaluation Lead research and evaluation efforts, including literature reviews, environmental scans, needs assessments, market research, and policy analyses related to military and veteran services. Serve as a senior methodological leader, applying rigorous quantitative and qualitative approaches to identify trends, service gaps, and opportunities for program improvement. Review relevant legislation, regulations, VA and DoW policies, funding requirements, and evidence-informed practices to support research and client recommendations. Develop high-quality technical reports, research briefs, white papers, policy summaries, presentations, and other client-facing deliverables. Support program evaluation, performance measurement, outcome assessment, and continuous quality improvement across military and veteran programs, including behavioral health and suicide prevention initiatives. Ensure research methods, analyses, interpretations, and …",
-   "description_chars": 10539
-  },
-  {
-   "id": "8c1f53e9b1e6",
-   "org": "Khan Academy",
-   "category": "Education",
-   "tier": 2,
-   "source": "greenhouse",
-   "title": "Senior Quality Analyst, Khan Kids (12 month contract, 40 hours/week, $55/hour)",
-   "location": "San Mateo, CA / Remote (Continental US + Hawaii + Canada Only)",
-   "remote": true,
-   "url": "https://job-boards.greenhouse.io/khanacademy/jobs/8438617",
-   "posted": "2026-12-02",
-   "first_seen": "2026-12-03",
-   "first_seen_at": "2026-12-03T02:43:29+00:00",
-   "department": "Khan Kids",
-   "years_required": 4,
-   "flags": [
-    "pay not listed"
-   ],
-   "requirements_and_duties": "RESPONSIBILITIES: Write and maintain the test plan for each release, covering common paths, edge cases, and regression scenarios Coordinate our external QA partner’s day-to-day work: plan each test cycle, review their findings, verify issues yourself, and surface them for our Engineering team Test the program on iOS, Android, and Chromebooks as children will experience it, evaluating audio and visual quality, wrong-answer paths, and progression logic Triage and prioritize issues in Jira with clear severity and reproduction steps Work with Content, Design, and Engineering colleagues to make and verify fixes Join planning and design reviews to flag risks early WHAT YOU BRING: 4+ years in quality assurance for consumer mobile apps, ideally for children Experience using AI tools to design test plans from requirements and code changes, and the judgment to verify what they produce Experience coordinating testing done by others (e.g., external QA vendors) Ability to reproduce, isolate, investigate, and clearly describe bugs Experience testing on iOS and Android devices, and on Chromebooks Experience building templates or tools that streamline repetitive workstreams Meticulous attention to detail Strong written and verbal communication skills Motivated by the Khan Academy mission “to provide a free, world-class education for anyone, anywhere” Proven cross-cultural competency skills demonstrating self-awareness, awareness of others, and the ability to adopt inclusive perspectives, attitudes, and behaviors to drive inclusion and belonging throughout the organization NICE TO HAVE: Experience testing audio, speech recognition, or accessibility Professional fluency in a second language MORE ABOUT US Sal’s TED talk from 2011 Sal’s TED talk from 2015 Sal's TED talk from 2023 Our team: http://www.khanacademy.org/about/the-team OUR COMPANY VALUES Live & breathe learners We deeply understand and empathize with our users. We leverage user insights, research, and experience to build content, products, services, and experiences that our users trust and love. Our success is defined by the success of our learners and educators. Take a stand As a company, we have conviction in our aspirational point of view of how education will evolve. The work we do is in service to moving towards that point of view. However, we also listen, learn and flex in the face of new data, and commit to evolving this point of view as the industry and our users evolve. Embrace diverse perspectives We are a diverse community. We seek out and embrace a diversity of voices, perspectives and life experiences leading to stronger, more inclusive teams and better outcomes. As individuals, we are committed to bringing up tough topics and leaning into different points of view with curiosity. We actively listen, learn and collaborate to gain a shared understanding. When a decision is made, we commit to moving forward as a united team. Work responsibly and sustainably We understand that achieving our audacious mission is a marathon, so we set realistic timelines and we focus on delivery that also links to the bigger picture. As a non-profit, we are supported by the generosity of donors as well as strategic partners, and understand our responsibility to our finite resources. We spend every dollar as though it were our own. We are responsible for the impact we have on the world and to each other. We ensure our team and company stay healthy and financially sustainable. Bring out the joy We are …",
-   "description_chars": 7930
-  },
-  {
-   "id": "ccb110a37d06",
-   "org": "NYS Office of the Attorney General",
-   "category": "NYS Government",
-   "tier": 2,
-   "source": "nys_ag",
-   "title": "Deputy Supervising Analyst",
-   "location": "New York City, NY",
-   "url": "https://ag.ny.gov/sites/default/files/2026-12/cefc_nyc_dsa_6473-web.pdf",
-   "first_seen": "2026-12-03",
-   "first_seen_at": "2026-12-03T02:43:29+00:00",
-   "department": "Criminal Enforcement and Financial Crimes (CEFC)",
-   "post_until": "2027-01-15",
-   "flags": [
-    "pay not listed"
-   ],
-   "requirements_and_duties": "Location: New York City, NY.",
-   "description_chars": 201
-  },
-  {
-   "id": "920ecbf415e6",
-   "org": "NYS Office of the Attorney General",
-   "category": "NYS Government",
-   "tier": 2,
-   "source": "nys_ag",
-   "title": "Legal Support Analyst",
-   "location": "New York City, NY",
-   "url": "https://ag.ny.gov/sites/default/files/2026-12/cefc_nyc_lsa_6472-web_0.pdf",
-   "first_seen": "2026-12-03",
-   "first_seen_at": "2026-12-03T02:43:29+00:00",
-   "department": "Criminal Enforcement and Financial Crimes (CEFC)",
-   "post_until": "2027-01-15",
-   "flags": [
-    "pay not listed"
-   ],
-   "requirements_and_duties": "Location: New York City, NY.",
-   "description_chars": 201
-  },
-  {
-   "id": "f6d4807634ff",
-   "org": "Environmental Protection Agency",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Supervisory Life Scientist / Physical Scientist / Environmental Engineer",
-   "location": "New York, New York",
-   "url": "https://www.usajobs.gov:443/job/894998700",
-   "posted": "2026-12-02",
-   "first_seen": "2026-12-03",
-   "first_seen_at": "2026-12-03T02:43:29+00:00",
-   "employment_type": "",
-   "department": "Other Agencies and Independent Organizations",
-   "salary_min": 148222.0,
-   "salary_max": 192694.0,
-   "salary_text": "$148222–$192694 Per Year",
-   "years_required": 1,
-   "flags": [],
-   "requirements_and_duties": "This announcement has been amended to extend the open period. This position is in Region 2, Air and Radiation Division, Air Programs Branch, Permitting Section. Qualifications: NOTE: You must meet qualification requirements, including any requirements described in the Education section, by the closing date of this announcement. In addition to the basic entry education requirements, you must have specialized experience and/or directly related education as described below: To qualify for the GS-14 level, you must have 1 year of full-time* specialized experience equivalent to at least the GS-13 level defined as providing leadership, oversight or technical expertise for a clean air program; and coaching, mentoring, or leading others. You will need the following competencies in order to perform the duties of this position successfully: Administration and Management * Environmental Laws and Regulations Program/ Project Management/ Evaluation Decision Making * Supervisory and Leadership Judgment Managing Employees Organizational Awareness Leadership * Environmental Pollutants and Hazards Policy Planning and Execution Critical Thinking *You will be evaluated on these critical competencies Experience refers to paid and unpaid experience, including volunteer work done through National Service programs (e.g., Peace Corps, AmeriCorps) and other organizations (e.g., professional, philanthropic, religious, spiritual, community, student, social). Volunteer work helps build critical competencies, knowledge, and skills and can provide valuable training and experience that translates directly to paid employment. You will receive credit for all qualifying experience, including volunteer experience. *If you have part-time work experience, read this: Part-Time Experience.",
-   "description_chars": 1945
-  },
-  {
-   "id": "22892c3896c9",
-   "org": "Library of Congress",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Analyst in Emergency Management",
-   "location": "Washington, District of Columbia",
-   "url": "https://www.usajobs.gov:443/job/894943600",
-   "posted": "2026-12-02",
-   "first_seen": "2026-12-03",
-   "first_seen_at": "2026-12-03T02:43:29+00:00",
-   "employment_type": "Compflex or Flexitime",
-   "department": "Legislative Branch",
-   "salary_min": 85447.0,
-   "salary_max": 111087.0,
-   "salary_text": "$85447–$111087 Per Year",
-   "flags": [
-    "DC area: check in-office days"
-   ],
-   "requirements_and_duties": "The Library of Congress shares its vast collections of books, manuscripts, photographs, maps, audiovisual materials, and priceless artifacts to cultivate curiosity and spark imagination. We engage, inspire, and inform Congress and the American people with a universal and enduring source of knowledge and creativity. We seek highly talented professionals to join a vibrant and collaborative community. Your work here will have lasting impact on the Library and its users well into the future. Qualifications: Applicants must have had progressively responsible experience and training sufficient in sc",
-   "description_chars": 1200
   }
  ],
  "teaching_leads": [],
@@ -4611,16 +4633,17 @@
   },
   {
    "org": "Abt Global",
+   "title": "Business Systems Analyst 4",
+   "reason": "5+ years required",
+   "detail": "7 years",
+   "url": "https://egpy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/JoinAbt/job/107418"
+  },
+  {
+   "org": "Abt Global",
    "title": "Client Lead- Medicaid Data Analytics & Operations",
    "reason": "5+ years required",
    "detail": "12 years",
    "url": "https://egpy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/JoinAbt/job/107249"
-  },
-  {
-   "org": "American Institutes for Research",
-   "title": "Institute Fellow – Medicaid Policy, Financing & Analytics",
-   "reason": "finance or sales title",
-   "url": "https://job-boards.greenhouse.io/americaninstitutesforresearch/jobs/5499736008"
   },
   {
    "org": "Anthropic",
@@ -4768,12 +4791,6 @@
    "url": "https://cityjobs.nyc.gov/jobs?q=813821"
   },
   {
-   "org": "Google",
-   "title": "Accessibility Analyst III, Google Education",
-   "reason": "frontier AI or big-tech AI employer",
-   "url": "https://www.edtech.com/jobs/accessibility-analyst-iii-google-education-96671"
-  },
-  {
    "org": "Great Minds",
    "title": "Lead Financial Planning Analyst",
    "reason": "5+ years required",
@@ -4786,13 +4803,6 @@
    "reason": "5+ years required",
    "detail": "6 years",
    "url": "https://jobs.ashbyhq.com/headway/75017946-1062-40fb-a78f-9e1edf5424a7"
-  },
-  {
-   "org": "McGraw Hill",
-   "title": "Curriculum Specialist, K-12 Math and Science",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://www.edtech.com/jobs/curriculum-specialist-k-12-math-and-science-2704"
   },
   {
    "org": "Memorial Sloan Kettering Cancer Center",
@@ -4815,28 +4825,10 @@
   },
   {
    "org": "Memorial Sloan Kettering Cancer Center",
-   "title": "Financial Analyst III: Non-Clinical Operations",
-   "reason": "finance or sales title",
-   "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Financial-Analyst-III---Real-Estate-and-Operations-_102748"
-  },
-  {
-   "org": "Memorial Sloan Kettering Cancer Center",
    "title": "Senior Financial Analyst – Research Finance",
    "reason": "5+ years required",
    "detail": "6 years",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Senior-Financial-Analyst---Research-Finance-_104190"
-  },
-  {
-   "org": "NYS Attorney General, Office of the",
-   "title": "Deputy Supervising Analyst, Financial Crimes Bureau (6473)",
-   "reason": "finance or sales title",
-   "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=229979"
-  },
-  {
-   "org": "NYS Attorney General, Office of the",
-   "title": "Legal Support Analyst, Financial Crimes Bureau (6472)",
-   "reason": "finance or sales title",
-   "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=229960"
   },
   {
    "org": "NYS Financial Services, Department of",
@@ -5045,13 +5037,6 @@
   },
   {
    "org": "Reuters",
-   "title": "Senior Analytics Engineer",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/India-Bengaluru-Karnataka/Senior-Analytics-Engineer_JREQ205080"
-  },
-  {
-   "org": "Reuters",
    "title": "Senior Applied Scientist",
    "reason": "5+ years required",
    "detail": "5 years",
@@ -5127,44 +5112,11 @@
    "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-New-York-New-York/Staff-Data-Scientist_JREQ205807-4"
   },
   {
-   "org": "Savvas Learning Company",
-   "title": "Curriculum Specialist (K-12 Literacy & Supplemental) - California",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://www.edtech.com/jobs/curriculum-specialist-k-12-literacy-supplemental-california-58407"
-  },
-  {
-   "org": "Savvas Learning Company",
-   "title": "Curriculum Specialist (K-12 Math & Science) - California",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://www.edtech.com/jobs/curriculum-specialist-k-12-math-science-california-96912"
-  },
-  {
-   "org": "Savvas Learning Company",
-   "title": "Curriculum Specialist (Math & Science) - New Jersey",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://www.edtech.com/jobs/curriculum-specialist-math-science-new-jersey-77634"
-  },
-  {
-   "org": "Stanford University",
-   "title": "Financial Analyst 1",
-   "reason": "finance or sales title",
-   "url": "https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/stanford/job/201923"
-  },
-  {
    "org": "Stanford University",
    "title": "Research Finance Administrator 3 (Remote Opportunity)",
    "reason": "5+ years required",
    "detail": "5 years",
    "url": "https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/stanford/job/201972"
-  },
-  {
-   "org": "Animal and Plant Health Inspection Service",
-   "title": "Budget Analyst",
-   "reason": "finance or sales title",
-   "url": "https://www.usajobs.gov:443/job/894906700"
   },
   {
    "org": "Bureau of Prisons/Federal Prison System",
@@ -5179,22 +5131,10 @@
    "url": "https://www.edtech.com/jobs/instructional-designer-saperp-99285"
   },
   {
-   "org": "Commander, Naval Information Warfare Systems Command (NAVWARSYSCOM)",
-   "title": "OPERATIONS RESEARCH ANALYST",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/894952100"
-  },
-  {
    "org": "Customs and Border Protection",
    "title": "BUDGET ANALYST",
    "reason": "policing, corrections, intelligence, or military employer or role",
    "url": "https://www.usajobs.gov:443/job/895359100"
-  },
-  {
-   "org": "Customs and Border Protection",
-   "title": "Supervisory Budget Analyst",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/894511900"
   },
   {
    "org": "Defense Human Resources Activity",
@@ -5231,18 +5171,6 @@
    "title": "OPERATIONS RESEARCH ANALYST",
    "reason": "policing, corrections, intelligence, or military employer or role",
    "url": "https://www.usajobs.gov:443/job/895183500"
-  },
-  {
-   "org": "Immigration and Customs Enforcement",
-   "title": "Program Analyst, Health Operations Plans and Programs (O-5 Billet) Non-Supervisory",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/895063100"
-  },
-  {
-   "org": "Military Treatment Facilities under DHA",
-   "title": "Clinical Laboratory Scientist",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/894977900"
   },
   {
    "org": "National Reconnaissance Office",
@@ -5295,12 +5223,6 @@
    "url": "https://www.usajobs.gov:443/job/895293300"
   },
   {
-   "org": "Organization of the Joint Chiefs of Staff",
-   "title": "Budget Analyst",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/895124500"
-  },
-  {
    "org": "Ryder System, Inc.",
    "title": "Instructional Designer II",
    "reason": "5+ years required",
@@ -5329,13 +5251,6 @@
    "url": "https://www.edtech.com/jobs/instructional-designer-ii-31148"
   },
   {
-   "org": "Ryder System, Inc.",
-   "title": "Instructional Designer II",
-   "reason": "5+ years required",
-   "detail": "8 years",
-   "url": "https://www.edtech.com/jobs/instructional-designer-ii-47625"
-  },
-  {
    "org": "Secretary of the Navy Offices (SECNAV)",
    "title": "FMS PROGRAM ANALYST TEAM LEAD",
    "reason": "policing, corrections, intelligence, or military employer or role",
@@ -5347,26 +5262,6 @@
    "reason": "pay below the $60K floor",
    "detail": "tops out at $58,000",
    "url": "https://www.edtech.com/jobs/school-operations-analyst-54186"
-  },
-  {
-   "org": "The Judge Group",
-   "title": "Instructional Designer",
-   "reason": "5+ years required",
-   "detail": "9 years",
-   "url": "https://www.edtech.com/jobs/instructional-designer-77746"
-  },
-  {
-   "org": "Treasury, Departmental Offices",
-   "title": "Foreign Investment Review Advisor (Senior Policy Advisor)",
-   "reason": "finance or sales title",
-   "url": "https://www.usajobs.gov:443/job/894977300"
-  },
-  {
-   "org": "Tufts Medicine",
-   "title": "Instructional Designer",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://www.edtech.com/jobs/instructional-designer-84522"
   },
   {
    "org": "U.S. Army Corps of Engineers",
@@ -5397,6 +5292,67 @@
    "title": "Program Analyst - Clinic Profile Manager",
    "reason": "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken",
    "url": "https://www.usajobs.gov:443/job/895806000"
+  },
+  {
+   "org": "Google",
+   "title": "Accessibility Analyst III, Google Education",
+   "reason": "frontier AI or big-tech AI employer",
+   "url": "https://www.edtech.com/jobs/accessibility-analyst-iii-google-education-96671"
+  },
+  {
+   "org": "Stanford University",
+   "title": "Financial Analyst 1",
+   "reason": "finance or sales title",
+   "url": "https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/stanford/job/201923"
+  },
+  {
+   "org": "Animal and Plant Health Inspection Service",
+   "title": "Budget Analyst",
+   "reason": "finance or sales title",
+   "url": "https://www.usajobs.gov:443/job/894906700"
+  },
+  {
+   "org": "Commander, Naval Information Warfare Systems Command (NAVWARSYSCOM)",
+   "title": "OPERATIONS RESEARCH ANALYST",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/894952100"
+  },
+  {
+   "org": "Customs and Border Protection",
+   "title": "Supervisory Budget Analyst",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/894511900"
+  },
+  {
+   "org": "Immigration and Customs Enforcement",
+   "title": "Program Analyst, Health Operations Plans and Programs (O-5 Billet) Non-Supervisory",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/895063100"
+  },
+  {
+   "org": "Military Treatment Facilities under DHA",
+   "title": "Clinical Laboratory Scientist",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/894977900"
+  },
+  {
+   "org": "Organization of the Joint Chiefs of Staff",
+   "title": "Budget Analyst",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/895124500"
+  },
+  {
+   "org": "Ryder System, Inc.",
+   "title": "Instructional Designer II",
+   "reason": "5+ years required",
+   "detail": "8 years",
+   "url": "https://www.edtech.com/jobs/instructional-designer-ii-47625"
+  },
+  {
+   "org": "Treasury, Departmental Offices",
+   "title": "Foreign Investment Review Advisor (Senior Policy Advisor)",
+   "reason": "finance or sales title",
+   "url": "https://www.usajobs.gov:443/job/894977300"
   }
  ]
 }
