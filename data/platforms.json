@@ -15,6 +15,10 @@
     "platform": "workable",
     "token": "stronger-consulting"
   },
+  "Advocates for Children of NY": {
+    "platform": "greenhouse",
+    "token": "afcvolunteers"
+  },
   "American Institutes for Research": {
     "platform": "greenhouse",
     "token": "americaninstitutesforresearch"
@@ -159,6 +163,10 @@
     "platform": "greenhouse",
     "token": "figma"
   },
+  "Gates Foundation": {
+    "platform": "workday",
+    "token": "gatesfoundation.wd1.myworkdayjobs.com|gatesfoundation|Gates"
+  },
   "Great Minds": {
     "platform": "greenhouse",
     "token": "greatminds"
@@ -271,6 +279,10 @@
     "platform": "jobvite",
     "token": "newyork-public-radio"
   },
+  "NewYork-Presbyterian": {
+    "platform": "workday",
+    "token": "nyp.wd1.myworkdayjobs.com|nyp|nypcareers"
+  },
   "Newsela": {
     "platform": "greenhouse",
     "token": "newsela"
@@ -315,6 +327,10 @@
     "platform": "recruitee",
     "token": "protectdemocracy"
   },
+  "RAND": {
+    "platform": "workday",
+    "token": "rand.wd5.myworkdayjobs.com|rand|External_Career_Site"
+  },
   "RTI International": {
     "platform": "icims",
     "token": "careers-rtiinc.icims.com"
@@ -342,10 +358,6 @@
   "Research for Action": {
     "platform": "adp",
     "token": "672697df-5c45-42d2-9198-e958445cada6"
-  },
-  "Reuters": {
-    "platform": "workday",
-    "token": "thomsonreuters.wd5.myworkdayjobs.com|thomsonreuters|External_Career_Site"
   },
   "Robin Hood": {
     "platform": "adp",

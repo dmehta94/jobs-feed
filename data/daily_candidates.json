@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-10T02:52:41+00:00",
- "screened_at": "2026-12-10T02:52:48+00:00",
- "window_start": "2026-12-03T02:52:48+00:00",
- "sources_ok": 116,
+ "generated_at": "2026-12-10T10:38:10+00:00",
+ "screened_at": "2026-12-10T10:38:17+00:00",
+ "window_start": "2026-12-03T10:38:17+00:00",
+ "sources_ok": 119,
  "sources_total": 187,
- "candidate_count": 199,
+ "candidate_count": 200,
  "teaching_lead_count": 0,
- "dropped_count": 112,
+ "dropped_count": 110,
  "dropped_by_reason": {
   "5+ years required": 43,
-  "policing, corrections, intelligence, or military employer or role": 25,
+  "policing, corrections, intelligence, or military employer or role": 24,
   "advanced degree required": 21,
-  "finance or sales title": 11,
+  "finance or sales title": 10,
   "pay below the $60K floor": 6,
   "Thomson Reuters role outside Reuters News": 2,
   "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken": 2,
@@ -19,6 +19,180 @@
   "frontier AI or big-tech AI employer": 1
  },
  "candidates": [
+  {
+   "id": "29dc8f379452",
+   "org": "Advocates for Children of NY",
+   "category": "Research & Policy",
+   "tier": 2,
+   "source": "greenhouse",
+   "title": "Summer Law Student Intern Program in Education Advocacy",
+   "location": "New York, NY",
+   "url": "https://job-boards.greenhouse.io/afcvolunteers/jobs/5213859007",
+   "posted": "2026-08-19",
+   "first_seen": "2026-12-10",
+   "first_seen_at": "2026-12-10T10:27:52+00:00",
+   "department": "Legal Intern Summer Hiring",
+   "flags": [
+    "pay not listed"
+   ],
+   "requirements_and_duties": "Advocates For Children (AFC) is a dynamic social justice organization that strives to ensure a high-quality education for New York students who face barriers to academic success, focusing on students from low-income backgrounds. AFC works on behalf of children and youth who are at greatest risk of academic failure due to poverty, race, ethnicity, disability, homelessness, immigration status/limited English proficiency, or involvement in the child welfare or juvenile/criminal legal systems. We use uniquely integrated strategies to advance systemic reform, empower families and communities, and a Expertise: W e ground our advocacy in more than 50 years of experience with the NYC public schools and deep knowledge of the legal and education systems affecting the students and families we serve. Law students who apply by October 12, 2026 at 11:59pm will be considered for interviews taking place on October 22, 2026 and October 23, 2026. Law students who apply by January 3, 2027 at 11:59 pm will be considered for interviews taking place on January 13, 2027 and January 14, 2027. This position is expected to work at least 2 days a week in the office and remotely on the remaining days. ADDITIONAL INFORMATION AFC’s office is located by Penn Station in Manhattan, and we use a hybrid approach. Currently, interns are expected to work at least 2 days a week in the office and remotely on the remaining days.",
+   "description_chars": 7589
+  },
+  {
+   "id": "d057514ca4a6",
+   "org": "Cambium Assessment",
+   "category": "Education",
+   "tier": 2,
+   "source": "edtech.com",
+   "title": "Psychometric Support Assistant",
+   "location": "Remote",
+   "remote": true,
+   "url": "https://www.edtech.com/jobs/psychometric-support-assistant-89394",
+   "posted": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "first_seen_at": "2026-12-10T10:27:52+00:00",
+   "employment_type": "FULL_TIME",
+   "flags": [
+    "pay not listed"
+   ],
+   "requirements_and_duties": "Job Location: Candidate must reside and work within the US. Job Responsibilities: Psychometric Support/Research Assistants support and assist Assessment division Psychometricians and Statisticians Generating and producing materials for item review and standard setting meetings Running data analysis programs Performing quality assurance checks on analysis outputs Preparation of technical reports and development Assist with validity studies and review of all field test and operational test forms. Job Requirements: Bachelor's degree in a field related to behavioral and social sciences, including psychology, economics and sociology. Self-motivated and willing to take initiative. Highly organized and detailed oriented. Conscientious, high attention to detail and able to take responsibility for ensuring the successful completion of assigned tasks. Interest in education. Strong written and oral communication skills. R knowledge (a plus) . To learn more about our organization and the exciting work we do, visit https://www.cambiumassessment.com/ Remote First Work Environment Our Remote First approach gives employees the flexibility and trust they need to effectively balance work with life. It creates a culture in which all employees are valued and where success is measured in results. It allows us to work collaboratively, inclusively and for greater positive impact, regardless of our individual locations. If you will be working remotely, either occasionally or on a permanent basis, you must have a reliable internet connection through a cable or fiber-optic broadband service with minimum speeds of 10 Mbps download and 5 Mbps upload. The successful candidate will be expected to actively participate in video-based interviews during the recruiting process and ongoing virtual meetings with their camera on, as part of their role. To maintain confidentiality and ensure a fair evaluation process, the use of note-taking tools, reference materials, or AI-powered tools (including generative AI, language models, or similar technologies) during interviews or other selection activities is prohibited unless prior written approval has been obtained from the People Experience team. If you require an exception for medical, accessibility, or other reasons, please contact your Talent Acquisition team member to discuss accommodations in advance. As part of our Remote-First benefits, Cambium offers reimbursement to help cover the cost of setting up your home or remote office. An Equal Opportunity Employer We are dedicated to fostering a culture that celebrates unique backgrounds, ideas, and experiences. All qualified applicants will receive consideration for employment without discrimination on the basis of race, color, age, religion, sex (including pregnancy, gender, gender identity/expression, or sexual orientation), national origin, protected veteran status, disability, or genetic information (including family medical history). We will provide reasonable accommodations for qualified individuals with disabilities. You may request an accommodation during the recruiting process with your Talent Acquisition team member.",
+   "description_chars": 3770
+  },
+  {
+   "id": "69e003711b3d",
+   "org": "DHS Headquarters",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Supervisory Policy Analyst",
+   "location": "Washington, District of Columbia",
+   "url": "https://www.usajobs.gov:443/job/895919700",
+   "posted": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "first_seen_at": "2026-12-10T10:27:52+00:00",
+   "employment_type": "",
+   "department": "Department of Homeland Security",
+   "salary_min": 169279.0,
+   "salary_max": 197200.0,
+   "salary_text": "$169279–$197200 Per Year",
+   "years_required": 1,
+   "flags": [
+    "DC area: check in-office days"
+   ],
+   "requirements_and_duties": "This position is located in the Department of Homeland Security (DHS), Office of Strategy, Policy, and Plans (PLCY), Counterterrorism & Homeland Threats (CTHT). The primary purpose of this position is to serve as a Supervisory Policy Analyst directing policy development related to DHS's use of biometrics and other identity verifcation and management techniques and technologies. Qualifications: Specialized Experience: To qualify for the GS-15, you must possess one year of specialized experience equivalent to the GS-14 level in the Federal service, or comparable experience not gained through federal service. For this position, specialized experience is defined as: Serving in a leadership role for a team or organization responsible for terrorism watchlisting, screening and vetting procedures and/or biometrics, identity management or credentialing programs. Working with federal departments and agencies providing expertise on screening and vetting programs, including biometrics programs, and serve as the primary liaison for interagency screening and vetting efforts. Developing policies, goals, and objectives of biometrics, identity management and/or credentialing programs, and criteria for evaluating the effectiveness of the programs. Substitution of education in lieu of specialized experience may not be used for this grade level. All qualifications and eligibility requirements must be met by the closing date of the announcement. Note: Current or former Federal employees MUST submit a copy of their SF-50 Form which shows competitive service appointment (\"position occupied\" block 34 on the SF-50 should show a \"1\"), tenure group (block 24 should show a 1 or 2), grade, and salary. If you are applying for a higher grade, please provide the SF-50 Form which shows the length of time you have been in your current/highest grade (examples of appropriate SF-50s include promotions, With-in Grade/Range Increases, and SF-50s dated a year apart within the same grade/job). If you are currently, or have been within the last 5 years, a political Schedule A, Schedule C, Non-career SES or Presidential Appointee employee in the Executive Branch, you must disclose this information to the Human Resources Office.",
+   "description_chars": 3551
+  },
+  {
+   "id": "25d440037f60",
+   "org": "Ellucian",
+   "category": "Discovered",
+   "tier": 3,
+   "source": "edtech.com",
+   "title": "Deal Desk Analyst",
+   "location": "Reston, VA",
+   "url": "https://www.edtech.com/jobs/deal-desk-analyst-8020",
+   "posted": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "first_seen_at": "2026-12-10T10:27:52+00:00",
+   "employment_type": "FULL_TIME",
+   "years_required": 2,
+   "flags": [
+    "pay not listed",
+    "DC area: check in-office days"
+   ],
+   "requirements_and_duties": "About Ellucian Ellucian powers innovation for higher education, partnering with approximately 3,000 customers across 50 countries, serving more than 21 million students. Ellucian's AI-powered platform, trained on the richest dataset available in higher education, drives efficiency, personalized experiences, and strengthened engagement for all students, faculty and staff. Fueled by decades of experience with a singular focus on the unique needs of learning institutions, the Ellucian platform features best-in-class SaaS capabilities and delivers insights needed now and into the future. These sol",
+   "description_chars": 5558
+  },
+  {
+   "id": "b88a398e4ed9",
+   "org": "Internal Revenue Service",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Management and Program Analyst (Technical Advisor)",
+   "location": "Multiple Locations",
+   "url": "https://www.usajobs.gov:443/job/895926300",
+   "posted": "2026-12-09",
+   "first_seen": "2026-12-10",
+   "first_seen_at": "2026-12-10T10:27:52+00:00",
+   "employment_type": "Monday through Friday 8:00 am -4:30 pm",
+   "department": "Department of the Treasury",
+   "salary_min": 147945.0,
+   "salary_max": 197200.0,
+   "salary_text": "$147945–$197200 Per Year",
+   "years_required": 1,
+   "flags": [],
+   "requirements_and_duties": "WHAT IS CHIEF RISK AND CONTROL OFFICER DIVISION? One year of experience refers to full-time work; part-timework is considered on a prorated basis. To ensure full credit for your work experience, please indicate dates of employment by month/day/year, and indicate number of hours worked per week, on your resume. You must meet the following requirements by the closing date of this announcement. SPECIALIZED EXPERIENCE FOR GS-15: To be eligible for this position at this grade level, you must have one (1) year of specialized experience at a level of difficulty and responsibility equivalent to the GS-14 grade level in the Federal service. Specialized experience for this position must include: Advising senior leadership on enterprise audit and/or risk-related matters, significant findings, systemic control deficiencies, and organizational risks; developing strategic alternatives and authoritative recommendations to strengthen audit and/or risk-related oversight, accountability, and organizational performance. Conducting comprehensive studies and analyses to evaluate enterprise audit and/or risk-related management processes, findings, recommendations, and corrective actions, including interpreting and applying applicable laws, regulations, Internal Revenue Manual (IRM) provisions, federal audit and/or risk-related standards, to identify deficiencies and recommend improvements. Applying audit and/or risk-related management, organizational governance, and internal control principles to coordinate and evaluate enterprise programs and oversight processes; identify recurring or systemic deficiencies; and develop recommendations that strengthen audit and/or risk-related resolution, organizational accountability, and sustained corrective action effectiveness across multiple organizational components. Applying structured analytical, program management, and process improvement methodologies to evaluate audit and/or risk-related management workflows, identify operational inefficiencies, assess audit and/or risk-related performance measures, and recommend improvements to audit and/or risk-related coordination, reporting, timeliness, and oversight effectiveness. Providing authoritative technical guidance and coordinating with senior executives, external oversight organizations, including for example, the Treasury Inspector General for Tax Administration (TIGTA) and Government Accountability Office (GAO), business unit leadership, and cross-functional stakeholders to resolve audit and/or risk-related matters, reconcile competing organizational priorities, and influence management decisions concerning audit strategies, management responses, and enterprise accountability. AND You must also meet the following requirement(s): TIME AFTER COMPETITIVE APPOINTMENT (TACA): By the closing date (or if this is an open continuous announcement, by the cut-off date) specified in this job announcement, current civilian employees must have completed at least 90 days of federal civilian service since their latest non-temporary appointment from a competitive referral certificate, known as time after competitive appointment. For this requirement, a competitive appointment is one where you applied to and were appointed from an announcement open to \"All US Citizens\" TIME IN GRADE (TIG): For positions above the GS-05, applicants must meet applicable time-in-­grade requirements to be considered eligible. One year (52 weeks) at the next lower grade level is required to meet the …",
+   "description_chars": 4323
+  },
+  {
+   "id": "feb37ed19958",
+   "org": "Internal Revenue Service",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Supervisory Management and Program Analyst",
+   "location": "IRS Nationwide Locations",
+   "url": "https://www.usajobs.gov:443/job/895651900",
+   "posted": "2026-12-09",
+   "first_seen": "2026-12-10",
+   "first_seen_at": "2026-12-10T10:27:52+00:00",
+   "employment_type": "Monday-Friday, Day Shift, between 6:00 am and 6:00 pm",
+   "department": "Department of the Treasury",
+   "salary_min": 106437.0,
+   "salary_max": 172980.0,
+   "salary_text": "$106437–$172980 Per Year",
+   "years_required": 1,
+   "flags": [],
+   "requirements_and_duties": "WHAT IS Small Business/Self-Employed (SB/SE) Division? One year of experience refers to full-time work; part-timework is considered on a prorated basis. To ensure full credit for your work experience, please indicate dates of employment by month/day/year, and indicate number of hours worked per week, on your resume. You must meet the following requirements by the closing date of this announcement. TIME AFTER COMPETITIVE APPOINTMENT (TACA): By the closing date (or if this is an open continuous announcement, by the cut-off date) specified in this job announcement, current civilian employees must have completed at least 90 days of federal civilian service since their latest non-temporary appointment from a competitive referral certificate, known as time after competitive appointment.",
+   "description_chars": 3583
+  },
+  {
+   "id": "1660464ca3e5",
+   "org": "Southern New Hampshire University",
+   "category": "Discovered",
+   "tier": 3,
+   "source": "edtech.com",
+   "title": "Client Services Analyst",
+   "location": "Remote",
+   "remote": true,
+   "url": "https://www.edtech.com/jobs/client-services-analyst-45066",
+   "posted": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "first_seen_at": "2026-12-10T10:27:52+00:00",
+   "employment_type": "FULL_TIME",
+   "years_required": 3,
+   "flags": [
+    "pay not listed"
+   ],
+   "requirements_and_duties": "Southern New Hampshire University is a team of innovators. World changers. Individuals who believe in progress with purpose. Since 1932, our people-centered strategy has defined us — and helped us grow a team that now serves over 180,000 learners worldwide. Our mission to transform lives is made possible by talented people who bring diverse industry experience, backgrounds and skills to the university. And today, we're ready to expand our reach. All we need is you. Make an impact — from near or far At SNHU, you'll have the option to work remotely in the following states: Alabama, Arizona, Arka What we're looking for: 3+ years of relevant Information Technology experience. Bachelor's degree in Computer Science, Information Systems, or related field or experience in lieu of degree is acceptable Experience with IT Service Desk organization and operational processes. Compensation The hourly pay range for this position is $23.93 - $38.27. We expect this position to be hired in the following target hiring range $26.43 - $35.76. As a full-time employee at SNHU, you'll get: High-quality, low-deductible medical insurance Low to no-cost dental and vision plans 5 weeks of paid time off (plus almost a dozen paid holidays) Employer-funded retirement Free tuition program Parental leave Mental health and wellbeing resources",
+   "description_chars": 6385
+  },
+  {
+   "id": "3f9b84131e00",
+   "org": "Veterans Health Administration",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Management Analyst",
+   "location": "Location Negotiable After Selection",
+   "url": "https://www.usajobs.gov:443/job/895901500",
+   "posted": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "first_seen_at": "2026-12-10T10:27:52+00:00",
+   "employment_type": "",
+   "department": "Department of Veterans Affairs",
+   "salary_min": 61722.0,
+   "salary_max": 145468.0,
+   "salary_text": "$61722–$145468 Per Year",
+   "years_required": 1,
+   "flags": [
+    "Master's named, but the posting also offers an experience route; check",
+    "location outside NYC and DC with no remote statement found; check it"
+   ],
+   "requirements_and_duties": "This position is in the Planning, Correspondence, and Performance Management section of the Compliance Strategic Division, which aligns under the Assistant Deputy Under Secretary for Health within the Veterans Health Administration (VHA). The Compliance Strategic Division serves to enhance and preserve Veterans' trust by promoting a culture of integrity, assisting VHA to manage and mitigate legal and regulatory risk. Qualifications: To qualify for this position, applicants must meet all requirements by the closing date of this announcement, 12/15/2026. Time-In-Grade Requirement: Applicants who are current Federal employees and have held a GS grade any time in the past 52 weeks must also meet time-in-grade requirements by the closing date of this announcement. For a GS-09 position you must have served 52 weeks at the GS-07. For a GS-11 position you must have served 52 weeks at the GS-09. For a GS-12 position you must have served 52 weeks at the GS-11.The grade may have been in any occupation, but must have been held in the Federal service. An SF-50 that shows your time-in-grade eligibility must be submitted with your application materials. If the most recent SF-50 has an effective date within the past year, it may not clearly demonstrate you possess one-year time-in-grade, as required by the announcement. In this instance, you must provide an additional SF-50 that clearly demonstrates one-year time-in-grade. You may qualify based on your experience and/or education as described below: GS-9 Qualification: GS-09 Specialized Experience: Have one year of specialized experience equivalent to at least the next lower grade (GS-7) in the normal line of progression for the occupation in the organization. OR, GS-09 Education: Have a Master's degree or 2 full years of progressively higher level graduate education leading to such a degree or LL.B or J.D. GS-11 Qualification: GS-11 Specialized Experience: Have one year of specialized experience equivalent to at least the next lower grade (GS-9) in the normal line of progression for the occupation in the organization. OR, GS-11 Education: Have a Ph.D. or equivalent doctoral degree or 3 full years of progressively higher level graduate education leading to such a degree or LL.M. GS-12 Qualification: Have one year of specialized experience equivalent to at least the next lower grade (GS-11) in the normal line of progression for the occupation in the organization.",
+   "description_chars": 6446
+  },
   {
    "id": "4f42221c3835",
    "org": "Abt Global",
@@ -2846,26 +3020,6 @@
    "description_chars": 10601
   },
   {
-   "id": "24ef77f6557b",
-   "org": "Northwell Health",
-   "category": "Health",
-   "tier": 2,
-   "source": "oracle",
-   "title": "Research Coordinator (TEMP)- FlexStaff",
-   "location": "New Hyde Park, Nassau, United States",
-   "remote": true,
-   "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/205954",
-   "posted": "2026-12-07",
-   "first_seen": "2026-12-08",
-   "first_seen_at": "2026-12-08T02:43:25+00:00",
-   "years_required": 1,
-   "flags": [
-    "pay not listed"
-   ],
-   "requirements_and_duties": "The Research Coordinator plays a frontline role in the successful implementation and data collection efforts of the Maternal Nutrition Program 2.0 (MNP 2.0). This research initiative is designed to improve maternal and child health outcomes by providing nutritional support and resources. This part-time position is responsible for all participant-facing activities, from recruitment and enrollment through final data collection, ensuring strict adherence to study protocols, Good Clinical Practice (GCP) guidelines, and Institutional Review Board (IRB) requirements. The Research Coordinator acts as Key Responsibilities: Research Compliance & Training: Completes all required CITI (Collaborative Institutional Training Initiative) modules and obtains necessary certifications as mandated by the IRB (estimated 4 hours of training). Ensures strict adherence to all Good Clinical Practice (GCP) guidelines, regulatory requirements, and study protocols approved by the IRB. Job Qualifications: Education: Bachelor's Degree required in Public Health, Health Sciences, Social Sciences, or a related field; or an equivalent combination of education and related experience. Experience: 1-3 years of relevant experience in research coordination, community health, or a similar capacity, required. Skills: Demonstrated strong organizational skills and meticulous attention to detail for managing study protocols and data. Excellent interpersonal and communication skills, with proven ability to build rapport and trust with diverse participant populations. Proficiency in data entry and experience with secure data capture platforms (e.g., REDCap) preferred. Ability to work independently, exercise good judgment, and make independent decisions on courses of action under general guidance from the research team. Knowledge of HIPAA regulations and human subjects research ethics. *Additional Salary Detail The salary range and/or hourly rate listed is a good faith determination of potential base compensation that may be offered to a successful applicant for this position at the time of this job advertisement and may be modified in the future. When determining a team member's base salary and/or rate, several factors may be considered as applicable (e.g., location, specialty, service line, years of relevant experience, education, credentials, negotiated contracts, budget and internal equity).",
-   "description_chars": 4258
-  },
-  {
    "id": "7bbfae85d5d0",
    "org": "Stanford University",
    "category": "Higher Ed",
@@ -2896,7 +3050,7 @@
    "location": "3535 Market",
    "remote": true,
    "url": "https://wd1.myworkdaysite.com/recruiting/upenn/careers-at-penn/job/3535-Market/Part-time-Clinical-Research-Coordinator-A_JR00131182-2",
-   "posted": "2026-12-08",
+   "posted": "2026-12-07",
    "first_seen": "2026-12-08",
    "first_seen_at": "2026-12-08T02:43:25+00:00",
    "years_required": 1,
@@ -3689,7 +3843,7 @@
    "title": "Research Regulatory Associate, Early Drug Development",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Regulatory-Associate--Early-Drug-Development_103022-1",
-   "posted": "2026-12-07",
+   "posted": "2026-12-06",
    "first_seen": "2026-12-07",
    "first_seen_at": "2026-12-07T02:43:25+00:00",
    "salary_min": 69400.0,
@@ -3775,7 +3929,7 @@
    "title": "Adult Psycho-Oncology Psychologist in Rehabilitation Clinician-Researcher Faculty Position, Department of Psychiatry and Behavioral Sciences",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Adult-Psycho-Oncology-Psychologist-in-Rehabilitation-Clinician-Researcher-Faculty-Position--Department-of-Psychiatry-and-Behavioral-Sciences_104121",
-   "posted": "2026-11-14",
+   "posted": "2026-11-13",
    "first_seen": "2026-12-05",
    "first_seen_at": "2026-12-05T14:23:16+00:00",
    "salary_min": 105000.0,
@@ -3794,7 +3948,7 @@
    "title": "Application Analyst I - Epic Ambulatory",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Application-Analyst-I---Epic-Systems_102924-1",
-   "posted": "2026-12-05",
+   "posted": "2026-12-04",
    "first_seen": "2026-12-05",
    "first_seen_at": "2026-12-05T14:23:16+00:00",
    "salary_min": 102800.0,
@@ -3814,7 +3968,7 @@
    "title": "Research Assistant",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Assistant_104423",
-   "posted": "2026-11-25",
+   "posted": "2026-11-24",
    "first_seen": "2026-12-05",
    "first_seen_at": "2026-12-05T14:23:16+00:00",
    "salary_min": 77100.0,
@@ -3834,7 +3988,7 @@
    "title": "Scientific Research Manager, Lowe Lab",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Scientific-Research-Manager--Lowe-Lab_102923-1",
-   "posted": "2026-12-02",
+   "posted": "2026-12-01",
    "first_seen": "2026-12-05",
    "first_seen_at": "2026-12-05T14:23:16+00:00",
    "salary_min": 92700.0,
@@ -4050,30 +4204,6 @@
    "flags": [],
    "requirements_and_duties": "As a National Customer Service Research Analyst, you will be responsible supporting customer experiences, defining market research requirements, analyzing research data, responding to highly complex customer inquiries, and facilitating customer outreach. Location of position: This position will be located in General Services Administration, Federal Acquisition Service (FAS), Office of Shared Services. We are currently filling one vacancy, but additional vacancies may be filled as needed. Qualifications: To evaluate your qualifications, your resume must clearly demonstrate how you meet the specialized experience described below. Your resume must not exceed two pages. To ensure your qualifications can be fully evaluated, we recommend including the following information: Name, address, telephone number, email address; Job Title (if Federal Service, provide series and grade; if not in GS plan, provide GS equivalent grade); Relevant work experience—should include employer name, job title, start and end dates (month/year), the number of hours worked per week and descriptions that explain how you meet the required qualifications in the job announcement. Education, certifications or licensures—If the job announcement requires any education, certifications or licensures, make sure to include the required information and any required documents like transcripts. Your resume should contain enough information to make a valid determination that you fully meet experience requirements for each grade level you are applying to. If you do not provide enough information for us to determine your qualifications, you may be rated ineligible. If you have volunteered your service through a National Service program (e.g., Peace Corps, Americorps), we encourage you to apply and include this experience on your resume. The GS 13 salary range starts at $106,437 per year. To qualify, you must have at least one year of specialized experience equivalent to the GS-12 level or higher in the Federal service. Specialized experience is defined as: Experience in planning, synthesizing, and conducting market research to support organizational strategies. This experience must include the following: Utilizing quantitative and qualitative research methodologies (e.g., gathering data, identifying market trends, and conducting gap analyses) to optimize procurement strategies; Analyzing data to identify areas for improvement ensuring delivery of consistent market research services; AND Presenting briefings to stakeholders to explain analysis findings of market research trends.",
    "description_chars": 2577
-  },
-  {
-   "id": "eb482964f4fa",
-   "org": "Veterans Health Administration",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Management and Program Analyst for HSA 2.4",
-   "location": "Location Negotiable After Selection",
-   "url": "https://www.usajobs.gov:443/job/895367200",
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-05",
-   "first_seen_at": "2026-12-05T02:43:25+00:00",
-   "employment_type": "",
-   "department": "Department of Veterans Affairs",
-   "salary_min": 89508.0,
-   "salary_max": 116362.0,
-   "salary_text": "$89508–$116362 Per Year",
-   "years_required": 1,
-   "flags": [
-    "location outside NYC and DC with no remote statement found; check it"
-   ],
-   "requirements_and_duties": "The Management and Program Analyst exists to provide program/data analysis for decision support to the Health Service Area (HSA) Executive Leadership Team - HSA 2.4. The selected applicant will remain working from their current duty station. Qualifications: To qualify for this position, applicants must meet all requirements by the closing date of this announcement, 12/09/2026. Time-In-Grade Requirement: Applicants who are current Federal employees and have held a GS grade any time in the past 52 weeks must also meet time-in-grade requirements by the closing date of this announcement. For a GS-12 position you must have served 52 weeks at the GS-11. The grade may have been in any occupation, but must have been held in the Federal service. An SF-50 that shows your time-in-grade eligibility must be submitted with your application materials. If the most recent SF-50 has an effective date within the past year, it may not clearly demonstrate you possess one-year time-in-grade, as required by the announcement. In this instance, you must provide an additional SF-50 that clearly demonstrates one-year time-in-grade. Grade Requirements: You may qualify based on your experience and/or education as described below: Specialized Experience: You must have at least one (1) full year of specialized experience equivalent to at least the next lower grade level (GS-11) , that is directly related to the work of the position and has equipped you with the particular knowledge, skills and abilities to successfully perform the duties as a Management and Program Analyst at the GS-12 level. Examples of specialized experience would typically include, but are not limited to: Experience in applying, data mining, data storage, and data warehousing concepts, methods, and technologies; data modeling methodologies and database management systems; operating systems; technical architecture; and network topology. Collaborates and maintains effective working relationships with executive leaders, program managers, clinicians, and technical staff across VISN and HSAs to resolve common issues, share information, and advance network-wide initiatives Experience in web development and presentation technologies, dashboard design and development, and IT communication/collaboration platforms (e.g., Microsoft Exchange, SharePoint, CDW, VSSC, and other current collaboration tools). Communicates complex analytic findings, both orally and in writing, to audiences with varying levels of technical and data literacy including the development of training materials, user guides, and ongoing educational engagement with end users across the network. Coordinates and leads projects and cross-functional initiatives For more information on these qualification standards, please visit the United States Office of Personnel Management's website at https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/. Physical requirements: The work is primarily sedentary in nature. There may be some walking, standing, bending, and carrying of light objects such as files, books, and papers. The work involves a significant amount of computer keyboard operation. No special physical qualifications are required. The incumbent typically works in a well-lighted office environment; however, occasional visits to other work areas or facilities within the VISN may be required. The position may require occasional travel to facilities within the network.",
-   "description_chars": 3481
   },
   {
    "id": "6615b9638a79",
@@ -4424,76 +4554,6 @@
    "description_chars": 3600
   },
   {
-   "id": "5974348b1457",
-   "org": "Department of State Headquarters",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Supervisory Management Analyst",
-   "location": "Rosslyn, Virginia",
-   "url": "https://www.usajobs.gov:443/job/895030200",
-   "posted": "2026-12-03",
-   "first_seen": "2026-12-03",
-   "first_seen_at": "2026-12-03T21:35:31+00:00",
-   "employment_type": "",
-   "department": "Department of State",
-   "salary_min": 169279.0,
-   "salary_max": 197200.0,
-   "salary_text": "$169279–$197200 Per Year",
-   "years_required": 1,
-   "flags": [
-    "location outside NYC and DC with no remote statement found; check it"
-   ],
-   "requirements_and_duties": "This position is located in the Bureau of Administration, Global Operations Directorate (A/GO). A/GO is responsible for the worldwide delivery of transportation, travel management, distribution, claims, diplomatic pouch and mail, overseas fleet management, and personal property management services. The incumbent is responsible for managing staff and leading efforts to support A/GO operations, including Logistics Operations, Post Support and Travel and Strategy and Policy. Qualifications: Applicants must meet all the required qualification requirements described below by the closing date of this announcement. NOTE: Applicants must meet time-in-grade and time after competitive appointment requirements, by the closing date of this announcement. Time-In-Grade Requirements: Federal applicants must have served 52 weeks at the next lower grade to satisfy time-in-grade restrictions, per 5CFR 300, Subpart F. Applicants must have 1 year of specialized experience equivalent to the GS-14 level in the Federal service which provided the applicant with the particular knowledge, skills and abilities to perform the duties of the position. Qualifying specialized experience must demonstrate the following: Experience coordinating with stakeholders to resolve complex program or operational issues. Experience developing or revising policies, procedures, and guidance to improve program effectiveness and operational efficiency. Experience developing and implementing strategic plans to support organizational goals and objectives. There is no substitute of education for specialized experience for the GS-15 position. In addition, applicant's experience must also demonstrate that the candidate possesses the following qualities: Ability to assign, review, and supervise the work of others; Objectivity and fairness in judging people on their ability, and situations on the facts and circumstances; Ability to adjust to change, work pressures, or difficult situations without undue stress; Willingness to consider new ideas or divergent points of view; and Capacity to \"see the job through.\"",
-   "description_chars": 2091
-  },
-  {
-   "id": "849b3fd76e9d",
-   "org": "Executive Director, Office of Acquisition, Logistics and Construction",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Procurement Analyst",
-   "location": "Location Negotiable After Selection",
-   "url": "https://www.usajobs.gov:443/job/894821000",
-   "posted": "2026-12-03",
-   "first_seen": "2026-12-03",
-   "first_seen_at": "2026-12-03T21:35:31+00:00",
-   "employment_type": "",
-   "department": "Department of Veterans Affairs",
-   "salary_min": 125776.0,
-   "salary_max": 163514.0,
-   "salary_text": "$125776–$163514 Per Year",
-   "years_required": 1,
-   "flags": [
-    "location outside NYC and DC with no remote statement found; check it"
-   ],
-   "requirements_and_duties": "In this role, you will help the Office of Acquisition, Logistics and Construction (OALC) within Office of Procurement Policy - Healthcare Procurement Policy Implementation Office by directing department-wide procurement, acquisition, program management, contract administration, construction, & logistics activities. Responsibilities include strategic planning for developing & implementing acquisition & logistics tools based on emerging technology & federal mandates. Qualifications: To qualify for this position, applicants must meet all requirements by the closing date of this announcement, 12/09/2026. Time-In-Grade Requirement: Applicants who are current Federal employees and have held a GS grade any time in the past 52 weeks must also meet time-in-grade requirements by the closing date of this announcement. For a GS-14 position you must have served 52 weeks at the GS-13 . The grade may have been in any occupation, but must have been held in the Federal service. An SF-50 that shows your time-in-grade eligibility must be submitted with your application materials. If the most recent SF-50 has an effective date within the past year, it may not clearly demonstrate you possess one-year time-in-grade, as required by the announcement. In this instance, you must provide an additional SF-50 that clearly demonstrates one-year time-in-grade. Specialized Experience: You must have one year of specialized experience equivalent to at least the next lower grade GS-13 in the normal line of progression for the occupation in the organization. Examples of specialized experience would typically include, but are not limited to: Obtaining reasonable prices, terms, or settlements for the Government through negotiation; Managing complex assignments requiring expert and extensive analysis to determine a resolution and application of a variety of principles and guidelines to a broad range procurement challenges; Serving on interdepartmental or interagency procurement task groups for specialized procurements; Developing and/or interpreting the intent of regulation, legislation, or broad program objectives to establish positions on the issues at hand. Experience refers to paid and unpaid experience, including volunteer work done through National Service programs (e.g., Peace Corps, AmeriCorps) and other organizations (e.g., professional; philanthropic; religious; spiritual; community; student; social). Volunteer work helps build critical competencies, knowledge, and skills and can provide valuable training and experience that translates directly to paid employment. You will receive credit for all qualifying experience, including volunteer experience. Note: Resume must include job title and employer name, number of hours worked per week, start and end dates (including month and year), list of duties and responsibilities for each position held. A full year of work is considered to be 40 hours of work per week. Part-time experience will be credited on the basis of time actually spent in appropriate activities. Physical Requirements: Work is primarily sedentary. No physical demands are required to perform the work For more information on these qualification standards, please visit the United States Office of Personnel Management's website at https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/. The Career Transition Assistance Plan (CTAP) provides eligible displaced VA competitive service employees with …",
-   "description_chars": 5573
-  },
-  {
-   "id": "58b66b48e229",
-   "org": "Internal Revenue Service",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "MANAGEMENT AND PROGRAM ANALYST",
-   "location": "IRS Nationwide Locations",
-   "url": "https://www.usajobs.gov:443/job/894646600",
-   "posted": "2026-12-03",
-   "first_seen": "2026-12-03",
-   "first_seen_at": "2026-12-03T21:35:31+00:00",
-   "employment_type": "Day Shift, Monday-Friday 7:00am to 4:30pm, 40 hours per week.",
-   "department": "Department of the Treasury",
-   "salary_min": 106437.0,
-   "salary_max": 172980.0,
-   "salary_text": "$106437–$172980 Per Year",
-   "years_required": 1,
-   "flags": [],
-   "requirements_and_duties": "WHAT IS HUMAN CAPITAL OFFICE? One year of experience refers to full-time work; part-timework is considered on a prorated basis. To ensure full credit for your work experience, please indicate dates of employment by month/day/year, and indicate number of hours worked per week, on your resume. You must meet the following requirements by the closing date of this announcement. QUALIFICATION REQUIREMENTS: To qualify for this position, you must meet the qualification requirements outlined below: Specialized Experience GS-13 Level: You must have one (1) year of specialized experience at a level of difficulty and responsibility equivalent to the next lower grade level (GS-12) in the Federal government. Specialized experience is experience that is directly related to the work of this position and has provided you with the competencies required for successful job performance. Specialized experience must include: Conducting management studies of Human Capital Office (HCO) programs to identify risks, process vulnerabilities, and/or operational deficiencies and recommend improvements across multiple functional areas. Applying HR laws, policies, regulations, functional directives, instructions, guidance, and precedents to advise and assist management and stakeholders in conducting risk assessments and/or internal controls evaluations. Developing integrated solutions to management issues that balance operational effectiveness, organizational risks, and mission priorities. Conducting various analytical studies and projects, gathering and analyzing data, and preparing briefings, papers, and/or reports to document results and develop recommendations. Evaluating program risks and identifying vulnerabilities to present findings, deliver briefings, facilitate training for employees and/or managers, provide recommendations and negotiate solutions. AND You must also meet the following requirement(s): TIME AFTER COMPETITIVE APPOINTMENT (TACA): By the closing date (or if this is an open continuous announcement, by the cut-off date) specified in this job announcement, current civilian employees must have completed at least 90 days of federal civilian service since their latest non-temporary appointment from a competitive referral certificate, known as time after competitive appointment. For this requirement, a competitive appointment is one where you applied to and were appointed from an announcement open to \"All US Citizens\" TIME IN GRADE (TIG): For positions above the GS-05, applicants must meet applicable time-in-­grade requirements to be considered eligible. One year (52 weeks) at the next lower grade level is required to meet the time-in-grade requirements for the grade you are applying for. For positions at the GS-05, you cannot advance to the GS-05 if you have held a GS-02 in the past 52 weeks. There is no TIG restriction for GS-02, 03 or 04 positions. For more information on qualifications please refer to OPM's Qualifications Standards.",
-   "description_chars": 3533
-  },
-  {
    "id": "1926679ba150",
    "org": "National Oceanic and Atmospheric Administration",
    "category": "Federal Government",
@@ -4560,54 +4620,6 @@
    "flags": [],
    "requirements_and_duties": "The position is located in Pathology and Laboratory Medicine Service at the VA New York Harbor Healthcare System. The incumbent serves as Lead Clinical Laboratory Scientist. He or she facilitates team or unit processes by working in collaboration with team members to ensure that task, priorities, goals, and achievements are coordinated with management. Qualifications: Applicants pending the completion of educational or certification/licensure requirements may be referred and tentatively selected but may not be hired until all requirements are met. Basic Requirements: United States Citizenship: Non-citizens may only be appointed when it is not possible to recruit qualified citizens in accordance with VA Policy. English Language Proficiency. Candidates must be proficient in spoken and written English in accordance with 38 U.S.C. § 7403 (f). Education. A bachelor's degree or higher from an accredited college or university. Foreign Education. To be creditable, education completed outside the U.S. must be deemed at least equivalent to that gained in a conventional U.S. program by a private organization specializing in the interpretation of foreign educational credentials. Graduates of foreign baccalaureate degree programs meet the educational requirements if they meet either of the following: (1) Foreign transcripts are evaluated by an acceptable evaluation agency, and the degree is found to be equivalent to a NAACLS-approved U.S. clinical laboratory science degree program. OR (2) The applicant submits a letter from ASCP BOC or AMT stating the individual is eligible to take the certification examination. NOTE: Possession of a certification identified in 4c above automatically determines the foreign education as creditable and no further documentation or proof of equivalency is needed. Certification: Candidates must meet one of the certification options below. (a) Generalist certification as an MLS given by ASCP BOC or AMT. (b) Generalist certification as an MT given by ASCP BOR or AMT. (c) Categorical certification or Specialist certification by ASCP or AMT. NOTE: Categorical and specialist certifications are not acceptable for CLS Generalist positions or lab sections unrelated to the categorical or specialist certification held. One year of creditable experience equivalent to the next lower grade level is required for all GS-12 assignments. Preferred Experience: Two years of experience as Lead Tech. Physical Requirements: See VA Directive and Handbook 5019, Employee Occupational Health Service for requirements.",
    "description_chars": 4497
-  },
-  {
-   "id": "52e9d61f85ef",
-   "org": "Veterans Health Administration",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Management & Program Analyst",
-   "location": "Washington, District of Columbia",
-   "url": "https://www.usajobs.gov:443/job/894917700",
-   "posted": "2026-12-03",
-   "first_seen": "2026-12-03",
-   "first_seen_at": "2026-12-03T21:35:31+00:00",
-   "employment_type": "",
-   "department": "Department of Veterans Affairs",
-   "salary_min": 121785.0,
-   "salary_max": 121785.0,
-   "salary_text": "$121785–$121785 Per Year",
-   "years_required": 1,
-   "flags": [
-    "DC area: check in-office days"
-   ],
-   "requirements_and_duties": "This position is located in the Veterans Health Administration, Office of Research and Development, Investigators Scientific Review and Management (ISRM) Business Management Section. Activities include funding activities for actively managed and broad portfolios. The incumbent will report to the ISRM Business Management Supervisor, assisting with effective management of programs and development of policy and guidance. ***Only open to the first 75 applicants in order received*** Qualifications: To qualify for this position, applicants must meet all requirements by the closing date of this annou Time-In-Grade Requirement: Applicants who are current Federal employees and have held a GS grade any time in the past 52 weeks must also meet time-in-grade requirements by the closing date of this announcement. For a GS-13 position you must have served 52 weeks at the GS-12. The grade may have been in any occupation, but must have been held in the Federal service. An SF-50 that shows your time-in-grade eligibility must be submitted with your application materials. Provide a copy of your last or most recent SF-50, \"Notification of Personnel Action\" to indicate your current federal status. You must also submit additional SF-50(s) to clearly demonstrate one year time-in-grade as required in the announcement. If the most recent SF-50 has an effective within the past year, it may not clearly demonstrate that you possess one year time-in-grade. In this instance, you must provide an additional SF-50 that clearly demonstrates one year time-in-grade. Time-In-Grade requirements also apply to former Federal employees applying for reinstatement as well as current employees applying for Veterans Employment Opportunities Act of 1998 (VEOA) appointment. AND Basic Requirements: This section covers the basic requirements for this vacancy. For positions at the GS-13 grade level, applicants may qualify by meeting or exceeding the minimum proficiency level established for each of the required competencies, in addition to meeting the minimum qualification requirement as demonstrated through the assessment of skills identified through the agency's job analysis. Applicants must meet the requirements of the competency-based qualification standard to be fully qualified. AND Minimum Qualification: You must possess one-year of Specialized Experience equivalent to at least the GS-12 level. Specialized Experience is defined as experience that has equipped the applicant with the particular competencies/knowledge, skills, and abilities to successfully perform the duties of the position and is typically in or related to the work of the position to be filled. To be creditable, Specialized Experience must have been equivalent to at least the next lower grade level in the normal line of progression for the occupation in the organization. Read all responses before making your selection. Failure to provide the required information will render your application ineligible for consideration. Examples of Specialized Experience would typically include, but are not limited to: Experience with budgeting planning and execution to include oversight of financial resources related to staff salaries, space leases, employee travel, equipment purchases Experience with communicating ideas clearly both orally and in writing to effectively present findings, make recommendations to a wide range of audiences. Incumbent exercises independent judgment in performance of research, analysis, process …",
-   "description_chars": 6996
-  },
-  {
-   "id": "d36d77bfb2bf",
-   "org": "Veterans Health Administration",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Supervisory Health Care Education Specialist",
-   "location": "Location Negotiable After Selection",
-   "url": "https://www.usajobs.gov:443/job/895218500",
-   "posted": "2026-12-03",
-   "first_seen": "2026-12-03",
-   "first_seen_at": "2026-12-03T21:35:31+00:00",
-   "employment_type": "",
-   "department": "Department of Veterans Affairs",
-   "salary_min": 125776.0,
-   "salary_max": 163514.0,
-   "salary_text": "$125776–$163514 Per Year",
-   "years_required": 1,
-   "flags": [
-    "location outside NYC and DC with no remote statement found; check it"
-   ],
-   "requirements_and_duties": "The Supervisory Health Care Education Specialist serves as the Director of Learning and Development (DLD) and is the senior education and workforce development authority for the VISN, responsible for the overall leadership, strategic direction, and supervision of the VISN's learning and education programs. Qualifications: To qualify for this position, applicants must meet all requirements by the closing date of this announcement, 12/09/2026. Time-In-Grade Requirement: Applicants who are current Federal employees and have held a GS grade any time in the past 52 weeks must also meet time-in-grade requirements by the closing date of this announcement. For a GS-14 position you must have served 52 weeks at the GS-13. The grade may have been in any occupation, but must have been held in the Federal service. An SF-50 that shows your time-in-grade eligibility must be submitted with your application materials. If the most recent SF-50 has an effective date within the past year, it may not clearly demonstrate you possess one-year time-in-grade, as required by the announcement. In this instance, you must provide an additional SF-50 that clearly demonstrates one-year time-in-grade. Specialized Experience: You must have one year of specialized experience equivalent to at least the next lower grade GS-13 in the normal line of progression for the occupation in the organization. Examples of specialized experience would typically include, but are not limited to: extensive experience in healthcare education, talent management, workforce development, and organizational learning within the Veterans Health Administration or a similarly complex integrated healthcare system. Experience needed also includes developing and implementing leadership development programs, managing mandatory training requirements, overseeing accreditation and continuing education activities, applying adult learning principles and instructional design methodologies, and evaluating training effectiveness across large and diverse workforces. Must be able to demonstrate success in advising executive leadership, building collaborative partnerships with internal and external stakeholders, managing large-scale education initiatives, and supporting workforce readiness and succession planning efforts at the organizational or enterprise level are strongly preferred. Your qualifications will be evaluated based on your application materials (e.g., resume, supporting documents), your responses on the application questionnaire, and your responses to all assessments required for this position. You will be assessed on the following Competencies for this position: Leadership Strategic Thinking Education and Training Budget Administration Partnering Supervisory Situational Judgment Test. Applicants will be required to complete a Supervisory Situational Judgment Test (SSJT) as part of the assessment process for this position. The SSJT evaluates judgment and decision-making skills that align with relevant competencies, organizational values, and best practices. Assessment results may be used as part of the evaluation, ranking and referral process. This is not a timed test, however, the assessment is expected to take approximately 45 minutes or less to complete. The assessment for this application does not include a cut score for a minimum level of required proficiency in these critical general competencies. However, you must answer each item in the assessment. Note: A full year of work is considered …",
-   "description_chars": 5788
   }
  ],
  "teaching_leads": [],
@@ -4624,12 +4636,6 @@
    "reason": "pay below the $60K floor",
    "detail": "tops out at $25,000",
    "url": "https://nychb.teacherssupportnetwork.com/guest/ShowVacancyDetails.do?vacancyId=26703"
-  },
-  {
-   "org": "NYC Public Schools Central Office",
-   "title": "School Budget Systems Financial Analyst, DFO - 27112",
-   "reason": "finance or sales title",
-   "url": "https://nychb.teacherssupportnetwork.com/guest/ShowVacancyDetails.do?vacancyId=27112"
   },
   {
    "org": "Abt Global",
@@ -5173,6 +5179,18 @@
    "url": "https://www.usajobs.gov:443/job/895183500"
   },
   {
+   "org": "Internal Revenue Service",
+   "title": "Internal Revenue Agent (Sr Program Analyst)",
+   "reason": "finance or sales title",
+   "url": "https://www.usajobs.gov:443/job/895372500"
+  },
+  {
+   "org": "Internal Revenue Service",
+   "title": "Revenue Officer (Senior Program Analyst)",
+   "reason": "finance or sales title",
+   "url": "https://www.usajobs.gov:443/job/895467500"
+  },
+  {
    "org": "National Reconnaissance Office",
    "title": "BUDGET ANALYST",
    "reason": "policing, corrections, intelligence, or military employer or role",
@@ -5207,6 +5225,12 @@
    "title": "SUPERVISORY EDUCATION PROGRAM SPECIALIST",
    "reason": "policing, corrections, intelligence, or military employer or role",
    "url": "https://www.usajobs.gov:443/job/895320000"
+  },
+  {
+   "org": "Non-DOD And Other Support",
+   "title": "PROGRAM ANALYST",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/895450300"
   },
   {
    "org": "Office of Finance and Operations",
@@ -5282,6 +5306,12 @@
    "url": "https://www.usajobs.gov:443/job/895539700"
   },
   {
+   "org": "United States Fleet Forces Command",
+   "title": "MANAGEMENT & PROGRAM ANALYST",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/895853700"
+  },
+  {
    "org": "Veterans Health Administration",
    "title": "Lead Clinical Laboratory Scientist",
    "reason": "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken",
@@ -5306,34 +5336,10 @@
    "url": "https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/stanford/job/201923"
   },
   {
-   "org": "Animal and Plant Health Inspection Service",
-   "title": "Budget Analyst",
-   "reason": "finance or sales title",
-   "url": "https://www.usajobs.gov:443/job/894906700"
-  },
-  {
-   "org": "Commander, Naval Information Warfare Systems Command (NAVWARSYSCOM)",
-   "title": "OPERATIONS RESEARCH ANALYST",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/894952100"
-  },
-  {
-   "org": "Customs and Border Protection",
-   "title": "Supervisory Budget Analyst",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/894511900"
-  },
-  {
    "org": "Immigration and Customs Enforcement",
    "title": "Program Analyst, Health Operations Plans and Programs (O-5 Billet) Non-Supervisory",
    "reason": "policing, corrections, intelligence, or military employer or role",
    "url": "https://www.usajobs.gov:443/job/895063100"
-  },
-  {
-   "org": "Military Treatment Facilities under DHA",
-   "title": "Clinical Laboratory Scientist",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/894977900"
   },
   {
    "org": "Organization of the Joint Chiefs of Staff",
@@ -5347,12 +5353,6 @@
    "reason": "5+ years required",
    "detail": "8 years",
    "url": "https://www.edtech.com/jobs/instructional-designer-ii-47625"
-  },
-  {
-   "org": "Treasury, Departmental Offices",
-   "title": "Foreign Investment Review Advisor (Senior Policy Advisor)",
-   "reason": "finance or sales title",
-   "url": "https://www.usajobs.gov:443/job/894977300"
   }
  ]
 }

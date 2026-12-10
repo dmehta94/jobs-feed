@@ -3134,7 +3134,7 @@
   "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/201092": {
     "first_seen": "2026-12-01",
     "first_seen_at": "2026-12-01T10:56:57+00:00",
-    "last_seen": "2026-12-09"
+    "last_seen": "2026-12-10"
   },
   "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/201793": {
     "first_seen": "2026-12-03",
@@ -3661,6 +3661,11 @@
   "https://job-boards.greenhouse.io/aestudio/jobs/6009528004": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T04:17:54+00:00",
+    "last_seen": "2026-12-10"
+  },
+  "https://job-boards.greenhouse.io/afcvolunteers/jobs/5213859007": {
+    "first_seen": "2026-12-10",
+    "first_seen_at": "2026-12-10T10:27:52+00:00",
     "last_seen": "2026-12-10"
   },
   "https://job-boards.greenhouse.io/americaninstitutesforresearch/jobs/5447253008": {
@@ -5172,12 +5177,12 @@
   "https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Washington-DC-DC-Metro-Area/Physical-Security-Analyst-_R3682": {
     "first_seen": "2026-11-09",
     "first_seen_at": "2026-11-09T00:00:00+00:00",
-    "last_seen": "2026-12-04"
+    "last_seen": "2026-12-10"
   },
   "https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Washington-DC-DC-Metro-Area/Research-Informationist_R3645": {
     "first_seen": "2026-11-09",
     "first_seen_at": "2026-11-09T00:00:00+00:00",
-    "last_seen": "2026-12-04"
+    "last_seen": "2026-12-10"
   },
   "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4640929": {
     "first_seen": "2026-11-16",
@@ -5976,6 +5981,11 @@
     "first_seen": "2026-10-22",
     "last_seen": "2026-10-22"
   },
+  "https://www.edtech.com/jobs/client-services-analyst-45066": {
+    "first_seen": "2026-12-10",
+    "first_seen_at": "2026-12-10T10:27:52+00:00",
+    "last_seen": "2026-12-10"
+  },
   "https://www.edtech.com/jobs/curriculum-analyst-72011": {
     "first_seen": "2026-11-16",
     "first_seen_at": "2026-11-16T00:00:00+00:00",
@@ -6064,6 +6074,11 @@
   "https://www.edtech.com/jobs/data-scientist-m-powering-teacher-coaching-31890": {
     "first_seen": "2026-10-22",
     "last_seen": "2026-10-22"
+  },
+  "https://www.edtech.com/jobs/deal-desk-analyst-8020": {
+    "first_seen": "2026-12-10",
+    "first_seen_at": "2026-12-10T10:27:52+00:00",
+    "last_seen": "2026-12-10"
   },
   "https://www.edtech.com/jobs/dean-of-curriculum-instruction-41900": {
     "first_seen": "2026-10-22",
@@ -6541,6 +6556,11 @@
   "https://www.edtech.com/jobs/program-officer-instructional-design-multimedia-44191": {
     "first_seen": "2026-10-22",
     "last_seen": "2026-10-26"
+  },
+  "https://www.edtech.com/jobs/psychometric-support-assistant-89394": {
+    "first_seen": "2026-12-10",
+    "first_seen_at": "2026-12-10T10:27:52+00:00",
+    "last_seen": "2026-12-10"
   },
   "https://www.edtech.com/jobs/psychometrician-43497": {
     "first_seen": "2026-12-01",
@@ -8543,7 +8563,7 @@
   "https://www.usajobs.gov:443/job/895372500": {
     "first_seen": "2026-12-05",
     "first_seen_at": "2026-12-05T14:23:16+00:00",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-10"
   },
   "https://www.usajobs.gov:443/job/895378200": {
     "first_seen": "2026-12-07",
@@ -8570,10 +8590,15 @@
     "first_seen_at": "2026-12-05T02:43:25+00:00",
     "last_seen": "2026-12-10"
   },
+  "https://www.usajobs.gov:443/job/895450300": {
+    "first_seen": "2026-12-10",
+    "first_seen_at": "2026-12-10T10:27:52+00:00",
+    "last_seen": "2026-12-10"
+  },
   "https://www.usajobs.gov:443/job/895467500": {
     "first_seen": "2026-12-08",
     "first_seen_at": "2026-12-08T07:44:42+00:00",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-10"
   },
   "https://www.usajobs.gov:443/job/895478200": {
     "first_seen": "2026-12-07",
@@ -8670,6 +8695,11 @@
     "first_seen_at": "2026-12-08T02:43:25+00:00",
     "last_seen": "2026-12-10"
   },
+  "https://www.usajobs.gov:443/job/895651900": {
+    "first_seen": "2026-12-10",
+    "first_seen_at": "2026-12-10T10:27:52+00:00",
+    "last_seen": "2026-12-10"
+  },
   "https://www.usajobs.gov:443/job/895653200": {
     "first_seen": "2026-12-08",
     "first_seen_at": "2026-12-08T16:44:42+00:00",
@@ -8740,6 +8770,11 @@
     "first_seen_at": "2026-12-09T18:58:36+00:00",
     "last_seen": "2026-12-10"
   },
+  "https://www.usajobs.gov:443/job/895853700": {
+    "first_seen": "2026-12-10",
+    "first_seen_at": "2026-12-10T10:27:52+00:00",
+    "last_seen": "2026-12-10"
+  },
   "https://www.usajobs.gov:443/job/895862400": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T18:58:36+00:00",
@@ -8763,6 +8798,21 @@
   "https://www.usajobs.gov:443/job/895889200": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T18:58:36+00:00",
+    "last_seen": "2026-12-10"
+  },
+  "https://www.usajobs.gov:443/job/895901500": {
+    "first_seen": "2026-12-10",
+    "first_seen_at": "2026-12-10T10:27:52+00:00",
+    "last_seen": "2026-12-10"
+  },
+  "https://www.usajobs.gov:443/job/895919700": {
+    "first_seen": "2026-12-10",
+    "first_seen_at": "2026-12-10T10:27:52+00:00",
+    "last_seen": "2026-12-10"
+  },
+  "https://www.usajobs.gov:443/job/895926300": {
+    "first_seen": "2026-12-10",
+    "first_seen_at": "2026-12-10T10:27:52+00:00",
     "last_seen": "2026-12-10"
   },
   "https://www.usajobs.gov:443/job/896014500": {
