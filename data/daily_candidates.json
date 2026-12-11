@@ -1,24 +1,211 @@
 {
- "generated_at": "2026-12-11T02:53:55+00:00",
- "screened_at": "2026-12-11T02:54:00+00:00",
- "window_start": "2026-12-04T02:54:00+00:00",
+ "generated_at": "2026-12-11T11:45:49+00:00",
+ "screened_at": "2026-12-11T11:45:55+00:00",
+ "window_start": "2026-12-04T11:45:55+00:00",
  "sources_ok": 117,
  "sources_total": 187,
- "candidate_count": 195,
+ "candidate_count": 197,
  "teaching_lead_count": 0,
- "dropped_count": 113,
+ "dropped_count": 112,
  "dropped_by_reason": {
-  "5+ years required": 46,
+  "5+ years required": 45,
   "advanced degree required": 23,
-  "policing, corrections, intelligence, or military employer or role": 23,
-  "finance or sales title": 8,
+  "policing, corrections, intelligence, or military employer or role": 20,
+  "finance or sales title": 10,
   "pay below the $60K floor": 6,
   "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken": 3,
   "Thomson Reuters role outside Reuters News": 2,
   "defense contractor": 1,
+  "DC-area role that is fully on-site": 1,
   "charter or private school": 1
  },
  "candidates": [
+  {
+   "id": "4806462cdc77",
+   "org": "Citizenship and Immigration Services",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Supervisory Management and Program Analyst",
+   "location": "Camp Springs, Maryland",
+   "url": "https://www.usajobs.gov:443/job/896161800",
+   "posted": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "first_seen_at": "2026-12-11T11:36:08+00:00",
+   "employment_type": "",
+   "department": "Department of Homeland Security",
+   "salary_min": 169279.0,
+   "salary_max": 197200.0,
+   "salary_text": "$169279–$197200 Per Year",
+   "years_required": 1,
+   "flags": [
+    "location outside NYC and DC with no remote statement found; check it"
+   ],
+   "requirements_and_duties": "Protect your homeland and defend your culture. Join USCIS, America's frontline defense against illegal foreign infiltration and fraud. As a Supervisory Management and Program Analyst, you will manage a wide range of operations research functions that typically extend and apply to an entire organization or major components of an organization. Qualifications: The qualifications for this position must be met by 11:59 PM (Eastern Time) on 12/21/2026. Current Federal employees must have served 52 weeks at the lower grade or equivalent grade band in the Federal service. The Time-in-Grade requirement must be met by 11:59 PM (Eastern Time) on 12/21/2026. GS-15: You qualify at the GS-15 level if you possess one (1) year of specialized experience, which is equivalent to at least the GS-14 level in the federal government, that equipped you with the skills needed to successfully perform the duties of the position. You must have experience performing the MAJORITY of the following duties: Providing advice and consultation on a variety of unique problems that involve applying operational research; Leading teams who apply advanced concepts of operations research, statistics, and computer science involving a variety of complex problems related to program operations; Presenting clear and concise technical briefings to senior-level management, to include analysis, conclusions, alternatives, and recommendations on policies, projects, or studies of national impact; Evaluating the effectiveness and efficiency of major program operations using detailed analysis of statistical data. Please read the following important information to ensure you submit everything we need to consider your application: It is your responsibility to ensure that you submit your responses and appropriate documentation prior to 12/21/2026. You must upload your resume under the \"Resume\" category. Resumes submitted under the \"Other Documents\" category will not be considered. Your most recently submitted resume will be used to determine your qualifications for the position advertised in this announcement. Therefore, your resume must highlight your most relevant, significant experience related to the requirements found in the qualification section of this announcement, as well as any applicable education. Limit your resume to no more than two pages. The USAJOBS database will not allow an applicant to submit an application that includes a resume over two pages. To help ensure your resume remains clear and easy to read, we recommend using margins of at least 0.8 inches and a font size of at least 11 point. Be clear and specific when describing your work history since Human Resources cannot make assumptions regarding your experience. Your application will be rated and ranked based on your responses to the online questions. Please ensure EACH work history includes ALL of the following information: Job Title (include series and grade if Federal Job) Duties (be specific in describing your duties) Employer's name and address Supervisor name and phone number Start and end dates including month, day and year (e.g. June 18 2007 to April 05 2008) Start and end dates for each grade/pay level if you've held a federal position. Full-time or part-time status (include hours worked per week) Salary Determining length of General or Specialized Experience is dependent on the above information and failure to provide the above information may result in a finding of ineligible. Federal Experience: If you are …",
+   "description_chars": 4496
+  },
+  {
+   "id": "4bfe1f2e3c20",
+   "org": "DHS Headquarters",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Program Analyst (Data Analytics)",
+   "location": "Washington, District of Columbia",
+   "url": "https://www.usajobs.gov:443/job/896201300",
+   "posted": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "first_seen_at": "2026-12-11T11:36:08+00:00",
+   "employment_type": "",
+   "department": "Department of Homeland Security",
+   "salary_min": 143913.0,
+   "salary_max": 187093.0,
+   "salary_text": "$143913–$187093 Per Year",
+   "years_required": 1,
+   "flags": [
+    "DC area: check in-office days"
+   ],
+   "requirements_and_duties": "This position is located in the Department of Homeland Security (DHS), Office of Strategy, Policy, and Plans (PLCY), Trade and Economic Security (TES). The primary purpose of this position is to serve as a data scientist to support TES with data driven, analytical solutions and analysis using available research, qualitative/quantitative data and methodologies to mitigate supply chain risks and inform supply chain policy development. Qualifications: Specialized Experience: To qualify for the GS-14 level, you must have at least 1 year of specialized experience equivalent to the GS-13 level in the federal service or obtained in either the public or private sectors performing duties such as: Leading and performing hands-on data analyses using appropriate analytical tools and sound statistical methods and modeling techniques. Collaborating with teams and diverse stakeholders to develop data products and definitions. Working across multiple headquarters offices and components to deliver quantifiable impact. Leading data-wrangling efforts and advising leadership on data-related matters. Implementing data-analysis projects in an agile manner across the full data-management lifecycle, with a focus on study design and stakeholder needs. AND Translating data analyses into clear, meaningful communications for varied audiences. Substitution of education in lieu of specialized experience may not be used for this grade level. All qualifications and eligibility requirements must be met by the closing date of the announcement. Note: Current or former Federal employees MUST submit a copy of their SF-50 Form which shows competitive service appointment (\"position occupied\" block 34 on the SF-50 should show a \"1\"), tenure group (block 24 should show a 1 or 2), grade, and salary. If you are applying for a higher grade, please provide the SF-50 Form which shows the length of time you have been in your current/highest grade (examples of appropriate SF-50s include promotions, With-in Grade/Range Increases, and SF-50s dated a year apart within the same grade/job). If you are currently, or have been within the last 5 years, a political Schedule A, Schedule C, Non-career SES or Presidential Appointee employee in the Executive Branch, you must disclose this information to the Human Resources Office.",
+   "description_chars": 3638
+  },
+  {
+   "id": "c91f8ac86bcd",
+   "org": "Department of State Headquarters",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Management Analyst",
+   "location": "Washington, District of Columbia",
+   "url": "https://www.usajobs.gov:443/job/896208400",
+   "posted": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "first_seen_at": "2026-12-11T11:36:08+00:00",
+   "employment_type": "",
+   "department": "Department of State",
+   "salary_min": 102415.0,
+   "salary_max": 158322.0,
+   "salary_text": "$102415–$158322 Per Year",
+   "years_required": 1,
+   "flags": [
+    "DC area: check in-office days"
+   ],
+   "requirements_and_duties": "This position is located in the Bureau of Consular Affairs, Office of the Executive Director, Human Resources Division, U.S. Department of State (CA/EX/HRD). HRD is responsible for providing consultative, operational, policy advice and services to clients. Services provided are in recruitment and staffing, position classification, position management and workforce analysis, employee benefits, performance management, training and development, employee and labor-management relations. Qualifications: Applicants must meet all the required qualification requirements described below by the closing date of this announcement. NOTE: Applicants must meet time-in-grade and time after competitive appointment requirements, by the closing date of this announcement. Time-In-Grade Requirements: Federal applicants must have served 52 weeks at the next lower grade to satisfy time-in-grade restrictions, per 5CFR 300, Subpart F. Applying for the GS-12 Applicants must have 1 year of specialized experience equivalent to the GS-11 level in the Federal service which provided the applicant with the particular knowledge, skills and abilities to perform the duties of the position. Qualifying specialized experience must demonstrate the following: Experience researching and analyzing workforce-related trends and develop recommendations. Experience in communicating policy, guidance, work instructions or strategic plans to others. There is no substitute of education for specialized experience for the GS-12 position. Applying for the GS-13 Applicants must have 1 year of specialized experience equivalent to the GS-12 level in the Federal service which provided the applicant with the particular knowledge, skills and abilities to perform the duties of the position. Qualifying specialized experience must demonstrate the following: Experience utilizing analytical and/or evaluative methods or techniques to identify problems in workforce planning and propose solutions to management. Experience developing or revising policies, procedures, and/or guidance to improve operational efficiency. Experience implementing strategic plans to support organizational goals and objectives. There is no substitute of education for specialized experience for the GS-13 position.",
+   "description_chars": 2260
+  },
+  {
+   "id": "7e12035d2202",
+   "org": "Department of State Headquarters",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Program Analyst",
+   "location": "Fort Lee, New Jersey",
+   "url": "https://www.usajobs.gov:443/job/896157500",
+   "posted": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "first_seen_at": "2026-12-11T11:36:08+00:00",
+   "employment_type": "Intermittent Work Schedule (no regular work schedule); limited to a maximum of 1,040 hours during the appointment period",
+   "department": "Department of State",
+   "salary_min": 125431.0,
+   "salary_max": 163062.0,
+   "salary_text": "$125431–$163062 Per Year",
+   "years_required": 1,
+   "flags": [
+    "location outside NYC and DC with no remote statement found; check it"
+   ],
+   "requirements_and_duties": "This is a TEMPORARY, INTERMITTENT position located in the Bureau of Diplomatic Security, Office of Field Office Management, New York Field Office (DS/FLD/NYFO). FLD is responsible for managing and coordinating processes and policies related to the overall management of the domestic field and resident offices throughout the U.S. For more information about this Bureau, visit: DS Qualifications: Applicants must meet all the required qualification requirements described below by the closing date of this announcement. NOTE: Applicants must meet time-in-grade and time after competitive appointment requirements, by the closing date of this announcement. Time-In-Grade Requirements: Federal applicants must have served 52 weeks at the next lower grade to satisfy time-in-grade restrictions, per 5CFR 300, Subpart F. Applicants must have 1 year of specialized experience equivalent to the GS-12 level in the Federal service which provided the applicant with the particular knowledge, skills and abilities to perform the duties of the position. Qualifying specialized experience must demonstrate the following: Experience analyzing reimbursement program operations to recommend strategies for programmatic improvement; Experience auditing reimbursement programs to support the resolution of administrative issues or deficiencies; AND Experience conducting negotiations for reimbursement programs. There is no substitute of education for specialized experience for the GS-13 position.",
+   "description_chars": 1481
+  },
+  {
+   "id": "f016be34a090",
+   "org": "Executive Director, Office of Acquisition, Logistics and Construction",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Management Analyst - HR Liaison",
+   "location": "Multiple Locations",
+   "url": "https://www.usajobs.gov:443/job/896221100",
+   "posted": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "first_seen_at": "2026-12-11T11:36:08+00:00",
+   "employment_type": "",
+   "department": "Department of Veterans Affairs",
+   "salary_min": 74678.0,
+   "salary_max": 97087.0,
+   "salary_text": "$74678–$97087 Per Year",
+   "years_required": 1,
+   "flags": [],
+   "requirements_and_duties": "In this role, you will help OALC support VA's mission by planning, coordinating, analyzing, and improving department-wide human resources programs. You will use HR management expertise, organizational analysis, project planning, and HR systems and data to produce studies, plans, guidance, and recommendations for OALC managers, employees, and servicing HR offices. You will work in HRL Support Services and report to the HRL supervisor. Qualifications: To qualify for this position, applicants must meet all requirements by the closing date of this announcement, 12/17/2026. Time-In-Grade Requirement: Applicants who are current Federal employees and have held a GS grade any time in the past 52 weeks must also meet time-in-grade requirements by the closing date of this announcement. For a GS-11 position you must have served 52 weeks at the GS-9. The grade may have been in any occupation, but must have been held in the Federal service. An SF-50 that shows your time-in-grade eligibility must be submitted with your application materials. If the most recent SF-50 has an effective date within the past year, it may not clearly demonstrate you possess one-year time-in-grade, as required by the announcement. In this instance, you must provide an additional SF-50 that clearly demonstrates one-year time-in-grade. You may qualify based on your experience as described below: Specialized Experience GS-11: You must have one year of specialized experience equivalent to at least the next lower grade GS-9 in the normal line of progression for the occupation in the organization. Examples of specialized experience would typically include, but are not limited to: Applying federal HR principles, policies, and procedures to support personnel actions, staffing activities, employee services, and other human resources programs; Coordinating HR processes by gathering information, preparing documentation, tracking actions, communicating with stakeholders, and ensuring timely and accurate completion; Analyzing HR data and program information to prepare reports, support workforce planning, identify trends, and assist with organizational studies and management initiatives; Providing procedural guidance and administrative support to managers and employees while coordinating complex matters, audits, reviews, and inquiries with servicing HR specialists. OR Education: Applicants may substitute education for the required experience. To qualify based on education for this grade level you must have successfully completed a Ph.D. or equivalent doctoral degree, or three (3) full years of progressively higher-level graduate education leading to such a degree, or LL.M. in the related field of the position to be filled. (Transcripts Required). You must have a combination of specialized experience and education beyond graduate level education in excess of the first two graduate years or 36 semester hours. Note: Resume must include job title and employer name, number of hours worked per week, start and end dates (including month and year), list of duties and responsibilities for each position held. A full year of work is considered to be 40 hours of work per week. Part-time experience will be credited on the basis of time actually spent in appropriate activities. Physical Requirements: The work demands periods of intense concentration in planning, analyzing, coordination, and execution. It is primarily sedentary with some slight physical efforts required. For more information on these …",
+   "description_chars": 7147
+  },
+  {
+   "id": "761298a64e94",
+   "org": "National Automobile Dealers Association (NADA)",
+   "category": "Discovered",
+   "tier": 3,
+   "source": "edtech.com",
+   "title": "Instructional Designer",
+   "location": "Tysons, VA",
+   "url": "https://www.edtech.com/jobs/instructional-designer-42576",
+   "posted": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "first_seen_at": "2026-12-11T11:36:08+00:00",
+   "employment_type": "FULL_TIME",
+   "salary_min": 90000,
+   "salary_max": 110000,
+   "salary_text": "$90,000–$110,000",
+   "years_required": 3,
+   "flags": [
+    "DC area: check in-office days"
+   ],
+   "requirements_and_duties": "Instructional Designer Full-time Tysons, VA, US Salary Range: $90,000.00 To $110,000.00 Annually Are you a creative and detail-oriented instructional design professional who enjoys transforming complex information into engaging and effective learning experiences? Do you have a passion for adult education, curriculum development, and creating high-quality training materials that make a meaningful impact? If so, the National Automobile Dealers Association (NADA) is looking for an Instructional Designer to join our Program Development team! This position is based at our headquarters in Tysons, VA The Instructional Designer is a full-time position offering a positive and collaborative work environment, competitive salary, and excellent benefits. Qualifications Bachelor's degree in Instructional Design, Education, or a related field preferred. 3-5 years of instructional design experience, including the development of instructor-led, classroom-based, and web-based training programs. Strong organizational and project management skills, with the ability to manage multiple priorities, meet deadlines, and deliver high-quality work.",
+   "description_chars": 4456
+  },
+  {
+   "id": "8654d5ccd8ed",
+   "org": "National Park Service",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Management Analyst (FBMS)",
+   "location": "New York, New York",
+   "url": "https://www.usajobs.gov:443/job/895832600",
+   "posted": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "first_seen_at": "2026-12-11T11:36:08+00:00",
+   "employment_type": "",
+   "department": "Department of the Interior",
+   "salary_min": 88005.0,
+   "salary_max": 114413.0,
+   "salary_text": "$88005–$114413 Per Year",
+   "flags": [],
+   "requirements_and_duties": "You will serve as a Management Analyst (FBMS) with the National Park Service at the Statue of Liberty National Monument in New York, NY. Qualifications: All qualifications must be met by the closing date of this announcement - 12/17/2026-unless otherwise stated in this vacancy announcement. Competitive candidates must also meet Time-in-Grade requirements as defined in 5 CFR 300, Subpart F. For current Federal employees, if hours worked per week are not included on your resume, you must submit a non-award SF-50 as part of your application to be used to validate your work schedule and determine the amount of specialized experience that you will be granted. An award SF-50 will not be acceptable documentation for which to consider your amount of qualifying experience. For periods of time that reflect military service, the DD-214 or Statement of Service is sufficient to meet the work schedule requirement as the service dates will be reflected. For all other applicants who are not current federal employees, your resume must state either \"full-time\" (or \"40 hours a week\") or \"part-time\" with the number of hours worked per week to ensure proper crediting of specialized experience. Specialized Experience: To qualify for this position at the GS-11 grade level: To qualify, you must possess at least one full year of specialized experience equivalent to the GS-09 level in the Federal service (obtained in either the public or private sectors). Specialized experience is defined as demonstrated experience: Providing technical analytical assistance to programs and the administrative office with guidance, quality control and analysis functions to ensure programs have clearly identified their requirements; Assisting with developing and managing workflows for financial and human resources procedures, analyzes workload flows, and recommends and executes process improvements; Performing data analysis and management activities, including organizing, maintaining and analyzing information using spreadsheets and other data management tools. You must include hours per week worked. -OR- Education: Successful completion of a Ph.D. or equivalent doctoral degree or 3 full years of progressively higher-level graduate education leading to such a degree, or LL.M., if related. Such education must demonstrate the knowledge, skills, and abilities needed to do the work of this position. You must include transcripts. -OR- Combination of education and experience as listed above. To compute this percentage, first divide the total months of qualifying experience by 12. Then divide the number of completed higher level graduate education semester hours of education (that are in excess of 60 semester hours) by 90. Add the two percentages together; the total percentage must equal at least 100 percent to qualify. NOTE: Only higher-level graduate education in excess of more than two-years may be used to qualify for this position. Volunteer Experience: Experience refers to paid and unpaid experience, including volunteer work done through National Service programs (e.g., Peace Corps, AmeriCorps) and other organizations (e.g., professional; philanthropic; religious; spiritual; community, student, social). Volunteer work helps build critical competencies, knowledge, and skills and can provide valuable training and experience that translates directly to paid employment. You will receive credit for all qualifying experience, including volunteer experience.",
+   "description_chars": 3515
+  },
+  {
+   "id": "20238afa40f1",
+   "org": "Office of the Secretary of Health and Human Services",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Management Analyst (Lead Program Management Specialist)",
+   "location": "Location Negotiable After Selection",
+   "url": "https://www.usajobs.gov:443/job/896230500",
+   "posted": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "first_seen_at": "2026-12-11T11:36:08+00:00",
+   "employment_type": "",
+   "department": "Department of Health and Human Services",
+   "salary_min": 90925.0,
+   "salary_max": 118204.0,
+   "salary_text": "$90925–$118204 Per Year",
+   "years_required": 1,
+   "flags": [
+    "location outside NYC and DC with no remote statement found; check it"
+   ],
+   "requirements_and_duties": "This announcement will close at 11:59 PM, on the day that 25 applications have been received or the closing date of the announcement, whichever comes first. Qualifications: WHAT WE ARE LOOKING FOR Minimum Qualifications: You must have one year of specialized experience to perform successfully the duties of the position. To be creditable, specialized experience must have been equivalent to at least the GS-12 grade level in the Federal service performing ALL of the following: Leading or coordinating projects, programs, or cross-functional initiatives involving multiple stakeholders. Analyzing organizational processes, workflows, policies, data, or program operations to identify gaps, risks, trends, or opportunities for improvement. Developing and implementing recommendations, procedures, operating practices, communication strategies, training initiatives, performance measures, or other program improvements. Coordinating priorities, assignments, timelines, and deliverables and providing technical guidance to team members or stakeholders. Preparing briefings, reports, recommendations, or other products for management or senior leadership and communicating complex information to internal or external stakeholders. Documenting experience: IN DESCRIBING YOUR EXPERIENCE, PLEASE BE CLEAR AND SPECIFIC. WE WILL NOT MAKE ASSUMPTIONS REGARDING YOUR EXPERIENCE. Qualifications are based on breadth/level of experience. In addition to describing duties performed, applicants must provide the exact dates of each period of employment (from MM/YY to MM/YY) and the number of hours worked per week if part time. As qualification determinations cannot be made when resumes do not include the required information, failure to provide this information may result in disqualification. Applicants are encouraged to use the USAJOBS Resume Builder to develop their federal resume. Do not copy and paste the duties, specialized experience, or occupational application questionnaire from this announcement into your resume as that will not be considered a demonstration of your qualifications for this position. In accordance with Office of Personnel Management policy, federal employees are assumed to have gained experience by performing duties and responsibilities appropriate for their official series and grade level as described in their position description. Experience that would not normally be part of the employee's position is creditable, however, when documented by satisfactory evidence, such as a signed memorandum from the employee's supervisor or an SF-50 or SF-52 documenting an official detail or other official assignment. The documentation must indicate whether the duties were performed full time or, if part time, the \"percentage of times\" the other duties were performed. It is expected that this documentation is included in the employee's official personnel record. In order to receive credit for experience in your resume that is not within the official series and grade level of your official position, you must provide a copy of the appropriate documentation of such experience as indicated above. Experience refers to paid and unpaid experience, including volunteer work done through national Service programs (e.g., Peace Corps, AmeriCorps) and other organizations (e.g., professional; philanthropic; religious; community; student; social). Volunteer work helps build critical competencies, knowledge, and skills and can provide valuable training and experience that …",
+   "description_chars": 3855
+  },
   {
    "id": "8a96268bffd4",
    "org": "American Institutes for Research",
@@ -40,25 +227,6 @@
    "flags": [],
    "requirements_and_duties": "AIR is seeking a Senior Researcher, Transportation, Public Health, and Safety to join the Human and Community Development (HCD) program and lead research and evaluation projects focused on improving community well-being. The Senior Researcher will lead and execute mixed-method research and evaluation projects end to end, including designing studies, managing teams and budgets, overseeing data collection and analysis, developing proposals, and communicating actionable findings to the field while serving as a trusted partner to clients and collaborators. The ideal candidate will bring methodolog Responsibilities: Manage day-to-day project operations in roles such as principal investigator, project director, or task lead. Lead collaborative project teams by developing timelines, coordinating staff assignments, managing resources and budgets, and ensuring deliverables are completed on time and to a high standard. Identify research problems and lead the design and implementation of rigorous qualitative, quantitative, and mixed-methods research and evaluation studies. Apply subject-matter expertise in transportation, public health, behavioral science, and related areas to develop research that addresses client and community needs. Lead and contribute to data collection and analysis efforts and translate findings into actionable recommendations, reports, briefs, visualizations, and other products for clients and stakeholders. Apply behavioral science and public health prevention approaches to transportation safety challenges such as impaired driving, distracted driving, occupant protection and child passenger safety, and other modifiable risk behaviors. Lead or contribute to research and evaluation related to safe and effective public transportation systems, including safety, access, system use, rider experience, service effectiveness, implementation, and community mobility. Build and maintain productive relationships with clients and stakeholders, including transportation and public health agencies, transit providers, researchers, practitioners, community organizations, and other partners. Lead and contribute to research proposals and other business development efforts, identifying opportunities to expand AIR’s work at the intersection of transportation, public health, behavioral science, injury prevention, and community systems. Contribute to AIR’s visibility and relationships in the transportation field through professional networks, conferences, partnerships, presentations, publications, and other field-building activities. Qualifications: Education, Knowledge, and Experience PhD in transportation, public health, sociology, psychology, planning, public policy, evaluation, or a related field with 3+ years of relevant experience, or a master’s degree in a related field with 7+ years of relevant experience. Demonstrated expertise in behavioral transportation safety and public health prevention, public transportation systems, or closely related transportation research, with the ability to apply that expertise across multidisciplinary projects. Experience designing and conducting qualitative, quantitative, and/or mixed-methods research or evaluation, including relevant data collection and analysis methods. Experience managing project and/or task teams on research and evaluation projects and translating complex research questions into actionable work plans, timelines, and deliverables. Experience building and maintaining client and partner …",
    "description_chars": 9220
-  },
-  {
-   "id": "7a6d8133f551",
-   "org": "Memorial Sloan Kettering Cancer Center",
-   "category": "Health",
-   "tier": 2,
-   "source": "workday",
-   "title": "Neuro-Psychology Clinical Research Coordinator",
-   "location": "New York, NY",
-   "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Clinical-Research-Coordinator---Neuro-Psych---_104445",
-   "posted": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "first_seen_at": "2026-12-11T02:43:26+00:00",
-   "years_required": 2,
-   "flags": [
-    "pay not listed"
-   ],
-   "requirements_and_duties": "Key Qualifications: Bachelor's degree or a high school diploma with at least two years of research experience. Proficiency in Microsoft Office applications and database management. Familiarity with SPSS or statistical analysis software is preferred. Previous experience with human subjects research and/or administering neuropsychological assessments is preferred but not required. Core Skills: Excellent written, verbal, and interpersonal communication skills. Strong organizational skills and exceptional attention to detail. Ability to manage multiple priorities while maintaining accuracy and meeting deadlines. Strong analytical, critical thinking, and problem-solving skills. Ability to work independently and collaboratively within a multidisciplinary research team. Demonstrated interest in clinical research, psychology, neuroscience, cognition, or behavioral health. Additional Information: Schedule: Full-time, Monday - Friday, 9 am - 5 pm, flexibility is required Location: hybrid, office at 633 3rd Ave (more often remote than on-site) Reporting to: Kathleen Flaherty Pay Range: $26.77 - $40.05 FSLA Status:",
-   "description_chars": 4594
   },
   {
    "id": "6b642c232f75",
@@ -389,6 +557,30 @@
    "description_chars": 3770
   },
   {
+   "id": "69e003711b3d",
+   "org": "DHS Headquarters",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Supervisory Policy Analyst",
+   "location": "Washington, District of Columbia",
+   "url": "https://www.usajobs.gov:443/job/895919700",
+   "posted": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "first_seen_at": "2026-12-10T10:27:52+00:00",
+   "employment_type": "",
+   "department": "Department of Homeland Security",
+   "salary_min": 169279.0,
+   "salary_max": 197200.0,
+   "salary_text": "$169279–$197200 Per Year",
+   "years_required": 1,
+   "flags": [
+    "DC area: check in-office days"
+   ],
+   "requirements_and_duties": "This position is located in the Department of Homeland Security (DHS), Office of Strategy, Policy, and Plans (PLCY), Counterterrorism & Homeland Threats (CTHT). The primary purpose of this position is to serve as a Supervisory Policy Analyst directing policy development related to DHS's use of biometrics and other identity verifcation and management techniques and technologies. Qualifications: Specialized Experience: To qualify for the GS-15, you must possess one year of specialized experience equivalent to the GS-14 level in the Federal service, or comparable experience not gained through federal service. For this position, specialized experience is defined as: Serving in a leadership role for a team or organization responsible for terrorism watchlisting, screening and vetting procedures and/or biometrics, identity management or credentialing programs. Working with federal departments and agencies providing expertise on screening and vetting programs, including biometrics programs, and serve as the primary liaison for interagency screening and vetting efforts. Developing policies, goals, and objectives of biometrics, identity management and/or credentialing programs, and criteria for evaluating the effectiveness of the programs. Substitution of education in lieu of specialized experience may not be used for this grade level. All qualifications and eligibility requirements must be met by the closing date of the announcement. Note: Current or former Federal employees MUST submit a copy of their SF-50 Form which shows competitive service appointment (\"position occupied\" block 34 on the SF-50 should show a \"1\"), tenure group (block 24 should show a 1 or 2), grade, and salary. If you are applying for a higher grade, please provide the SF-50 Form which shows the length of time you have been in your current/highest grade (examples of appropriate SF-50s include promotions, With-in Grade/Range Increases, and SF-50s dated a year apart within the same grade/job). If you are currently, or have been within the last 5 years, a political Schedule A, Schedule C, Non-career SES or Presidential Appointee employee in the Executive Branch, you must disclose this information to the Human Resources Office.",
+   "description_chars": 3551
+  },
+  {
    "id": "25d440037f60",
    "org": "Ellucian",
    "category": "Discovered",
@@ -578,30 +770,6 @@
    ],
    "requirements_and_duties": "Assume a leading role in the UA physics program pursuing Exotic physics on ATLAS. Contribute to ongoing HL-LHC upgrade activities of common interest. Develop a small program to contribute to ATLAS performance or operations activities. Significant expertise in jet physics exists at UA. Develop and implement research initiatives, collaborations, publications, and/or conference talks as needed and relevant to research agendas. Collaborate with faculty and scholars in support of a welcoming and positive academic environment (including organizing collaborative meetings and mentoring graduate and un",
    "description_chars": 782
-  },
-  {
-   "id": "4fda9f081425",
-   "org": "Bureau of Land Management",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Management and Program Analyst (Audit)",
-   "location": "Location Negotiable After Selection",
-   "url": "https://www.usajobs.gov:443/job/896014500",
-   "posted": "2026-12-09",
-   "first_seen": "2026-12-10",
-   "first_seen_at": "2026-12-10T02:43:30+00:00",
-   "employment_type": "",
-   "department": "Department of the Interior",
-   "salary_min": 106437.0,
-   "salary_max": 138370.0,
-   "salary_text": "$106437–$138370 Per Year",
-   "years_required": 1,
-   "flags": [
-    "location outside NYC and DC with no remote statement found; check it"
-   ],
-   "requirements_and_duties": "Location may be negotiable and must be report to work at a BLM office. This position serves as a Management and Program Analyst in a Bureau of Land Management (BLM) office, typically at a national level. Work assignments have national, BLM-wide scope, are unique and unprecedented, and require performance of many forms of management and/or program analysis, including organizational study, communications analysis, and project implementation. Qualifications: All qualifications must be met by the closing date of this announcement - 12/23/2026-unless otherwise stated in this vacancy announcement. Competitive candidates must also meet Time-in-Grade requirements as defined in 5 CFR 300, Subpart F. For current Federal employees, if hours worked per week are not included on your resume, you must submit a non-award SF-50 as part of your application to be used to validate your work schedule and determine the amount of specialized experience that you will be granted. An award SF-50 will not be acceptable documentation for which to consider your amount of qualifying experience. For periods of time that reflect military service, the DD-214 or Statement of Service is sufficient to meet the work schedule requirement as the service dates will be reflected. For all other applicants who are not current federal employees, your resume must state either \"full-time\" (or \"40 hours a week\") or \"part-time\" with the number of hours worked per week to ensure proper crediting of specialized experience. Minimum Qualification Requirements: To qualify for this position, you must meet the following minimum qualifications Specialized Experience: To qualify for this position at the GS-13 grade level: one (1) year of specialized experience equivalent to the GS-13. Examples of specialized experience may include: tracking and closing audit findings, including management responses and follow-up actions; understanding of federal audit authorities (e.g., GAO Act, Inspector General Act, OMB Circulars) and agency-specific audit follow-up policies; managing sensitive information and maintaining confidentiality; technical and executive-level communication to explain audit results, recommendations, and implementation plans; and negotiation and conflict resolution. Volunteer Experience: Experience refers to paid and unpaid experience, including volunteer work done through National Service programs (e.g., Peace Corps, AmeriCorps) and other organizations (e.g., professional; philanthropic; religious; spiritual; community, student, social). Volunteer work helps build critical competencies, knowledge, and skills and can provide valuable training and experience that translates directly to paid employment. You will receive credit for all qualifying experience, including volunteer experience. Applicants must meet both eligibility and qualification requirements for the position of interest by the closing date of the announcement. Federal employees in the competitive service are also subject to the Time-In-Grade requirement in accordance with 5 CFR 300.604. If you are a current Federal employee in the General Schedule (GS) pay plan and applying for a promotion opportunity, you must have completed a minimum of 52 weeks at the next lower grade level.",
-   "description_chars": 3252
   },
   {
    "id": "c5e4da5415d8",
@@ -3271,7 +3439,7 @@
    "location": "3535 Market",
    "remote": true,
    "url": "https://wd1.myworkdaysite.com/recruiting/upenn/careers-at-penn/job/3535-Market/Part-time-Clinical-Research-Coordinator-A_JR00131182-2",
-   "posted": "2026-12-08",
+   "posted": "2026-12-07",
    "first_seen": "2026-12-08",
    "first_seen_at": "2026-12-08T02:43:25+00:00",
    "years_required": 1,
@@ -3442,28 +3610,6 @@
    "flags": [],
    "requirements_and_duties": "This position is located in the Department of Veterans Affairs, Veterans Benefits Administration (VBA) Education Service. The Service has department-wide responsibility for activities relating to administering VA educational assistance programs to Veterans, Service members, National Guard and Reserve members, and eligible dependents for their military service to the Nation. Qualifications: To qualify for this position, applicants must meet all requirements by the closing date of this announcement:12/11/2026. TIME-IN-GRADE REQUIREMENT: Applicants who are current Federal employees and have held a GS grade any time in the past 52 weeks must also meet time-in-grade requirements. For a GS-13 position you must have served 52 weeks at the GS-12 level. The grade may have been in any occupation, but must have been held in the Federal service. An SF-50 that shows your time-in-grade eligibility must be submitted with your application materials. MINIMUM QUALIFICATION REQUIREMENT: You may qualify based on your experience as described below: GS-13 Grade Level: Specialized Experience: is defined as experience equivalent to the GS-12 in the normal line of progression for the occupation in the organization. Specialized experience must include: Experience in developing requirements, data modeling, performing analysis, and data science. Experience in performing statistical analysis of program issues, demonstrating proficiency with data tables, analytic tools, or languages like Tableau, Power BI, and Python. Experience in performing data validation and drafting project documents and reports. Experience in writing, including portraying statistical data in a concise manner. Experience in project management, to include setting priorities, organizing & coordinating timelines and monitoring & evaluating outcomes. Volunteer Experience: Experience refers to paid and unpaid experience, including volunteer work done through National Service programs (e.g., Peace Corps, AmeriCorps) and other organizations (e.g., professional; philanthropic; religions; spiritual; community; student; social). Volunteer work helps build critical competencies, knowledge, and skills and can provide valuable training and experience that translates directly to paid employment. You will receive credit for all qualifying experience, including volunteer experience. Full vs. Part-Time Employment: Full-time employment is considered to be at least 35 hours per week. Part-time experience will be credited on a pro-rated basis; when including part-time employment in your resume you must specify the average hours worked per week. Physical Requirements: The work is primarily sedentary, although some slight physical effort may be required. For more information on these qualification standards, please visit the United States Office of Personnel Management's website at http://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/.",
    "description_chars": 2967
-  },
-  {
-   "id": "15ae228a4e3f",
-   "org": "Veterans Health Administration",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Pharmacist (Quality and Education Clinical Specialist)",
-   "location": "Anywhere in the U.S. (remote job)",
-   "url": "https://www.usajobs.gov:443/job/895620400",
-   "posted": "2026-12-07",
-   "first_seen": "2026-12-08",
-   "first_seen_at": "2026-12-08T02:43:25+00:00",
-   "employment_type": "",
-   "department": "Department of Veterans Affairs",
-   "salary_min": 154663.0,
-   "salary_max": 201065.0,
-   "salary_text": "$154663–$201065 Per Year",
-   "years_required": 1,
-   "flags": [],
-   "requirements_and_duties": "This job will close when 50 applications have been received which may be sooner than posted close date. The incumbent serves as a Quality and Education (QE} Clinical Pharmacist Specialist in the Veterans Integrated Service Network (VISN) Clinical Contact Center (CCC) as part of an interdisciplinary healthcare team. Qualifications: Applicants pending the completion of educational or certification/licensure requirements may be referred and tentatively selected but may not be hired until all requirements are met. Basic Requirements: United States Citizenship: Non-citizens may only be appointed when it is not possible to recruit qualified citizens in accordance with VA Policy. Education: Graduate of an Accreditation Council for Pharmacy Education (ACPE) accredited College or School of Pharmacy with a baccalaureate degree in pharmacy (BS Pharmacy) and/or a Doctor of Pharmacy (Pharm.D.) degree. Verification of approved degree programs may be obtained from the Accreditation Council for Pharmacy Education, 20 North Clark Street, Suite 2500, Chicago, Illinois 60602-5109; phone: (312) 664-3575, or through their Web site at: http://www.acpe-accredit.org/. (NOTE: Prior to 2005 ACPE accredited both baccalaureate and Doctor of Pharmacy terminal degree program. Today the sole degree is Doctor of Pharmacy. Graduates of foreign pharmacy degree programs meet the educational requirement if the graduate is able to provide proof of achieving the Foreign Pharmacy Graduate Examination Commission (FPGEC) Certification, which includes passing the Foreign Pharmacy Graduate Equivalency Examination (FPGEE) and the Test of English as a Foreign Language Internet- Based Test (TOEFL iBT). Licensure. Full, current and unrestricted license to practice pharmacy in a State, Territory, Commonwealth of the United States (i.e., Puerto Rico), or the District of Columbia. The pharmacist must maintain current registration if this is a requirement for maintaining full, current, and unrestricted licensure. A pharmacist who has, or has ever had, any license(s) revoked, suspended, denied, restricted, limited, or issued/placed in a probationary status may be appointed only in accordance with the provisions in VA Handbook 5005, Part II, Chapter 3, section B, paragraph 16. English Language Proficiency. Pharmacists must be proficient in spoken and written English as required by 38 U.S.C. 7402(d), and 7407(d) May qualify based on being covered by the Grandfathering Provision as described in the VA Qualification Standard for this occupation (only applicable to current VHA employees who are in this occupation and meet the criteria). In addition to the GS-12 requirements, you must have 1 year of experience equivalent to the next lower grade level. Preferred Experience: Minimum one year experience in pharmacy call center. Minimum of one year education and training experience. Physical Requirements: There may be some walking, standing, sitting, bending, and carrying of light items.",
-   "description_chars": 4959
   },
   {
    "id": "59069c182172",
@@ -3642,6 +3788,25 @@
    "description_chars": 5876
   },
   {
+   "id": "5d03d1710bcc",
+   "org": "Public Consulting Group",
+   "category": "Research & Policy",
+   "tier": 2,
+   "source": "workday",
+   "title": "Apprentice Business Analyst",
+   "location": "United States (Remote)",
+   "remote": true,
+   "url": "https://pcg.wd1.myworkdayjobs.com/PCG_External_Careers/job/United-States-Remote/Apprentice-Business-Analyst_JR102255",
+   "posted": "2026-11-11",
+   "first_seen": "2026-12-07",
+   "first_seen_at": "2026-12-07T17:00:28+00:00",
+   "flags": [
+    "pay not listed"
+   ],
+   "requirements_and_duties": "",
+   "description_chars": 0
+  },
+  {
    "id": "4f11dca62868",
    "org": "Public Consulting Group",
    "category": "Research & Policy",
@@ -3651,18 +3816,14 @@
    "location": "US Remote-Client",
    "remote": true,
    "url": "https://pcg.wd1.myworkdayjobs.com/PCG_External_Careers/job/US-Remote-Client/Apprentice-Business-Analyst_JR102024",
-   "posted": "2026-11-07",
+   "posted": "2026-11-11",
    "first_seen": "2026-12-07",
    "first_seen_at": "2026-12-07T17:00:28+00:00",
-   "salary_min": 52300.0,
-   "salary_max": 62300.0,
-   "salary_text": "efits, 401k, PTO, parental leave, bereavement leave. Range: $52,300-$62,300 #LI-KA1 #LI-Remote",
-   "years_required": 1,
    "flags": [
-    "pay tops out below $80K: bridge track only"
+    "pay not listed"
    ],
-   "requirements_and_duties": "Public Consulting Group LLC (PCG) is a leading public sector solutions implementation and operations improvement firm that partners with health, education, and human services agencies to improve lives. Founded in 1986, PCG employs approximately 2,000 professionals throughout the U.S.—all committed to delivering solutions that change lives for the better. The firm is a member of a family of companies with experience in all 50 states, and clients in three Canadian provinces and Europe. PCG offers clients a multidisciplinary approach to meet challenges, pursue opportunities, and serve constituent Required Skills Consulting Skills: Ability to employ interpersonal approaches, analytical thinking, detail-oriented organization, and a consultative mindset to deliver on solutions that matter. Technology Skills: Ability to learn, use, and master a variety of tools, technologies, SAAS products, and systems necessary to support clients; Proficiency in Microsoft 365 applications required. Relationship Skills: Ability to build and maintain relationships with customers and provide professional client support and service. Problem Solving Skills: Ability to work with large sets of data, make observations, apply policy and legislative research, test hypothesis, draw conclusions, and employ client-oriented approaches to achieve desired outcomes. Project Management Skills: Ability to establish project scope and objectives, track and review project progress, and complete assigned deliverables that satisfy or exceed client expectations; PMI certifications a plus. Communication Skills: Ability to write, speak, and present complex problems, goals, and ideas in both one-on-one and group settings. Collaboration Skills: Ability to work well with others, understand different points of views, and adapt to feedback. Innovation Skills: Ability to be entrepreneurial and develop and implement ideas that result in the introduction of something new. Learning Skills: Ability to gain and apply deep levels of subject matter expertise that establishes your brand as a trusted team member and partner. Qualifications Bachelor’s Degree or equivalent experience required; Masters a plus. 1 - 3 years' experience in consulting, technology, or public sector services preferred. Undergraduate or graduate work experience in consulting, technology, or public sector services a plus. Supervisory Responsibility None Working Conditions Remote setting Some travel required - dependent on client needs The above is intended to describe the general contents and requirements of work being performed by people assigned to this classification. It is not intended to be construed as an exhaustive statement of all duties, responsibilities or skills of personnel so classified. Compensation: Compensation for roles at Public Consulting Group varies depending on a wide array of factors including, but not limited to, the specific office location, role, skill set, and level of experience. As required by applicable law, PCG provides a reasonable range of compensation for this role. In addition, PCG provides a range of benefits for this role, including medical and dental care benefits, 401k, PTO, parental leave, bereavement leave. Range: $52,300-$62,300 #LI-KA1 #LI-Remote PCG does not sponsor newly hired foreign national workers for work authorization, including H-1B sponsorship.",
-   "description_chars": 6671
+   "requirements_and_duties": "",
+   "description_chars": 0
   },
   {
    "id": "61c2bb5bd42c",
@@ -3674,18 +3835,14 @@
    "location": "US HI Remote",
    "remote": true,
    "url": "https://pcg.wd1.myworkdayjobs.com/PCG_External_Careers/job/US-HI-Remote/Business-Analyst_JR102274",
-   "posted": "2026-11-07",
+   "posted": "2026-11-11",
    "first_seen": "2026-12-07",
    "first_seen_at": "2026-12-07T17:00:28+00:00",
-   "salary_min": 55000.0,
-   "salary_max": 70000.0,
-   "salary_text": "nefits, 401k, PTO, parental leave, bereavement leave Range: $55,000 - $70,000 PCG does not sponso",
-   "years_required": 1,
    "flags": [
-    "pay tops out below $80K: bridge track only"
+    "pay not listed"
    ],
-   "requirements_and_duties": "Public Consulting Group LLC (PCG) is a leading public sector solutions implementation and operations improvement firm that partners with health, education, and human services agencies to improve lives. Founded in 1986, PCG employs approximately 2,000 professionals throughout the U.S.—all committed to delivering solutions that change lives for the better. The firm is a member of a family of companies with experience in all 50 states, and clients in three Canadian provinces and Europe. PCG offers clients a multidisciplinary approach to meet challenges, pursue opportunities, and serve constituent IIBA and/or PMI certifications a plus. Qualifications Bachelor’s Degree or equivalent experience required 1-3 years of relevant work experience in consulting, IT or other relevant field. Supervisory Responsibility None Working Conditions This position is hybrid with travel/onsite requirements. #LI-AH1 #LI-remote The above is intended to describe the general contents and requirements of work being performed by people assigned to this classification. Compensation: Compensation for roles at Public Consulting Group varies depending on a wide array of factors including, but not limited to, the specific office location, role, skill set, and level of experience. As required by applicable law, PCG provides a reasonable range of compensation for this role. In addition, PCG provides a range of benefits for this role, including medical and dental care benefits, 401k, PTO, parental leave, bereavement leave Range: $55,000 - $70,000 PCG does not sponsor newly hired foreign national workers for work authorization, including H-1B sponsorship.",
-   "description_chars": 5633
+   "requirements_and_duties": "",
+   "description_chars": 0
   },
   {
    "id": "640d64c778fc",
@@ -3697,18 +3854,14 @@
    "location": "United States (Remote)",
    "remote": true,
    "url": "https://pcg.wd1.myworkdayjobs.com/PCG_External_Careers/job/United-States-Remote/Business-Analyst_JR102258",
-   "posted": "2026-11-07",
+   "posted": "2026-11-11",
    "first_seen": "2026-12-07",
    "first_seen_at": "2026-12-07T17:00:28+00:00",
-   "salary_min": 60000.0,
-   "salary_max": 68000.0,
-   "salary_text": "efits, 401k, PTO, parental leave, bereavement leave. Range: $60,000 - $68,000 #LI #LI-SB1 PCG doe",
-   "years_required": 1,
    "flags": [
-    "pay tops out below $80K: bridge track only"
+    "pay not listed"
    ],
-   "requirements_and_duties": "Public Consulting Group LLC (PCG) is a leading public sector solutions implementation and operations improvement firm that partners with health, education, and human services agencies to improve lives. Founded in 1986, PCG employs approximately 2,000 professionals throughout the U.S.—all committed to delivering solutions that change lives for the better. The firm is a member of a family of companies with experience in all 50 states, and clients in three Canadian provinces and Europe. PCG offers clients a multidisciplinary approach to meet challenges, pursue opportunities, and serve constituent Compensation: Compensation for roles at Public Consulting Group varies depending on a wide array of factors including, but not limited to, the specific office location, role, skill set, and level of experience. As required by applicable law, PCG provides a reasonable range of compensation for this role. In addition, PCG provides a range of benefits for this role, including medical and dental care benefits, 401k, PTO, parental leave, bereavement leave. Range: $60,000 - $68,000 #LI #LI-SB1 PCG does not sponsor newly hired foreign national workers for work authorization, including H-1B sponsorship.",
-   "description_chars": 4969
+   "requirements_and_duties": "",
+   "description_chars": 0
   },
   {
    "id": "43d33e13fb85",
@@ -3723,15 +3876,11 @@
    "posted": "2026-12-03",
    "first_seen": "2026-12-07",
    "first_seen_at": "2026-12-07T17:00:28+00:00",
-   "salary_min": 60000.0,
-   "salary_max": 75000.0,
-   "salary_text": "efits, 401k, PTO, parental leave, bereavement leave. Range: $60,000 - $75,000 #LI #LI-SB1 PCG doe",
-   "years_required": 2,
    "flags": [
-    "pay tops out below $80K: bridge track only"
+    "pay not listed"
    ],
-   "requirements_and_duties": "Public Consulting Group LLC (PCG) is a leading public sector solutions implementation and operations improvement firm that partners with health, education, and human services agencies to improve lives. Founded in 1986, PCG employs approximately 2,000 professionals throughout the U.S.—all committed to delivering solutions that change lives for the better. The firm is a member of a family of companies with experience in all 50 states, and clients in three Canadian provinces and Europe. PCG offers clients a multidisciplinary approach to meet challenges, pursue opportunities, and serve constituent Compensation: Compensation for roles at Public Consulting Group varies depending on a wide array of factors including, but not limited to, the specific office location, role, skill set, and level of experience. As required by applicable law, PCG provides a reasonable range of compensation for this role. In addition, PCG provides a range of benefits for this role, including medical and dental care benefits, 401k, PTO, parental leave, bereavement leave. Range: $60,000 - $75,000 #LI #LI-SB1 PCG does not sponsor newly hired foreign national workers for work authorization, including H-1B sponsorship.",
-   "description_chars": 4372
+   "requirements_and_duties": "",
+   "description_chars": 0
   },
   {
    "id": "135793d377df",
@@ -3743,41 +3892,14 @@
    "location": "US PA Remote",
    "remote": true,
    "url": "https://pcg.wd1.myworkdayjobs.com/PCG_External_Careers/job/US-PA-Remote/Quality-Assurance-Analyst-1_JR102100",
-   "posted": "2026-11-07",
+   "posted": "2026-11-11",
    "first_seen": "2026-12-07",
    "first_seen_at": "2026-12-07T17:00:28+00:00",
-   "salary_min": 61200.0,
-   "salary_max": 65000.0,
-   "salary_text": "efits, 401k, PTO, parental leave, bereavement leave. Range: $61,200 - $65,000 PCG does not sponso",
-   "years_required": 3,
    "flags": [
-    "pay tops out below $80K: bridge track only"
+    "pay not listed"
    ],
-   "requirements_and_duties": "Public Consulting Group LLC (PCG) is a leading public sector solutions implementation and operations improvement firm that partners with health, education, and human services agencies to improve lives. Founded in 1986, PCG employs approximately 2,000 professionals throughout the U.S.—all committed to delivering solutions that change lives for the better. The firm is a member of a family of companies with experience in all 50 states, and clients in three Canadian provinces and Europe. PCG offers clients a multidisciplinary approach to meet challenges, pursue opportunities, and serve constituent Services: Program Consulting Finance Consulting and Billing Services Applied Technology Outsourcing and Operations Strategy Project and Grants Management Assessments and Feasibility Studies The Title IV-E Quality Assurance Analyst I is required to work remotely throughout state of Pennsylvania. He/she is responsible for reviewing case files and Title IV-E claiming materials during on-site visits to ensure that Title IV-E eligibility was properly determined by the area office and to ensure that federal and state regulations were followed. Specific Responsibilities/Expectations: The individual will gather, review, and analyze county Adoption Assistance, Prevention, RMTS, and Foster Care case information within a geographic region in the Commonwealth. He/she is tasked with reviewing financial invoices for state and federal funding. He/she provides education, information, and technical assistance to county office personnel and eligibility workers. He/she is assigned to a geographical area within the 67 counties of Pennsylvania but must be willing to travel throughout the Commonwealth to meet scheduling and staffing needs. He/she will be expected to learn and apply federal and state policy and procedures for Title IV-E eligibility and claiming for both care and maintenance and administrative spending. undefined Required Skills: Detail oriented and quick learner. Effective oral and written communication skills. Experience with Microsoft Office applications, Preferably Excel, Word, Outlook, and Access. Excellent communication skills: ability to communicate effectively with counties to identify and correct compliance errors as well as recognize and enact best practice. Excellent time management and organization skills. Ability to work well independently and within a team. Must have own transportation for in-state travel *50%+ travel throughout the state of PA Education: A bachelor's degree or higher, preferably in business, accounting, social work, public policy, or other closely related fields. Experience: A minimum of three years relevant work experience in the fields of child welfare and Title IV-E eligibility, policy, or invoicing. A minimum of three years’ work experience in financial management and invoicing for federal and state funds preferred. #LI-Hybrid #LI-MB1 The above is intended to describe the general contents and requirements of work being performed by people assigned to this classification. It is not intended to be construed as an exhaustive statement of all duties, responsibilities or skills of personnel so classified. Compensation: Compensation for roles at Public Consulting Group varies depending on a wide array of factors including, but not limited to, the specific office location, role, skill set, and level of experience. As required by applicable law, PCG provides a reasonable range of compensation for this role. In addition, PCG …",
-   "description_chars": 5581
-  },
-  {
-   "id": "a28758342fcd",
-   "org": "Public Consulting Group",
-   "category": "Research & Policy",
-   "tier": 2,
-   "source": "workday",
-   "title": "Disability Services Assessment Specialist (Tazewell County, VA)",
-   "location": "US VA Remote",
-   "remote": true,
-   "url": "https://pcg.wd1.myworkdayjobs.com/PCG_External_Careers/job/US-VA-Remote/Supports-Intensity-Scale--SIS--Assessor--Tazewell-County--VA-_JR102136",
-   "posted": "2026-11-10",
-   "first_seen": "2026-12-07",
-   "first_seen_at": "2026-12-07T17:00:28+00:00",
-   "salary_min": 55000.0,
-   "salary_max": 65000.0,
-   "salary_text": "are benefits, 401k, PTO, parental leave, bereavement leave. $55,000 - $65,000 PCG does not sponso",
-   "years_required": 1,
-   "flags": [
-    "pay tops out below $80K: bridge track only"
-   ],
-   "requirements_and_duties": "Public Consulting Group LLC (PCG) is a leading public sector solutions implementation and operations improvement firm that partners with health, education, and human services agencies to improve lives. Founded in 1986, PCG employs approximately 2,000 professionals throughout the U.S.—all committed to delivering solutions that change lives for the better. The firm is a member of a family of companies with experience in all 50 states, and clients in three Canadian provinces and Europe. PCG offers clients a multidisciplinary approach to meet challenges, pursue opportunities, and serve constituent Required Skills: Ability to consistently interact with individuals, family members, guardians, provider staff and others in an appropriate, professional, and respectful manner. Knowledgeable of Person-Centered Practices. Proficiency with Microsoft Office tools and/or other online data entry Dedication to accomplishing goals and overcoming challenges. Flexible, self-starter possessing intellectual curiosity. Excellent oral presentation and written communication skills. Solid organization and time management skills. Knowledge of federal, state, local laws pertaining to the program Ability to work both independently and as a part of a team An understanding and empathy for participants Ability to take initiative and prioritize Superior organizational and interpersonal skills; position requires the ability to maintain and develop relationships from various environments Experience engaging and maintaining strong working relationships with community partners Ability to develop and evaluate processes and procedures to improve operations Exceptional strength in strategic thinking, analysis, problem solving, organizational leadership and collaboration Demonstrated ability to establish and execute defined goals and objectives to ensure compliance with performance measures Excellent problem resolution skills Compassionate and people oriented ​ Required Experience: Bachelor’s degree in human service-related field such as Social Work, Psychology, Nursing, Sociology At least one year’s experience working with individuals with intellectual and developmental disabilities. Experience conducting individual assessments with knowledge of behavior rating or psychological testing principles. Knowledge and experience with person-centeredness Prior experience conducting the Supports Intensity Scale assessment is preferred. Experience with Home and Community Based Services waivers preferred. Knowledge of medical terminology, behavioral support, and Virginia waiver programs strongly desired. Strong clinical/social assessment and critical thinking skills required. ​ Other Requirements: Must have broadband internet connection at home (no dial-up). Must be willing to travel and have an active, unrestricted license, reliable transportation and active auto insurance. Must have dedicated home workspace committed to confidentiality of PHI. Must be comfortable and familiar with technology including the use of virtual meeting technology (Zoom, Microsoft Teams). ​ Working Conditions remote/hybrid model. 100% In state travel MUST live in Tazewell, Cedar Bluff, Richlands area in Virginia. #LI-MB1 #LI-Remote Compensation: Compensation for roles at Public Consulting Group varies depending on a wide array of factors including, but not limited to, the specific office location, role, skill set, and level of experience. As required by applicable law, PCG provides a reasonable range of …",
-   "description_chars": 8045
+   "requirements_and_duties": "",
+   "description_chars": 0
   },
   {
    "id": "f7872a7d4e11",
@@ -3792,13 +3914,11 @@
    "posted": "2026-11-19",
    "first_seen": "2026-12-07",
    "first_seen_at": "2026-12-07T17:00:28+00:00",
-   "salary_min": 55000.0,
-   "salary_max": 95000.0,
-   "salary_text": "nefits, 401k, PTO, parental leave, bereavement leave Range: $55,000 - $95,000 PCG does not sponso",
-   "years_required": 3,
-   "flags": [],
-   "requirements_and_duties": "Public Consulting Group LLC (PCG) is a leading public sector solutions implementation and operations improvement firm that partners with health, education, and human services agencies to improve lives. Founded in 1986, PCG employs approximately 2,000 professionals throughout the U.S.—all committed to delivering solutions that change lives for the better. The firm is a member of a family of companies with experience in all 50 states, and clients in three Canadian provinces and Europe. PCG offers clients a multidisciplinary approach to meet challenges, pursue opportunities, and serve constituent Services: Strategy, Architecture, Planning, and Procurement Business Enablement Business Solutions Project Assurance About the Role Join our forward-thinking team as a full-time System Integration Business Analyst to help drive innovative System Integration projects. Experience in all phases of the system development life cycle using Agile, Waterfall and/or Hybrid Agile approaches. Comfortable navigating complex systems, regulations, and requirements, with a talent for understanding and mastering the details behind service delivery and compliance. Working Conditions Office Setting This position is hybrid with travel/onsite requirements. #LI-AH1 #LI-remote The above is intended to describe the general contents and requirements of work being performed by people assigned to this classification. Compensation: Compensation for roles at Public Consulting Group varies depending on a wide array of factors including, but not limited to, the specific office location, role, skill set, and level of experience. As required by applicable law, PCG provides a reasonable range of compensation for this role. In addition, PCG provides a range of benefits for this role, including medical and dental care benefits, 401k, PTO, parental leave, bereavement leave Range: $55,000 - $95,000 PCG does not sponsor newly hired foreign national workers for work authorization, including H-1B sponsorship.",
-   "description_chars": 7844
+   "flags": [
+    "pay not listed"
+   ],
+   "requirements_and_duties": "",
+   "description_chars": 0
   },
   {
    "id": "1d958c5e6c65",
@@ -3813,13 +3933,11 @@
    "posted": "2026-11-13",
    "first_seen": "2026-12-07",
    "first_seen_at": "2026-12-07T17:00:28+00:00",
-   "salary_min": 70100.0,
-   "salary_max": 110000.0,
-   "salary_text": "nefits, 401k, PTO, parental leave, bereavement leave Range: $70,100 - $110,000 PCG does not sponso",
-   "years_required": 1,
-   "flags": [],
-   "requirements_and_duties": "Public Consulting Group LLC (PCG) is a leading public sector solutions implementation and operations improvement firm that partners with health, education, and human services agencies to improve lives. Founded in 1986, PCG employs approximately 2,000 professionals throughout the U.S.—all committed to delivering solutions that change lives for the better. The firm is a member of a family of companies with experience in all 50 states, and clients in three Canadian provinces and Europe. PCG offers clients a multidisciplinary approach to meet challenges, pursue opportunities, and serve constituent Minimum one (1) year experience dealing with government control agencies Location preference: California (CA) Working Conditions This position is hybrid with travel/onsite requirements. #LI-AH1 #LI-remote The above is intended to describe the general contents and requirements of work being performed by people assigned to this classification. Compensation: Compensation for roles at Public Consulting Group varies depending on a wide array of factors including, but not limited to, the specific office location, role, skill set, and level of experience. As required by applicable law, PCG provides a reasonable range of compensation for this role. In addition, PCG provides a range of benefits for this role, including medical and dental care benefits, 401k, PTO, parental leave, bereavement leave Range: $70,100 - $110,000 PCG does not sponsor newly hired foreign national workers for work authorization, including H-1B sponsorship.",
-   "description_chars": 5743
+   "flags": [
+    "pay not listed"
+   ],
+   "requirements_and_duties": "",
+   "description_chars": 0
   },
   {
    "id": "edb4c7416828",
@@ -4064,7 +4182,7 @@
    "title": "Research Regulatory Associate, Early Drug Development",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Regulatory-Associate--Early-Drug-Development_103022-1",
-   "posted": "2026-12-07",
+   "posted": "2026-12-06",
    "first_seen": "2026-12-07",
    "first_seen_at": "2026-12-07T02:43:25+00:00",
    "salary_min": 69400.0,
@@ -4129,7 +4247,7 @@
    "title": "Adult Psycho-Oncology Psychologist in Rehabilitation Clinician-Researcher Faculty Position, Department of Psychiatry and Behavioral Sciences",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Adult-Psycho-Oncology-Psychologist-in-Rehabilitation-Clinician-Researcher-Faculty-Position--Department-of-Psychiatry-and-Behavioral-Sciences_104121",
-   "posted": "2026-11-14",
+   "posted": "2026-11-13",
    "first_seen": "2026-12-05",
    "first_seen_at": "2026-12-05T14:23:16+00:00",
    "salary_min": 105000.0,
@@ -4148,7 +4266,7 @@
    "title": "Application Analyst I - Epic Ambulatory",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Application-Analyst-I---Epic-Systems_102924-1",
-   "posted": "2026-12-05",
+   "posted": "2026-12-04",
    "first_seen": "2026-12-05",
    "first_seen_at": "2026-12-05T14:23:16+00:00",
    "salary_min": 102800.0,
@@ -4168,7 +4286,7 @@
    "title": "Research Assistant",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Assistant_104423",
-   "posted": "2026-11-25",
+   "posted": "2026-11-24",
    "first_seen": "2026-12-05",
    "first_seen_at": "2026-12-05T14:23:16+00:00",
    "salary_min": 77100.0,
@@ -4188,7 +4306,7 @@
    "title": "Scientific Editor/Scientific Research Manager",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Scientific-Research-Manager--Lowe-Lab_102923-1",
-   "posted": "2026-12-11",
+   "posted": "2026-12-10",
    "first_seen": "2026-12-05",
    "first_seen_at": "2026-12-05T14:23:16+00:00",
    "salary_min": 92700.0,
@@ -4404,98 +4522,6 @@
    "flags": [],
    "requirements_and_duties": "As a National Customer Service Research Analyst, you will be responsible supporting customer experiences, defining market research requirements, analyzing research data, responding to highly complex customer inquiries, and facilitating customer outreach. Location of position: This position will be located in General Services Administration, Federal Acquisition Service (FAS), Office of Shared Services. We are currently filling one vacancy, but additional vacancies may be filled as needed. Qualifications: To evaluate your qualifications, your resume must clearly demonstrate how you meet the specialized experience described below. Your resume must not exceed two pages. To ensure your qualifications can be fully evaluated, we recommend including the following information: Name, address, telephone number, email address; Job Title (if Federal Service, provide series and grade; if not in GS plan, provide GS equivalent grade); Relevant work experience—should include employer name, job title, start and end dates (month/year), the number of hours worked per week and descriptions that explain how you meet the required qualifications in the job announcement. Education, certifications or licensures—If the job announcement requires any education, certifications or licensures, make sure to include the required information and any required documents like transcripts. Your resume should contain enough information to make a valid determination that you fully meet experience requirements for each grade level you are applying to. If you do not provide enough information for us to determine your qualifications, you may be rated ineligible. If you have volunteered your service through a National Service program (e.g., Peace Corps, Americorps), we encourage you to apply and include this experience on your resume. The GS 13 salary range starts at $106,437 per year. To qualify, you must have at least one year of specialized experience equivalent to the GS-12 level or higher in the Federal service. Specialized experience is defined as: Experience in planning, synthesizing, and conducting market research to support organizational strategies. This experience must include the following: Utilizing quantitative and qualitative research methodologies (e.g., gathering data, identifying market trends, and conducting gap analyses) to optimize procurement strategies; Analyzing data to identify areas for improvement ensuring delivery of consistent market research services; AND Presenting briefings to stakeholders to explain analysis findings of market research trends.",
    "description_chars": 2577
-  },
-  {
-   "id": "6615b9638a79",
-   "org": "Centers for Medicare & Medicaid Services",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Social Science Research Analyst",
-   "location": "Multiple Locations",
-   "url": "https://www.usajobs.gov:443/job/895160300",
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-04",
-   "first_seen_at": "2026-12-04T11:04:38+00:00",
-   "employment_type": "",
-   "department": "Department of Health and Human Services",
-   "salary_min": 133007.0,
-   "salary_max": 187093.0,
-   "salary_text": "$133007–$187093 Per Year",
-   "years_required": 1,
-   "flags": [],
-   "requirements_and_duties": "This position is located in the Department of Health & Human Services (HHS), Centers for Medicare & Medicaid Services (CMS), Center for Medicaid and CHIP Services (CMCS), Managed Care Group (MCG). As a Social Science Research Analyst, GS-0101-14, you will conduct complex social science research, quantitative and qualitative analyses and program evaluations to assess Medicaid managed care program performance, financial accountability, and potential vulnerabilities. Qualifications: ALL QUALIFICATION REQUIREMENTS MUST BE MET WITHIN 30 DAYS OF THE CLOSING DATE OF THIS ANNOUNCEMENT. Your resume (limited to no more than 2 pages) must include detailed information as it relates to the responsibilities and specialized experience for this position. Evidence of copying and pasting directly from the vacancy announcement without clearly documenting supplemental information to describe your experience will result in an ineligible rating. This will prevent you from being considered further. In order to qualify for the GS-14, you must meet the following: You must demonstrate in your resume at least one year (52 weeks) of qualifying specialized experience equivalent to the GS-13 grade level in the Federal government, obtained in either the private or public sector, to include: 1. Applying statistical, trend, or variance analysis to Medicaid managed care or comparable health care program data to identify gaps, unusual patterns, or potential program risks, AND 2. Analyzing Medicaid managed care data, such as claims, encounter, payment, rate-setting, audit, or operational data to identify program integrity vulnerabilities and assess compliance with federal requirements., AND 3. Translating analytical findings or results into documented recommendations, briefings, or reports that support program oversight, policy development, and decision-making. Experience refers to paid and unpaid experience, including volunteer work done through National Service programs (e.g., Peace Corps, AmeriCorps) and other organizations (e.g., professional, philanthropic, religious, spiritual, community, student, social). Volunteer work helps build critical competencies, knowledge, and skills, and can provide valuable training and experience that translates directly to paid employment. You will receive credit for all qualifying experience, including volunteer experience. Time-in-Grade: To be eligible, current Federal employees must have served at least 52 weeks (one year) at the next lower grade level from the position/grade level(s) to which they are applying.",
-   "description_chars": 2561
-  },
-  {
-   "id": "66c02f794656",
-   "org": "Employment and Training Administration",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Supervisory Workforce Analyst",
-   "location": "Washington, District of Columbia",
-   "url": "https://www.usajobs.gov:443/job/895143300",
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-04",
-   "first_seen_at": "2026-12-04T11:04:38+00:00",
-   "employment_type": "",
-   "department": "Department of Labor",
-   "salary_min": 143913.0,
-   "salary_max": 187093.0,
-   "salary_text": "$143913–$187093 Per Year",
-   "flags": [
-    "DC area: check in-office days"
-   ],
-   "requirements_and_duties": "This position is located in the U.S. Department of Labor, Employment and Training Administration (ETA), Office of Policy Development and Research (OPDR). This position is outside the bargaining unit. Qualifications: You must meet the Basic Requirements and the Specialized Experience to qualify for the Supervisory Workforce Analyst, GS-0140-14, as described below. Basic Requirement: All academic degrees and course work must be from accredited or pre-accredited institutions. A. Degree that included at least 30 semester hours in one or a combination of the following: sociology, psychology, economics, political science, or allied social science subjects that are especially pertinent to knowledge and understanding of employment and training programs. OR B. Courses in a college or university consisting of 30 semester hours as described in A above, plus appropriate experience or additional education. Specialized Experience (for positions above GS-5 or equivalent) Professional experience in studying, analyzing, and/or advising on the economic, social and/or psychological factors affecting employment and training problems. This experience must have required knowledge of one or more of the following: Labor force dynamics, e.g., the population, economic, cultural, and political factors affecting employment and training problems; problems relating to labor force adjustment to automation and other technological change; the effects of collective bargaining agreements; and the impact on job content and educational and training requirements of a rapidly changing industrial environment. The cultural, environmental, political, or sociological factors related to employability or employment, e.g., employment and training problems concerning specific ethnic groups, group imbalances, skill imbalances, patterns of discrimination, rural community life, etc. The psychological aspects of employability such as individual differences, attitude formation, motivation, and factors affecting learning. For the GS-14 level: Applicants must have 52 weeks of specialized experience equivalent to at least the next lower grade level, GS-13, in the Federal Service. Specialized Experience is the experience that equipped the applicant with the particular knowledge, skills, and abilities (KSA's) to perform the duties of the position successfully, and that is typically in or related to the position to be filled. To be creditable, specialized experience must have been equivalent to at least the next lower grade level. Qualifying specialized experience for the GS-14 level includes all of the following: Leading the development or analysis of policies such as legislative, regulatory, sub-regulatory or related policy initiatives; Developing policy recommendations to resolve conflicting concerns or issues; and Managing, implementing, and monitoring multiple projects simultaneously. WHEN DOCUMENTING EXPERIENCE IN YOUR RESUME, PLEASE BE CLEAR AND SPECIFIC. NO ASSUMPTIONS WILL BE MADE ABOUT YOUR WORK EXPERIENCE. There is no educational substitution at this grade level.",
-   "description_chars": 3072
-  },
-  {
-   "id": "e739b5439b05",
-   "org": "Employment and Training Administration",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Supervisory Workforce Analyst",
-   "location": "Washington, District of Columbia",
-   "url": "https://www.usajobs.gov:443/job/895144300",
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-04",
-   "first_seen_at": "2026-12-04T11:04:38+00:00",
-   "employment_type": "",
-   "department": "Department of Labor",
-   "salary_min": 143913.0,
-   "salary_max": 187093.0,
-   "salary_text": "$143913–$187093 Per Year",
-   "flags": [
-    "DC area: check in-office days"
-   ],
-   "requirements_and_duties": "This position is located in the U.S. Department of Labor, Employment and Training Administration (ETA), Office of Policy Development and Research (OPDR). This position is outside the bargaining unit. Qualifications: You must meet the Basic Requirements and the Specialized Experience to qualify for the Supervisory Workforce Analyst, GS-0140-14, as described below. Basic Requirement: All academic degrees and course work must be from accredited or pre-accredited institutions. A. Degree that included at least 30 semester hours in one or a combination of the following: sociology, psychology, economics, political science, or allied social science subjects that are especially pertinent to knowledge and understanding of employment and training programs. OR B. Courses in a college or university consisting of 30 semester hours as described in A above, plus appropriate experience or additional education. Specialized Experience (for positions above GS-5 or equivalent) Professional experience in studying, analyzing, and/or advising on the economic, social and/or psychological factors affecting employment and training problems. This experience must have required knowledge of one or more of the following: Labor force dynamics, e.g., the population, economic, cultural, and political factors affecting employment and training problems; problems relating to labor force adjustment to automation and other technological change; the effects of collective bargaining agreements; and the impact on job content and educational and training requirements of a rapidly changing industrial environment. The cultural, environmental, political, or sociological factors related to employability or employment, e.g., employment and training problems concerning specific ethnic groups, group imbalances, skill imbalances, patterns of discrimination, rural community life, etc. The psychological aspects of employability such as individual differences, attitude formation, motivation, and factors affecting learning. For the GS-14 level: Applicants must have 52 weeks of specialized experience equivalent to at least the next lower grade level, GS-13, in the Federal Service. Specialized Experience is the experience that equipped the applicant with the particular knowledge, skills, and abilities (KSA's) to perform the duties of the position successfully, and that is typically in or related to the position to be filled. To be creditable, specialized experience must have been equivalent to at least the next lower grade level. Qualifying specialized experience for the GS-14 level includes all of the following: Leading the development or analysis of policies such as legislative, regulatory, sub-regulatory or related policy initiatives; Developing policy recommendations to resolve conflicting concerns or issues; and Managing, implementing, and monitoring multiple projects simultaneously. WHEN DOCUMENTING EXPERIENCE IN YOUR RESUME, PLEASE BE CLEAR AND SPECIFIC. NO ASSUMPTIONS WILL BE MADE ABOUT YOUR WORK EXPERIENCE. There is no educational substitution at this grade level.",
-   "description_chars": 3072
-  },
-  {
-   "id": "6be30a970901",
-   "org": "Internal Revenue Service",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Operations Analyst (Senior Operations Research Analyst)",
-   "location": "Multiple Locations",
-   "url": "https://www.usajobs.gov:443/job/894846600",
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-04",
-   "first_seen_at": "2026-12-04T11:04:38+00:00",
-   "employment_type": "Tour of Duty: Dayshift, Monday-Friday Start and stop times between 6:00 AM and 6:00 PM, 40 hours per week.",
-   "department": "Department of the Treasury",
-   "salary_min": 125776.0,
-   "salary_max": 197200.0,
-   "salary_text": "$125776–$197200 Per Year",
-   "years_required": 1,
-   "flags": [
-    "data-handling bridge trial"
-   ],
-   "requirements_and_duties": "WHAT IS TAXPAYER ADVOCATE SERVICE? Evaluation of Education: The primary requirement of operations research work is competence in the rigorous methods of scientific inquiry and analysis rather than in the subject matter of the problem. Therefore, applicants should have sufficient knowledge of applied mathematics to understand and use the fundamental concepts and techniques of operations research methods of analysis. In addition, some positions may require knowledge of a specific subject area.Courses acceptable for qualifying for operations research positions may have been taken in departments other than Operations Research, e.g., Engineering (usually Industrial Engineering), Science, Economics, Mathematics, Statistics, or Management Science. SPECIALIZED EXPERIENCE GS-14: You must have one year of specialized experience at a level of difficulty and responsibility equivalent to the GS-13 grade level in the Federal service. Specialized experience for this position must include: Applying mathematical and/or statistical reasoning techniques to accomplish studies, develop mathematical models, and provide management with solutions and recommendations. Extracting, manipulating, and analyzing data from multiple sources to develop summaries and reports for management, project members, and/or customers. Experience developing, validating, and applying machine learning models using Python or similar programming languages and analytical tools to support operations research, predictive analytics, workload forecasting, anomaly detection, resource optimization, and decision support. For more information on qualifications please refer to OPM's Qualifications Standards.",
-   "description_chars": 3264
   }
  ],
  "teaching_leads": [],
@@ -4567,6 +4593,20 @@
    "reason": "5+ years required",
    "detail": "5 years",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504612008"
+  },
+  {
+   "org": "CUNY",
+   "title": "Business Data and Reporting Analyst (Provisional)",
+   "reason": "pay below the $60K floor",
+   "detail": "tops out at $44,746",
+   "url": "https://cuny.jobs/BDAB855ED0F448F59A370FD6F2B8A33025"
+  },
+  {
+   "org": "CUNY",
+   "title": "Finance Manager - Accounting and Reporting",
+   "reason": "5+ years required",
+   "detail": "6 years",
+   "url": "https://cuny.jobs/35716C070D97406CA2D0715E4291DF6A25"
   },
   {
    "org": "CUNY",
@@ -4828,16 +4868,8 @@
   },
   {
    "org": "Public Consulting Group",
-   "title": "Apprentice Business Analyst",
-   "reason": "pay below the $60K floor",
-   "detail": "tops out at $57,000",
-   "url": "https://pcg.wd1.myworkdayjobs.com/PCG_External_Careers/job/United-States-Remote/Apprentice-Business-Analyst_JR102255"
-  },
-  {
-   "org": "Public Consulting Group",
    "title": "Grant Reporting and Budget Compliance Project Manager",
-   "reason": "5+ years required",
-   "detail": "5 years",
+   "reason": "finance or sales title",
    "url": "https://pcg.wd1.myworkdayjobs.com/PCG_External_Careers/job/United-States-Remote/Grant-Reporting-and-Budget-Compliance-Project-Manager_JR102297"
   },
   {
@@ -5127,16 +5159,28 @@
    "url": "https://www.usajobs.gov:443/job/895619900"
   },
   {
-   "org": "Naval Medical Command",
-   "title": "SUPERVISORY EDUCATION PROGRAM SPECIALIST",
+   "org": "Naval Air Systems Command",
+   "title": "INTERDISCIPLINARY ENGINEER/PHYSICIST/OPERATIONS RESEARCH ANALYST/COMPUTER SCIENTIST",
    "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/895320000"
+   "url": "https://www.usajobs.gov:443/job/896149100"
+  },
+  {
+   "org": "Naval Systems Management Activity",
+   "title": "OPERATIONS RESEARCH ANALYST",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/896221200"
   },
   {
    "org": "Non-DOD And Other Support",
    "title": "PROGRAM ANALYST",
    "reason": "policing, corrections, intelligence, or military employer or role",
    "url": "https://www.usajobs.gov:443/job/895450300"
+  },
+  {
+   "org": "Occupational Safety and Health Administration",
+   "title": "Management Analyst",
+   "reason": "DC-area role that is fully on-site",
+   "url": "https://www.usajobs.gov:443/job/896131400"
   },
   {
    "org": "Office of Finance and Operations",
@@ -5205,6 +5249,12 @@
    "url": "https://www.usajobs.gov:443/job/895539700"
   },
   {
+   "org": "U.S. Secret Service",
+   "title": "Supervisory Financial Management Analyst",
+   "reason": "finance or sales title",
+   "url": "https://www.usajobs.gov:443/job/895997500"
+  },
+  {
    "org": "United States Fleet Forces Command",
    "title": "MANAGEMENT & PROGRAM ANALYST",
    "reason": "policing, corrections, intelligence, or military employer or role",
@@ -5221,37 +5271,6 @@
    "title": "Program Analyst - Clinic Profile Manager",
    "reason": "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken",
    "url": "https://www.usajobs.gov:443/job/895806000"
-  },
-  {
-   "org": "CUNY",
-   "title": "Professional School Senior Associate Dean for Research",
-   "reason": "5+ years required",
-   "detail": "8 years",
-   "url": "https://cuny.jobs/01828D5C5DB345ADAD73D615188B62DE25"
-  },
-  {
-   "org": "Immediate Office of the Chief of Naval Operations",
-   "title": "OPERATIONS RESEARCH ANALYST",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/895183500"
-  },
-  {
-   "org": "Naval Air Systems Command",
-   "title": "F-35 LIGHTNING II JOINT PROGRAM OFFICE - INTERDISCIPLINARY ENGINEER/PHYSICIST/ANALYST/SCIENTIST",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/895028300"
-  },
-  {
-   "org": "Naval Air Systems Command",
-   "title": "SUPERVISORY INTERDISCIPLINARY GENERAL ENGINEER/PHYSICIST/OPERATIONS RESEARCH ANALYST/SCIENTIST",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/895112400"
-  },
-  {
-   "org": "U.S. Army Corps of Engineers",
-   "title": "Procurement Analyst",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/895146300"
   }
  ]
 }
