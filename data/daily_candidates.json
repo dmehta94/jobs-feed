@@ -1,24 +1,109 @@
 {
- "generated_at": "2026-12-10T21:04:33+00:00",
- "screened_at": "2026-12-10T21:04:43+00:00",
- "window_start": "2026-12-03T21:04:43+00:00",
- "sources_ok": 119,
+ "generated_at": "2026-12-11T02:53:55+00:00",
+ "screened_at": "2026-12-11T02:54:00+00:00",
+ "window_start": "2026-12-04T02:54:00+00:00",
+ "sources_ok": 117,
  "sources_total": 187,
- "candidate_count": 205,
+ "candidate_count": 195,
  "teaching_lead_count": 0,
- "dropped_count": 116,
+ "dropped_count": 113,
  "dropped_by_reason": {
-  "5+ years required": 47,
-  "policing, corrections, intelligence, or military employer or role": 25,
-  "advanced degree required": 22,
-  "finance or sales title": 9,
+  "5+ years required": 46,
+  "advanced degree required": 23,
+  "policing, corrections, intelligence, or military employer or role": 23,
+  "finance or sales title": 8,
   "pay below the $60K floor": 6,
   "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken": 3,
   "Thomson Reuters role outside Reuters News": 2,
   "defense contractor": 1,
-  "frontier AI or big-tech AI employer": 1
+  "charter or private school": 1
  },
  "candidates": [
+  {
+   "id": "8a96268bffd4",
+   "org": "American Institutes for Research",
+   "category": "Research & Policy",
+   "tier": 2,
+   "source": "greenhouse",
+   "title": "Senior Researcher, Transportation, Public Health, and Safety",
+   "location": "US-Remote",
+   "remote": true,
+   "url": "https://job-boards.greenhouse.io/americaninstitutesforresearch/jobs/5505932008",
+   "posted": "2026-12-10",
+   "first_seen": "2026-12-11",
+   "first_seen_at": "2026-12-11T02:43:26+00:00",
+   "department": "R50 - Human and Community Development",
+   "salary_min": 120000.0,
+   "salary_max": 150000.0,
+   "salary_text": "based in the United States. Anticipated Annual Salary Range $120,000 — $150,000 USD",
+   "years_required": 3,
+   "flags": [],
+   "requirements_and_duties": "AIR is seeking a Senior Researcher, Transportation, Public Health, and Safety to join the Human and Community Development (HCD) program and lead research and evaluation projects focused on improving community well-being. The Senior Researcher will lead and execute mixed-method research and evaluation projects end to end, including designing studies, managing teams and budgets, overseeing data collection and analysis, developing proposals, and communicating actionable findings to the field while serving as a trusted partner to clients and collaborators. The ideal candidate will bring methodolog Responsibilities: Manage day-to-day project operations in roles such as principal investigator, project director, or task lead. Lead collaborative project teams by developing timelines, coordinating staff assignments, managing resources and budgets, and ensuring deliverables are completed on time and to a high standard. Identify research problems and lead the design and implementation of rigorous qualitative, quantitative, and mixed-methods research and evaluation studies. Apply subject-matter expertise in transportation, public health, behavioral science, and related areas to develop research that addresses client and community needs. Lead and contribute to data collection and analysis efforts and translate findings into actionable recommendations, reports, briefs, visualizations, and other products for clients and stakeholders. Apply behavioral science and public health prevention approaches to transportation safety challenges such as impaired driving, distracted driving, occupant protection and child passenger safety, and other modifiable risk behaviors. Lead or contribute to research and evaluation related to safe and effective public transportation systems, including safety, access, system use, rider experience, service effectiveness, implementation, and community mobility. Build and maintain productive relationships with clients and stakeholders, including transportation and public health agencies, transit providers, researchers, practitioners, community organizations, and other partners. Lead and contribute to research proposals and other business development efforts, identifying opportunities to expand AIR’s work at the intersection of transportation, public health, behavioral science, injury prevention, and community systems. Contribute to AIR’s visibility and relationships in the transportation field through professional networks, conferences, partnerships, presentations, publications, and other field-building activities. Qualifications: Education, Knowledge, and Experience PhD in transportation, public health, sociology, psychology, planning, public policy, evaluation, or a related field with 3+ years of relevant experience, or a master’s degree in a related field with 7+ years of relevant experience. Demonstrated expertise in behavioral transportation safety and public health prevention, public transportation systems, or closely related transportation research, with the ability to apply that expertise across multidisciplinary projects. Experience designing and conducting qualitative, quantitative, and/or mixed-methods research or evaluation, including relevant data collection and analysis methods. Experience managing project and/or task teams on research and evaluation projects and translating complex research questions into actionable work plans, timelines, and deliverables. Experience building and maintaining client and partner …",
+   "description_chars": 9220
+  },
+  {
+   "id": "7a6d8133f551",
+   "org": "Memorial Sloan Kettering Cancer Center",
+   "category": "Health",
+   "tier": 2,
+   "source": "workday",
+   "title": "Neuro-Psychology Clinical Research Coordinator",
+   "location": "New York, NY",
+   "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Clinical-Research-Coordinator---Neuro-Psych---_104445",
+   "posted": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "first_seen_at": "2026-12-11T02:43:26+00:00",
+   "years_required": 2,
+   "flags": [
+    "pay not listed"
+   ],
+   "requirements_and_duties": "Key Qualifications: Bachelor's degree or a high school diploma with at least two years of research experience. Proficiency in Microsoft Office applications and database management. Familiarity with SPSS or statistical analysis software is preferred. Previous experience with human subjects research and/or administering neuropsychological assessments is preferred but not required. Core Skills: Excellent written, verbal, and interpersonal communication skills. Strong organizational skills and exceptional attention to detail. Ability to manage multiple priorities while maintaining accuracy and meeting deadlines. Strong analytical, critical thinking, and problem-solving skills. Ability to work independently and collaboratively within a multidisciplinary research team. Demonstrated interest in clinical research, psychology, neuroscience, cognition, or behavioral health. Additional Information: Schedule: Full-time, Monday - Friday, 9 am - 5 pm, flexibility is required Location: hybrid, office at 633 3rd Ave (more often remote than on-site) Reporting to: Kathleen Flaherty Pay Range: $26.77 - $40.05 FSLA Status:",
+   "description_chars": 4594
+  },
+  {
+   "id": "6b642c232f75",
+   "org": "NYU",
+   "category": "Higher Ed",
+   "tier": 2,
+   "source": "icims",
+   "title": "Position Title Translational Research Administrator",
+   "location": "",
+   "url": "https://uscareers-nyu.icims.com/jobs/18800/translational-research-administrator/job",
+   "first_seen": "2026-12-11",
+   "first_seen_at": "2026-12-11T02:43:26+00:00",
+   "salary_min": 77000.0,
+   "salary_max": 77000.0,
+   "salary_text": "Act, the annual base salary range for this position is USD $77,000.00 to USD $84,700.00.",
+   "years_required": 3,
+   "flags": [
+    "pay tops out below $80K: bridge track only",
+    "worksite not stated"
+   ],
+   "requirements_and_duties": "Position Summary The Translational Research Administrator (TRA) is a crucial link between basic scientific research and clinical application, involving the management and facilitation of research projects aimed at translating laboratory findings into potential therapies, diagnostics, and treatments for patients. Provide support to the Director of Clinical Research Operations in clinical trial protocol development, budgeting, Institutional Review Board (IRB) applications, subject recruitment and consenting. Manage the planning, collection and initial processing of tissue and bodily fluids for r Qualifications Required Education: Bachelor's Degree Preferred Education: Master's Degree in a biomedical science-related field (e.g., molecular biology, pharmacology, clinical research, biomaterials). Required Experience: 3+ years relevant experience in translational research or equivalent combination of education and experience. Must include research database development experience. Required Skills, Knowledge and Abilities: Strong understanding of regulatory requirements and ethical considerations in translational research. Excellent project management and organizational skills. Proficiency in Microsoft Office Suite, project management software, and data analysis tools including RedCap and LabVantage. Strong communication and interpersonal skills, with the ability to work collaboratively in a multidisciplinary team environment. Additional Information In compliance with NYC's Pay Transparency Act, the annual base salary range for this position is USD $77,000.00 to USD $84,700.00. New York University considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/training, key skills, internal peer equity, as well as, market and organizational considerations when extending an offer. This pay range represents base pay only and excludes any additional items such as incentives, bonuses, clinical compensation, or other items. NYU aims to be among the greenest urban campuses in the country and carbon neutral by 2040. Learn more at nyu.edu/nyugreen.NYU is an Equal Opportunity Employer and is committed to a policy of equal treatment and opportunity in every aspect of its recruitment and hiring process without regard to age, alienage, caregiver status, childbirth, citizenship status, color, creed, disability, domestic violence victim status, ethnicity, familial status, gender and/or gender identity or expression, marital status, military status, national origin, parental status, partnership status, predisposing genetic characteristics, pregnancy, race, religion, reproductive health decision making, sex, sexual orientation, unemployment status, veteran status, or any other legally protected basis. All interested persons are encouraged to apply at all levels.",
+   "description_chars": 3299
+  },
+  {
+   "id": "04cb999badab",
+   "org": "Sure Steel, Inc.",
+   "category": "Discovered",
+   "tier": 3,
+   "source": "edtech.com",
+   "title": "Instructional Designer II",
+   "location": "Remote",
+   "remote": true,
+   "url": "https://www.edtech.com/jobs/instructional-designer-ii-80227",
+   "posted": "2026-12-10",
+   "first_seen": "2026-12-11",
+   "first_seen_at": "2026-12-11T02:43:26+00:00",
+   "employment_type": "FULL_TIME",
+   "salary_min": 80000,
+   "salary_max": 90000,
+   "salary_text": "$80,000–$90,000",
+   "years_required": 3,
+   "flags": [],
+   "requirements_and_duties": "Instructional Designer II Fully Remote • South Weber, UT 84405; Chandler, AZ 85286-6610; Sanger, TX 76266; Ogden, UT 84405; Ogden, UT 84405 Overview Salary Range $80,000.00 - $90,000.00 Salary Travel Percentage Up to 25% Description Job Title: Location: South Weber, UT or Remote (U.S.-based only) Employment Type: Full-time, Exempt (Salaried) Salary Range: $80,000 – $90,000 annually Final compensation is based on skills, experience, and geographic location. At Sure Steel, Inc., we are more than just a construction company – we are builders of success, integrity, and innovation. We have established ourselves as a trusted leader in the steel fabrication and construction industry. Our commitment to excellence, safety, and customer satisfaction has earned us a reputation for delivering top-quality projects on time and within budget. Our team is dedicated to delivering innovative solutions to meet the unique needs of each project, ensuring safety, efficiency, and client satisfaction. Key Responsibilities: Learning Needs Analysis: Partner with stakeholders from across the organization to identify business, performance, and learning needs. Conduct needs assessments and gap analyses to identify root causes and recommend appropriate learning and non-learning solutions. Translate business goals into measurable learning and performance objectives. Recommend learning strategies, delivery methods, and performance support solutions that align with organizational needs. Qualifications: Bachelor's degree in Instructional Design, Educational Technology, Learning & Development, or a related field. Equivalent experience may be considered in lieu of formal education. Master's degree or professional certification preferred. Minimum of 3–5 years of professional experience in instructional design, learning experience design, eLearning development, or a related field. Experience designing instructor-led, virtual, blended, self-paced, and performance support solutions. Experience partnering with stakeholders across multiple departments and functions. Experience with learning management systems (LMS), SCORM-compliant content, and authoring tools such as Articulate 360 (Rise and Storyline) or similar software. Proficiency with video recording and editing, as well as screen capture software such as Camtasia, SnagIt, or similar tools. Strong project management, communication, facilitation, and stakeholder management skills. Strong analytical and problem-solving skills with the ability to evaluate learning effectiveness using qualitative and quantitative data. Construction, manufacturing, industrial, or compliance-based learning experience preferred. Knowledge of accessibility standards and Universal Design for Learning (UDL) preferred. Ability to travel occasionally to jobsites, company locations, and training events as needed to support learning initiatives, stakeholder collaboration, and project needs. Sure Steel, Inc. is an equal opportunity organization. We recruit, employ, train, compensate, and promote without regard to race, religion, creed, color, national origin, age, gender, sexual orientation, gender identity, marital status, disability, veteran status, or any other basis protected by applicable federal, state, or local law.",
+   "description_chars": 6968
+  },
   {
    "id": "fc644cb6101a",
    "org": "NYC Public Schools Central Office",
@@ -3186,7 +3271,7 @@
    "location": "3535 Market",
    "remote": true,
    "url": "https://wd1.myworkdaysite.com/recruiting/upenn/careers-at-penn/job/3535-Market/Part-time-Clinical-Research-Coordinator-A_JR00131182-2",
-   "posted": "2026-12-07",
+   "posted": "2026-12-08",
    "first_seen": "2026-12-08",
    "first_seen_at": "2026-12-08T02:43:25+00:00",
    "years_required": 1,
@@ -3979,7 +4064,7 @@
    "title": "Research Regulatory Associate, Early Drug Development",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Regulatory-Associate--Early-Drug-Development_103022-1",
-   "posted": "2026-12-06",
+   "posted": "2026-12-07",
    "first_seen": "2026-12-07",
    "first_seen_at": "2026-12-07T02:43:25+00:00",
    "salary_min": 69400.0,
@@ -4044,7 +4129,7 @@
    "title": "Adult Psycho-Oncology Psychologist in Rehabilitation Clinician-Researcher Faculty Position, Department of Psychiatry and Behavioral Sciences",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Adult-Psycho-Oncology-Psychologist-in-Rehabilitation-Clinician-Researcher-Faculty-Position--Department-of-Psychiatry-and-Behavioral-Sciences_104121",
-   "posted": "2026-11-13",
+   "posted": "2026-11-14",
    "first_seen": "2026-12-05",
    "first_seen_at": "2026-12-05T14:23:16+00:00",
    "salary_min": 105000.0,
@@ -4063,7 +4148,7 @@
    "title": "Application Analyst I - Epic Ambulatory",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Application-Analyst-I---Epic-Systems_102924-1",
-   "posted": "2026-12-04",
+   "posted": "2026-12-05",
    "first_seen": "2026-12-05",
    "first_seen_at": "2026-12-05T14:23:16+00:00",
    "salary_min": 102800.0,
@@ -4083,7 +4168,7 @@
    "title": "Research Assistant",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Assistant_104423",
-   "posted": "2026-11-24",
+   "posted": "2026-11-25",
    "first_seen": "2026-12-05",
    "first_seen_at": "2026-12-05T14:23:16+00:00",
    "salary_min": 77100.0,
@@ -4103,7 +4188,7 @@
    "title": "Scientific Editor/Scientific Research Manager",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Scientific-Research-Manager--Lowe-Lab_102923-1",
-   "posted": "2026-12-10",
+   "posted": "2026-12-11",
    "first_seen": "2026-12-05",
    "first_seen_at": "2026-12-05T14:23:16+00:00",
    "salary_min": 92700.0,
@@ -4411,306 +4496,6 @@
    ],
    "requirements_and_duties": "WHAT IS TAXPAYER ADVOCATE SERVICE? Evaluation of Education: The primary requirement of operations research work is competence in the rigorous methods of scientific inquiry and analysis rather than in the subject matter of the problem. Therefore, applicants should have sufficient knowledge of applied mathematics to understand and use the fundamental concepts and techniques of operations research methods of analysis. In addition, some positions may require knowledge of a specific subject area.Courses acceptable for qualifying for operations research positions may have been taken in departments other than Operations Research, e.g., Engineering (usually Industrial Engineering), Science, Economics, Mathematics, Statistics, or Management Science. SPECIALIZED EXPERIENCE GS-14: You must have one year of specialized experience at a level of difficulty and responsibility equivalent to the GS-13 grade level in the Federal service. Specialized experience for this position must include: Applying mathematical and/or statistical reasoning techniques to accomplish studies, develop mathematical models, and provide management with solutions and recommendations. Extracting, manipulating, and analyzing data from multiple sources to develop summaries and reports for management, project members, and/or customers. Experience developing, validating, and applying machine learning models using Python or similar programming languages and analytical tools to support operations research, predictive analytics, workload forecasting, anomaly detection, resource optimization, and decision support. For more information on qualifications please refer to OPM's Qualifications Standards.",
    "description_chars": 3264
-  },
-  {
-   "id": "0cb7d75f6035",
-   "org": "Anthropic",
-   "category": "AI & Tech",
-   "tier": 2,
-   "source": "greenhouse",
-   "title": "Safeguards Enforcement Analyst, CBRNE Evaluations",
-   "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498583008",
-   "posted": "2026-12-03",
-   "first_seen": "2026-12-04",
-   "first_seen_at": "2026-12-04T02:43:24+00:00",
-   "department": "Safeguards (Trust & Safety)",
-   "salary_min": 245000.0,
-   "salary_max": 285000.0,
-   "salary_text": "target and annual base salary for the role. Annual Salary: $245,000 — $285,000 USD Logistics Minim",
-   "flags": [],
-   "requirements_and_duties": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the Role Anthropic's Safeguards team is responsible for enforcing our policies, protecting users, and ensuring our platform is not misused. As a Safeguards Enforcement Analyst focused on CBRNE evaluations, you'll own the Enforcement team's evaluation roadm For sales roles, the range provided is the role’s On Target Earnings (\"OTE\") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role. Annual Salary: $245,000 — $285,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training, and/or experience Required field of study: A field relevant to the role as demonstrated through coursework, training, or professional experience Minimum years of experience: Years of experience required will correlate with the internal job level requirements for the position Location-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.",
-   "description_chars": 9239
-  },
-  {
-   "id": "be2713c83856",
-   "org": "Anthropic",
-   "category": "AI & Tech",
-   "tier": 2,
-   "source": "greenhouse",
-   "title": "Safeguards Enforcement Analyst, Integrity & Authenticity Evaluations",
-   "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498585008",
-   "posted": "2026-12-03",
-   "first_seen": "2026-12-04",
-   "first_seen_at": "2026-12-04T02:43:24+00:00",
-   "department": "Safeguards (Trust & Safety)",
-   "salary_min": 245000.0,
-   "salary_max": 285000.0,
-   "salary_text": "target and annual base salary for the role. Annual Salary: $245,000 — $285,000 USD Logistics Minim",
-   "flags": [],
-   "requirements_and_duties": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the Role Anthropic's Safeguards team is responsible for enforcing our policies, protecting users, and ensuring our platform is not misused. As a Safeguards Enforcement Analyst focused on Integrity & Authenticity evaluations, you'll own the Enforcement team For sales roles, the range provided is the role’s On Target Earnings (\"OTE\") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role. Annual Salary: $245,000 — $285,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training, and/or experience Required field of study: A field relevant to the role as demonstrated through coursework, training, or professional experience Minimum years of experience: Years of experience required will correlate with the internal job level requirements for the position Location-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.",
-   "description_chars": 9285
-  },
-  {
-   "id": "c3a774e0a0da",
-   "org": "Imagine Learning",
-   "category": "Education",
-   "tier": 2,
-   "source": "edtech.com",
-   "title": "National Curriculum Consultant (STEM)",
-   "location": "Remote",
-   "remote": true,
-   "url": "https://www.edtech.com/jobs/national-curriculum-consultant-stem-50448",
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-04",
-   "first_seen_at": "2026-12-04T02:43:24+00:00",
-   "employment_type": "FULL_TIME",
-   "salary_min": 77000,
-   "salary_max": 94000,
-   "salary_text": "$77,000–$94,000",
-   "years_required": 3,
-   "flags": [],
-   "requirements_and_duties": "National Curriculum Consultant (STEM) Sales Remote, United States Description Position at Imagine Learning Great Purpose. Great People. Great Opportunities. At Imagine Learning, we Empower Potential - in students, educators, and each other. As the leading provider of digital-first K–12 curriculum solutions, we’re committed to igniting learning breakthroughs that spark curiosity, creativity, and confidence. Every day, our team designs innovative tools that help educators personalize instruction and engage students in meaningful ways. We’re shaping the future of learning through our Curriculum-I Position Information : This is a regular, full-time position, reporting to the National Curriculum Consultant Manager. Compensation : Base pay is anticipated to be between $77,000.00 and $94,000.00 per year. Eligible employees may also receive incentive/commission/annual bonus pay based on individual and/or company performance. Compensation may vary based on factors such as, but not limited to, individual skills, experience, training, education/certifications, geographic location, internal equity, and local market conditions. Location : In this US-based position your location will be remote. Candidates who reside within 50 miles of a major/international airport are highly preferred due to the travel requirements of the role. Geographic hiring need may vary based on business and sales needs. Travel : You can also expect up to approximately 50% travel (including overnights), and that would increase to up to approximately 75% travel during peak seasonal periods; so be sure you have a valid driver’s license and automobile insurance and a clean driving record for at least the preceding 39 months. Experience, education, and qualifications essential for success in this role, include: Bachelor’s degree in education, Business, Marketing, Communications, or a related field. Minimum of 3+ years of sales experience and/or education leadership experience. Minimum of 3+ years of experience teaching core curriculum. Ability to manage multiple priorities while meeting deadlines. Valid driver’s license with a clean driving record.",
-   "description_chars": 9659
-  },
-  {
-   "id": "2d303a9fc82f",
-   "org": "Mathematica",
-   "category": "Research & Policy",
-   "tier": 2,
-   "source": "csod",
-   "title": "Medicaid Researcher - Policy & Program",
-   "location": "Princeton, NJ; Washington, DC;",
-   "url": "https://mathematica.csod.com/ux/ats/careersite/4/home/requisition/415?c=mathematica",
-   "posted": "2026-12-03",
-   "first_seen": "2026-12-04",
-   "first_seen_at": "2026-12-04T02:43:24+00:00",
-   "flags": [
-    "pay not listed",
-    "DC area: check in-office days"
-   ],
-   "requirements_and_duties": "Mathematica is searching for a self-motivated professional with experience in Medicaid policy and programs at either the state or federal level. In particular, we are looking for individuals who can support current and emerging work across any number of areas related to monitoring and improving Medicaid programs such as: Medicaid eligibility and enrollment; section 1115 demonstrations; Medicaid payment and financing policies (fee-for-service base and supplemental payments, managed care capitation rates, and state approaches to provider payment); value-based purchasing and alternative payment m",
-   "description_chars": 1707
-  },
-  {
-   "id": "7c5c518e4645",
-   "org": "Northwell Health",
-   "category": "Health",
-   "tier": 2,
-   "source": "oracle",
-   "title": "Clinical Research Coordinator - Oncology research",
-   "location": "Lake Success, Nassau, United States",
-   "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/197001",
-   "posted": "2026-12-03",
-   "first_seen": "2026-12-04",
-   "first_seen_at": "2026-12-04T02:43:24+00:00",
-   "years_required": 1,
-   "flags": [
-    "pay not listed"
-   ],
-   "requirements_and_duties": "Job Description Coordinates and monitors research trials; actively oversees the recruitment of study participants. May be required to perform venipuncture on study participants; collects, processes, and ships specimens according to protocol and training requirements. Adheres to good clinical practice, and complies with regulatory and grant agency requirements, and study protocol; maintains study records and collaborates with the institutional review board as necessary. Job Responsibility Responsible for coordination of a designated study or group of studies. In research projects, oversees recr Job Qualification Bachelor's Degree required, or equivalent combination of education and related experience. 1-3 years of relevant experience, required.",
-   "description_chars": 3046
-  },
-  {
-   "id": "aaaed56dbcd7",
-   "org": "Northwell Health",
-   "category": "Health",
-   "tier": 2,
-   "source": "oracle",
-   "title": "Clinical Research Coordinator - Psychiatric research",
-   "location": "Glen Oaks, Queens, United States",
-   "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/204809",
-   "posted": "2026-12-03",
-   "first_seen": "2026-12-04",
-   "first_seen_at": "2026-12-04T02:43:24+00:00",
-   "years_required": 1,
-   "flags": [
-    "pay not listed"
-   ],
-   "requirements_and_duties": "Job Description Coordinates and monitors research trials; actively oversees the recruitment of study participants. May be required to perform venipuncture on study participants; collects, processes, and ships specimens according to protocol and training requirements. Adheres to good clinical practice, and complies with regulatory and grant agency requirements, and study protocol; maintains study records and collaborates with the institutional review board as necessary. Job Responsibility Responsible for coordination of a designated study or group of studies. In research projects, oversees recr Job Qualification Bachelor's Degree required, or equivalent combination of education and related experience. 1-3 years of relevant experience, required.",
-   "description_chars": 3191
-  },
-  {
-   "id": "3b1c7a25112f",
-   "org": "Gainwell Technologies",
-   "category": "Discovered",
-   "tier": 3,
-   "source": "edtech.com",
-   "title": "Instructional Designer",
-   "location": "Remote",
-   "remote": true,
-   "url": "https://www.edtech.com/jobs/instructional-designer-47567",
-   "posted": "2026-12-03",
-   "first_seen": "2026-12-04",
-   "first_seen_at": "2026-12-04T02:43:24+00:00",
-   "employment_type": "FULL_TIME",
-   "salary_min": 51700,
-   "salary_max": 73800,
-   "salary_text": "$51,700–$73,800",
-   "years_required": 3,
-   "flags": [
-    "pay tops out below $80K: bridge track only"
-   ],
-   "requirements_and_duties": "Instructional Designer Date: Dec 2, 2026 Location: Any city, NJ, US, 99999 Req ID: 39928 Work Mode: Virtual (Exception only) Great companies need great teams to propel their operations. Join the group that solves business challenges and enhances the way we work and grow. Working at Gainwell carries its rewards. You’ll have an incredible opportunity to grow your career in a company that values your contributions and puts a premium on work flexibility, learning, and career development. Summary Great companies need great teams to propel their operations. Join the group that solves business challe What we're looking for 3-5 years of experience in instructional design. #LI-REMOTE The pay range for this position is $51,700.00 - $73,800.00 per year, however, the base pay offered may vary depending on geographic region, internal equity, job-related knowledge, skills, and experience among other factors. All salaried, full-time candidates are eligible for our generous, flexible vacation policy, a 401(k) employer match, comprehensive health benefits , and educational assistance. Gainwell Technologies defines “wages” and “wage rates” to include “all forms of pay, including, but not limited to, salary, overtime pay, bonuses, stock, stock options, profit sharing and bonus plans, life insurance, vacation and holiday pay, cleaning or gasoline allowances, hotel accommodations, reimbursement for travel expenses, and benefits.",
-   "description_chars": 4060
-  },
-  {
-   "id": "8397ee44f8a7",
-   "org": "Gainwell Technologies",
-   "category": "Discovered",
-   "tier": 3,
-   "source": "edtech.com",
-   "title": "Professional Instructional Designer",
-   "location": "Remote",
-   "remote": true,
-   "url": "https://www.edtech.com/jobs/professional-instructional-designer-36425",
-   "posted": "2026-12-03",
-   "first_seen": "2026-12-04",
-   "first_seen_at": "2026-12-04T02:43:24+00:00",
-   "employment_type": "FULL_TIME",
-   "salary_min": 48300,
-   "salary_max": 69000,
-   "salary_text": "$48,300–$69,000",
-   "years_required": 3,
-   "flags": [
-    "pay tops out below $80K: bridge track only"
-   ],
-   "requirements_and_duties": "Professional Instructional Designer Date: Dec 2, 2026 Location: Any city, KY, US, 99999 Req ID: 39769 Work Mode: Virtual (Exception only) Great companies need great teams to propel their operations. Join the group that solves business challenges and enhances the way we work and grow. Working at Gainwell carries its rewards. You’ll have an incredible opportunity to grow your career in a company that values your contributions and puts a premium on work flexibility, learning, and career development. Summary Great companies need great teams to propel their operations. Join the group that solves bu What we're looking for Bachelor Degree or equivalent 3-5 years of experience in instructional design. Ability to manage multiple projects in a fast-paced environment Good multi-media and desktop software skills to design training materials What you should expect in this role Fully Remote (Within the U.S.) Opportunities to travel through your work up to 25% Video cameras must be used during all interviews as well as during the initial week of orientation. The deadline to submit applications for thisposting is 12/18/2026 The pay range for this position is $48,300.00 - $69,000.00 per year, however, the base pay offered may vary depending on geographic region, internal equity, job-related knowledge, skills, and experience among other factors. All salaried, full-time candidates are eligible for our generous, flexible vacation policy, a 401(k) employer match, comprehensive health benefits , and educational assistance. Gainwell Technologies defines “wages” and “wage rates” to include “all forms of pay, including, but not limited to, salary, overtime pay, bonuses, stock, stock options, profit sharing and bonus plans, life insurance, vacation and holiday pay, cleaning or gasoline allowances, hotel accommodations, reimbursement for travel expenses, and benefits.",
-   "description_chars": 4456
-  },
-  {
-   "id": "14929167a7e3",
-   "org": "Stride",
-   "category": "Discovered",
-   "tier": 3,
-   "source": "edtech.com",
-   "title": "Curriculum Quality Assurance Specialist - Contractor",
-   "location": "Remote",
-   "remote": true,
-   "url": "https://www.edtech.com/jobs/curriculum-quality-assurance-specialist-contractor-77715",
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-04",
-   "first_seen_at": "2026-12-04T02:43:24+00:00",
-   "employment_type": "CONTRACTOR",
-   "flags": [
-    "pay not listed"
-   ],
-   "requirements_and_duties": "Job Description Residency Requirements: Florida Certification Requirement: Florida 5 Year Professional Educational Media Specialist (Grades PK-12) Certificate This is a temporary, part time contract position that will pay $25.00 per hour. Start Date - ASAP K12, a Stride Company, believes in Education for ANY ONE. We provide families with an online option for a high-quality, personalized education experience. Students can thrive, find their passion, and learn in an environment that encourages discovery at their own pace. Passionate Educators are needed at the Stride K12 partner school, Digital Academy of Florida (DAOF). We want you to be a part of our talented team! The mission of Digital Academy of Florida (DAOF) is to provide an exemplary individualized and engaging educational experience for students by incorporating school and community/family partnerships coupled with a rigorous curriculum along with a data-driven and student-centered instructional model. Student success will be measured by valid and reliable assessment data, parent and student satisfaction, and continued institutional growth within the academic community. Join us! Key Responsibilities: Review newly developed and revised curriculum materials for quality, accuracy, and alignment with standards. Ensure content aligns with learning objectives, state or organizational requirements, and instructional best practices. Provide detailed, constructive feedback to curriculum developers and stakeholders. Identify gaps, inconsistencies, and opportunities for improvement within curriculum content. Verify accuracy of assessments, instructional resources, and learner activities. Monitor curriculum consistency across courses, grade levels, or programs. Document findings and track revisions through completion. Participate in curriculum review committees and quality assurance processes. Qualifications: Bachelor's degree in Education, Curriculum & Instruction, or related field. Experience in curriculum development, instructional design, teaching, or educational content review. Strong written communication and editing skills. Knowledge of educational standards and instructional best practices. Attention to detail and ability to provide objective, actionable feedback.",
-   "description_chars": 3919
-  },
-  {
-   "id": "717c3e5e4434",
-   "org": "Recidiviz",
-   "category": "Civic Tech",
-   "tier": 2,
-   "source": "greenhouse",
-   "title": "Policy Strategy & Analytics Lead",
-   "location": "Remote, New York City, or Oakland",
-   "remote": true,
-   "url": "https://job-boards.greenhouse.io/recidiviz/jobs/4732059006",
-   "posted": "2026-12-03",
-   "first_seen": "2026-12-03",
-   "first_seen_at": "2026-12-03T21:35:31+00:00",
-   "department": "Data",
-   "salary_min": 137550.0,
-   "salary_max": 137550.0,
-   "salary_text": "ork City, or Oakland, CA Role Type: Full-time Compensation: $137,550 or $157,500 dependi",
-   "flags": [],
-   "requirements_and_duties": "Policy Analytics Lead Location: Remote, New York City, or Oakland, CA Role Type: Full-time Compensation: $137,550 or $157,500 depending on experience. See below. Not available Hires remotely in: United States Experience: 8+ years, including 3+ years managing a team Travel: Roughly 20 percent of your time, split between partner states (prisons, parole offices, and correctional headquarters) and corrections conferences and events. Summary Recidiviz is thrilled to be hiring a Policy Analytics Lead to run our policy analytics team! We're a small, fast-moving group that helps state corrections leaders rewrite the policies that decide who is housed where, who earns time off a sentence, who is granted parole, and how closely people are supervised based on the real data and evidence of what drives intended outcomes. That's where you come in. We're looking for someone who has changed government policy with data, can build and run a team that does it over and over, and can explain the work to a room of corrections directors so clearly that the next three states ask for it. About us Recidiviz is creating safer, healthier communities by improving outcomes for people in the criminal justice system. We build technology to reduce the number of people in prison and to help criminal justice leaders embrace data-driven decision-making. Using software tools and thoughtful product design, we've been able to safely and permanently reduce incarceration and improve outcomes. We work side-by-side with leaders of the criminal justice system, people in prison and on supervision, and ecosystem partners to build a better path forward. In addition to the revenue we earn from state partners, some of the most respected philanthropists and foundations support our work. People who succeed at Recidiviz lead with kindness and humility, assume good intent, learn from failure, and fix problems when they see them. They are excited to work arm in arm with government leadership and staff to improve outcomes. They are great listeners. They build deep relationships with and empathy for the people we work with and the people who our mission serves, even when those two groups feel at odds. About the role Many corrections policies were written years ago and are infrequently checked against what the data now shows. A classification instrument may not predict violence as accurately as it could. A supervision standard may over-supervise some people and under-supervise others. A parole board may weigh factors that do not precisely predict who returns to prison. Our policy analytics team works with states that want to review those policies, set goals for them, and change them based on evidence. In the past two years the team has helped a dozen states improve their earned-time allocations, classification policies, parole decision methodologies, supervision standards, and prison population management. Work completed or underway is projected to produce tens of thousands of people moving through the justice system with better outcomes each year. The team's founding lead built the method. Wild success Here are a few things you might accomplish in your first year that would demonstrate wild success in this role. Minimum qualifications 8 or more years of professional experience, with a track record of changing administrative or legislative policy using data analysis, inside or alongside government. 3 or more years managing a team of analysts, strategists, consultants, or researchers, …",
-   "description_chars": 11712
-  },
-  {
-   "id": "4a148ce13aa2",
-   "org": "Bureau of Industry and Security",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Management and Program Analyst",
-   "location": "Washington, District of Columbia",
-   "url": "https://www.usajobs.gov:443/job/895219100",
-   "posted": "2026-12-03",
-   "first_seen": "2026-12-03",
-   "first_seen_at": "2026-12-03T21:35:31+00:00",
-   "employment_type": "",
-   "department": "Department of Commerce",
-   "salary_min": 121785.0,
-   "salary_max": 158322.0,
-   "salary_text": "$121785–$158322 Per Year",
-   "years_required": 1,
-   "flags": [
-    "DC area: check in-office days"
-   ],
-   "requirements_and_duties": "This vacancy is for a Management and Program Analyst in the Bureau of Industry and Security within the Department of Commerce. Qualifications: Qualification requirements in the vacancy announcements are based on the U.S. Office of Personnel Management (OPM) Qualification Standards Handbook, which contains federal qualification standards. This handbook is available on the Office of Personnel Management's website located at: https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/#url=Occupational-Series Applicants must possess one year of specialized experience equivalent in difficulty and responsibility to the next lower grade level in the Federal Service. Specialized experience is experience that has equipped the applicant with the particular competencies/knowledge, skills and abilities to successfully perform the duties of the position. This experience need not have been in the federal government. Experience refers to paid and unpaid experience, including volunteer work done through National Service programs (e.g., Peace Corps, AmeriCorps) and other organizations e.g., professional; philanthropic, religious; spiritual; community, student, social). Volunteer work helps build critical competencies; knowledge, and skills and can provide valuable training and experience that translates directly to paid employment. You will receive credit for all qualifying experience, including volunteer experience. To qualify at the GS-13 level : SPECIALIZED EXPERIENCE: You must possess one full year (52 weeks) of specialized experience equivalent to the GS-12 in the Federal service or its non federal equivalency. Specialized experience is defined as: 1. Coordinates and administers administrative programs and services in two or more of the following areas: Freedom of Information Act (FOIA), Privacy, Records Management, Government Accountability Office (GAO) and Office of Inspector General (OIG) audits, Awards Programs, Safety and Health, , Remote Work, Wellness, Controlled Unclassified Information (CUI), Workers' Compensation, and Space Management; AND 2. Identifies and analyzes problems or deficiencies and implements improvements to enhance operational effectiveness and efficiency in two or more of the following areas: FOIA, Privacy, Records, GAO/OIG Audits, Awards, Safety and Health, Telework, Remote Work, Wellness, CUI, Workers' Compensation, and Space Management; AND 3. Provides interpretations of policies and program requirements and advises officials and organizations on matters related to two or more of the following areas: FOIA, Privacy, Records, GAO/OIG Audits, Awards, Safety and Health, Telework, Remote Work, Wellness, CUI, Workers' Compensation, and Space Management; AND 4. Analyzes reports, management studies, administrative procedures, manuals, and other data related to two or more of the following areas: FOIA, Privacy, Records, GAO/OIG Awards, Safety and Health, Telework, Remote Work, Wellness, CUI, Workers' Compensation, and Space Management; AND 5. Assists leadership in two or more of the following areas related FOIA, Privacy, Records, GAO/OIG Audits, Awards Program, Safety and Health, Telework, Remote Work, Wellness CUI, Worker's Compensation, and Space Management; AND 6. Represents the organization in high-level engagements, interagency coordination, or external stakeholder interactions involving two or more of the following areas: FOIA, Privacy, Records, GAO/OIG Audits, Awards, …",
-   "description_chars": 3600
-  },
-  {
-   "id": "1926679ba150",
-   "org": "National Oceanic and Atmospheric Administration",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Supervisory Physical Scientist",
-   "location": "Sterling, Virginia",
-   "url": "https://www.usajobs.gov:443/job/894882200",
-   "posted": "2026-12-03",
-   "first_seen": "2026-12-03",
-   "first_seen_at": "2026-12-03T21:35:31+00:00",
-   "employment_type": "",
-   "department": "Department of Commerce",
-   "salary_min": 143913.0,
-   "salary_max": 187093.0,
-   "salary_text": "$143913–$187093 Per Year",
-   "years_required": 1,
-   "flags": [
-    "location outside NYC and DC with no remote statement found; check it"
-   ],
-   "requirements_and_duties": "This position is located in the National Oceanic and Atmospheric Administration (NOAA), National Weather Service (NWS), Office of Observations (OBS), Center for Atmospheric and Surface Observations (CASO), Science Engineering and Support Division (SESD), Sterling Field Support Unit (SFSU), with 1 vacancy in Sterling, VA. Qualifications: Qualification requirements in the vacancy announcements are based on the U.S. Office of Personnel Management (OPM) Qualification Standards Handbook, which contains federal qualification standards. This handbook is available on the Office of Personnel Management's website located at: https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/ BASIC REQUIREMENTS: This position requires applicants to meet a Basic Education Requirement in addition to at least one full year (52 weeks) of specialized experience in order to be found minimally qualified. Transcripts must be submitted with your application package. You MUST meet one of the following basic education requirements: To qualify for the 1301 series: EDUCATION: A. Degree: physical science, engineering, or mathematics that included 24 semester hours in physical science and/or related engineering science such as mechanics, dynamics, properties of materials, and electronics. OR B. Combination of education and experience: education equivalent to one of the majors shown in A above that included at least 24 semester hours in physical science and/or related engineering science, plus appropriate experience or additional education. -AND- SPECIALIZED EXPERIENCE: Applicants must possess one year of specialized experience equivalent in difficulty and responsibility to the next lower grade level in the Federal Service. Specialized experience is experience that has equipped the applicant with the particular competencies/knowledge, skills and abilities to successfully perform the duties of the position. This experience need not have been in the federal government. Experience refers to paid and unpaid experience, including volunteer work done through National Service programs (e.g., Peace Corps, AmeriCorps) and other organizations e.g., professional; philanthropic, religious; spiritual; community, student, social). Volunteer work helps build critical competencies; knowledge, and skills and can provide valuable training and experience that translates directly to paid employment. You will receive credit for all qualifying experience, including volunteer experience. To qualify at the GS-14 level: SPECIALIZED EXPERIENCE: In addition to meeting the Basic Requirements above, applicants must also possess one full year (52 weeks) of specialized experience equivalent to the GS-13 in the Federal service. Specialized experience MUST include all of the following: Coordinating projects for a program related to atmospheric science or observing systems; and Developing short or long term plans related to program administration, resource allocation of funds or program functionality for atmospheric science programs or projects.",
-   "description_chars": 3086
-  },
-  {
-   "id": "a3aab28d88f7",
-   "org": "St. Charles Health System",
-   "category": "Discovered",
-   "tier": 3,
-   "source": "edtech.com",
-   "title": "Instructional Designer",
-   "location": "Remote",
-   "remote": true,
-   "url": "https://www.edtech.com/jobs/instructional-designer-51593",
-   "posted": "2026-12-03",
-   "first_seen": "2026-12-03",
-   "first_seen_at": "2026-12-03T21:35:31+00:00",
-   "employment_type": "FULL_TIME",
-   "salary_min": 72500,
-   "salary_max": 105000,
-   "salary_text": "$72,500–$105,000",
-   "years_required": 3,
-   "flags": [],
-   "requirements_and_duties": "Instructional Designer Location:Bend, Oregon, United States of America Category:System Services Job ID:R1023820 First Shift widget: Full time Description Salary Range: $72,500 – $105,000/year This role will specifically support creating and developing training material related to UKG WFM. While not required, experience supporting the UKG WFM platform is preferred. This position is eligible for remote work within approved states. Please apply only if you currently reside in or plan to relocate to one of the following states: Arizona, Arkansas, Florida, Idaho, Missouri, Montana, Nevada, New Mexico, North Carolina, Oklahoma, Oregon, Tennessee, Utah, and Wisconsin. ST. CHARLES HEALTH SYSTEM JOB DESCRIPTION TITLE: Instructional Designer REPORTS TO POSITION: POSITION OVERVIEW: The Instructional Designer serves as a learning and performance partner who analyzes organizational and operational needs, identifies gaps between current and desired performance, and partners with leaders, subject matter experts, system owners, and other stakeholders to determine appropriate performance solutions. This role identifies when training intervention is necessary and applies instructional design methodologies and adult learning principles to design and deliver effective learning experiences that support practical workplace application and desired performance outcomes. The Instructional Designer leads learning projects from analysis through evaluation, independently advancing work, engaging leaders as a thought partner, designing effective learning content, and delivering effective, results-oriented solutions. The role works across organizational functions and learning modalities, with a primary focus on technical and system-related learning, including enterprise applications such as Workday and UKG. This position does not directly manage caregivers. ESSENTIAL FUNCTIONS AND DUTIES: Analyze Learning Needs and Performance Partners with leaders, subject matter experts, system owners, and stakeholders to understand organizational priorities, desired performance, and the performance need behind a learning request. Analyzes current and desired performance, workflows, decisions, and contributing factors to identify knowledge, skill, process, system, or other gaps. Determines whether training, performance support, process clarification, or another intervention is appropriate and recommends the solution most likely to achieve the intended outcome. Identifies recurring or emerging performance and capability needs and recommends broader, scalable, or enterprise solutions when appropriate. Serves as a learning and performance consultant, challenging assumptions and reframing requests when the proposed solution does not address the underlying need. Design and Implement Learning Solutions Applies instructional design methodologies and adult learning principles to determine what learners need to know, do, decide, practice, and apply. Selects appropriate learning strategies, modalities, practice, assessment, performance support, and reinforcement based on the identified need. Designs practical, scalable learning experiences that support understanding, application, transfer, and intended performance outcomes. Develops learning solutions across appropriate modalities, including eLearning, instructor-led, virtual, simulation, screen demonstration, job aids, and point-of-need support. Translates complex technical information, system functionality, business processes, and …",
-   "description_chars": 10062
-  },
-  {
-   "id": "785880a79012",
-   "org": "Veterans Health Administration",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Lead Clinical Lab Scientist (Hematology)",
-   "location": "New York, New York",
-   "url": "https://www.usajobs.gov:443/job/895154700",
-   "posted": "2026-12-03",
-   "first_seen": "2026-12-03",
-   "first_seen_at": "2026-12-03T21:35:31+00:00",
-   "employment_type": "",
-   "department": "Department of Veterans Affairs",
-   "salary_min": 128687.0,
-   "salary_max": 167297.0,
-   "salary_text": "$128687–$167297 Per Year",
-   "years_required": 1,
-   "flags": [],
-   "requirements_and_duties": "The position is located in Pathology and Laboratory Medicine Service at the VA New York Harbor Healthcare System. The incumbent serves as Lead Clinical Laboratory Scientist. He or she facilitates team or unit processes by working in collaboration with team members to ensure that task, priorities, goals, and achievements are coordinated with management. Qualifications: Applicants pending the completion of educational or certification/licensure requirements may be referred and tentatively selected but may not be hired until all requirements are met. Basic Requirements: United States Citizenship: Non-citizens may only be appointed when it is not possible to recruit qualified citizens in accordance with VA Policy. English Language Proficiency. Candidates must be proficient in spoken and written English in accordance with 38 U.S.C. § 7403 (f). Education. A bachelor's degree or higher from an accredited college or university. Foreign Education. To be creditable, education completed outside the U.S. must be deemed at least equivalent to that gained in a conventional U.S. program by a private organization specializing in the interpretation of foreign educational credentials. Graduates of foreign baccalaureate degree programs meet the educational requirements if they meet either of the following: (1) Foreign transcripts are evaluated by an acceptable evaluation agency, and the degree is found to be equivalent to a NAACLS-approved U.S. clinical laboratory science degree program. OR (2) The applicant submits a letter from ASCP BOC or AMT stating the individual is eligible to take the certification examination. NOTE: Possession of a certification identified in 4c above automatically determines the foreign education as creditable and no further documentation or proof of equivalency is needed. Certification: Candidates must meet one of the certification options below. (a) Generalist certification as an MLS given by ASCP BOC or AMT. (b) Generalist certification as an MT given by ASCP BOR or AMT. (c) Categorical certification or Specialist certification by ASCP or AMT. NOTE: Categorical and specialist certifications are not acceptable for CLS Generalist positions or lab sections unrelated to the categorical or specialist certification held. One year of creditable experience equivalent to the next lower grade level is required for all GS-12 assignments. Preferred Experience: Two years of experience as Lead Tech. Physical Requirements: See VA Directive and Handbook 5019, Employee Occupational Health Service for requirements.",
-   "description_chars": 4497
   }
  ],
  "teaching_leads": [],
@@ -4757,6 +4542,13 @@
   },
   {
    "org": "Anthropic",
+   "title": "Policy Development, Competition",
+   "reason": "5+ years required",
+   "detail": "10 years",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508116008"
+  },
+  {
+   "org": "Anthropic",
    "title": "Research Engineer, Visual Safety",
    "reason": "5+ years required",
    "detail": "7 years",
@@ -4781,13 +4573,6 @@
    "title": "Finance Reporting Analyst",
    "reason": "finance or sales title",
    "url": "https://cuny.jobs/0C8B8600FEA74801819E1A5EADE2B09625"
-  },
-  {
-   "org": "CUNY",
-   "title": "Professional School Senior Associate Dean for Research",
-   "reason": "5+ years required",
-   "detail": "8 years",
-   "url": "https://cuny.jobs/01828D5C5DB345ADAD73D615188B62DE25"
   },
   {
    "org": "Center for Justice Innovation",
@@ -4966,6 +4751,13 @@
    "reason": "5+ years required",
    "detail": "6 years",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Senior-Financial-Analyst---Research-Finance-_104190"
+  },
+  {
+   "org": "NYS Education Department, State",
+   "title": "Associate in Education Improvement Services (NY HELPS), (Brooklyn), Box OEP-350/63110",
+   "reason": "advanced degree required",
+   "detail": "Master's",
+   "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=230530"
   },
   {
    "org": "NYS Financial Services, Department of",
@@ -5311,12 +5103,6 @@
    "url": "https://www.usajobs.gov:443/job/895726800"
   },
   {
-   "org": "Immediate Office of the Chief of Naval Operations",
-   "title": "OPERATIONS RESEARCH ANALYST",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/895183500"
-  },
-  {
    "org": "Missile Defense Agency",
    "title": "Budget Analyst",
    "reason": "policing, corrections, intelligence, or military employer or role",
@@ -5339,18 +5125,6 @@
    "title": "TECHNICAL ANALYST",
    "reason": "policing, corrections, intelligence, or military employer or role",
    "url": "https://www.usajobs.gov:443/job/895619900"
-  },
-  {
-   "org": "Naval Air Systems Command",
-   "title": "F-35 LIGHTNING II JOINT PROGRAM OFFICE - INTERDISCIPLINARY ENGINEER/PHYSICIST/ANALYST/SCIENTIST",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/895028300"
-  },
-  {
-   "org": "Naval Air Systems Command",
-   "title": "SUPERVISORY INTERDISCIPLINARY GENERAL ENGINEER/PHYSICIST/OPERATIONS RESEARCH ANALYST/SCIENTIST",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/895112400"
   },
   {
    "org": "Naval Medical Command",
@@ -5400,13 +5174,6 @@
    "url": "https://www.edtech.com/jobs/instructional-designer-ii-64737"
   },
   {
-   "org": "Ryder System, Inc.",
-   "title": "Instructional Designer II",
-   "reason": "5+ years required",
-   "detail": "8 years",
-   "url": "https://www.edtech.com/jobs/instructional-designer-ii-31148"
-  },
-  {
    "org": "Secretary of the Navy Offices (SECNAV)",
    "title": "FMS PROGRAM ANALYST TEAM LEAD",
    "reason": "policing, corrections, intelligence, or military employer or role",
@@ -5420,16 +5187,16 @@
    "url": "https://www.edtech.com/jobs/school-operations-analyst-54186"
   },
   {
+   "org": "Success Academy Charter Schools",
+   "title": "Strategy & Operations Analyst",
+   "reason": "charter or private school",
+   "url": "https://www.edtech.com/jobs/strategy-operations-analyst-23163"
+  },
+  {
    "org": "U.S. Army Corps of Engineers",
    "title": "PROGRAM ANALYST",
    "reason": "policing, corrections, intelligence, or military employer or role",
    "url": "https://www.usajobs.gov:443/job/895150000"
-  },
-  {
-   "org": "U.S. Army Corps of Engineers",
-   "title": "Procurement Analyst",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/895146300"
   },
   {
    "org": "U.S. Marine Corps",
@@ -5456,35 +5223,35 @@
    "url": "https://www.usajobs.gov:443/job/895806000"
   },
   {
-   "org": "Google",
-   "title": "Accessibility Analyst III, Google Education",
-   "reason": "frontier AI or big-tech AI employer",
-   "url": "https://www.edtech.com/jobs/accessibility-analyst-iii-google-education-96671"
-  },
-  {
-   "org": "Stanford University",
-   "title": "Financial Analyst 1",
-   "reason": "finance or sales title",
-   "url": "https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/stanford/job/201923"
-  },
-  {
-   "org": "Immigration and Customs Enforcement",
-   "title": "Program Analyst, Health Operations Plans and Programs (O-5 Billet) Non-Supervisory",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/895063100"
-  },
-  {
-   "org": "Organization of the Joint Chiefs of Staff",
-   "title": "Budget Analyst",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/895124500"
-  },
-  {
-   "org": "Ryder System, Inc.",
-   "title": "Instructional Designer II",
+   "org": "CUNY",
+   "title": "Professional School Senior Associate Dean for Research",
    "reason": "5+ years required",
    "detail": "8 years",
-   "url": "https://www.edtech.com/jobs/instructional-designer-ii-47625"
+   "url": "https://cuny.jobs/01828D5C5DB345ADAD73D615188B62DE25"
+  },
+  {
+   "org": "Immediate Office of the Chief of Naval Operations",
+   "title": "OPERATIONS RESEARCH ANALYST",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/895183500"
+  },
+  {
+   "org": "Naval Air Systems Command",
+   "title": "F-35 LIGHTNING II JOINT PROGRAM OFFICE - INTERDISCIPLINARY ENGINEER/PHYSICIST/ANALYST/SCIENTIST",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/895028300"
+  },
+  {
+   "org": "Naval Air Systems Command",
+   "title": "SUPERVISORY INTERDISCIPLINARY GENERAL ENGINEER/PHYSICIST/OPERATIONS RESEARCH ANALYST/SCIENTIST",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/895112400"
+  },
+  {
+   "org": "U.S. Army Corps of Engineers",
+   "title": "Procurement Analyst",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/895146300"
   }
  ]
 }

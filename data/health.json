@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T21:04:33+00:00",
+  "generated_at": "2026-12-11T02:53:55+00:00",
   "sources": [
     {
       "org": "Zearn",
@@ -317,7 +317,7 @@
       "token": "duolingo",
       "found_by": "cached",
       "status": "ok",
-      "total": 63,
+      "total": 64,
       "relevant": 7
     },
     {
@@ -328,7 +328,7 @@
       "token": "coursera",
       "found_by": "cached",
       "status": "ok",
-      "total": 46,
+      "total": 47,
       "relevant": 0
     },
     {
@@ -372,8 +372,8 @@
       "token": "https://careers.mheducation.com",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 80,
-      "relevant": 9
+      "total": 77,
+      "relevant": 8
     },
     {
       "org": "Pearson",
@@ -383,7 +383,7 @@
       "token": "hccz.fa.em3.oraclecloud.com|CX_2",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 189,
+      "total": 190,
       "relevant": 2
     },
     {
@@ -416,7 +416,7 @@
       "token": "mathematica|4",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 24,
+      "total": 23,
       "relevant": 14
     },
     {
@@ -427,8 +427,8 @@
       "token": "americaninstitutesforresearch",
       "found_by": "cached",
       "status": "ok",
-      "total": 11,
-      "relevant": 8
+      "total": 20,
+      "relevant": 9
     },
     {
       "org": "RAND",
@@ -448,7 +448,7 @@
       "tier": 2,
       "platform": "workday",
       "token": "urban.wd115.myworkdayjobs.com|urban|Urban-Careers",
-      "found_by": "careers page",
+      "found_by": "cached",
       "status": "ok",
       "total": 6,
       "relevant": 0
@@ -769,8 +769,8 @@
       "token": "anthropic",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 703,
-      "relevant": 76
+      "total": 705,
+      "relevant": 77
     },
     {
       "org": "Chan Zuckerberg Initiative",
@@ -789,7 +789,7 @@
       "tier": 2,
       "platform": "workday",
       "token": "gatesfoundation.wd1.myworkdayjobs.com|gatesfoundation|Gates",
-      "found_by": "cached",
+      "found_by": "careers page",
       "status": "fetch failed: HTTP 429",
       "total": 0,
       "relevant": 0
@@ -1009,10 +1009,11 @@
       "tier": 2,
       "platform": "workday",
       "token": "icf.wd5.myworkdayjobs.com|icf|ICFExternal_Career_Site",
-      "found_by": "linked page https://careers.icf.com/us/en/digital-modernization-jobs",
-      "status": "ok",
-      "total": 296,
-      "relevant": 34
+      "found_by": "cached",
+      "status": "fetch failed: HTTP 429",
+      "total": 0,
+      "relevant": 0,
+      "carried_over": 34
     },
     {
       "org": "Teachers College Columbia",
@@ -1056,7 +1057,7 @@
       "found_by": "orgs.csv",
       "status": "ok",
       "total": 150,
-      "relevant": 6
+      "relevant": 7
     },
     {
       "org": "NYC Public Schools Central Office",
@@ -1077,7 +1078,7 @@
       "token": "HarvardUniversity",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 359,
+      "total": 353,
       "relevant": 3
     },
     {
@@ -1088,7 +1089,7 @@
       "token": "careersearch.stanford.edu|stanford",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 255,
+      "total": 252,
       "relevant": 6
     },
     {
@@ -1097,10 +1098,11 @@
       "tier": 2,
       "platform": "workday",
       "token": "brown.wd5.myworkdayjobs.com|brown|staff-careers-brown",
-      "found_by": "linked page http://www.brown.edu/careers",
-      "status": "ok",
-      "total": 74,
-      "relevant": 1
+      "found_by": "cached",
+      "status": "fetch failed: HTTP 429",
+      "total": 0,
+      "relevant": 0,
+      "carried_over": 1
     },
     {
       "org": "University of Chicago",
@@ -1154,7 +1156,7 @@
       "token": "ecsr.fa.us2.oraclecloud.com|CX_1",
       "found_by": "cached",
       "status": "ok",
-      "total": 129,
+      "total": 130,
       "relevant": 5
     },
     {
@@ -1308,8 +1310,8 @@
       "token": "eppr.fa.us2.oraclecloud.com|CX_2",
       "found_by": "cached",
       "status": "ok",
-      "total": 313,
-      "relevant": 15
+      "total": 314,
+      "relevant": 16
     },
     {
       "org": "NewYork-Presbyterian",
@@ -1317,7 +1319,7 @@
       "tier": 2,
       "platform": "workday",
       "token": "nyp.wd1.myworkdayjobs.com|nyp|nypcareers",
-      "found_by": "cached",
+      "found_by": "linked page https://careers.nyp.org/us/en/search-results",
       "status": "fetch failed: HTTP 429",
       "total": 0,
       "relevant": 0
@@ -1330,8 +1332,8 @@
       "token": "msk.wd108.myworkdayjobs.com|msk|MSKCC_Careers_Primary",
       "found_by": "cached",
       "status": "ok",
-      "total": 110,
-      "relevant": 9
+      "total": 112,
+      "relevant": 10
     },
     {
       "org": "Hartford HealthCare",
@@ -1363,8 +1365,8 @@
       "token": "all",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 1798,
-      "relevant": 18
+      "total": 1804,
+      "relevant": 19
     },
     {
       "org": "CUNY (cuny.jobs)",
@@ -1396,7 +1398,7 @@
       "token": "jobs.cityandstateny.com",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 16,
+      "total": 17,
       "relevant": 2
     },
     {
@@ -1561,7 +1563,7 @@
       "token": "figma",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 150,
+      "total": 149,
       "relevant": 13
     },
     {
@@ -1647,7 +1649,7 @@
       "tier": 2,
       "platform": null,
       "token": null,
-      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x7d02dccee900>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
+      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x7ffa5d797680>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
       "status": "no supported platform found",
       "total": 0,
       "relevant": 0
@@ -1726,7 +1728,7 @@
       "token": "arizona|4",
       "found_by": "cached",
       "status": "ok",
-      "total": 465,
+      "total": 466,
       "relevant": 4
     },
     {
@@ -1759,7 +1761,7 @@
       "platform": "workday",
       "token": "osv-edf.wd5.myworkdayjobs.com|osv-edf|EDF_External_Careers",
       "found_by": "careers page",
-      "status": "fetch failed: HTTP 422",
+      "status": "fetch failed: HTTP 429",
       "total": 0,
       "relevant": 0
     },
@@ -1881,7 +1883,7 @@
       "token": "nationalpublicradioinc",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 10,
+      "total": 11,
       "relevant": 2
     },
     {
@@ -1994,8 +1996,8 @@
     {
       "org": "USAJOBS",
       "status": "ok",
-      "total": 493,
-      "relevant": 116
+      "total": 492,
+      "relevant": 115
     },
     {
       "org": "The Muse",

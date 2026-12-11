@@ -51,10 +51,6 @@
     "platform": "icims",
     "token": "careers-brookings.icims.com"
   },
-  "Brown University": {
-    "platform": "workday",
-    "token": "brown.wd5.myworkdayjobs.com|brown|staff-careers-brown"
-  },
   "CUNY (cuny.jobs)": {
     "platform": "cuny_rss",
     "token": "https://cuny.jobs/jobs/feed/rss/"
@@ -186,10 +182,6 @@
   "Headway": {
     "platform": "ashby",
     "token": "headway"
-  },
-  "ICF": {
-    "platform": "workday",
-    "token": "icf.wd5.myworkdayjobs.com|icf|ICFExternal_Career_Site"
   },
   "Illustrative Mathematics": {
     "platform": "jazzhr",
