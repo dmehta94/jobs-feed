@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-11T22:09:29+00:00",
- "screened_at": "2026-12-11T22:09:37+00:00",
- "window_start": "2026-12-04T22:09:37+00:00",
- "sources_ok": 116,
+ "generated_at": "2026-12-12T02:54:17+00:00",
+ "screened_at": "2026-12-12T02:54:27+00:00",
+ "window_start": "2026-12-05T02:54:27+00:00",
+ "sources_ok": 117,
  "sources_total": 187,
- "candidate_count": 214,
+ "candidate_count": 204,
  "teaching_lead_count": 0,
- "dropped_count": 128,
+ "dropped_count": 126,
  "dropped_by_reason": {
-  "5+ years required": 47,
-  "policing, corrections, intelligence, or military employer or role": 29,
+  "5+ years required": 46,
+  "policing, corrections, intelligence, or military employer or role": 28,
   "advanced degree required": 25,
-  "finance or sales title": 12,
-  "pay below the $60K floor": 6,
+  "finance or sales title": 11,
+  "pay below the $60K floor": 7,
   "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken": 3,
   "Thomson Reuters role outside Reuters News": 2,
   "DC-area role that is fully on-site": 2,
@@ -20,6 +20,30 @@
   "charter or private school": 1
  },
  "candidates": [
+  {
+   "id": "858e6a8b7a7b",
+   "org": "Department of State Headquarters",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Education Program Coordinator",
+   "location": "Arlington, Virginia",
+   "url": "https://www.usajobs.gov:443/job/896441200",
+   "posted": "2026-12-11",
+   "first_seen": "2026-12-12",
+   "first_seen_at": "2026-12-12T02:43:26+00:00",
+   "employment_type": "",
+   "department": "Department of State",
+   "salary_min": 121785.0,
+   "salary_max": 158322.0,
+   "salary_text": "$121785–$158322 Per Year",
+   "years_required": 1,
+   "flags": [
+    "DC area: check in-office days"
+   ],
+   "requirements_and_duties": "This position is in the Excepted Service under Section 704(a)(4)(B) of the Foreign Service Act of 1980 and appointments are made without regard to the requirements of the Competitive Service by laws, Executive order, or OPM regulations. This position is located in the National Foreign Affairs Training Center (NFATC), Office of Leadership and Workforce Training (LWT), Orientation Division (OR). NFATC furnishes training and instruction to personnel of the U.S. Department of State (DOS). Qualifications: Applicants must meet all the required qualification requirements described below by the closing date of this announcement. [If you are qualifying based on education OR if there are mandatory education requirements listed below, you MUST submit a copy of your college transcript with your application. Applicants must meet ONE of the required basic entry qualification requirements described below: BASIC REQUIREMENTS: A. Degree: that included or was supplemented by major study in education or in a subject-matter field appropriate to this position; OR B. Combination of education and experience -- courses equivalent to a major in education, OR in a subject-matter field appropriate to the position, PLUS appropriate experience OR additional course work that provided knowledge comparable to that normally acquired through the successful completion of the 4-year course of study described in A above. Note: All applicants WILL BE required to submit transcripts as verification of educational requirement by the closing date of this announcement. IN ADDITION to meeting one of the basic entry qualifications requirements listed above, you MUST have at least 1 year of specialized experience that has equipped you with the particular knowledge, skills, and abilities to successfully perform the duties of the position. Qualifying experience must demonstrate the following: Experience applying adult education principles and instructional techniques to develop and deliver engaging training. Experience using educational technologies, developing instructional materials, and communicating complex information effectively while incorporating relevant foreign policy priorities. Experience supporting diverse employees, collaborate, with subject-matter experts, and provide effective guidance, leadership, and customer service. There is no substitute of education for specialized experience for the GS-13 position.",
+   "description_chars": 3518
+  },
   {
    "id": "7f7fd718216e",
    "org": "American Institutes for Research",
@@ -139,7 +163,7 @@
    "title": "Research Technician, Mouse Genetics Core",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Technician--Mouse-Genetics-Core_103637",
-   "posted": "2026-12-11",
+   "posted": "2026-12-12",
    "first_seen": "2026-12-11",
    "first_seen_at": "2026-12-11T21:59:45+00:00",
    "flags": [
@@ -3684,30 +3708,6 @@
    "description_chars": 3771
   },
   {
-   "id": "a63d8e4bd615",
-   "org": "Department of State Headquarters",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Policy Analyst",
-   "location": "Washington, District of Columbia",
-   "url": "https://www.usajobs.gov:443/job/895590300",
-   "posted": "2026-12-08",
-   "first_seen": "2026-12-08",
-   "first_seen_at": "2026-12-08T07:44:42+00:00",
-   "employment_type": "",
-   "department": "Department of State",
-   "salary_min": 143913.0,
-   "salary_max": 187093.0,
-   "salary_text": "$143913–$187093 Per Year",
-   "years_required": 1,
-   "flags": [
-    "DC area: check in-office days"
-   ],
-   "requirements_and_duties": "This position is in the Visa Services Office, Bureau of Consular Affairs (CA/VO). CA/VO functions and responsibilities encompass all aspects of visa policy, procedures and information related to U.S. visa issuance to foreign citizens, who are applying at U.S. Embassies and Consulates worldwide seeking to come to the United States. Qualifications: Applicants must meet all the required qualification requirements described below by the closing date of this announcement. NOTE: Applicants must meet time-in-grade and time after competitive appointment requirements, by the closing date of this announcement. Time-In-Grade Requirements: Federal applicants must have served 52 weeks at the next lower grade to satisfy time-in-grade restrictions, per 5CFR 300, Subpart F. Applicants must have 1 year of specialized experience equivalent to the GS-13 level in the Federal service which provided the applicant with the particular knowledge, skills and abilities to perform the duties of the position. Qualifying specialized experience must demonstrate the following: Experience drafting, coordinating, and reviewing proposed and final rules, regulatory documents, and Federal Register notices to ensure compliance with applicable laws and procedures. Experience managing information collections, preparing Federal Register notices and supporting documentation, coordinating OMB approvals, and ensuring compliance with PRA requirements. Experience analyzing laws, regulations, executive orders, and proposed legislation to develop policy recommendations, regulatory guidance, and briefing materials for leadership. Experience coordinating regulatory actions and information collections with federal agencies, resolving issues, and facilitating the review and clearance process. There is no substitute of education for specialized experience for the GS-14 position.",
-   "description_chars": 1858
-  },
-  {
    "id": "89c13a6965b4",
    "org": "Library of Congress",
    "category": "Federal Government",
@@ -3805,7 +3805,7 @@
    "location": "3535 Market",
    "remote": true,
    "url": "https://wd1.myworkdaysite.com/recruiting/upenn/careers-at-penn/job/3535-Market/Part-time-Clinical-Research-Coordinator-A_JR00131182-2",
-   "posted": "2026-12-07",
+   "posted": "2026-12-08",
    "first_seen": "2026-12-08",
    "first_seen_at": "2026-12-08T02:43:25+00:00",
    "years_required": 1,
@@ -4548,7 +4548,7 @@
    "title": "Research Regulatory Associate, Early Drug Development",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Regulatory-Associate--Early-Drug-Development_103022-1",
-   "posted": "2026-12-06",
+   "posted": "2026-12-07",
    "first_seen": "2026-12-07",
    "first_seen_at": "2026-12-07T02:43:25+00:00",
    "salary_min": 69400.0,
@@ -4613,7 +4613,7 @@
    "title": "Adult Psycho-Oncology Psychologist in Rehabilitation Clinician-Researcher Faculty Position, Department of Psychiatry and Behavioral Sciences",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Adult-Psycho-Oncology-Psychologist-in-Rehabilitation-Clinician-Researcher-Faculty-Position--Department-of-Psychiatry-and-Behavioral-Sciences_104121",
-   "posted": "2026-11-13",
+   "posted": "2026-11-14",
    "first_seen": "2026-12-05",
    "first_seen_at": "2026-12-05T14:23:16+00:00",
    "salary_min": 105000.0,
@@ -4632,7 +4632,7 @@
    "title": "Application Analyst I - Epic Ambulatory",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Application-Analyst-I---Epic-Systems_102924-1",
-   "posted": "2026-12-04",
+   "posted": "2026-12-05",
    "first_seen": "2026-12-05",
    "first_seen_at": "2026-12-05T14:23:16+00:00",
    "salary_min": 102800.0,
@@ -4652,7 +4652,7 @@
    "title": "Research Assistant",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Assistant_104423",
-   "posted": "2026-11-24",
+   "posted": "2026-11-25",
    "first_seen": "2026-12-05",
    "first_seen_at": "2026-12-05T14:23:16+00:00",
    "salary_min": 77100.0,
@@ -4672,7 +4672,7 @@
    "title": "Scientific Editor/Scientific Research Manager",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Scientific-Research-Manager--Lowe-Lab_102923-1",
-   "posted": "2026-12-10",
+   "posted": "2026-12-11",
    "first_seen": "2026-12-05",
    "first_seen_at": "2026-12-05T14:23:16+00:00",
    "salary_min": 92700.0,
@@ -4681,213 +4681,6 @@
    "flags": [],
    "requirements_and_duties": "Schedule: Monday – Friday, 37.5 hours Location: Hybrid, primarily remote if desired Helpful Links : Compensation Philosophy Benefits Pay Range: $92,700.00 - $148,400.00 FSLA Status:",
    "description_chars": 4082
-  },
-  {
-   "id": "eaaa5a4e3665",
-   "org": "Anthropic",
-   "category": "AI & Tech",
-   "tier": 2,
-   "source": "greenhouse",
-   "title": "Policy Communications Manager, DC",
-   "location": "Washington, DC",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499471008",
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-05",
-   "first_seen_at": "2026-12-05T02:43:25+00:00",
-   "department": "Communications",
-   "salary_min": 265000.0,
-   "salary_max": 295000.0,
-   "salary_text": "target and annual base salary for the role. Annual Salary: $265,000 — $295,000 USD Logistics Minim",
-   "flags": [],
-   "requirements_and_duties": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role As a Policy Communications team member at Anthropic, you will help shape how Anthropic is understood by policymakers, political influencers, and the reporters who cover them, with a particular focus on building credibility across the political spe Annual Salary: $265,000 — $295,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training, and/or experience Required field of study: A field relevant to the role as demonstrated through coursework, training, or professional experience Minimum years of experience: Years of experience required will correlate with the internal job level requirements for the position Location-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.",
-   "description_chars": 9118
-  },
-  {
-   "id": "6ff0ac7fb0db",
-   "org": "Anthropic",
-   "category": "AI & Tech",
-   "tier": 2,
-   "source": "greenhouse",
-   "title": "Product Policy Manager, Technical Policy",
-   "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499871008",
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-05",
-   "first_seen_at": "2026-12-05T02:43:25+00:00",
-   "department": "Safeguards (Trust & Safety)",
-   "salary_min": 245000.0,
-   "salary_max": 285000.0,
-   "salary_text": "target and annual base salary for the role. Annual Salary: $245,000 — $285,000 USD Logistics Minim",
-   "flags": [],
-   "requirements_and_duties": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role Anthropic's Safeguards organization builds the policies, evaluations, and enforcement systems that define and hold the limits on how Claude can be used. Most Safeguards policy teams focus on a type of harm, such as cyber or weapons misuse. The Tec Key responsibilities Own the policy for your area: write the definitions, requirements, and evidence standards, and keep them current as our products, customers, and abuse patterns change Set enforcement rules that say what action we take, on what evidence, who decides, how quickly, and how a customer can appeal Partner with engineering and data science to turn policy into detection and enforcement tooling, and use data to check whether a policy works and what it costs legitimate customers Decide edge cases and escalations, often on incomplete information, and turn the recurring ones into written policy Assess customers, partners, and their products against our requirements, and design review processes that still work as volume grows Work with Legal, Sales, Partnerships, and Finance so that contracts, partner programs, and customer guidance match the policy, and so those teams can make routine decisions without escalating Track how abuse moves between accounts, platforms, and cloud providers when we block it in one place, and update the policy to keep up Explain the policy and the reasoning behind it to leadership, customers, and partners, for technical and non-technical audiences Minimum qualifications Have written and owned policy, risk standards, or program rules that other teams applied at scale, in a field such as trust and safety, fraud and risk, platform integrity, security, or compliance Can learn a technical system well enough to see where a policy will break, and are comfortable working through APIs, authentication, logging, and detection with engineers Can write clear, operationally-precise policy and explain complex technical topics to non-specialist audiences Use data to make decisions, and can reason about false positives, false negatives, and what each one costs Have made and defended judgment calls where safety and commercial interests pull in different directions, and can tell a real gap in a policy from pressure to loosen it Have worked closely with legal, sales, or partnerships teams on customer-facing terms, requirements, or programs Are comfortable with ambiguity and drawn to problems that have no established playbook Are motivated by preventing misuse without getting in the way of legitimate customers Preferred qualifications A working understanding of large language model fundamentals, including how models are trained and fine-tuned Depth in at least one of the team's areas, for example: Know-your-customer, customer due diligence, or third-party risk programs Policy for platforms, marketplaces, resellers, or channel partners, where your rules reach end users through an intermediary Model distillation or extraction, intellectual property protection, or export controls and sanctions Account takeover, fraud, or payment abuse, including appeals and remediation for affected customers Data retention, privacy, or data governance …",
-   "description_chars": 9643
-  },
-  {
-   "id": "37ccb8058699",
-   "org": "Anthropic",
-   "category": "AI & Tech",
-   "tier": 2,
-   "source": "greenhouse",
-   "title": "Safeguards Enforcement Analyst, Child Safety Evaluations",
-   "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498587008",
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-05",
-   "first_seen_at": "2026-12-05T02:43:25+00:00",
-   "department": "Safeguards (Trust & Safety)",
-   "salary_min": 245000.0,
-   "salary_max": 285000.0,
-   "salary_text": "target and annual base salary for the role. Annual Salary: $245,000 — $285,000 USD Logistics Minim",
-   "flags": [],
-   "requirements_and_duties": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the Role Anthropic's Safeguards team is responsible for enforcing our policies, protecting users, and ensuring our platform is not misused. As a Safeguards Enforcement Analyst focused on Child Safety evaluations, you'll own the Enforcement team's evaluatio For sales roles, the range provided is the role’s On Target Earnings (\"OTE\") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role. Annual Salary: $245,000 — $285,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training, and/or experience Required field of study: A field relevant to the role as demonstrated through coursework, training, or professional experience Minimum years of experience: Years of experience required will correlate with the internal job level requirements for the position Location-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.",
-   "description_chars": 9396
-  },
-  {
-   "id": "db967fd8ac68",
-   "org": "Anthropic",
-   "category": "AI & Tech",
-   "tier": 2,
-   "source": "greenhouse",
-   "title": "Safeguards Enforcement Analyst, Elections",
-   "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503213008",
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-05",
-   "first_seen_at": "2026-12-05T02:43:25+00:00",
-   "department": "Safeguards (Trust & Safety)",
-   "salary_min": 245000.0,
-   "salary_max": 285000.0,
-   "salary_text": "target and annual base salary for the role. Annual Salary: $245,000 — $285,000 USD Logistics Minim",
-   "flags": [],
-   "requirements_and_duties": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role As a Safeguards Analyst focusing on Elections, you will be responsible for building and executing enforcement workflows for our products and services, with a focus on detecting and stopping attempts to misuse Anthropic's AI systems to interfere wi You will cover elections around the world throughout the year. For sales roles, the range provided is the role’s On Target Earnings (\"OTE\") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role. Annual Salary: $245,000 — $285,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training, and/or experience Required field of study: A field relevant to the role as demonstrated through coursework, training, or professional experience Minimum years of experience: Years of experience required will correlate with the internal job level requirements for the position Location-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.",
-   "description_chars": 8666
-  },
-  {
-   "id": "a810b8a58db5",
-   "org": "Mathematica",
-   "category": "Research & Policy",
-   "tier": 2,
-   "source": "csod",
-   "title": "Advisory Services Analyst – Medicare/VBC (Quantitative Focus)",
-   "location": "Cambridge, MA; Chicago, IL; Princeton, NJ; Washington, DC;",
-   "url": "https://mathematica.csod.com/ux/ats/careersite/4/home/requisition/409?c=mathematica",
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-05",
-   "first_seen_at": "2026-12-05T02:43:25+00:00",
-   "flags": [
-    "pay not listed",
-    "DC area: check in-office days"
-   ],
-   "requirements_and_duties": "We currently have an opening for an Advisory Services Analyst to join project teams that provide operational support and technical assistance for Medicare payment policies and programs. We are looking for individuals who can support current and emerging work related to Medicare alternative payment models (APMs). This role will include providing quantitative analytic support and data management to the Centers for Medicare and Medicaid Services (CMS) to help implement a variety of APMs. Additionally, as needed, Advisory Services Analysts will work on or support project management and business de",
-   "description_chars": 2237
-  },
-  {
-   "id": "5dbdbd64c350",
-   "org": "NYS Mental Health, Office of",
-   "category": "NYS Government",
-   "tier": 2,
-   "source": "statejobsny",
-   "title": "Research Scientist 4, New York State Psychiatric Institute, P28554",
-   "location": "Manhattan, NY",
-   "remote": true,
-   "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=230113",
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-05",
-   "first_seen_at": "2026-12-05T02:43:25+00:00",
-   "department": "Mental Health, Office of",
-   "salary_min": 111708.0,
-   "salary_max": 137590.0,
-   "salary_text": "Professional, Scientific, and Technical (PEF) Salary Range $111,708 - $137,590 Annually Employment",
-   "years_required": 2,
-   "post_until": "2026-12-18",
-   "flags": [],
-   "requirements_and_duties": "No Telecommuting allowed? PREFERRED EDUCATION: Masters in healthcare related field with a focus on data management or computer science, with a focus on handling large research data sets. PREFERRED TRAINING AND EXPERIENCE: At least three years professional experience in healthcare research performing advanced data management. At least two years of experience developing, managing, and working with research data repository solutions. At least two years developing data workflows using python. At least two years developing data systems for healthcare and/or scientific research in AWS. Minimum Qualifications Minimum Non-Competitive: Bachelor’s degree and five years of professional research experience in an appropriate field. Substitutions: Master’s degree in an appropriate field may substitute for one year of experience, and Ph.D. in an appropriate field may substitute for an additional year of experience. Paid time off – 13 paid vacation days in the first year, 5 paid personal days, 13 paid holidays, & paid sick leave • Additional Comments: This position is eligible for a Downstate Adjustment of $4,150. If appointed you may be required to become an enrolled Medicare provider; obtain and provide to your employer a National Provider Identifier (NPI) number issued by the National Plan and Provider Enumeration System (NPPES); and otherwise actively participate to the degree necessary to allow for your services to be billed through Medicare and Medicaid.",
-   "description_chars": 6426
-  },
-  {
-   "id": "a97d18069681",
-   "org": "Nava PBC",
-   "category": "Civic Tech",
-   "tier": 2,
-   "source": "greenhouse",
-   "title": "Project Manager (Business Analyst)",
-   "location": "Remote",
-   "remote": true,
-   "url": "https://job-boards.greenhouse.io/navapbc/jobs/4317251009",
-   "posted": "2026-07-14",
-   "first_seen": "2026-12-05",
-   "first_seen_at": "2026-12-05T02:43:25+00:00",
-   "department": "Project Management",
-   "salary_min": 114300.0,
-   "salary_max": 127000.0,
-   "salary_text": "ality assurance in a compliance-driven setting Compensation $114,300 — $127,000 USD Other requireme",
-   "flags": [],
-   "requirements_and_duties": "About Nava Nava is a consultancy and public benefit corporation working to make government services simple and effective. Since 2015, federal, state, and local agencies have trusted Nava to help solve highly scrutinized technology modernization challenges. As a client services company, we guide agencies constrained by legacy systems to a future with sharp user experiences built on secure, reliable, fault-tolerant cloud infrastructure. We bill for our time, offering our expertise and problem-solving approach to help our government partners enhance their digital products and services. People are",
-   "description_chars": 9096
-  },
-  {
-   "id": "6e47c146e03e",
-   "org": "Northwell Health",
-   "category": "Health",
-   "tier": 2,
-   "source": "oracle",
-   "title": "Research Assistant",
-   "location": "Great Neck, Nassau, United States",
-   "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/203622",
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-05",
-   "first_seen_at": "2026-12-05T02:43:25+00:00",
-   "years_required": 1,
-   "flags": [
-    "pay not listed"
-   ],
-   "requirements_and_duties": "Job Description Participates collaboratively in various research projects and performs investigative research in a particular area(s) of study. May be a coauthor on a publication or a presentation. The Research Assistant drives participant-facing operations for the Perinatal Nutrition Pathway (PNP) program, a two-phase produce prescription initiative designed to improve maternal and infant health outcomes, manages enrollment, informed consent, survey administration across five timepoints, and participant retention. Responsibilities include distributing monthly benefits, providing technical sup Job Qualification Bachelor's Degree required, or equivalent combination of education and related experience. 0-1 years of relevant experience required. 1-3 years of experience in research coordination, patient-facing roles, or community health with underserved populations, highly preferred.",
-   "description_chars": 2507
-  },
-  {
-   "id": "21beeeb6f800",
-   "org": "Pacific Northwest National Laboratory",
-   "category": "Research & Policy",
-   "tier": 2,
-   "source": "icims",
-   "title": "Oracle HRIS Analyst 3",
-   "location": "United States",
-   "url": "https://careers-pnnl.icims.com/jobs/12529/login",
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-05",
-   "first_seen_at": "2026-12-05T02:43:25+00:00",
-   "department": "",
-   "salary_min": 86700.0,
-   "salary_max": 86700.0,
-   "salary_text": "vant to the performance of the position. Minimum Salary USD $86,700.00/Yr. Maximum Salary",
-   "years_required": 3,
-   "flags": [
-    "location outside NYC and DC with no remote statement found; check it"
-   ],
-   "requirements_and_duties": "Overview PNNL’s Human Resources organization is comprised of over 100 committed professionals working to advance the interests of the lab and support scientific discovery and excellence. HR is engaged in a transformational journey to help PNNL meet its talent acquisition and retention goals through innovative benefits, compensation, learning, and workforce programs. Responsibilities Translates business objectives into technical requirements. Manages multiple and simultaneous projects dealing with the administration of the HRIS application and/or associated modules (Payroll, Benefits, Compensat Qualifications Minimum Qualifications: BS/BA and 5 years of HRIS experience with Oracle HCM -OR- MS/MA or higher and 3 years of HRIS experience with Oracle HCM Preferred Qualifications: Degree in Human Resources, Information Systems, HR Management, Business Administration, or related field strongly preferred. Experience identifying business requirements, formulating solutions, defining and reviewing configurations, and testing with Oracle HCM. Experience in process modeling and design, organizational development, operational and business support, or related field. Experience with business intelligence reports, dashboards, and applications using Microsoft Power BI. Experience implementing modern technologies to replace aging legacy systems. Excellent communication skills, facilitation skills, and experience with change management. Experience preparing return-on-investment analyses. An understanding of policies, standards, management systems and procedures. Experience serving as a Product Manager in an agile/scrum software development and improvement environment. Hazardous Working Conditions/Environment Not Applicable Testing Designated Position This is not a Testing Designated Position (TDP). About PNNL Pacific Northwest National Laboratory (PNNL) is a world-class research institution powered by a highly educated, diverse workforce committed to the values of Integrity, Creativity, Collaboration, Impact, and Courage. Every year, scores of dynamic, driven people come to PNNL to work with renowned researchers on meaningful science, innovations and outcomes for the U.S. Department of Energy and other sponsors; here is your chance to be one of them! At PNNL, you will find an exciting research environment and excellent benefits including health insurance, and flexible work schedules. PNNL is located in eastern Washington State—the dry side of Washington known for its stellar outdoor recreation and affordable cost of living. The Lab’s campus is only a 45-minute flight (or ~3 hour drive) from Seattle or Portland, and is serviced by the convenient PSC airport, connected to 8 major hubs. Commitment to Excellence and Equal Employment Opportunity Our laboratory is committed to fostering a work environment where all individuals are treated with fairness and respect while solving critical challenges in fundamental sciences, national security, and energy resiliency. We are an Equal Employment Opportunity employer. Pacific Northwest National Laboratory (PNNL) is an Equal Opportunity Employer. PNNL considers all applicants for employment without regard to race, religion, color, sex, national origin, age, disability, genetic information (including family medical history), protected veteran status, and any other status or characteristic protected by federal, state, and/or local laws. We are committed to providing reasonable accommodations for individuals with …",
-   "description_chars": 12000
-  },
-  {
-   "id": "f6e545d0cd18",
-   "org": "Federal Acquisition Service",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "National Customer Service Research Analyst",
-   "location": "Multiple Locations",
-   "url": "https://www.usajobs.gov:443/job/895296300",
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-05",
-   "first_seen_at": "2026-12-05T02:43:25+00:00",
-   "employment_type": "",
-   "department": "General Services Administration",
-   "salary_min": 106437.0,
-   "salary_max": 172980.0,
-   "salary_text": "$106437–$172980 Per Year",
-   "years_required": 1,
-   "flags": [],
-   "requirements_and_duties": "As a National Customer Service Research Analyst, you will be responsible supporting customer experiences, defining market research requirements, analyzing research data, responding to highly complex customer inquiries, and facilitating customer outreach. Location of position: This position will be located in General Services Administration, Federal Acquisition Service (FAS), Office of Shared Services. We are currently filling one vacancy, but additional vacancies may be filled as needed. Qualifications: To evaluate your qualifications, your resume must clearly demonstrate how you meet the specialized experience described below. Your resume must not exceed two pages. To ensure your qualifications can be fully evaluated, we recommend including the following information: Name, address, telephone number, email address; Job Title (if Federal Service, provide series and grade; if not in GS plan, provide GS equivalent grade); Relevant work experience—should include employer name, job title, start and end dates (month/year), the number of hours worked per week and descriptions that explain how you meet the required qualifications in the job announcement. Education, certifications or licensures—If the job announcement requires any education, certifications or licensures, make sure to include the required information and any required documents like transcripts. Your resume should contain enough information to make a valid determination that you fully meet experience requirements for each grade level you are applying to. If you do not provide enough information for us to determine your qualifications, you may be rated ineligible. If you have volunteered your service through a National Service program (e.g., Peace Corps, Americorps), we encourage you to apply and include this experience on your resume. The GS 13 salary range starts at $106,437 per year. To qualify, you must have at least one year of specialized experience equivalent to the GS-12 level or higher in the Federal service. Specialized experience is defined as: Experience in planning, synthesizing, and conducting market research to support organizational strategies. This experience must include the following: Utilizing quantitative and qualitative research methodologies (e.g., gathering data, identifying market trends, and conducting gap analyses) to optimize procurement strategies; Analyzing data to identify areas for improvement ensuring delivery of consistent market research services; AND Presenting briefings to stakeholders to explain analysis findings of market research trends.",
-   "description_chars": 2577
   }
  ],
  "teaching_leads": [],
@@ -4931,6 +4724,13 @@
    "reason": "5+ years required",
    "detail": "12 years",
    "url": "https://egpy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/JoinAbt/job/107249"
+  },
+  {
+   "org": "Ad Hoc",
+   "title": "Open Talent Network: Senior AI Platform & Data Engineer",
+   "reason": "5+ years required",
+   "detail": "7 years",
+   "url": "https://jobs.ashbyhq.com/ad-hoc/977a2f21-3456-4a2d-aa41-236ba3088a9a"
   },
   {
    "org": "Anthropic",
@@ -4992,41 +4792,6 @@
    "title": "Youth Impact Manager",
    "reason": "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken",
    "url": "https://innovatingjustice.applytojob.com/apply/sNdXE5wBNh/Youth-Impact-Manager"
-  },
-  {
-   "org": "Curriculum Associates",
-   "title": "Impact Specialist, Curriculum and Instruction (Biliterate) - California",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://www.edtech.com/jobs/impact-specialist-curriculum-and-instruction-biliterate-california-71271"
-  },
-  {
-   "org": "Curriculum Associates",
-   "title": "Impact Specialist, Curriculum and Instruction (Biliterate) - New Jersey",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://www.edtech.com/jobs/impact-specialist-curriculum-and-instruction-biliterate-new-jersey-95014"
-  },
-  {
-   "org": "Curriculum Associates",
-   "title": "Impact Specialist, Curriculum and Instruction - Georgia/North Carolina",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://www.edtech.com/jobs/impact-specialist-curriculum-and-instruction-georgianorth-carolina-22329"
-  },
-  {
-   "org": "Curriculum Associates",
-   "title": "Impact Specialist, Curriculum and Instruction - Michigan/Missouri",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://www.edtech.com/jobs/impact-specialist-curriculum-and-instruction-michiganmissouri-42312"
-  },
-  {
-   "org": "Curriculum Associates",
-   "title": "Impact Specialist, Curriculum and Instruction - New York/Pennsylvania/Maryland",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://www.edtech.com/jobs/impact-specialist-curriculum-and-instruction-new-yorkpennsylvaniamaryland-32891"
   },
   {
    "org": "Department Of Correction",
@@ -5141,29 +4906,10 @@
   },
   {
    "org": "Memorial Sloan Kettering Cancer Center",
-   "title": "Analyst, Investment Strategy",
-   "reason": "finance or sales title",
-   "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Analyst--Investment-Strategy_104055"
-  },
-  {
-   "org": "Memorial Sloan Kettering Cancer Center",
    "title": "Clinical Research Dietitian Nutrition II - Main Campus (Flexible)",
    "reason": "advanced degree required",
    "detail": "Master's",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Clinical-Research-Dietitian-Nutrition-II---Main-Campus--Flexible-_104308"
-  },
-  {
-   "org": "Memorial Sloan Kettering Cancer Center",
-   "title": "Financial Analyst III - Clinical Finance",
-   "reason": "finance or sales title",
-   "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Financial-Analyst-III---Clinical-Finance_104390"
-  },
-  {
-   "org": "Memorial Sloan Kettering Cancer Center",
-   "title": "Senior Financial Analyst – Research Finance",
-   "reason": "5+ years required",
-   "detail": "6 years",
-   "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Senior-Financial-Analyst---Research-Finance-_104190"
   },
   {
    "org": "NYS Education Department, State",
@@ -5185,12 +4931,6 @@
    "reason": "advanced degree required",
    "detail": "Master's",
    "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=230402"
-  },
-  {
-   "org": "NYU",
-   "title": "Position Title Investment Analyst",
-   "reason": "finance or sales title",
-   "url": "https://uscareers-nyu.icims.com/jobs/18239/investment-analyst/job"
   },
   {
    "org": "NYU",
@@ -5510,6 +5250,13 @@
    "url": "https://www.usajobs.gov:443/job/759326100"
   },
   {
+   "org": "Coteach",
+   "title": "Research Scientist, AI Evaluation",
+   "reason": "pay below the $60K floor",
+   "detail": "tops out at $15,000",
+   "url": "https://www.edtech.com/jobs/research-scientist-ai-evaluation-15099"
+  },
+  {
    "org": "Defense Information Systems Agency",
    "title": "Management Analyst",
    "reason": "policing, corrections, intelligence, or military employer or role",
@@ -5544,12 +5291,6 @@
    "title": "RESEARCH PSYCHOLOGIST",
    "reason": "policing, corrections, intelligence, or military employer or role",
    "url": "https://www.usajobs.gov:443/job/892246300"
-  },
-  {
-   "org": "Internal Revenue Service",
-   "title": "Internal Revenue Agent (Sr Program Analyst)",
-   "reason": "finance or sales title",
-   "url": "https://www.usajobs.gov:443/job/895372500"
   },
   {
    "org": "Internal Revenue Service",
@@ -5601,12 +5342,6 @@
    "url": "https://www.usajobs.gov:443/job/895619900"
   },
   {
-   "org": "Naval Air Systems Command",
-   "title": "INTERDISCIPLINARY ENGINEER/PHYSICIST/OPERATIONS RESEARCH ANALYST/COMPUTER SCIENTIST",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/896149100"
-  },
-  {
    "org": "Naval Systems Management Activity",
    "title": "OPERATIONS RESEARCH ANALYST",
    "reason": "policing, corrections, intelligence, or military employer or role",
@@ -5623,20 +5358,6 @@
    "title": "Management Analyst",
    "reason": "DC-area role that is fully on-site",
    "url": "https://www.usajobs.gov:443/job/896131400"
-  },
-  {
-   "org": "Office of Finance and Operations",
-   "title": "Management and Program Analyst",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://www.usajobs.gov:443/job/895292600"
-  },
-  {
-   "org": "Office of Finance and Operations",
-   "title": "Management and Program Analyst",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://www.usajobs.gov:443/job/895293300"
   },
   {
    "org": "Office of the Inspector General, USPS",
@@ -5737,6 +5458,66 @@
    "title": "Program Analyst - Clinic Profile Manager",
    "reason": "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken",
    "url": "https://www.usajobs.gov:443/job/895806000"
+  },
+  {
+   "org": "Curriculum Associates",
+   "title": "Impact Specialist, Curriculum and Instruction (Biliterate) - California",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://www.edtech.com/jobs/impact-specialist-curriculum-and-instruction-biliterate-california-71271"
+  },
+  {
+   "org": "Curriculum Associates",
+   "title": "Impact Specialist, Curriculum and Instruction (Biliterate) - New Jersey",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://www.edtech.com/jobs/impact-specialist-curriculum-and-instruction-biliterate-new-jersey-95014"
+  },
+  {
+   "org": "Curriculum Associates",
+   "title": "Impact Specialist, Curriculum and Instruction - Georgia/North Carolina",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://www.edtech.com/jobs/impact-specialist-curriculum-and-instruction-georgianorth-carolina-22329"
+  },
+  {
+   "org": "Curriculum Associates",
+   "title": "Impact Specialist, Curriculum and Instruction - Michigan/Missouri",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://www.edtech.com/jobs/impact-specialist-curriculum-and-instruction-michiganmissouri-42312"
+  },
+  {
+   "org": "Curriculum Associates",
+   "title": "Impact Specialist, Curriculum and Instruction - New York/Pennsylvania/Maryland",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://www.edtech.com/jobs/impact-specialist-curriculum-and-instruction-new-yorkpennsylvaniamaryland-32891"
+  },
+  {
+   "org": "Memorial Sloan Kettering Cancer Center",
+   "title": "Analyst, Investment Strategy",
+   "reason": "finance or sales title",
+   "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Analyst--Investment-Strategy_104055"
+  },
+  {
+   "org": "Memorial Sloan Kettering Cancer Center",
+   "title": "Financial Analyst III - Clinical Finance",
+   "reason": "finance or sales title",
+   "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Financial-Analyst-III---Clinical-Finance_104390"
+  },
+  {
+   "org": "Memorial Sloan Kettering Cancer Center",
+   "title": "Senior Financial Analyst – Research Finance",
+   "reason": "5+ years required",
+   "detail": "6 years",
+   "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Senior-Financial-Analyst---Research-Finance-_104190"
+  },
+  {
+   "org": "Internal Revenue Service",
+   "title": "Internal Revenue Agent (Sr Program Analyst)",
+   "reason": "finance or sales title",
+   "url": "https://www.usajobs.gov:443/job/895372500"
   }
  ]
 }

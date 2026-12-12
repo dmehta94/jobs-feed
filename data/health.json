@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T22:09:29+00:00",
+  "generated_at": "2026-12-12T02:54:17+00:00",
   "sources": [
     {
       "org": "Zearn",
@@ -108,7 +108,7 @@
       "token": "careers.curriculumassociates.com|curriculumassociates.com",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 57,
+      "total": 56,
       "relevant": 0
     },
     {
@@ -383,7 +383,7 @@
       "token": "hccz.fa.em3.oraclecloud.com|CX_2",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 187,
+      "total": 188,
       "relevant": 3
     },
     {
@@ -743,12 +743,12 @@
       "org": "Ad Hoc",
       "category": "Civic Tech",
       "tier": 2,
-      "platform": null,
-      "token": null,
-      "found_by": "not found on careers page",
-      "status": "no supported platform found",
-      "total": 0,
-      "relevant": 0
+      "platform": "ashby",
+      "token": "ad-hoc",
+      "found_by": "careers page",
+      "status": "ok",
+      "total": 12,
+      "relevant": 1
     },
     {
       "org": "Measures for Justice",
@@ -769,7 +769,7 @@
       "token": "anthropic",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 714,
+      "total": 716,
       "relevant": 79
     },
     {
@@ -802,7 +802,7 @@
       "token": "https://www.commonsensemedia.org/about-us/were-hiring",
       "found_by": "cached",
       "status": "ok",
-      "total": 8,
+      "total": 6,
       "relevant": 0
     },
     {
@@ -1089,7 +1089,7 @@
       "token": "careersearch.stanford.edu|stanford",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 251,
+      "total": 249,
       "relevant": 6
     },
     {
@@ -1156,7 +1156,7 @@
       "token": "ecsr.fa.us2.oraclecloud.com|CX_1",
       "found_by": "cached",
       "status": "ok",
-      "total": 129,
+      "total": 128,
       "relevant": 5
     },
     {
@@ -1310,7 +1310,7 @@
       "token": "eppr.fa.us2.oraclecloud.com|CX_2",
       "found_by": "cached",
       "status": "ok",
-      "total": 315,
+      "total": 316,
       "relevant": 17
     },
     {
@@ -1332,7 +1332,7 @@
       "token": "msk.wd108.myworkdayjobs.com|msk|MSKCC_Careers_Primary",
       "found_by": "cached",
       "status": "ok",
-      "total": 114,
+      "total": 113,
       "relevant": 10
     },
     {
@@ -1649,7 +1649,7 @@
       "tier": 2,
       "platform": null,
       "token": null,
-      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x7d1f6fc349b0>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
+      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x74d3c5945910>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
       "status": "no supported platform found",
       "total": 0,
       "relevant": 0
@@ -1662,7 +1662,7 @@
       "token": "via",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 179,
+      "total": 180,
       "relevant": 1
     },
     {
@@ -1695,7 +1695,7 @@
       "token": "careers-pnnl.icims.com",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 76,
+      "total": 73,
       "relevant": 7
     },
     {
@@ -1728,7 +1728,7 @@
       "token": "arizona|4",
       "found_by": "cached",
       "status": "ok",
-      "total": 455,
+      "total": 456,
       "relevant": 3
     },
     {
@@ -1737,7 +1737,7 @@
       "tier": 2,
       "platform": "workday",
       "token": "pcg.wd1.myworkdayjobs.com|pcg|PCG_External_Careers",
-      "found_by": "cached",
+      "found_by": "careers page",
       "status": "fetch failed: HTTP 429",
       "total": 0,
       "relevant": 0,
@@ -1761,7 +1761,7 @@
       "platform": "workday",
       "token": "osv-edf.wd5.myworkdayjobs.com|osv-edf|EDF_External_Careers",
       "found_by": "careers page",
-      "status": "fetch failed: HTTP 429",
+      "status": "fetch failed: HTTP 422",
       "total": 0,
       "relevant": 0
     },
@@ -1997,7 +1997,7 @@
       "org": "USAJOBS",
       "status": "ok",
       "total": 517,
-      "relevant": 129
+      "relevant": 127
     },
     {
       "org": "The Muse",
@@ -2021,7 +2021,7 @@
       "category": "Discovered",
       "status": "ok",
       "total": 120,
-      "relevant": 39
+      "relevant": 40
     },
     {
       "org": "HigherEdJobs",

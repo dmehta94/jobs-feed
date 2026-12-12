@@ -15,6 +15,10 @@
     "platform": "workable",
     "token": "stronger-consulting"
   },
+  "Ad Hoc": {
+    "platform": "ashby",
+    "token": "ad-hoc"
+  },
   "Advocates for Children of NY": {
     "platform": "greenhouse",
     "token": "afcvolunteers"
