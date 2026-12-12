@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T12:01:13+00:00",
+  "generated_at": "2026-12-12T20:54:57+00:00",
   "sources": [
     {
       "org": "Zearn",
@@ -216,9 +216,9 @@
       "tier": 2,
       "platform": "workday",
       "token": "tntp.wd5.myworkdayjobs.com|tntp|TNTP",
-      "found_by": "careers page",
-      "status": "ok",
-      "total": 2,
+      "found_by": "cached",
+      "status": "fetch failed: HTTP 429",
+      "total": 0,
       "relevant": 0
     },
     {
@@ -372,7 +372,7 @@
       "token": "https://careers.mheducation.com",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 77,
+      "total": 76,
       "relevant": 7
     },
     {
@@ -549,7 +549,7 @@
       "token": "9e2312b5-b5bd-498a-975d-1e1c12aead82|9200770504427_3",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 6,
+      "total": 7,
       "relevant": 0
     },
     {
@@ -1078,7 +1078,7 @@
       "token": "HarvardUniversity",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 359,
+      "total": 358,
       "relevant": 3
     },
     {
@@ -1310,8 +1310,8 @@
       "token": "eppr.fa.us2.oraclecloud.com|CX_2",
       "found_by": "cached",
       "status": "ok",
-      "total": 304,
-      "relevant": 16
+      "total": 303,
+      "relevant": 15
     },
     {
       "org": "NewYork-Presbyterian",
@@ -1398,7 +1398,7 @@
       "token": "jobs.cityandstateny.com",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 18,
+      "total": 15,
       "relevant": 2
     },
     {
@@ -1649,7 +1649,7 @@
       "tier": 2,
       "platform": null,
       "token": null,
-      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x70b91b2d02f0>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
+      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x75c78f22c170>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
       "status": "no supported platform found",
       "total": 0,
       "relevant": 0
@@ -2021,7 +2021,7 @@
       "category": "Discovered",
       "status": "ok",
       "total": 120,
-      "relevant": 40
+      "relevant": 39
     },
     {
       "org": "HigherEdJobs",

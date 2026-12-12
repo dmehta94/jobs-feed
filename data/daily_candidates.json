@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-12T12:01:13+00:00",
- "screened_at": "2026-12-12T12:01:18+00:00",
- "window_start": "2026-12-05T12:01:18+00:00",
- "sources_ok": 118,
+ "generated_at": "2026-12-12T20:54:57+00:00",
+ "screened_at": "2026-12-12T20:55:07+00:00",
+ "window_start": "2026-12-05T20:55:07+00:00",
+ "sources_ok": 117,
  "sources_total": 187,
- "candidate_count": 202,
+ "candidate_count": 196,
  "teaching_lead_count": 0,
- "dropped_count": 122,
+ "dropped_count": 113,
  "dropped_by_reason": {
-  "5+ years required": 46,
+  "5+ years required": 40,
   "advanced degree required": 25,
   "policing, corrections, intelligence, or military employer or role": 24,
-  "finance or sales title": 10,
   "pay below the $60K floor": 8,
+  "finance or sales title": 7,
   "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken": 3,
   "Thomson Reuters role outside Reuters News": 2,
   "DC-area role that is fully on-site": 2,
@@ -250,25 +250,6 @@
    ],
    "requirements_and_duties": "Highly Preferred: Experience with referrals Experience with online scheduling Required: Epic Cadence Certification Job Description Implements, maintains, and supports Epic EHR applications, focusing on specific modules. Independently analyzes and resolves moderately complex issues, leveraging established guidelines and experience to configure and optimize the Epic system. Actively contributes to process design and collaborates with stakeholders to ensure technical solutions meet business needs. Job Responsibility 1.Implements and provides ongoing support for specific Epic IT solutions, ensurin Job Qualification 1.Bachelor's Degree required, or equivalent combination of education and related experience. 2.One to three (1-3) years of relevant experience, required. 3.Epic certification, required.",
    "description_chars": 2551
-  },
-  {
-   "id": "6d4f5956ed45",
-   "org": "Northwell Health",
-   "category": "Health",
-   "tier": 2,
-   "source": "oracle",
-   "title": "Research Assistant - Per Diem",
-   "location": "Manhasset, Nassau, United States",
-   "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/195708",
-   "posted": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "first_seen_at": "2026-12-11T21:59:45+00:00",
-   "years_required": 1,
-   "flags": [
-    "pay not listed"
-   ],
-   "requirements_and_duties": "Job Description Participates collaboratively in various research projects and performs investigative research in a particular area(s) of study. May be a coauthor on a publication or a presentation. Job Responsibility •Performs research and/or development work under the guidance of an investigator, associate investigator or assistant investigator. •Follows and adheres to experimental protocols in a proficient and meticulous manner. •Provides guidance in research techniques to other lab personnel. •Performs a variety of tasks, including but not limited to, completing correspondence, database mai Job Qualification •Bachelor’s Degree required, or equivalent combination of education and related experience. 1-3 years of relevant experience, required.",
-   "description_chars": 1789
   },
   {
    "id": "86250c474e96",
@@ -1313,30 +1294,6 @@
    ],
    "requirements_and_duties": "Assume a leading role in the UA physics program pursuing Exotic physics on ATLAS. Contribute to ongoing HL-LHC upgrade activities of common interest. Develop a small program to contribute to ATLAS performance or operations activities. Significant expertise in jet physics exists at UA. Develop and implement research initiatives, collaborations, publications, and/or conference talks as needed and relevant to research agendas. Collaborate with faculty and scholars in support of a welcoming and positive academic environment (including organizing collaborative meetings and mentoring graduate and un",
    "description_chars": 782
-  },
-  {
-   "id": "c5e4da5415d8",
-   "org": "Helen Keller Services (HKS)",
-   "category": "Discovered",
-   "tier": 3,
-   "source": "edtech.com",
-   "title": "Curriculum Content Specialist",
-   "location": "Remote",
-   "remote": true,
-   "url": "https://www.edtech.com/jobs/curriculum-content-specialist-31510",
-   "posted": "2026-12-09",
-   "first_seen": "2026-12-10",
-   "first_seen_at": "2026-12-10T02:43:30+00:00",
-   "employment_type": "FULL_TIME",
-   "salary_min": 65000,
-   "salary_max": 75000,
-   "salary_text": "$65,000–$75,000",
-   "years_required": 3,
-   "flags": [
-    "pay tops out below $80K: bridge track only"
-   ],
-   "requirements_and_duties": "Curriculum Content Specialist Other Full-Time Professional REMOTE, REMOTE, US Salary Range: $65,000.00 To $75,000.00 Annually Are you ready to make a difference in your community? Do YOU want to work on a team that is committed to empowering individuals? At Helen Keller Services, our employees work in an environment that is more than just a workplace, it’s a community. Since 1967, Helen Keller National Center (HKNC) has been committed to improving the lives of individuals who are DeafBlind or have a combined hearing and vision loss. HKNC is dedicated to working with each person to achieve thei We currently have an exciting career opportunity available to join the HKNC team as a full-time Curriculum Content Specialist supporting our NEXUS Program. This is a time- limited position expected to be active for at least one year. Pay Rate: $65-75k annually ESSENTIAL DUTIES AND RESPONSIBILITIES Research, design, and build training programs and instructional resources related to indicated needs of professionals to build their capacity to work with and for DeafBlind individuals. EDUCATION and/or EXPERIENCE Master's degree in Rehabilitation Teaching, Adult Learning or Special Education - preferably of the Deaf, blind or DeafBlind - or related degree. At least 3 years’ experience providing professional development in-person and through distance learning, especially with Learning Management Systems; developing curricula and providing training or mentoring to other professionals. CERTIFICATES, LICENSES, REGISTRATIONS Teaching degree preferred.",
-   "description_chars": 5607
   },
   {
    "id": "5a2bd058d861",
@@ -4556,84 +4513,6 @@
    ],
    "requirements_and_duties": "Skip to Main Content SEARCH JOBS Toggle navigation Home Search Jobs Search Job Libraries Log In /Create Account Help Metadata & Assessment Specialist Bookmark this Posting Print Preview | Apply for this Job Please see Special Instructions for more details. Employer will not sponsor for employment Visa status Posting Details I. JOB OVERVIEW Job Description Summary: The George Washington University Libraries and Academic Innovation (GWLAI) enriches the academic experience of scholars and students and sparks innovation at GW. We enable research and teaching through access to the latest scholarship and rich archival resources, tailored support for researchers at all levels, guidance for faculty who want to explore new teaching methods and technologies in the classroom, and robust support for online education. Through innovative partnerships, dynamic workshops, and team-based approaches to project management and problem solving, GWLAI fosters collaboration and provides leadership across the university to support the shared mission of generating, making accessible, and preserving new knowledge. Having joined the Association of American Universities (AAU) in 2023, and guided by a new Strategic Framework, GW is at an exciting moment in its history and trajectory, and GWLAI is a key partner in supporting the university’s research and scholarly advancements and promoting discoveries and innovations made by the research community. GWLAI seeks a technically adept and collaborative Metadata & Assessment Specialist to join the Resource Description Group (RDG). The person in this role serves as a key technical expert within the department, driving high-level metadata quality, batch data manipulation, and assessment analytics for GWLAI collections. Combining complex cataloging expertise with advanced systems knowledge, this position designs and executes batch metadata transformations, builds complex analytical reports and dashboards, and performs original and complex copy-cataloging. This position plays a vital role in ensuring high database integrity across Ex Libris Alma and Primo VE. Specific Duties and Responsibilities: Develop and apply Alma Normalization Rules and Indication Rules to perform complex batch updates and global record cleanups. Manage complex batch processes, including vendor record loads and batch withdrawals. Troubleshoot complex platform-level metadata problems. Function as the department’s assessment lead, designing and maintaining complex queries, reports, and interactive dashboards in Alma Analytics, Data Visualization (DV), and Primo Analytics. Generate actionable metadata reports and quantitative assessments to support data-informed decisions regarding collection and metadata management. Perform original and complex copy cataloging across diverse formats and languages in compliance with RDA, MARC21, LC/PCC standards, and local practices. Resolve complex bibliographic, holdings, and item-level discrepancies across the Local Alma System (IZ) and Network Zone (NZ). Participate in library-wide committees, task forces, and special projects (e.g., system integration and migration initiatives) as assigned. Performs other duties as assigned. The omission of specific duties does not preclude the supervisor from assigning duties that are logically related to the position. Minimum Qualifications: Qualified candidates will hold a Bachelor’s degree in an appropriate area of specialization plus 2 years of relevant professional experience, …",
    "description_chars": 7415
-  },
-  {
-   "id": "55db8858965f",
-   "org": "Memorial Sloan Kettering Cancer Center",
-   "category": "Health",
-   "tier": 2,
-   "source": "workday",
-   "title": "Adult Psycho-Oncology Psychologist in Rehabilitation Clinician-Researcher Faculty Position, Department of Psychiatry and Behavioral Sciences",
-   "location": "New York, NY",
-   "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Adult-Psycho-Oncology-Psychologist-in-Rehabilitation-Clinician-Researcher-Faculty-Position--Department-of-Psychiatry-and-Behavioral-Sciences_104121",
-   "posted": "2026-11-13",
-   "first_seen": "2026-12-05",
-   "first_seen_at": "2026-12-05T14:23:16+00:00",
-   "salary_min": 105000.0,
-   "salary_max": 347000.0,
-   "salary_text": "e direct: (646) 227-2171 Email: nunezs@mskcc.org Pay Range: $105,000 – $347,000 Helpful links: MSK",
-   "flags": [],
-   "requirements_and_duties": "Exciting Opportunity at MSK: Adult Psycho-Oncology Psychologist in Rehabilitation MSK invites applications from PhD and PsyD degree holders for a full-time clinician-researcher faculty position in Manhattan. Mentor predoctoral and postdoctoral research fellows supported by the department’s longstanding psycho-oncology research training program. The Department of Psychiatry and Behavioral Sciences includes over forty-five full-time faculty with interests in psycho-oncology clinical care, teaching, and research. Learn more about the Department of Psychiatry and Behavioral Sciences Key Requirements: Doctoral degree in psychology, such as a PhD or PsyD. Full and unrestricted license to practice clinically in New York State, or licensure in another jurisdiction and eligibility for licensure in New York and New Jersey. Core Skills: Exceptional interpersonal skills and emotional intelligence. Excellent communication skills and a passion for teaching. Ability to work effectively in a team environment. Respect for diversity. Professional competence, high ethical standards, and the ability to serve as a role model for faculty, fellows, and resident clinicians. Submit C.V., cover letter, and contact information for at least three references to: Scarlinig Sanchez, Assistant to Chairman, Memorial Sloan Kettering Cancer Center Department of Psychiatry and Behavioral Sciences Office direct: (646) 227-2171 Email: nunezs@mskcc.org Pay Range: $105,000 – $347,000 Helpful links: MSK Compensation Philosophy Review Our Great Benefits Offerings Physician compensation is based on multiple variables. This range represents annual salary only and does not include supplemental performance-based pay or any one-time payments that eligible candidates may be offered at the time of hire. Pay Range: $0.00 - $10,000,000.00 FSLA Status:",
-   "description_chars": 4572
-  },
-  {
-   "id": "7702a8ab001a",
-   "org": "Memorial Sloan Kettering Cancer Center",
-   "category": "Health",
-   "tier": 2,
-   "source": "workday",
-   "title": "Application Analyst I - Epic Ambulatory",
-   "location": "New York, NY",
-   "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Application-Analyst-I---Epic-Systems_102924-1",
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-05",
-   "first_seen_at": "2026-12-05T14:23:16+00:00",
-   "salary_min": 102800.0,
-   "salary_max": 164500.0,
-   "salary_text": "y Helpful Links Compensation Philosophy Benefits Pay Range: $102,800.00 - $164,500.00 FSLA Status: Exempt",
-   "years_required": 2,
-   "flags": [],
-   "requirements_and_duties": "Key Qualifications Current EpicCare Ambulatory certification is required. At least two years of professional experience supporting Epic Ambulatory applications and workflows. Additional Information Schedule: Monday through Friday, 37.5 hours per week. Three consecutive on-site days per month Location: Hybrid, based at 885 Third Avenue (Lipstick) in New York, NY On-call: Periodic on-call coverage is required Reporting to: Application Manager - Epic Ambulatory Helpful Links Compensation Philosophy Benefits Pay Range: $102,800.00 - $164,500.00 FSLA Status:",
-   "description_chars": 4951
-  },
-  {
-   "id": "7d3a9dd620af",
-   "org": "Memorial Sloan Kettering Cancer Center",
-   "category": "Health",
-   "tier": 2,
-   "source": "workday",
-   "title": "Research Assistant",
-   "location": "New York, NY",
-   "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Assistant_104423",
-   "posted": "2026-11-24",
-   "first_seen": "2026-12-05",
-   "first_seen_at": "2026-12-05T14:23:16+00:00",
-   "salary_min": 77100.0,
-   "salary_max": 119400.0,
-   "salary_text": "fferent pediatric cancer types; and tissue culture. SALARY: $77,100 - $119,400/year LOCATION: 417",
-   "years_required": 2,
-   "flags": [],
-   "requirements_and_duties": "Serve as a consultant with other on-going research for peers and research personnel in the laboratory by completing projects within the deadline specified. REQUIREMENTS: Master’s degree or equivalent in Biology, Chemistry, Pharmacology & Toxicology or a closely related field and 5 years of experience in the position offered or related. Alternatively, employer will accept a Bachelor’s degree or equivalent in Biology, Chemistry, Pharmacology & Toxicology or a closely related field and 7 years of experience in the position offered or related. Requires 5 years of experience with all of the following: patient derived xenograft (PDX) model development and maintenance; animal handling, restraint, husbandry and health checks; tumor implantation and tumor dissociation; and tumor burden assessment. Requires 2 years of experience with all of the following: expertise in generating PDX models across different pediatric cancer types; and tissue culture. SALARY: $77,100 - $119,400/year LOCATION: 417 East 68th Street, New York, NY 10065 Apply for the Research Assistant position at https://careers.mskcc.org . #LI-DNI Pay Range: $77,100.00 - $119,400.00 FSLA Status:",
-   "description_chars": 4903
-  },
-  {
-   "id": "71d6142383ed",
-   "org": "Memorial Sloan Kettering Cancer Center",
-   "category": "Health",
-   "tier": 2,
-   "source": "workday",
-   "title": "Scientific Editor/Scientific Research Manager",
-   "location": "New York, NY",
-   "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Scientific-Research-Manager--Lowe-Lab_102923-1",
-   "posted": "2026-12-10",
-   "first_seen": "2026-12-05",
-   "first_seen_at": "2026-12-05T14:23:16+00:00",
-   "salary_min": 92700.0,
-   "salary_max": 148400.0,
-   "salary_text": "Helpful Links : Compensation Philosophy Benefits Pay Range: $92,700.00 - $148,400.00 FSLA Status: Exempt",
-   "flags": [],
-   "requirements_and_duties": "Schedule: Monday – Friday, 37.5 hours Location: Hybrid, primarily remote if desired Helpful Links : Compensation Philosophy Benefits Pay Range: $92,700.00 - $148,400.00 FSLA Status:",
-   "description_chars": 4082
   }
  ],
  "teaching_leads": [],
@@ -5388,66 +5267,6 @@
    "title": "Program Analyst - Clinic Profile Manager",
    "reason": "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken",
    "url": "https://www.usajobs.gov:443/job/895806000"
-  },
-  {
-   "org": "Curriculum Associates",
-   "title": "Impact Specialist, Curriculum and Instruction (Biliterate) - California",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://www.edtech.com/jobs/impact-specialist-curriculum-and-instruction-biliterate-california-71271"
-  },
-  {
-   "org": "Curriculum Associates",
-   "title": "Impact Specialist, Curriculum and Instruction (Biliterate) - New Jersey",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://www.edtech.com/jobs/impact-specialist-curriculum-and-instruction-biliterate-new-jersey-95014"
-  },
-  {
-   "org": "Curriculum Associates",
-   "title": "Impact Specialist, Curriculum and Instruction - Georgia/North Carolina",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://www.edtech.com/jobs/impact-specialist-curriculum-and-instruction-georgianorth-carolina-22329"
-  },
-  {
-   "org": "Curriculum Associates",
-   "title": "Impact Specialist, Curriculum and Instruction - Michigan/Missouri",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://www.edtech.com/jobs/impact-specialist-curriculum-and-instruction-michiganmissouri-42312"
-  },
-  {
-   "org": "Curriculum Associates",
-   "title": "Impact Specialist, Curriculum and Instruction - New York/Pennsylvania/Maryland",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://www.edtech.com/jobs/impact-specialist-curriculum-and-instruction-new-yorkpennsylvaniamaryland-32891"
-  },
-  {
-   "org": "Memorial Sloan Kettering Cancer Center",
-   "title": "Analyst, Investment Strategy",
-   "reason": "finance or sales title",
-   "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Analyst--Investment-Strategy_104055"
-  },
-  {
-   "org": "Memorial Sloan Kettering Cancer Center",
-   "title": "Financial Analyst III - Clinical Finance",
-   "reason": "finance or sales title",
-   "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Financial-Analyst-III---Clinical-Finance_104390"
-  },
-  {
-   "org": "Memorial Sloan Kettering Cancer Center",
-   "title": "Senior Financial Analyst – Research Finance",
-   "reason": "5+ years required",
-   "detail": "6 years",
-   "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Senior-Financial-Analyst---Research-Finance-_104190"
-  },
-  {
-   "org": "Internal Revenue Service",
-   "title": "Internal Revenue Agent (Sr Program Analyst)",
-   "reason": "finance or sales title",
-   "url": "https://www.usajobs.gov:443/job/895372500"
   }
  ]
 }

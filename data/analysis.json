@@ -1,14 +1,14 @@
 {
-  "postings_with_descriptions": 876,
+  "postings_with_descriptions": 874,
   "overall": {
-    "postings": 876,
+    "postings": 874,
     "term_share_pct": {
       "Writing / reports": 78,
       "Qualitative methods": 39,
       "AI / LLM tools": 36,
       "Data visualization / dashboards": 22,
-      "Excel": 22,
       "Python": 22,
+      "Excel": 22,
       "Master's preferred or required": 22,
       "SQL": 19,
       "Machine learning": 11,
@@ -36,13 +36,13 @@
       "Longitudinal / panel data": 1
     },
     "years_required": {
-      "postings_stating": 663,
+      "postings_stating": 661,
       "median": 2,
       "share_0_to_2": 60
     },
     "salary_max": {
-      "postings_stating": 742,
-      "median": 119513.0
+      "postings_stating": 741,
+      "median": 119626.0
     },
     "phd_required_pct": 8,
     "advanced_degree_required_pct": 13,
@@ -163,13 +163,13 @@
       ]
     },
     "Other": {
-      "postings": 248,
+      "postings": 247,
       "term_share_pct": {
         "Writing / reports": 74,
         "Qualitative methods": 34,
         "AI / LLM tools": 28,
         "Master's preferred or required": 28,
-        "Excel": 21,
+        "Excel": 20,
         "Python": 15,
         "Machine learning": 11,
         "Data visualization / dashboards": 9,
@@ -195,13 +195,13 @@
         "Causal inference / quasi-experimental": 0
       },
       "years_required": {
-        "postings_stating": 193,
-        "median": 2,
+        "postings_stating": 192,
+        "median": 1.5,
         "share_0_to_2": 67
       },
       "salary_max": {
-        "postings_stating": 218,
-        "median": 114036.0
+        "postings_stating": 217,
+        "median": 114090.0
       },
       "phd_required_pct": 12,
       "advanced_degree_required_pct": 18,
@@ -241,19 +241,19 @@
       ]
     },
     "Policy & social research": {
-      "postings": 140,
+      "postings": 139,
       "term_share_pct": {
-        "Writing / reports": 79,
-        "Qualitative methods": 41,
+        "Writing / reports": 80,
+        "Qualitative methods": 42,
         "AI / LLM tools": 30,
         "Data visualization / dashboards": 24,
         "Python": 23,
         "Survey methods": 20,
-        "R": 18,
         "Excel": 18,
+        "R": 18,
         "Master's preferred or required": 18,
-        "SQL": 11,
-        "Machine learning": 11,
+        "SQL": 12,
+        "Machine learning": 12,
         "Psychometrics (IRT, validity, reliability)": 9,
         "Causal inference / quasi-experimental": 9,
         "Stata": 9,
@@ -274,16 +274,16 @@
         "Snowflake": 1
       },
       "years_required": {
-        "postings_stating": 95,
-        "median": 2,
-        "share_0_to_2": 57
+        "postings_stating": 94,
+        "median": 2.0,
+        "share_0_to_2": 56
       },
       "salary_max": {
         "postings_stating": 111,
         "median": 133142.0
       },
       "phd_required_pct": 14,
-      "advanced_degree_required_pct": 16,
+      "advanced_degree_required_pct": 17,
       "orgs": [
         [
           "Anthropic",
@@ -323,8 +323,8 @@
       "postings": 36,
       "term_share_pct": {
         "Python": 78,
-        "Machine learning": 67,
         "AI / LLM tools": 67,
+        "Machine learning": 67,
         "Writing / reports": 58,
         "SQL": 58,
         "Explaining to non-technical audiences": 50,
@@ -401,8 +401,8 @@
       "term_share_pct": {
         "Writing / reports": 97,
         "AI / LLM tools": 42,
-        "Qualitative methods": 23,
         "Python": 23,
+        "Qualitative methods": 23,
         "Data visualization / dashboards": 19,
         "K-12 or school experience": 19,
         "SQL": 16,
@@ -411,10 +411,10 @@
         "Causal inference / quasi-experimental": 13,
         "Regression": 13,
         "Survey methods": 10,
-        "Master's preferred or required": 10,
         "SAS": 10,
-        "Explaining to non-technical audiences": 6,
+        "Master's preferred or required": 10,
         "Machine learning": 6,
+        "Explaining to non-technical audiences": 6,
         "Experiments / RCTs": 6,
         "Git/GitHub": 6,
         "Administrative data": 6,
@@ -571,8 +571,8 @@
         "Excel": 5,
         "R": 5,
         "GIS": 5,
-        "Survey methods": 5,
-        "BigQuery / GCP": 5
+        "BigQuery / GCP": 5,
+        "Survey methods": 5
       },
       "years_required": {
         "postings_stating": 17,
@@ -692,19 +692,19 @@
     "Learning science & engineering": {
       "postings": 7,
       "term_share_pct": {
+        "Python": 86,
         "AI / LLM tools": 86,
         "Machine learning": 86,
-        "Python": 86,
         "Writing / reports": 71,
         "Psychometrics (IRT, validity, reliability)": 57,
         "Qualitative methods": 29,
         "SQL": 29,
-        "Explaining to non-technical audiences": 14,
         "AWS": 14,
-        "K-12 or school experience": 14,
-        "Git/GitHub": 14,
-        "R": 14,
+        "Explaining to non-technical audiences": 14,
         "Data visualization / dashboards": 14,
+        "R": 14,
+        "Git/GitHub": 14,
+        "K-12 or school experience": 14,
         "Survey methods": 14
       },
       "years_required": {
@@ -746,10 +746,10 @@
       "term_share_pct": {
         "Writing / reports": 100,
         "Survey methods": 67,
-        "Master's preferred or required": 33,
-        "SQL": 33,
-        "Qualitative methods": 33,
         "Data visualization / dashboards": 33,
+        "SQL": 33,
+        "Master's preferred or required": 33,
+        "Qualitative methods": 33,
         "Tableau": 33,
         "Excel": 33
       },
@@ -776,5 +776,5 @@
       ]
     }
   },
-  "generated_at": "2026-12-12T12:01:13+00:00"
+  "generated_at": "2026-12-12T20:54:57+00:00"
 }

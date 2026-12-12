@@ -383,10 +383,6 @@
     "platform": "breezy",
     "token": "city-report-inc"
   },
-  "TNTP": {
-    "platform": "workday",
-    "token": "tntp.wd5.myworkdayjobs.com|tntp|TNTP"
-  },
   "Teaching Lab": {
     "platform": "greenhouse",
     "token": "teachinglab"
