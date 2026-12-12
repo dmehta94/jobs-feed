@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T02:54:17+00:00",
+  "generated_at": "2026-12-12T12:01:13+00:00",
   "sources": [
     {
       "org": "Zearn",
@@ -196,7 +196,7 @@
       "token": "commonlit",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 3,
+      "total": 2,
       "relevant": 0
     },
     {
@@ -217,8 +217,8 @@
       "platform": "workday",
       "token": "tntp.wd5.myworkdayjobs.com|tntp|TNTP",
       "found_by": "careers page",
-      "status": "fetch failed: HTTP 429",
-      "total": 0,
+      "status": "ok",
+      "total": 2,
       "relevant": 0
     },
     {
@@ -372,8 +372,8 @@
       "token": "https://careers.mheducation.com",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 78,
-      "relevant": 8
+      "total": 77,
+      "relevant": 7
     },
     {
       "org": "Pearson",
@@ -745,7 +745,7 @@
       "tier": 2,
       "platform": "ashby",
       "token": "ad-hoc",
-      "found_by": "careers page",
+      "found_by": "cached",
       "status": "ok",
       "total": 12,
       "relevant": 1
@@ -769,8 +769,8 @@
       "token": "anthropic",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 716,
-      "relevant": 79
+      "total": 718,
+      "relevant": 81
     },
     {
       "org": "Chan Zuckerberg Initiative",
@@ -1078,7 +1078,7 @@
       "token": "HarvardUniversity",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 358,
+      "total": 359,
       "relevant": 3
     },
     {
@@ -1288,7 +1288,7 @@
       "token": "careers-rtiinc.icims.com",
       "found_by": "cached",
       "status": "ok",
-      "total": 27,
+      "total": 24,
       "relevant": 5
     },
     {
@@ -1310,8 +1310,8 @@
       "token": "eppr.fa.us2.oraclecloud.com|CX_2",
       "found_by": "cached",
       "status": "ok",
-      "total": 316,
-      "relevant": 17
+      "total": 304,
+      "relevant": 16
     },
     {
       "org": "NewYork-Presbyterian",
@@ -1332,8 +1332,8 @@
       "token": "msk.wd108.myworkdayjobs.com|msk|MSKCC_Careers_Primary",
       "found_by": "cached",
       "status": "ok",
-      "total": 113,
-      "relevant": 10
+      "total": 110,
+      "relevant": 9
     },
     {
       "org": "Hartford HealthCare",
@@ -1365,8 +1365,8 @@
       "token": "all",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 1831,
-      "relevant": 19
+      "total": 1796,
+      "relevant": 18
     },
     {
       "org": "CUNY (cuny.jobs)",
@@ -1376,8 +1376,8 @@
       "token": "https://cuny.jobs/jobs/feed/rss/",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 370,
-      "relevant": 25
+      "total": 375,
+      "relevant": 26
     },
     {
       "org": "NYN Jobs",
@@ -1649,7 +1649,7 @@
       "tier": 2,
       "platform": null,
       "token": null,
-      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x74d3c5945910>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
+      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x70b91b2d02f0>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
       "status": "no supported platform found",
       "total": 0,
       "relevant": 0
@@ -1728,7 +1728,7 @@
       "token": "arizona|4",
       "found_by": "cached",
       "status": "ok",
-      "total": 456,
+      "total": 455,
       "relevant": 3
     },
     {
@@ -1761,7 +1761,7 @@
       "platform": "workday",
       "token": "osv-edf.wd5.myworkdayjobs.com|osv-edf|EDF_External_Careers",
       "found_by": "careers page",
-      "status": "fetch failed: HTTP 422",
+      "status": "fetch failed: HTTP 429",
       "total": 0,
       "relevant": 0
     },
@@ -1996,8 +1996,8 @@
     {
       "org": "USAJOBS",
       "status": "ok",
-      "total": 517,
-      "relevant": 127
+      "total": 507,
+      "relevant": 119
     },
     {
       "org": "The Muse",
@@ -2008,7 +2008,7 @@
       "org": "Remotive",
       "category": "Discovered",
       "status": "ok",
-      "total": 24,
+      "total": 22,
       "relevant": 0
     },
     {

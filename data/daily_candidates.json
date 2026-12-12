@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-12T02:54:17+00:00",
- "screened_at": "2026-12-12T02:54:27+00:00",
- "window_start": "2026-12-05T02:54:27+00:00",
- "sources_ok": 117,
+ "generated_at": "2026-12-12T12:01:13+00:00",
+ "screened_at": "2026-12-12T12:01:18+00:00",
+ "window_start": "2026-12-05T12:01:18+00:00",
+ "sources_ok": 118,
  "sources_total": 187,
- "candidate_count": 204,
+ "candidate_count": 202,
  "teaching_lead_count": 0,
- "dropped_count": 126,
+ "dropped_count": 122,
  "dropped_by_reason": {
   "5+ years required": 46,
-  "policing, corrections, intelligence, or military employer or role": 28,
   "advanced degree required": 25,
-  "finance or sales title": 11,
-  "pay below the $60K floor": 7,
+  "policing, corrections, intelligence, or military employer or role": 24,
+  "finance or sales title": 10,
+  "pay below the $60K floor": 8,
   "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken": 3,
   "Thomson Reuters role outside Reuters News": 2,
   "DC-area role that is fully on-site": 2,
@@ -20,6 +20,46 @@
   "charter or private school": 1
  },
  "candidates": [
+  {
+   "id": "23fc80b1f858",
+   "org": "Anthropic",
+   "category": "AI & Tech",
+   "tier": 2,
+   "source": "greenhouse",
+   "title": "Policy Design Lead, Health",
+   "location": "New York City, NY; San Francisco, CA; Washington, DC",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506847008",
+   "posted": "2026-12-11",
+   "first_seen": "2026-12-12",
+   "first_seen_at": "2026-12-12T11:52:03+00:00",
+   "department": "Safeguards (Trust & Safety)",
+   "salary_min": 285000.0,
+   "salary_max": 330000.0,
+   "salary_text": "target and annual base salary for the role. Annual Salary: $285,000 — $330,000 USD Logistics Minim",
+   "flags": [],
+   "requirements_and_duties": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role Anthropic's Safeguards organization builds the policies, evaluations, and enforcement systems that govern how Claude behaves and how it can be used. We are hiring a physician with patient safety expertise to own physical health policies. Claude is For sales roles, the range provided is the role’s On Target Earnings (\"OTE\") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role. Annual Salary: $285,000 — $330,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training, and/or experience Required field of study: A field relevant to the role as demonstrated through coursework, training, or professional experience Minimum years of experience: Years of experience required will correlate with the internal job level requirements for the position Location-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.",
+   "description_chars": 8907
+  },
+  {
+   "id": "428cd673139b",
+   "org": "Anthropic",
+   "category": "AI & Tech",
+   "tier": 2,
+   "source": "greenhouse",
+   "title": "Safeguards Enforcement Analyst, Geo Operations",
+   "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506867008",
+   "posted": "2026-12-11",
+   "first_seen": "2026-12-12",
+   "first_seen_at": "2026-12-12T11:52:03+00:00",
+   "department": "Safeguards (Trust & Safety)",
+   "salary_min": 245000.0,
+   "salary_max": 285000.0,
+   "salary_text": "target and annual base salary for the role. Annual Salary: $245,000 — $285,000 USD Logistics Minim",
+   "flags": [],
+   "requirements_and_duties": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role As a Safeguards Enforcement Analyst focused on geo location operations, you'll build and run the enforcement workflows that govern access to our most sensitive capabilities. You'll help vet organizations applying for trusted access programs, monit Annual Salary: $245,000 — $285,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training, and/or experience Required field of study: A field relevant to the role as demonstrated through coursework, training, or professional experience Minimum years of experience: Years of experience required will correlate with the internal job level requirements for the position Location-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.",
+   "description_chars": 7530
+  },
   {
    "id": "858e6a8b7a7b",
    "org": "Department of State Headquarters",
@@ -131,7 +171,7 @@
     "data-handling bridge trial"
    ],
    "requirements_and_duties": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role Anthropic's legal team operates at the frontier of some of the most consequential legal and regulatory questions of our time, from landmark copyright matters to first-of-their-kind AI regulatory frameworks. As we scale, the volume and complexity o Annual Salary: $140,000 — $180,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training, and/or experience Required field of study: A field relevant to the role as demonstrated through coursework, training, or professional experience Minimum years of experience: Years of experience required will correlate with the internal job level requirements for the position Location-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.",
-   "description_chars": 10449
+   "description_chars": 10338
   },
   {
    "id": "5b47eefc09cf",
@@ -163,7 +203,7 @@
    "title": "Research Technician, Mouse Genetics Core",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Technician--Mouse-Genetics-Core_103637",
-   "posted": "2026-12-12",
+   "posted": "2026-12-11",
    "first_seen": "2026-12-11",
    "first_seen_at": "2026-12-11T21:59:45+00:00",
    "flags": [
@@ -1014,6 +1054,30 @@
    ],
    "requirements_and_duties": "Job Location: Candidate must reside and work within the US. Job Responsibilities: Psychometric Support/Research Assistants support and assist Assessment division Psychometricians and Statisticians Generating and producing materials for item review and standard setting meetings Running data analysis programs Performing quality assurance checks on analysis outputs Preparation of technical reports and development Assist with validity studies and review of all field test and operational test forms. Job Requirements: Bachelor's degree in a field related to behavioral and social sciences, including psychology, economics and sociology. Self-motivated and willing to take initiative. Highly organized and detailed oriented. Conscientious, high attention to detail and able to take responsibility for ensuring the successful completion of assigned tasks. Interest in education. Strong written and oral communication skills. R knowledge (a plus) . To learn more about our organization and the exciting work we do, visit https://www.cambiumassessment.com/ Remote First Work Environment Our Remote First approach gives employees the flexibility and trust they need to effectively balance work with life. It creates a culture in which all employees are valued and where success is measured in results. It allows us to work collaboratively, inclusively and for greater positive impact, regardless of our individual locations. If you will be working remotely, either occasionally or on a permanent basis, you must have a reliable internet connection through a cable or fiber-optic broadband service with minimum speeds of 10 Mbps download and 5 Mbps upload. The successful candidate will be expected to actively participate in video-based interviews during the recruiting process and ongoing virtual meetings with their camera on, as part of their role. To maintain confidentiality and ensure a fair evaluation process, the use of note-taking tools, reference materials, or AI-powered tools (including generative AI, language models, or similar technologies) during interviews or other selection activities is prohibited unless prior written approval has been obtained from the People Experience team. If you require an exception for medical, accessibility, or other reasons, please contact your Talent Acquisition team member to discuss accommodations in advance. As part of our Remote-First benefits, Cambium offers reimbursement to help cover the cost of setting up your home or remote office. An Equal Opportunity Employer We are dedicated to fostering a culture that celebrates unique backgrounds, ideas, and experiences. All qualified applicants will receive consideration for employment without discrimination on the basis of race, color, age, religion, sex (including pregnancy, gender, gender identity/expression, or sexual orientation), national origin, protected veteran status, disability, or genetic information (including family medical history). We will provide reasonable accommodations for qualified individuals with disabilities. You may request an accommodation during the recruiting process with your Talent Acquisition team member.",
    "description_chars": 3770
+  },
+  {
+   "id": "69e003711b3d",
+   "org": "DHS Headquarters",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Supervisory Policy Analyst",
+   "location": "Washington, District of Columbia",
+   "url": "https://www.usajobs.gov:443/job/895919700",
+   "posted": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "first_seen_at": "2026-12-10T10:27:52+00:00",
+   "employment_type": "",
+   "department": "Department of Homeland Security",
+   "salary_min": 169279.0,
+   "salary_max": 197200.0,
+   "salary_text": "$169279–$197200 Per Year",
+   "years_required": 1,
+   "flags": [
+    "DC area: check in-office days"
+   ],
+   "requirements_and_duties": "This position is located in the Department of Homeland Security (DHS), Office of Strategy, Policy, and Plans (PLCY), Counterterrorism & Homeland Threats (CTHT). The primary purpose of this position is to serve as a Supervisory Policy Analyst directing policy development related to DHS's use of biometrics and other identity verifcation and management techniques and technologies. Qualifications: Specialized Experience: To qualify for the GS-15, you must possess one year of specialized experience equivalent to the GS-14 level in the Federal service, or comparable experience not gained through federal service. For this position, specialized experience is defined as: Serving in a leadership role for a team or organization responsible for terrorism watchlisting, screening and vetting procedures and/or biometrics, identity management or credentialing programs. Working with federal departments and agencies providing expertise on screening and vetting programs, including biometrics programs, and serve as the primary liaison for interagency screening and vetting efforts. Developing policies, goals, and objectives of biometrics, identity management and/or credentialing programs, and criteria for evaluating the effectiveness of the programs. Substitution of education in lieu of specialized experience may not be used for this grade level. All qualifications and eligibility requirements must be met by the closing date of the announcement. Note: Current or former Federal employees MUST submit a copy of their SF-50 Form which shows competitive service appointment (\"position occupied\" block 34 on the SF-50 should show a \"1\"), tenure group (block 24 should show a 1 or 2), grade, and salary. If you are applying for a higher grade, please provide the SF-50 Form which shows the length of time you have been in your current/highest grade (examples of appropriate SF-50s include promotions, With-in Grade/Range Increases, and SF-50s dated a year apart within the same grade/job). If you are currently, or have been within the last 5 years, a political Schedule A, Schedule C, Non-career SES or Presidential Appointee employee in the Executive Branch, you must disclose this information to the Human Resources Office.",
+   "description_chars": 3551
   },
   {
    "id": "25d440037f60",
@@ -3708,6 +3772,30 @@
    "description_chars": 3771
   },
   {
+   "id": "a63d8e4bd615",
+   "org": "Department of State Headquarters",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Policy Analyst",
+   "location": "Washington, District of Columbia",
+   "url": "https://www.usajobs.gov:443/job/895590300",
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "first_seen_at": "2026-12-08T07:44:42+00:00",
+   "employment_type": "",
+   "department": "Department of State",
+   "salary_min": 143913.0,
+   "salary_max": 187093.0,
+   "salary_text": "$143913–$187093 Per Year",
+   "years_required": 1,
+   "flags": [
+    "DC area: check in-office days"
+   ],
+   "requirements_and_duties": "This position is in the Visa Services Office, Bureau of Consular Affairs (CA/VO). CA/VO functions and responsibilities encompass all aspects of visa policy, procedures and information related to U.S. visa issuance to foreign citizens, who are applying at U.S. Embassies and Consulates worldwide seeking to come to the United States. Qualifications: Applicants must meet all the required qualification requirements described below by the closing date of this announcement. NOTE: Applicants must meet time-in-grade and time after competitive appointment requirements, by the closing date of this announcement. Time-In-Grade Requirements: Federal applicants must have served 52 weeks at the next lower grade to satisfy time-in-grade restrictions, per 5CFR 300, Subpart F. Applicants must have 1 year of specialized experience equivalent to the GS-13 level in the Federal service which provided the applicant with the particular knowledge, skills and abilities to perform the duties of the position. Qualifying specialized experience must demonstrate the following: Experience drafting, coordinating, and reviewing proposed and final rules, regulatory documents, and Federal Register notices to ensure compliance with applicable laws and procedures. Experience managing information collections, preparing Federal Register notices and supporting documentation, coordinating OMB approvals, and ensuring compliance with PRA requirements. Experience analyzing laws, regulations, executive orders, and proposed legislation to develop policy recommendations, regulatory guidance, and briefing materials for leadership. Experience coordinating regulatory actions and information collections with federal agencies, resolving issues, and facilitating the review and clearance process. There is no substitute of education for specialized experience for the GS-14 position.",
+   "description_chars": 1858
+  },
+  {
    "id": "89c13a6965b4",
    "org": "Library of Congress",
    "category": "Federal Government",
@@ -3805,7 +3893,7 @@
    "location": "3535 Market",
    "remote": true,
    "url": "https://wd1.myworkdaysite.com/recruiting/upenn/careers-at-penn/job/3535-Market/Part-time-Clinical-Research-Coordinator-A_JR00131182-2",
-   "posted": "2026-12-08",
+   "posted": "2026-12-07",
    "first_seen": "2026-12-08",
    "first_seen_at": "2026-12-08T02:43:25+00:00",
    "years_required": 1,
@@ -3955,27 +4043,6 @@
    ],
    "requirements_and_duties": "Known organizationally as the Program Evaluation Manager, the incumbent monitors and evaluates USTDA programs and assessing the outcomes and impact of the agency's investments. This requires using evaluation industry methods such as outcome evaluations and other approaches to systematically determine whether USTDA's funding helps to achieve its mission. Qualifications: At the GS-09 level, you must meet one of the following qualifications: A. Have one year of specialized experience equivalent to at least the GS-07 level. Specialized experience is defined as experience that is in or related to t Have a master's or equivalent graduate degree; or 2 full years of progressively higher-level graduate education leading to such a degree; or LL.B. 6 months of specialized experience and 1 year and 6 months of graduate level education (i.e. Have one year of specialized experience equivalent to at least the GS-9 level. Have a Ph.D. or equivalent doctoral degree; or 3 full years of progressively higher-level graduate education leading to such a degree; or LL.M., if related (business, finance, statistics, or social sciences). 6 months of specialized experience and 2 years and 6 months of graduate level education (i.e. At the GS-12 level, you must meet the following qualification: One year of specialized experience equivalent to at least the GS-11 level. Only experience and education obtained by the closing date of this announcement will be considered.",
    "description_chars": 5952
-  },
-  {
-   "id": "09a3e829ab65",
-   "org": "Veterans Benefits Administration",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Management and Program Analyst (Data Analytics)",
-   "location": "Multiple Locations",
-   "url": "https://www.usajobs.gov:443/job/895543200",
-   "posted": "2026-12-07",
-   "first_seen": "2026-12-08",
-   "first_seen_at": "2026-12-08T02:43:25+00:00",
-   "employment_type": "",
-   "department": "Department of Veterans Affairs",
-   "salary_min": 90925.0,
-   "salary_max": 118204.0,
-   "salary_text": "$90925–$118204 Per Year",
-   "flags": [],
-   "requirements_and_duties": "This position is located in the Department of Veterans Affairs, Veterans Benefits Administration (VBA) Education Service. The Service has department-wide responsibility for activities relating to administering VA educational assistance programs to Veterans, Service members, National Guard and Reserve members, and eligible dependents for their military service to the Nation. Qualifications: To qualify for this position, applicants must meet all requirements by the closing date of this announcement:12/11/2026. TIME-IN-GRADE REQUIREMENT: Applicants who are current Federal employees and have held a GS grade any time in the past 52 weeks must also meet time-in-grade requirements. For a GS-13 position you must have served 52 weeks at the GS-12 level. The grade may have been in any occupation, but must have been held in the Federal service. An SF-50 that shows your time-in-grade eligibility must be submitted with your application materials. MINIMUM QUALIFICATION REQUIREMENT: You may qualify based on your experience as described below: GS-13 Grade Level: Specialized Experience: is defined as experience equivalent to the GS-12 in the normal line of progression for the occupation in the organization. Specialized experience must include: Experience in developing requirements, data modeling, performing analysis, and data science. Experience in performing statistical analysis of program issues, demonstrating proficiency with data tables, analytic tools, or languages like Tableau, Power BI, and Python. Experience in performing data validation and drafting project documents and reports. Experience in writing, including portraying statistical data in a concise manner. Experience in project management, to include setting priorities, organizing & coordinating timelines and monitoring & evaluating outcomes. Volunteer Experience: Experience refers to paid and unpaid experience, including volunteer work done through National Service programs (e.g., Peace Corps, AmeriCorps) and other organizations (e.g., professional; philanthropic; religions; spiritual; community; student; social). Volunteer work helps build critical competencies, knowledge, and skills and can provide valuable training and experience that translates directly to paid employment. You will receive credit for all qualifying experience, including volunteer experience. Full vs. Part-Time Employment: Full-time employment is considered to be at least 35 hours per week. Part-time experience will be credited on a pro-rated basis; when including part-time employment in your resume you must specify the average hours worked per week. Physical Requirements: The work is primarily sedentary, although some slight physical effort may be required. For more information on these qualification standards, please visit the United States Office of Personnel Management's website at http://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/.",
-   "description_chars": 2967
   },
   {
    "id": "59069c182172",
@@ -4351,100 +4418,6 @@
    "description_chars": 3319
   },
   {
-   "id": "9604db6b4395",
-   "org": "Internal Revenue Service",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Tax Analyst",
-   "location": "Multiple Locations",
-   "url": "https://www.usajobs.gov:443/job/895288900",
-   "posted": "2026-12-07",
-   "first_seen": "2026-12-07",
-   "first_seen_at": "2026-12-07T17:00:28+00:00",
-   "employment_type": "Tour of Duty: Day Shift, Monday-Friday between the hours of 6:00a - 6:00p, 40 hours per week",
-   "department": "Department of the Treasury",
-   "salary_min": 106437.0,
-   "salary_max": 172980.0,
-   "salary_text": "$106437–$172980 Per Year",
-   "years_required": 1,
-   "flags": [],
-   "requirements_and_duties": "WHAT IS Taxpayer Services? One year of experience refers to full-time work; part-timework is considered on a prorated basis. To ensure full credit for your work experience, please indicate dates of employment by month/day/year, and indicate number of hours worked per week, on your resume. You must meet the following requirements by the closing date of this announcement. GS-13 SPECIALIZED EXPERIENCE: You must have one year of specialized experience at a level of difficulty and responsibility equivalent to the GS-12 grade level in the Federal service. Specialized experience includes: Experience applying a broad range of analytical and evaluative methods to assess and improve existing programs, including compliance, accounts management, and taxpayer education and communication functions. Experience providing technical guidance and serving as a technical advisor by preparing comprehensive decision packages, conducting studies and analyses, and developing recommendations that support program objectives, operational improvements, and executive decision-making. Utilizing cross-functional programs and their interrelationship with assigned program to provide recommendations for improvement based on the results of internal control program reviews. Reviewing proposals to alter or modify concepts, processes, or functions for compatibility with program goals and objectives, as well as evaluating new requirements. Utilizing IRS functions, programs, policies, regulations, procedures, and operations to evaluate programs plans, determine impact of changes on program goals, and provide technical guidance on issues, proposals, and activities impacting program operations. Applying technical methods and practices such as program analysis, process analysis, management reporting procedures and available system capabilities to resolve operating problems and provide statistical data or other management information reports. Delivering oral and written communications to exchange information, to prepare reports, explaining program differences and recommending improvements, corrective action, and/or changes in program operations. AND You must also meet the following requirement(s): TIME AFTER COMPETITIVE APPOINTMENT (TACA): By the closing date (or if this is an open continuous announcement, by the cut-off date) specified in this job announcement, current civilian employees must have completed at least 90 days of federal civilian service since their latest non-temporary appointment from a competitive referral certificate, known as time after competitive appointment. For this requirement, a competitive appointment is one where you applied to and were appointed from an announcement open to \"All US Citizens\" TIME IN GRADE (TIG): For positions above the GS-05, applicants must meet applicable time-in-­grade requirements to be considered eligible. One year (52 weeks) at the next lower grade level is required to meet the time-in-grade requirements for the grade you are applying for. For positions at the GS-05, you cannot advance to the GS-05 if you have held a GS-02 in the past 52 weeks. There is no TIG restriction for GS-02, 03 or 04 positions. For more information on qualifications please refer to OPM's Qualifications Standards.",
-   "description_chars": 3863
-  },
-  {
-   "id": "143d15d46854",
-   "org": "National Institutes of Health",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Legislative Analyst",
-   "location": "Montgomery County, Maryland",
-   "url": "https://www.usajobs.gov:443/job/895357500",
-   "posted": "2026-12-07",
-   "first_seen": "2026-12-07",
-   "first_seen_at": "2026-12-07T17:00:28+00:00",
-   "employment_type": "",
-   "department": "Department of Health and Human Services",
-   "salary_min": 85447.0,
-   "salary_max": 158322.0,
-   "salary_text": "$85447–$158322 Per Year",
-   "years_required": 1,
-   "flags": [
-    "DC area: check in-office days"
-   ],
-   "requirements_and_duties": "This position is located in the Department of Health and Human Services (DHHS), National Institutes of Health (NIH), Office of the Director (OD), Office of Legislative Policy and Analysis (OLPA).For more information on OLPA please go to http://olpa.od.nih.gov/. Qualifications: The incumbent of this position coordinates the preparation and communication of legislative documents and processes related to the operations of the National Institutes of Health. While not required, the ideal candidate will have experience working with elected officials, their staff, or a committee/caucus of a legislative body and drafting legislative or advocacy statements for distribution to constituents or member organizations. You qualify at the GS-11 level, if you meet one of the following qualification requirements: One year of specialized experience equivalent to the GS-09 grade level in the Federal service obtained in either the private or public sector, performing the following types of tasks: 1. Tracking federal legislation to report potential impacts on public health programs or initiatives; 2. Researching and drafting project reports to keep staff informed of emerging legislative developments; 3. Comparing legislative bills to identify trends, differences, and alignments with strategic organizational priorities; 4. Retrieving and organizing programmatic data to support the team in drafting official agency responses to congressional inquiries. OR Completion of a Ph.D. or equivalent doctoral degree, or 3 full years of progressively higher level graduate education leading to such a degree or an LL.M., if related, OR A combination of post baccalaureate education and experience that meets 100% of the qualification requirements for this position. You qualify at the GS-12 level, if you meet the following qualification requirement: One year of specialized experience equivalent to the GS-11 grade level in the Federal service obtained in either the private or public sector, performing the following types of tasks: 1. Analyzing legislative proposals and pending federal bills regarding public health to evaluate alignment against active research practices and agency policies; 2. Preparing reports or briefs to provide a legislative and scientific basis for decision-making by senior leadership; 3. Performing comparative analysis of legislative texts and health budgets to advise agency staff on long-term policy and programmatic implications; 4. Coordinating the preparation of official position statements to prepare the director or organizational head for congressional hearings; 5. Establishing collaborative relationships with external organizations to gather regulatory intelligence and resolve routine policy discrepancies. You qualify at the GS-13 level, if you meet the following qualification requirement: One year of specialized experience equivalent to the GS-12 grade level in the Federal service obtained in either the private or public sector, performing the following types of tasks: 1. Recommending organizational positions on controversial public health policies to advance scientific missions or resolve legislative impasses; 2. Finalizing authoritative briefings to provide high-level, sound representation before Congress; 3. Briefing senior leadership to prepare them to address complex, sensitive, and bipartisan legislative challenges; 4. Tracking the legislative process to recommend strategic legislative courses of action for agency-wide initiatives; 5. Leading …",
-   "description_chars": 4145
-  },
-  {
-   "id": "072718a9fa48",
-   "org": "National Institutes of Health",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Senior Health Science Policy Analyst",
-   "location": "Location Negotiable After Selection",
-   "url": "https://www.usajobs.gov:443/job/895237000",
-   "posted": "2026-12-07",
-   "first_seen": "2026-12-07",
-   "first_seen_at": "2026-12-07T17:00:28+00:00",
-   "employment_type": "",
-   "department": "Department of Health and Human Services",
-   "salary_min": 143913.0,
-   "salary_max": 187093.0,
-   "salary_text": "$143913–$187093 Per Year",
-   "years_required": 1,
-   "flags": [
-    "location outside NYC and DC with no remote statement found; check it"
-   ],
-   "requirements_and_duties": "The Biosafety, Biosecurity, and Emerging Biotechnologies Policy Division(BBEBPD) is within the Office of Science Policy (OSP). BBEBPD is responsible for developing and helping to ensure effective implementation of biosafety and biosecurity policies to safeguard the benefits of life sciences research while reducing the risk of misuse. Qualifications: In order to qualify for this position in the GS-601 General medical and Healthcare Series, you must have a bachelor's or graduate/higher level degree with a major study in an academic field related to the medical field, health sciences or allied sciences appropriate to the work of this position. This degree must be from an educational program from an accrediting body recognized by the U.S. Department of Education at the time the degree was obtained. ADDITIONAL QUALIFICATIONS: You must demonstrate in your resume at least one (1) year of specialized experience equivalent to at least the GS-13 level in the Federal service obtained in either the private or public sector leading the analysis of health-related (e.g., biomedical) research policies, programs, and procedures. This specialized experience includes responsibilities such as: 1.) Summarizing and explaining health-related (e.g., biomedical) research findings to various audiences (e.g., general public, scientists). 2.) Developing and implementing policies, programs, and procedures to guide health-related (e.g., biomedical) research. 3.) Collaborating with senior-level leadership (e.g., chief scientist, directors) to identify long-term plans for a health-related (e.g., biomedical) research program. 4.) Leading the evaluation of a health-related (e.g., biomedical) research program using qualitative (e.g., content analysis) and quantitative (e.g., regression) methods. 5.) Designing and implementing strategies to improve the effectiveness (e.g., timeliness, goal accomplishment) of a health-related (e.g., biomedical) research program; AND 6.) Leading a team conducting policy analysis on health-related (e.g., biomedical) research topics. You will receive credit for all experience material to the position, including experience gained in religious, civic, welfare, service, and organizational activities, regardless of whether you received pay. Do not copy and paste the duties or specialized experience from this announcement into your resume as that will not be considered a demonstration of your qualifications for this position. We may verify or assess your qualifications at any time. Inflated or unsupported qualifications may affect your rating. Any misrepresentation or material omission of facts may be sufficient cause to end further consideration of your candidacy. Persons listed as knowing your past accomplishments or experience in your application may be contacted for verification purposes at any time. Verification may, but need not, begin before receiving an offer.",
-   "description_chars": 3018
-  },
-  {
-   "id": "94d61f52e2a6",
-   "org": "National Institutes of Health",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Senior Health Science Policy Analyst",
-   "location": "Montgomery County, Maryland",
-   "url": "https://www.usajobs.gov:443/job/895106800",
-   "posted": "2026-12-07",
-   "first_seen": "2026-12-07",
-   "first_seen_at": "2026-12-07T17:00:28+00:00",
-   "employment_type": "",
-   "department": "Department of Health and Human Services",
-   "salary_min": 143913.0,
-   "salary_max": 187093.0,
-   "salary_text": "$143913–$187093 Per Year",
-   "years_required": 1,
-   "flags": [
-    "DC area: check in-office days"
-   ],
-   "requirements_and_duties": "The incumbent serves as a Health Science Policy Analyst developing and evaluating policies related to biomedical research, public health programs, and scientific initiatives. These positions are located within several Institutes/Centers within the National Institutes of Health (NIH), Department of Health and Human Services (DHHS), in Montgomery County, MD. Qualifications: In order to qualify for this position in the GS-601 General medical and Healthcare Series, you must have a bachelor's or graduate/higher level degree with a major study in an academic field related to the medical field, health sciences or allied sciences appropriate to the work of this position. This degree must be from an educational program from an accrediting body recognized by the U.S. Department of Education at the time the degree was obtained. ADDITIONAL QUALIFICATIONS: You must demonstrate in your resume at least one (1) year of specialized experience equivalent to at least the GS-13 level in the Federal service obtained in either the private or public sector leading the analysis of health-related (e.g., biomedical) research policies, programs, and procedures. This specialized experience includes responsibilities such as: 1.) Summarizing and explaining health-related (e.g., biomedical) research findings to various audiences (e.g., general public, scientists). 2.) Developing and implementing policies, programs, and procedures to guide health-related (e.g., biomedical) research. 3.) Collaborating with senior-level leadership (e.g., chief scientist, directors) to identify long-term plans for a health-related (e.g., biomedical) research program. 4.) Leading the evaluation of a health-related (e.g., biomedical) research program using qualitative (e.g., content analysis) and quantitative (e.g., regression) methods. 5.) Designing and implementing strategies to improve the effectiveness (e.g., timeliness, goal accomplishment) of a health-related (e.g., biomedical) research program; AND 6.) Leading a team conducting policy analysis on health-related (e.g., biomedical) research topics. You will receive credit for all experience material to the position, including experience gained in religious, civic, welfare, service, and organizational activities, regardless of whether you received pay. Do not copy and paste the duties or specialized experience from this announcement into your resume as that will not be considered a demonstration of your qualifications for this position. We may verify or assess your qualifications at any time. Inflated or unsupported qualifications may affect your rating. Any misrepresentation or material omission of facts may be sufficient cause to end further consideration of your candidacy. Persons listed as knowing your past accomplishments or experience in your application may be contacted for verification purposes at any time. Verification may, but need not, begin before receiving an offer. review application questionnaire before you apply: https://apply.usastaffing.gov/ViewQuestionnaire/13130454",
-   "description_chars": 3040
-  },
-  {
    "id": "6c7e953a352b",
    "org": "National Oceanic and Atmospheric Administration",
    "category": "Federal Government",
@@ -4540,26 +4513,6 @@
    "description_chars": 1969
   },
   {
-   "id": "461319e74f53",
-   "org": "Memorial Sloan Kettering Cancer Center",
-   "category": "Health",
-   "tier": 2,
-   "source": "workday",
-   "title": "Research Regulatory Associate, Early Drug Development",
-   "location": "New York, NY",
-   "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Regulatory-Associate--Early-Drug-Development_103022-1",
-   "posted": "2026-12-07",
-   "first_seen": "2026-12-07",
-   "first_seen_at": "2026-12-07T02:43:25+00:00",
-   "salary_min": 69400.0,
-   "salary_max": 107600.0,
-   "salary_text": "Helpful Links : Compensation Philosophy Benefits Pay Range: $69,400.00 - $107,600.00 FSLA Status: Exempt",
-   "years_required": 2,
-   "flags": [],
-   "requirements_and_duties": "Key Qualifications: 2 years of Clinical Research/Regulatory experience. Core Skills: Knowledge and understanding of regulations pertaining to human subject protection and the Health Insurance Portability and Accountability Act (HIPAA). Outstanding attention to detail and strong analytical skills; capacity to operate autonomously and drive a high volume of work forward. Strong planning and prioritizing skills to meet commitments aligned with organizational goals. Critical thinking and problem-solving abilities to ensure unforeseen issues are handled appropriately and resolved in a timely fashion. Excellent communication skills and the ability to interact across all levels in a confident, professional manner. Enthusiasm and dedication to MSK's vision, mission, and values. NYC Schedule: Hybrid Reporting to the Research Project Manager Helpful Links : Compensation Philosophy Benefits Pay Range: $69,400.00 - $107,600.00 FSLA Status:",
-   "description_chars": 3937
-  },
-  {
    "id": "f186186759d1",
    "org": "Catalyst Education",
    "category": "Discovered",
@@ -4613,7 +4566,7 @@
    "title": "Adult Psycho-Oncology Psychologist in Rehabilitation Clinician-Researcher Faculty Position, Department of Psychiatry and Behavioral Sciences",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Adult-Psycho-Oncology-Psychologist-in-Rehabilitation-Clinician-Researcher-Faculty-Position--Department-of-Psychiatry-and-Behavioral-Sciences_104121",
-   "posted": "2026-11-14",
+   "posted": "2026-11-13",
    "first_seen": "2026-12-05",
    "first_seen_at": "2026-12-05T14:23:16+00:00",
    "salary_min": 105000.0,
@@ -4632,7 +4585,7 @@
    "title": "Application Analyst I - Epic Ambulatory",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Application-Analyst-I---Epic-Systems_102924-1",
-   "posted": "2026-12-05",
+   "posted": "2026-12-04",
    "first_seen": "2026-12-05",
    "first_seen_at": "2026-12-05T14:23:16+00:00",
    "salary_min": 102800.0,
@@ -4652,7 +4605,7 @@
    "title": "Research Assistant",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Assistant_104423",
-   "posted": "2026-11-25",
+   "posted": "2026-11-24",
    "first_seen": "2026-12-05",
    "first_seen_at": "2026-12-05T14:23:16+00:00",
    "salary_min": 77100.0,
@@ -4672,7 +4625,7 @@
    "title": "Scientific Editor/Scientific Research Manager",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Scientific-Research-Manager--Lowe-Lab_102923-1",
-   "posted": "2026-12-11",
+   "posted": "2026-12-10",
    "first_seen": "2026-12-05",
    "first_seen_at": "2026-12-05T14:23:16+00:00",
    "salary_min": 92700.0,
@@ -4773,6 +4726,13 @@
    "reason": "pay below the $60K floor",
    "detail": "tops out at $44,746",
    "url": "https://cuny.jobs/BDAB855ED0F448F59A370FD6F2B8A33025"
+  },
+  {
+   "org": "CUNY",
+   "title": "CUNY Office Assistant - Health Administration Research & Technology (Provisional)",
+   "reason": "pay below the $60K floor",
+   "detail": "tops out at $36,700",
+   "url": "https://cuny.jobs/15F0485487364675AF07121DDBECD0C525"
   },
   {
    "org": "CUNY",
@@ -5269,12 +5229,6 @@
    "url": "https://www.usajobs.gov:443/job/896317400"
   },
   {
-   "org": "Department of Energy Headquarters",
-   "title": "Budget Analyst",
-   "reason": "finance or sales title",
-   "url": "https://www.usajobs.gov:443/job/895205300"
-  },
-  {
    "org": "Federal Energy Regulatory Commission",
    "title": "INTELLIGENCE RESEARCH SPECIALIST",
    "reason": "policing, corrections, intelligence, or military employer or role",
@@ -5316,30 +5270,6 @@
    "reason": "advanced degree required",
    "detail": "PhD",
    "url": "https://www.usajobs.gov:443/job/889003500"
-  },
-  {
-   "org": "National Reconnaissance Office",
-   "title": "BUDGET ANALYST",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/895622800"
-  },
-  {
-   "org": "National Reconnaissance Office",
-   "title": "BUDGET ANALYST",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/895622300"
-  },
-  {
-   "org": "National Reconnaissance Office",
-   "title": "TECHNICAL ANALYST",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/895626700"
-  },
-  {
-   "org": "National Reconnaissance Office",
-   "title": "TECHNICAL ANALYST",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/895619900"
   },
   {
    "org": "Naval Systems Management Activity",
