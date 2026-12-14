@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-14T02:54:36+00:00",
- "screened_at": "2026-12-14T02:54:44+00:00",
- "window_start": "2026-12-07T02:54:44+00:00",
+ "generated_at": "2026-12-14T10:09:39+00:00",
+ "screened_at": "2026-12-14T10:09:45+00:00",
+ "window_start": "2026-12-07T10:09:45+00:00",
  "sources_ok": 118,
  "sources_total": 187,
- "candidate_count": 194,
+ "candidate_count": 198,
  "teaching_lead_count": 0,
- "dropped_count": 112,
+ "dropped_count": 114,
  "dropped_by_reason": {
-  "5+ years required": 39,
-  "advanced degree required": 25,
-  "policing, corrections, intelligence, or military employer or role": 24,
+  "5+ years required": 38,
+  "advanced degree required": 26,
+  "policing, corrections, intelligence, or military employer or role": 26,
   "pay below the $60K floor": 8,
   "finance or sales title": 7,
   "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken": 3,
@@ -20,6 +20,148 @@
   "charter or private school": 1
  },
  "candidates": [
+  {
+   "id": "158110833835",
+   "org": "Animal and Plant Health Inspection Service",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Program Analyst",
+   "location": "Location Negotiable After Selection",
+   "url": "https://www.usajobs.gov:443/job/896377100",
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-14",
+   "first_seen_at": "2026-12-14T10:00:05+00:00",
+   "employment_type": "",
+   "department": "Department of Agriculture",
+   "salary_min": 106437.0,
+   "salary_max": 133060.0,
+   "salary_text": "$106437–$133060 Per Year",
+   "years_required": 1,
+   "flags": [
+    "location outside NYC and DC with no remote statement found; check it"
+   ],
+   "requirements_and_duties": "This position is located in the Office of the Associate Deputy Administrator (ADA), Field Operations (FiOps), Veterinary Services (VS). Serving as the Deputy Chief of Staff, the incumbent performs work supporting the ADA's Office on sensitive issues that are of a national VS policy level. The employee performs functional assignments and special studies relating to overall planning, policy formulation, staff coordination, and program management for VS, FiOps. Qualifications: Applicants must meet all qualifications and eligibility requirements by the closing date of the announcement, including specialized experience and/or education, as defined below. FOR THE GS-13 LEVEL: Applicants must have one year of specialized experience (equivalent to the GS-12 level) that may have been obtained in the private or public (local, county, state, Federal) sectors which demonstrates: Project management to assign, coordinate, track, and review assignments with staff across the program and agency.",
+   "description_chars": 2251
+  },
+  {
+   "id": "540bedbbc26a",
+   "org": "Department of Energy Headquarters",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Interdisciplinary Physical Scientist",
+   "location": "Germantown, Maryland",
+   "url": "https://www.usajobs.gov:443/job/896225000",
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-14",
+   "first_seen_at": "2026-12-14T10:00:05+00:00",
+   "employment_type": "",
+   "department": "Department of Energy",
+   "salary_min": 85447.0,
+   "salary_max": 133142.0,
+   "salary_text": "$85447–$133142 Per Year",
+   "years_required": 1,
+   "flags": [
+    "location outside NYC and DC with no remote statement found; check it"
+   ],
+   "requirements_and_duties": "This position is part of the Office of Nuclear Energy - Headquarters, Department of Energy. As a Interdisciplinary Physical Scientist, you will be responsible for research and development for the back end of the nuclear fuel cycle. Qualifications: BASIC REQUIREMENT: A. Degree: physical science, engineering, or mathematics that included 24 semester hours in physical science and/or related engineering science such as mechanics, dynamics, properties of materials, and electronics. OR B. Combination of education and experience: education equivalent to one of the majors shown in A above that included at least 24 semester hours in physical science and/or related engineering science, plus appropriate experience or additional education. GS-11 SPECIALIZED EXPERIENCE REQUIREMENTS: A qualified candidate's online application and resume must demonstrate at least one year of specialized experience equivalent to the next lower grade level GS-09 in the Federal service engineering or physical sciences (such as geology, geochemistry, geophysics, or a related field) Specialized experience for this position is defined as meeting 2 out of 3 of the following: Conducting engineering or physical science investigations, tests, or field assessments. Analyzing data or test results to identify trends, patterns, and anomalies. Drafting preliminary technical summaries, laboratory reports, or engineering evaluations. OR Three years of progressively higher level graduate education leading to a Ph.D. degree, or Ph.D., or equivalent doctoral degree; your education must demonstrate the knowledge, skills, and abilities necessary to do the work. For this position, this is defined as a degree in physical science, engineering, mathematics or a similarly related major. OR Combination of education and experience as described above. Less than one year of specialized experience may be combined with graduate education in excess of the amount required for the next lower grade level (i.e., credit hours beyond the first two years of full-time study may be credited). GS-12 SPECIALIZED EXPERIENCE REQUIREMENTS: A qualified candidate's online application and resume must demonstrate at least one year of specialized experience equivalent to the next lower grade level GS-11 in the Federal service engineering or physical sciences (such as geology, geochemistry, geophysics, or a related field). Specialized experience for this position is defined as meeting 2 out of 3 of the following: Coordinating technical phases of engineering or physical science projects in an applied energy, environmental, earth science, or industrial setting. Recommending technical solutions or modifications to standard engineering or scientific methods and equipment. Assisting in the preparation of project plans, technical requirements, or status reports, and communicating technical findings to team members and stakeholders. \"Experience\" refers to paid and unpaid experience. Examples of qualifying unpaid experience may include: volunteer work done through National Service programs (such as Peace Corps and AmeriCorps); as well as work for other community-based philanthropic and social organizations. Volunteer work helps build critical competencies, knowledge, and skills; and can provide valuable training and experience that translates directly to paid employment. You will receive credit for all qualifying experience, including volunteer experience. You must meet all qualifications and eligibility requirements by the …",
+   "description_chars": 3884
+  },
+  {
+   "id": "8adc5e7ffd0d",
+   "org": "Department of State Headquarters",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Policy Advisor",
+   "location": "Washington, District of Columbia",
+   "url": "https://www.usajobs.gov:443/job/896433300",
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-14",
+   "first_seen_at": "2026-12-14T10:00:05+00:00",
+   "employment_type": "",
+   "department": "Department of State",
+   "salary_min": 143913.0,
+   "salary_max": 187093.0,
+   "salary_text": "$143913–$187093 Per Year",
+   "years_required": 1,
+   "flags": [
+    "DC area: check in-office days"
+   ],
+   "requirements_and_duties": "This position is located in the Front Office of the Directorate of Visa Services , Bureau of Consular Affairs (CA/VO/FO). Visa Office (VO) functions and responsibilities encompass all aspects of visa policy, procedures, screening, vetting, and information related to U.S. visa processing for foreign citizens who are applying for U.S. visas at U.S. Embassies and Consulates worldwide. Qualifications: Applicants must meet all the required qualification requirements described below by the closing date of this announcement. If you are qualifying based on education OR if there are mandatory education requirements listed below, you MUST submit a copy of your college transcript with your application. NOTE: Applicants must meet time-in-grade and time after competitive appointment requirements, by the closing date of this announcement. Time-In-Grade Requirements: Federal applicants must have served 52 weeks at the next lower grade to satisfy time-in-grade restrictions, per 5CFR 300, Subpart F. IN ADDITION to the basic requirements, this position requires one year of specialized experience equivalent to at least the GS-13 level in the Federal service which provided the applicant with the particular knowledge, skills and abilities to perform the duties of the position. Qualifying specialized experience must demonstrate the following: Experience in devising innovative policy solutions to address complex geopolitical challenges, including strategic competition with China and emerging global developments. Experience in utilizing negotiating strategies to advocate for organizational positions, defend analytical interpretations, and justify policy recommendations to internal and external stakeholders. Experience in leading and participating in senior-level briefings to articulate complex U.S. foreign policy matters and represent organizational interests in diverse forums. Experience in advising visa processing data analyses, guiding database selection, and presenting analytical metrics for executive talking points and strategic decision-making. Note: If you are qualifying based on education, you MUST submit transcripts as verification of educational requirement by the closing date of this announcement.",
+   "description_chars": 2390
+  },
+  {
+   "id": "5c762bcfc067",
+   "org": "Geological Survey",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Management Analyst (Directives Specialist)",
+   "location": "Location Negotiable After Selection",
+   "url": "https://www.usajobs.gov:443/job/896125300",
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-14",
+   "first_seen_at": "2026-12-14T10:00:05+00:00",
+   "employment_type": "",
+   "department": "Department of the Interior",
+   "salary_min": 89508.0,
+   "salary_max": 145468.0,
+   "salary_text": "$89508–$145468 Per Year",
+   "flags": [
+    "location outside NYC and DC with no remote statement found; check it"
+   ],
+   "requirements_and_duties": "You will serve as a Management Analyst (Directives Specialist) for the US Geological Survey (USGS) directives system with the Office of Budget, Finance and Analysis. This position supports the management of the USGS Survey Manual Directives system and all its components which establishes the policies and initiative which govern the actions, conduct, and procedures of the Bureau. Qualifications: All qualifications must be met by the closing date of this announcement - 12/21/2026 - unless otherwise stated in this vacancy announcement. Competitive candidates must also meet Time-in-Grade requirements as defined in 5 CFR 300, Subpart F. For current Federal employees, if hours worked per week are not included on your resume, you must submit a non-award SF-50 as part of your application to be used to validate your work schedule and determine the amount of specialized experience that you will be granted. An award SF-50 will not be acceptable documentation for which to consider your amount of qualifying experience. For periods of time that reflect military service, the DD-214 or Statement of Service is sufficient to meet the work schedule requirement as the service dates will be reflected. For all other applicants who are not current federal employees, your resume must state either \"full-time\" (or \"40 hours a week\") or \"part-time\" with the number of hours worked per week to ensure proper crediting of specialized experience. Specialized Experience: To qualify for this position at the GS-12 grade level, you must possess at least one full year of specialized experience equivalent to the GS-11 level in the Federal service (obtained in either the public or private sectors). Specialized experience is defined as demonstrated experience: Analyzing and evaluating the effectiveness of programs, policies, procedures, or operations; Developing, implementing, improving, and maintaining directives, clearance processes, workflow systems, or other administrative program controls; and Conducting research and analysis, preparing reports and recommendations, and advising management on policy, procedural, or programmatic issues. Experience must demonstrate the ability to independently plan and carry out assignments, coordinate with stakeholders, resolve problems, and apply policies and procedures to achieve organizational objectives. You must include hours per week worked. Volunteer Experience: Experience refers to paid and unpaid experience, including volunteer work done through National Service programs (e.g., Peace Corps, AmeriCorps) and other organizations (e.g., professional; philanthropic; religious; spiritual; community, student, social). Volunteer work helps build critical competencies, knowledge, and skills and can provide valuable training and experience that translates directly to paid employment. You will receive credit for all qualifying experience, including volunteer experience.",
+   "description_chars": 2917
+  },
+  {
+   "id": "e924e250d633",
+   "org": "Library of Congress",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Analyst in Agricultural Policy",
+   "location": "Washington, District of Columbia",
+   "url": "https://www.usajobs.gov:443/job/896342800",
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-14",
+   "first_seen_at": "2026-12-14T10:00:05+00:00",
+   "employment_type": "Flexitime, Compflex",
+   "department": "Legislative Branch",
+   "salary_min": 121785.0,
+   "salary_max": 158322.0,
+   "salary_text": "$121785–$158322 Per Year",
+   "flags": [
+    "DC area: check in-office days"
+   ],
+   "requirements_and_duties": "The Library of Congress shares its vast collections of books, manuscripts, photographs, maps, audiovisual materials, and priceless artifacts to cultivate curiosity and spark imagination. We engage, inspire, and inform Congress and the American people with a universal and enduring source of knowledge and creativity. We seek highly talented professionals to join a vibrant and collaborative community. Your work here will have lasting impact on the Library and its users well into the future. Qualifications: Applicants must have had progressively responsible experience and training sufficient in sc",
+   "description_chars": 1218
+  },
+  {
+   "id": "e3663b248694",
+   "org": "Veterans Health Administration",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Supervisory Clinical Laboratory Scientist",
+   "location": "East Orange, New Jersey",
+   "url": "https://www.usajobs.gov:443/job/896419700",
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-14",
+   "first_seen_at": "2026-12-14T10:00:05+00:00",
+   "employment_type": "",
+   "department": "Department of Veterans Affairs",
+   "salary_min": 118135.0,
+   "salary_max": 153579.0,
+   "salary_text": "$118135–$153579 Per Year",
+   "years_required": 1,
+   "flags": [
+    "location outside NYC and DC with no remote statement found; check it"
+   ],
+   "requirements_and_duties": "The incumbent serves as the Supervisor Clinical Laboratory Scientist in the Pathology and Laboratory department at the New Jersey VA Medical Center - East Orange. The incumbent provides full oversight and develops and/or recommends new policies and procedures for the laboratory Phlebotomy/ Specimen processing areas and point-of-care testing (waived/non-waived) and Provider Performed Microscopy (PPM) at East Orange, Lyons, and Community Bases Outpatient Clinics (CBOCs). Qualifications: Basic Requirements: A bachelor's degree or higher from an accredited college or university. Certification. (1) Candidates must meet one of the certification options below. (a) Generalist certification as an MLS given by ASCP BOC or AMT. (b) Generalist certification as an MT given by ASCP BOR or AMT. (c) Categorical certification or Specialist certification by ASCP or AMT. NOTE: Categorical and specialist certifications are not acceptable for CLS Generalist positions or lab sections unrelated to the categorical or specialist certification held. If an employee fails to maintain the required certification, management officials, in collaboration with HR Office staff, must immediately remove the employee from duties and responsibilities associated with this occupation. Graduates of foreign baccalaureate degree programs meet the educational requirements if they meet either of the following: (1) Foreign transcripts are evaluated by an acceptable evaluation agency, and the degree is found to be equivalent to a NAACLS-approved U.S. clinical laboratory science degree program. OR (2) The applicant submits a letter from ASCP BOC or AMT stating the individual is eligible to take the certification examination. NOTE: Possession of a certification identified in 4c above automatically determines the foreign education as creditable and no further documentation or proof of equivalency is needed. 1 year of creditable experience equivalent to the next lower grade level is required for all GS-12 assignments. Preferred Experience: 5 years of experience in phlebotomy, specimen collection /processing, staffing, scheduling, administrative as well technical, regulatory compliance, quality management and safety. Good understanding and experience in Ancillary (Point of Care) Testing/ communication skills internal and external services.",
+   "description_chars": 5476
+  },
   {
    "id": "f764a49389f2",
    "org": "University of Chicago",
@@ -225,7 +367,7 @@
    "title": "Research Technician, Mouse Genetics Core",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Technician--Mouse-Genetics-Core_103637",
-   "posted": "2026-12-12",
+   "posted": "2026-12-11",
    "first_seen": "2026-12-11",
    "first_seen_at": "2026-12-11T21:59:45+00:00",
    "flags": [
@@ -233,26 +375,6 @@
    ],
    "requirements_and_duties": "Key Qualifications: Bachelor's degree in life sciences. Strong foundation in biology, laboratory science, or a related field. Interest in scientific research and approaching complex biological problems. Experience with laboratory methods such as cell/tissue culture, molecular biology techniques including plasmid cloning, PCR and nucleic acid analyses, or related assays is valued. Experience in or affinity for working with laboratory mice. Core Skills: Ability to learn and master specialized laboratory techniques, particularly animal-based research and advanced microscopy. Strong attention to detail and ability to accurately document experiments and research data. Data analysis, reporting, and presentation skills, including the ability to communicate findings to the research team. Ability to review and interpret scientific literature to support ongoing research. Strong organizational, teamwork, and communication skills. A proactive, curious, and adaptable mindset with patience and commitment to developing specialized expertise. NYC Schedule: 37.5 hours per week (onsite) Helpful Links : Mouse Genetics Core Facility Compensation Philosophy Benefits Pay Range: $26.77 - $40.05 FSLA Status:",
    "description_chars": 4436
-  },
-  {
-   "id": "2f4baf3e3bad",
-   "org": "Northwell Health",
-   "category": "Health",
-   "tier": 2,
-   "source": "oracle",
-   "title": "Data Scientist, Cancer Informatics and AI/ML, Remote, Grant Funded",
-   "location": "Lake Success, Nassau, United States",
-   "remote": true,
-   "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/181308",
-   "posted": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "first_seen_at": "2026-12-11T21:59:45+00:00",
-   "years_required": 2,
-   "flags": [
-    "pay not listed"
-   ],
-   "requirements_and_duties": "Job Description This position will support computational oncology and cancer informatics research initiatives focused on transforming complex clinical data into structured, actionable datasets for research, quality improvement, clinical trial identification, and care delivery optimization. The role will emphasize applied machine learning, natural language processing, and large language model-driven workflows using real-world clinical data, including electronic health record data, pathology reports, radiology reports, clinical notes, genomics, treatment data, and other institutional data source Job Qualification Bachelor’s Degree in Computer Science, Informatics, Statistics, Engineering, Data Science, or related field, required. Master’s Degree, preferred. Minimum of two (2) years of post-graduate training or experience involving quantitative data analysis, required and working with clinical data, data science, and machine learning, preferred. Completion of a short AI certificate, bootcamp, or introductory course alone is not sufficient for this role. *Additional Salary Detail The salary range and/or hourly rate listed is a good faith determination of potential base compensation that may be offered to a successful applicant for this position at the time of this job advertisement and may be modified in the future. When determining a team member's base salary and/or rate, several factors may be considered as applicable (e.g., location, specialty, service line, years of relevant experience, education, credentials, negotiated contracts, budget and internal equity).",
-   "description_chars": 6113
   },
   {
    "id": "5f0e8ff8bda0",
@@ -2120,25 +2242,6 @@
    "description_chars": 7962
   },
   {
-   "id": "65ec2c3e7687",
-   "org": "Northwell Health",
-   "category": "Health",
-   "tier": 2,
-   "source": "oracle",
-   "title": "Clinical Research Coordinator - Neurology",
-   "location": "New York, New York, United States",
-   "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/205523",
-   "posted": "2026-12-08",
-   "first_seen": "2026-12-09",
-   "first_seen_at": "2026-12-09T02:43:36+00:00",
-   "years_required": 1,
-   "flags": [
-    "pay not listed"
-   ],
-   "requirements_and_duties": "Job Description Coordinates and monitors research trials; actively oversees the recruitment of study participants. May be required to perform venipuncture on study participants; collects, processes, and ships specimens according to protocol and training requirements. Adheres to good clinical practice, and complies with regulatory and grant agency requirements, and study protocol; maintains study records and collaborates with the institutional review board as necessary. Job Responsibility Responsible for coordination of a designated study or group of studies. In research projects, oversees recr Job Qualification Bachelor's Degree required, or equivalent combination of education and related experience. 1-3 years of relevant experience, required. At least 1 year of industry trial clinical research experience, strongly preferred Experience in neurology research a plus **Primary work location will be 130 East 77th Street, NYC but you will also be visiting the local outpatient offices as well.",
-   "description_chars": 3295
-  },
-  {
    "id": "eae1010c58e6",
    "org": "Nyc Housing Authority",
    "category": "NYC Government",
@@ -3848,7 +3951,7 @@
    "location": "3535 Market",
    "remote": true,
    "url": "https://wd1.myworkdaysite.com/recruiting/upenn/careers-at-penn/job/3535-Market/Part-time-Clinical-Research-Coordinator-A_JR00131182-2",
-   "posted": "2026-12-08",
+   "posted": "2026-12-07",
    "first_seen": "2026-12-08",
    "first_seen_at": "2026-12-08T02:43:25+00:00",
    "years_required": 1,
@@ -4699,13 +4802,6 @@
    "url": "https://uscareers-nyu.icims.com/jobs/15621/senior-research-network-engineer/job"
   },
   {
-   "org": "Northwell Health",
-   "title": "Lead Data Engineer - Hybrid Onsite 2 days/week",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/202696"
-  },
-  {
    "org": "Pearson",
    "title": "Team Manager, Psychometrician",
    "reason": "advanced degree required",
@@ -5010,10 +5106,22 @@
    "url": "https://www.edtech.com/jobs/research-scientist-ai-evaluation-15099"
   },
   {
+   "org": "Customs and Border Protection",
+   "title": "MANAGEMENT AND PROGRAM ANALYST",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/896218900"
+  },
+  {
    "org": "Defense Information Systems Agency",
    "title": "Management Analyst",
    "reason": "policing, corrections, intelligence, or military employer or role",
    "url": "https://www.usajobs.gov:443/job/895307600"
+  },
+  {
+   "org": "Defense Information Systems Agency",
+   "title": "Management Analyst",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/896295200"
   },
   {
    "org": "Defense Logistics Agency",
@@ -5058,6 +5166,13 @@
    "url": "https://www.usajobs.gov:443/job/896177200"
   },
   {
+   "org": "National Defense University",
+   "title": "IR ASSESSMENT AND ACCRED ASSOCIATE II",
+   "reason": "advanced degree required",
+   "detail": "Master's",
+   "url": "https://www.usajobs.gov:443/job/896324500"
+  },
+  {
    "org": "National Institute of Standards and Technology",
    "title": "Summer Undergraduate Research Fellowship (SURF) Program - Gaithersburg, MD (STEM and Related Fields)",
    "reason": "advanced degree required",
@@ -5081,6 +5196,12 @@
    "title": "Management Analyst",
    "reason": "DC-area role that is fully on-site",
    "url": "https://www.usajobs.gov:443/job/896131400"
+  },
+  {
+   "org": "Office of Intelligence and Analysis",
+   "title": "Program Analyst",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/895735000"
   },
   {
    "org": "Office of the Inspector General, USPS",
@@ -5113,12 +5234,6 @@
    "reason": "5+ years required",
    "detail": "8 years",
    "url": "https://www.edtech.com/jobs/instructional-designer-ii-41919"
-  },
-  {
-   "org": "Secretary of the Navy Offices (SECNAV)",
-   "title": "FMS PROGRAM ANALYST TEAM LEAD",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/895878800"
   },
   {
    "org": "Stride",

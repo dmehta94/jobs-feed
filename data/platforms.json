@@ -211,6 +211,10 @@
     "platform": "ashby",
     "token": "kiddom"
   },
+  "Law360": {
+    "platform": "workday",
+    "token": "relx.wd3.myworkdayjobs.com|relx|Law360"
+  },
   "MDRC": {
     "platform": "ukgready",
     "token": "secure6.saashr.com|6162152"
@@ -418,10 +422,6 @@
   "Udacity": {
     "platform": "greenhouse",
     "token": "udacity"
-  },
-  "University of Chicago": {
-    "platform": "workday",
-    "token": "uchicago.wd5.myworkdayjobs.com|uchicago|External"
   },
   "University of Pennsylvania": {
     "platform": "workday",

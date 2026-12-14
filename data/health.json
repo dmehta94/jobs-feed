@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T02:54:36+00:00",
+  "generated_at": "2026-12-14T10:09:39+00:00",
   "sources": [
     {
       "org": "Zearn",
@@ -304,7 +304,7 @@
       "tier": 2,
       "platform": null,
       "token": null,
-      "found_by": "not found on careers page",
+      "found_by": "careers page failed (HTTP 504)",
       "status": "no supported platform found",
       "total": 0,
       "relevant": 0
@@ -317,7 +317,7 @@
       "token": "duolingo",
       "found_by": "cached",
       "status": "ok",
-      "total": 62,
+      "total": 61,
       "relevant": 7
     },
     {
@@ -372,7 +372,7 @@
       "token": "https://careers.mheducation.com",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 76,
+      "total": 77,
       "relevant": 7
     },
     {
@@ -383,7 +383,7 @@
       "token": "hccz.fa.em3.oraclecloud.com|CX_2",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 188,
+      "total": 189,
       "relevant": 3
     },
     {
@@ -769,7 +769,7 @@
       "token": "anthropic",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 718,
+      "total": 721,
       "relevant": 81
     },
     {
@@ -846,7 +846,7 @@
       "token": "precisiondev",
       "found_by": "cached",
       "status": "ok",
-      "total": 7,
+      "total": 8,
       "relevant": 1
     },
     {
@@ -1067,7 +1067,7 @@
       "token": "https://nychb.teacherssupportnetwork.com/guest/ShowVacancies.do?externalOnly=yes",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 82,
+      "total": 81,
       "relevant": 7
     },
     {
@@ -1111,9 +1111,10 @@
       "platform": "workday",
       "token": "uchicago.wd5.myworkdayjobs.com|uchicago|External",
       "found_by": "orgs.csv",
-      "status": "ok",
-      "total": 373,
-      "relevant": 3
+      "status": "fetch failed: HTTP 429",
+      "total": 0,
+      "relevant": 0,
+      "carried_over": 3
     },
     {
       "org": "University of Pennsylvania",
@@ -1156,7 +1157,7 @@
       "token": "ecsr.fa.us2.oraclecloud.com|CX_1",
       "found_by": "cached",
       "status": "ok",
-      "total": 127,
+      "total": 126,
       "relevant": 5
     },
     {
@@ -1310,8 +1311,8 @@
       "token": "eppr.fa.us2.oraclecloud.com|CX_2",
       "found_by": "cached",
       "status": "ok",
-      "total": 305,
-      "relevant": 15
+      "total": 301,
+      "relevant": 12
     },
     {
       "org": "NewYork-Presbyterian",
@@ -1332,7 +1333,7 @@
       "token": "msk.wd108.myworkdayjobs.com|msk|MSKCC_Careers_Primary",
       "found_by": "cached",
       "status": "ok",
-      "total": 112,
+      "total": 115,
       "relevant": 9
     },
     {
@@ -1365,7 +1366,7 @@
       "token": "all",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 1778,
+      "total": 1766,
       "relevant": 18
     },
     {
@@ -1376,7 +1377,7 @@
       "token": "https://cuny.jobs/jobs/feed/rss/",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 370,
+      "total": 369,
       "relevant": 26
     },
     {
@@ -1649,7 +1650,7 @@
       "tier": 2,
       "platform": null,
       "token": null,
-      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x7d58d9bb0350>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
+      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x7eba8dd124b0>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
       "status": "no supported platform found",
       "total": 0,
       "relevant": 0
@@ -1938,8 +1939,8 @@
       "platform": "workday",
       "token": "relx.wd3.myworkdayjobs.com|relx|Law360",
       "found_by": "orgs.csv",
-      "status": "fetch failed: HTTP 429",
-      "total": 0,
+      "status": "ok",
+      "total": 1,
       "relevant": 0
     },
     {
@@ -1996,8 +1997,8 @@
     {
       "org": "USAJOBS",
       "status": "ok",
-      "total": 509,
-      "relevant": 118
+      "total": 515,
+      "relevant": 126
     },
     {
       "org": "The Muse",
