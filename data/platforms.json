@@ -419,6 +419,10 @@
     "platform": "greenhouse",
     "token": "udacity"
   },
+  "University of Chicago": {
+    "platform": "workday",
+    "token": "uchicago.wd5.myworkdayjobs.com|uchicago|External"
+  },
   "University of Pennsylvania": {
     "platform": "workday",
     "token": "wd1.myworkdaysite.com|upenn|careers-at-penn"

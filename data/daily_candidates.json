@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-12T20:54:57+00:00",
- "screened_at": "2026-12-12T20:55:07+00:00",
- "window_start": "2026-12-05T20:55:07+00:00",
- "sources_ok": 117,
+ "generated_at": "2026-12-14T02:54:36+00:00",
+ "screened_at": "2026-12-14T02:54:44+00:00",
+ "window_start": "2026-12-07T02:54:44+00:00",
+ "sources_ok": 118,
  "sources_total": 187,
- "candidate_count": 196,
+ "candidate_count": 194,
  "teaching_lead_count": 0,
- "dropped_count": 113,
+ "dropped_count": 112,
  "dropped_by_reason": {
-  "5+ years required": 40,
+  "5+ years required": 39,
   "advanced degree required": 25,
   "policing, corrections, intelligence, or military employer or role": 24,
   "pay below the $60K floor": 8,
@@ -20,6 +20,28 @@
   "charter or private school": 1
  },
  "candidates": [
+  {
+   "id": "f764a49389f2",
+   "org": "University of Chicago",
+   "category": "Higher Ed",
+   "tier": 2,
+   "source": "workday",
+   "title": "Research Security Analyst",
+   "location": "",
+   "url": "https://uchicago.wd5.myworkdayjobs.com/External/job/Research-Security-Analyst_JR36003",
+   "posted": "2026-11-26",
+   "first_seen": "2026-12-14",
+   "first_seen_at": "2026-12-14T02:43:28+00:00",
+   "salary_min": 74000.0,
+   "salary_max": 91000.0,
+   "salary_text": "ed No Pay Rate Type Salary ​ FLSA Status Exempt ​ Pay Range $74,000.00 - $91,000.00 The included pay ra",
+   "years_required": 2,
+   "flags": [
+    "worksite not stated"
+   ],
+   "requirements_and_duties": "Provide individual guidance as needed, office hours, and group training for faculty, postdoctoral scholars, academic appointees, staff, and administrative support personnel. Minimum Qualifications Education: Minimum requirements include a college or university degree in related field. Work Experience: Minimum requirements include knowledge and skills developed through 2-5 years of work experience in a related job discipline. Certifications: --- Preferred Qualifications Experience: Prior experience working in an academic, government, or laboratory environment. Prior experience or coursework in sponsored programs, export control, research compliance, or federal regulatory frameworks. Technical Skills or Knowledge: Experience working in a research compliance, sponsored programs research administration office, or in an academic environment strongly preferred. Knowledge of Research Security regulations (e.g. NDAA, NSPM-33, Chips and Science Act) and policies, as well as experience with Export Administration Regulations (EAR), International Traffic in Arms Regulations (ITAR) or interpretation of similar regulations. Strong computer skills including word processing, database management and spreadsheet skills (Microsoft Office suite and Adobe suite a must). Ability to develop proficiency and work with various sponsor/third-party electronic systems. Preferred Competencies Independence: Work independently with a high degree of initiative, curiosity and minimal supervision. Communication Skills: Excellent oral and written communication skills with the ability to interact effectively with a diverse range of stakeholders, with faculty and administrative staff at the University, and close collaboration with all staff within the office of University Research Administration. Work on multiple projects simultaneously, set priorities, and meet deadlines. Organizational and Multitasking Skills: Strong organizational skills with the ability to multitask, meet deadlines, and navigate ambiguity in a fast-paced work environment. Interact by phone, email, online meetings or in person with faculty and administrative staff at the University and occasionally with staff of federal government, non-federal sponsors, and other institutions and organizations. Use standard office equipment and troubleshoot IT equipment in a remote/hybrid environment.",
+   "description_chars": 10322
+  },
   {
    "id": "23fc80b1f858",
    "org": "Anthropic",
@@ -203,7 +225,7 @@
    "title": "Research Technician, Mouse Genetics Core",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Technician--Mouse-Genetics-Core_103637",
-   "posted": "2026-12-11",
+   "posted": "2026-12-12",
    "first_seen": "2026-12-11",
    "first_seen_at": "2026-12-11T21:59:45+00:00",
    "flags": [
@@ -335,30 +357,6 @@
    ],
    "requirements_and_duties": "The Office of Strategy, Policy, and Plans (SPP) serves as the principal policy and strategic adviser to Agency leadership, integrating strategy, policy, plans, governance, and operational consistency throughout the Agency. The official title of this position is Information Technology Cybersecurity Specialist (Policy and Planning), GS-2210-09/11. Qualifications: Do NOT copy and paste the duties, specialized experience, or occupational assessment questionnaire from this announcement into your resume as that will not be considered a demonstration of your qualifications for this position. Your resume must describe your work and experience, in your own words. To receive credit for your experience, your résumé must clearly state the number of hours worked per week for each position. This information is required to properly evaluate and award specialized experience. Failure to provide adequate detail on hours worked may result in that time not being credited during the qualification review. Please refer to the Required Documents section for detailed guidance on what information your résumé must include. To be considered minimally qualified for this position, you must demonstrate that you have the required proficiency level of competencies and experience for the respective grade level in which you are applying. COMPETENCY REQUIREMENT: Experience must be Information Technology (IT)-related; the experience may be demonstrated by paid or unpaid experience and/or completion of specific, intensive training (for example, IT certification), as appropriate. You must have IT-related experience demonstrating each of the required competencies listed below and must meet or exceed the minimum proficiency level established for each by grade level. For more information, see Competency-Based Qualification Standard for the Information Technology Management Series, 2210. You qualify at the GS-09 grade level, if you have the following competencies: Attention to Detail - Is thorough when performing work and conscientious about attending to detail. (Minimum Proficiency Level: 3) Customer Service - Works with clients and customers (that is, any individuals who use or receive the services or products that your work unit produces, including the general public, individuals who work in the agency, other agencies, or organizations outside the Government) to assess their needs, provide information or assistance, resolve their problems, or satisfy their expectations; knows about available products and services; is committed to providing quality products and services. (Minimum Proficiency Level: 3) Interpersonal Skills - Shows understanding, friendliness, courtesy, tact, empathy, concern, and politeness to others; develops and maintains effective relationships with others; may include effectively dealing with individuals who are difficult, hostile, or distressed; relates well to people from varied backgrounds and different situations. (Minimum Proficiency Level: 3) Reasoning - Identifies rules, principles, or relationships that explain facts, data, or other information; analyzes information and makes correct inferences or draws accurate conclusions. (Minimum Proficiency Level: 2) Teamwork - Encourages and facilitates cooperation, pride, trust, and group identity; fosters commitment and team spirit; works with others to achieve goals. (Minimum Proficiency Level: 3) You qualify at the GS-11 grade level, if you have the following competencies: Attention to Detail - Is …",
    "description_chars": 7635
-  },
-  {
-   "id": "572ea1192ede",
-   "org": "Department of State Headquarters",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Education Program Coordinator",
-   "location": "Arlington, Virginia",
-   "url": "https://www.usajobs.gov:443/job/896440400",
-   "posted": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "first_seen_at": "2026-12-11T21:59:45+00:00",
-   "employment_type": "",
-   "department": "Department of State",
-   "salary_min": 121785.0,
-   "salary_max": 158322.0,
-   "salary_text": "$121785–$158322 Per Year",
-   "years_required": 1,
-   "flags": [
-    "DC area: check in-office days"
-   ],
-   "requirements_and_duties": "This position is in the Excepted Service under Section 704(a)(4)(B) of the Foreign Service Act of 1980 and appointments are made without regard to the requirements of the Competitive Service by laws, Executive order, or OPM regulations. This position is located in the National Foreign Affairs Training Center (NFATC), Office of Leadership and Workforce Training (LWT), Orientation Division (OR). NFATC furnishes training and instruction to personnel of the U.S. Department of State (DOS). Qualifications: Applicants must meet all the required qualification requirements described below by the closing date of this announcement. [If you are qualifying based on education OR if there are mandatory education requirements listed below, you MUST submit a copy of your college transcript with your application. Applicants must meet ONE of the required basic entry qualification requirements described below: BASIC REQUIREMENTS: A. Degree: that included or was supplemented by major study in education or in a subject-matter field appropriate to this position; OR B. Combination of education and experience -- courses equivalent to a major in education, OR in a subject-matter field appropriate to the position, PLUS appropriate experience OR additional course work that provided knowledge comparable to that normally acquired through the successful completion of the 4-year course of study described in A above. Note: All applicants WILL BE required to submit transcripts as verification of educational requirement by the closing date of this announcement. IN ADDITION to meeting one of the basic entry qualifications requirements listed above, you MUST have at least 1 year of specialized experience that has equipped you with the particular knowledge, skills, and abilities to successfully perform the duties of the position. Qualifying experience must demonstrate the following: Experience applying adult education principles and instructional techniques to develop and deliver engaging training. Experience using educational technologies, developing instructional materials, and communicating complex information effectively while incorporating relevant foreign policy priorities. Experience supporting diverse employees, collaborate, with subject-matter experts, and provide effective guidance, leadership, and customer service. There is no substitute of education for specialized experience for the GS-13 position.",
-   "description_chars": 3518
   },
   {
    "id": "cba431f211d9",
@@ -3850,7 +3848,7 @@
    "location": "3535 Market",
    "remote": true,
    "url": "https://wd1.myworkdaysite.com/recruiting/upenn/careers-at-penn/job/3535-Market/Part-time-Clinical-Research-Coordinator-A_JR00131182-2",
-   "posted": "2026-12-07",
+   "posted": "2026-12-08",
    "first_seen": "2026-12-08",
    "first_seen_at": "2026-12-08T02:43:25+00:00",
    "years_required": 1,
@@ -4468,80 +4466,16 @@
    ],
    "requirements_and_duties": "This position is for a Supervisory Data Analytics Officer (Detail Only) for National Science Foundation in the Directorate for Geosciences . For more information, visit http://www.nsf.gov/. Qualifications: Applicants must posses a Ph.D. or Master's degree with relevant experience; or equivalent professional experience in a field related to the NSF position requirements. Qualifying disciplines include mathematics, statistics, computer science, data science, or closely related fields. Highly successful candidates demonstrate a strong work ethic, initiative, and excellent interpersonal, communication, analytical, and project management skills. Additional position skills include: Demonstrated ability to apply statistical methods, mathematical modeling, and data interpretation techniques to analyze complex datasets and generate actionable insights that inform strategic decision making. Expertise in data analytics tools and programming languages, data visualization platforms, and database management systems. Strong ability to translate complex analytical findings into clear, concise recommendations for senior leadership, while independently identifying problems, developing data-driven solutions, and supporting mission-critical objectives. Experience must demonstrate the ability to exercise independent judgment, influence strategic outcomes, and contribute to organizational leadership at a senior level. Appointment to this position will be made under the Excepted Authority of the NSF Act. Candidates who do not have civil service status or reinstatement eligibility will not obtain civil service status if selected. Candidates currently in the competitive service will be required to waive competitive civil service rights if selected. Usual civil service benefits (retirement, health benefits, and life insurance) are applicable. You will need to successfully complete a background security investigation before you can be appointed to this position.",
    "description_chars": 1969
-  },
-  {
-   "id": "f186186759d1",
-   "org": "Catalyst Education",
-   "category": "Discovered",
-   "tier": 3,
-   "source": "edtech.com",
-   "title": "Physics Instructional Designer",
-   "location": "Remote",
-   "remote": true,
-   "url": "https://www.edtech.com/jobs/physics-instructional-designer-63765",
-   "posted": "2026-12-06",
-   "first_seen": "2026-12-07",
-   "first_seen_at": "2026-12-07T02:43:25+00:00",
-   "employment_type": "FULL_TIME",
-   "salary_min": 80000.0,
-   "salary_max": 80000.0,
-   "salary_text": "s in person Financial Attributes: Annual Base Compensation: $80,000 + Variable Comp Ben",
-   "years_required": 1,
-   "flags": [],
-   "requirements_and_duties": "Instructional DesignerRemoteFull TimeMid Level Physics Instructional Designer at Catalyst Education - Empowering Educators who inspire students to become the next generation of instructors, scientists, and problem-solvers. Do you believe in the power of digital education? Are you driven by the idea of shaping the future of learning? Dive in, and let's craft the education of tomorrow, today! Instructional Designer (ID) Job Description: The instructional designer is concerned with the pedagogical fit of Catalyst’s content and technology for the curriculum needs of instructors. While many of the accounts they support use custom content, they will work collaboratively with content leads to define the standards for the different content types we produce, and they will then proactively problem solve to meet customer needs within those standards as much as possible. As an expert on pedagogy, they also provide key feedback to product management on improvements to the platform and processes. They span from opportunities about to close to initial onboarding. Duties include: Sales Support (25%) Adoption Requirements Gathering and Documentation (15%) Initial Course Design (20%) Delivery Coordination and Onboarding Communication (40%) Sales Support The Instructional Designer must be able to demo all aspects of Labflow and Spark, understand specific customer needs, and highlight how those needs are best addressed within the platform. As needed, the Instructional Designer will need to create prototypes and mockups to demonstrate how the product will be able to address their specific needs and/or use their custom content. Prior to the close of an opportunity, the Instructional Designer must be able to elicit and document the specific needs of the adoption, and what the instructor will need to do to provide us with the materials necessary. Adoption Requirements Gathering and Documentation The Instructional Designer is responsible for making sure all aspects of the adoption are documented and accountable for all tasks completed prior to handing off the course before the start of the semester. Other teams may be responsible for completing the work, but the Instructional Designer must make sure the needs are documented, the work is completed, and the results are communicated with the instructor. Aspects of the adoption requirements include the following: Course materials Consult with the instructor to document the purpose and goals for the course Consult with the instructor to determine how to best utilize the capabilities of the platform to achieve course goals Document the work (Lab manual, Reports, Quizzes, etc) needed to achieve course goals Document what assignment policies are needed to achieve the course goals Collect materials from instructor needed to fulfill the work orders Ensure course information is accurate Course start date, enrollment numbers, etc. Student purchasing path Confirm the purchasing path for students and appropriate contacts are made Integrations Confirm contacts are made PPE Confirm PPE details Confirm shipping information Identify upsell opportunities Initial Course Design The Instructional Designer is accountable for creating a course with 2 weeks of materials ready for instructor review. The Instructional Designer is responsible for conducting a review of this Initial Course with the instructor, and getting approval for the remainder of the work. Delivery Coordination and Communication The Instructional Designer is …",
-   "description_chars": 6666
-  },
-  {
-   "id": "81a4d330d7bb",
-   "org": "George Washington University",
-   "category": "Discovered",
-   "tier": 3,
-   "source": "edtech.com",
-   "title": "Metadata & Assessment Specialist",
-   "location": "Washington, DC",
-   "url": "https://www.edtech.com/jobs/metadata-assessment-specialist-71394",
-   "posted": "2026-12-06",
-   "first_seen": "2026-12-07",
-   "first_seen_at": "2026-12-07T02:43:25+00:00",
-   "employment_type": "FULL_TIME",
-   "salary_min": 52741,
-   "salary_max": 72476,
-   "salary_text": "$52,741–$72,476",
-   "years_required": 2,
-   "flags": [
-    "pay tops out below $80K: bridge track only"
-   ],
-   "requirements_and_duties": "Skip to Main Content SEARCH JOBS Toggle navigation Home Search Jobs Search Job Libraries Log In /Create Account Help Metadata & Assessment Specialist Bookmark this Posting Print Preview | Apply for this Job Please see Special Instructions for more details. Employer will not sponsor for employment Visa status Posting Details I. JOB OVERVIEW Job Description Summary: The George Washington University Libraries and Academic Innovation (GWLAI) enriches the academic experience of scholars and students and sparks innovation at GW. We enable research and teaching through access to the latest scholarship and rich archival resources, tailored support for researchers at all levels, guidance for faculty who want to explore new teaching methods and technologies in the classroom, and robust support for online education. Through innovative partnerships, dynamic workshops, and team-based approaches to project management and problem solving, GWLAI fosters collaboration and provides leadership across the university to support the shared mission of generating, making accessible, and preserving new knowledge. Having joined the Association of American Universities (AAU) in 2023, and guided by a new Strategic Framework, GW is at an exciting moment in its history and trajectory, and GWLAI is a key partner in supporting the university’s research and scholarly advancements and promoting discoveries and innovations made by the research community. GWLAI seeks a technically adept and collaborative Metadata & Assessment Specialist to join the Resource Description Group (RDG). The person in this role serves as a key technical expert within the department, driving high-level metadata quality, batch data manipulation, and assessment analytics for GWLAI collections. Combining complex cataloging expertise with advanced systems knowledge, this position designs and executes batch metadata transformations, builds complex analytical reports and dashboards, and performs original and complex copy-cataloging. This position plays a vital role in ensuring high database integrity across Ex Libris Alma and Primo VE. Specific Duties and Responsibilities: Develop and apply Alma Normalization Rules and Indication Rules to perform complex batch updates and global record cleanups. Manage complex batch processes, including vendor record loads and batch withdrawals. Troubleshoot complex platform-level metadata problems. Function as the department’s assessment lead, designing and maintaining complex queries, reports, and interactive dashboards in Alma Analytics, Data Visualization (DV), and Primo Analytics. Generate actionable metadata reports and quantitative assessments to support data-informed decisions regarding collection and metadata management. Perform original and complex copy cataloging across diverse formats and languages in compliance with RDA, MARC21, LC/PCC standards, and local practices. Resolve complex bibliographic, holdings, and item-level discrepancies across the Local Alma System (IZ) and Network Zone (NZ). Participate in library-wide committees, task forces, and special projects (e.g., system integration and migration initiatives) as assigned. Performs other duties as assigned. The omission of specific duties does not preclude the supervisor from assigning duties that are logically related to the position. Minimum Qualifications: Qualified candidates will hold a Bachelor’s degree in an appropriate area of specialization plus 2 years of relevant professional experience, …",
-   "description_chars": 7415
   }
  ],
  "teaching_leads": [],
  "dropped": [
-  {
-   "org": "ACLU",
-   "title": "Financial Systems Analyst and Systems Administrator",
-   "reason": "finance or sales title",
-   "url": "https://job-boards.greenhouse.io/aclu/jobs/8941758002"
-  },
-  {
-   "org": "NYC Public Schools Central Office",
-   "title": "Data Analyst Consultant, Systems and Data (DCP) - 26703",
-   "reason": "pay below the $60K floor",
-   "detail": "tops out at $25,000",
-   "url": "https://nychb.teacherssupportnetwork.com/guest/ShowVacancyDetails.do?vacancyId=26703"
-  },
   {
    "org": "NYC Public Schools Central Office",
    "title": "District Planning Analyst, ODP - 27260",
    "reason": "advanced degree required",
    "detail": "PhD",
    "url": "https://nychb.teacherssupportnetwork.com/guest/ShowVacancyDetails.do?vacancyId=27260"
-  },
-  {
-   "org": "NYC Public Schools Central Office",
-   "title": "School Budget Systems Financial Analyst, DFO - 27112",
-   "reason": "finance or sales title",
-   "url": "https://nychb.teacherssupportnetwork.com/guest/ShowVacancyDetails.do?vacancyId=27112"
   },
   {
    "org": "Abt Global",
@@ -4716,13 +4650,6 @@
    "url": "https://greatminds.org/careers?gh_jid=4538644009"
   },
   {
-   "org": "Headway",
-   "title": "Senior Data Engineer",
-   "reason": "5+ years required",
-   "detail": "6 years",
-   "url": "https://jobs.ashbyhq.com/headway/75017946-1062-40fb-a78f-9e1edf5424a7"
-  },
-  {
    "org": "ICF",
    "title": "Senior Data Scientist",
    "reason": "5+ years required",
@@ -4742,13 +4669,6 @@
    "reason": "5+ years required",
    "detail": "5 years",
    "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Senior-Workforce-Research-and-Program-Support-Specialist-ON-CALL-PART-TIME--REMOTE-ROLE-_R2603984"
-  },
-  {
-   "org": "Memorial Sloan Kettering Cancer Center",
-   "title": "Clinical Research Dietitian Nutrition II - Main Campus (Flexible)",
-   "reason": "advanced degree required",
-   "detail": "Master's",
-   "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Clinical-Research-Dietitian-Nutrition-II---Main-Campus--Flexible-_104308"
   },
   {
    "org": "NYS Education Department, State",
@@ -4824,12 +4744,6 @@
    "title": "Procurement Analyst",
    "reason": "policing, corrections, intelligence, or military employer or role",
    "url": "https://cityjobs.nyc.gov/jobs?q=812526"
-  },
-  {
-   "org": "Public Consulting Group",
-   "title": "Grant Reporting and Budget Compliance Project Manager",
-   "reason": "finance or sales title",
-   "url": "https://pcg.wd1.myworkdayjobs.com/PCG_External_Careers/job/United-States-Remote/Grant-Reporting-and-Budget-Compliance-Project-Manager_JR102297"
   },
   {
    "org": "Reuters",
@@ -5187,18 +5101,6 @@
    "url": "https://www.usajobs.gov:443/job/896370600"
   },
   {
-   "org": "Personnel Readiness Management Agency",
-   "title": "Personnel Research Psychologist",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/895484300"
-  },
-  {
-   "org": "Personnel Readiness Management Agency",
-   "title": "Personnel Research Psychologist",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/895481500"
-  },
-  {
    "org": "Ryder System, Inc.",
    "title": "Instructional Designer II",
    "reason": "5+ years required",
@@ -5211,13 +5113,6 @@
    "reason": "5+ years required",
    "detail": "8 years",
    "url": "https://www.edtech.com/jobs/instructional-designer-ii-41919"
-  },
-  {
-   "org": "Ryder System, Inc.",
-   "title": "Instructional Designer II",
-   "reason": "5+ years required",
-   "detail": "8 years",
-   "url": "https://www.edtech.com/jobs/instructional-designer-ii-64737"
   },
   {
    "org": "Secretary of the Navy Offices (SECNAV)",
@@ -5267,6 +5162,57 @@
    "title": "Program Analyst - Clinic Profile Manager",
    "reason": "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken",
    "url": "https://www.usajobs.gov:443/job/895806000"
+  },
+  {
+   "org": "ACLU",
+   "title": "Financial Systems Analyst and Systems Administrator",
+   "reason": "finance or sales title",
+   "url": "https://job-boards.greenhouse.io/aclu/jobs/8941758002"
+  },
+  {
+   "org": "NYC Public Schools Central Office",
+   "title": "Data Analyst Consultant, Systems and Data (DCP) - 26703",
+   "reason": "pay below the $60K floor",
+   "detail": "tops out at $25,000",
+   "url": "https://nychb.teacherssupportnetwork.com/guest/ShowVacancyDetails.do?vacancyId=26703"
+  },
+  {
+   "org": "NYC Public Schools Central Office",
+   "title": "School Budget Systems Financial Analyst, DFO - 27112",
+   "reason": "finance or sales title",
+   "url": "https://nychb.teacherssupportnetwork.com/guest/ShowVacancyDetails.do?vacancyId=27112"
+  },
+  {
+   "org": "Headway",
+   "title": "Senior Data Engineer",
+   "reason": "5+ years required",
+   "detail": "6 years",
+   "url": "https://jobs.ashbyhq.com/headway/75017946-1062-40fb-a78f-9e1edf5424a7"
+  },
+  {
+   "org": "Memorial Sloan Kettering Cancer Center",
+   "title": "Clinical Research Dietitian Nutrition II - Main Campus (Flexible)",
+   "reason": "advanced degree required",
+   "detail": "Master's",
+   "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Clinical-Research-Dietitian-Nutrition-II---Main-Campus--Flexible-_104308"
+  },
+  {
+   "org": "Public Consulting Group",
+   "title": "Grant Reporting and Budget Compliance Project Manager",
+   "reason": "finance or sales title",
+   "url": "https://pcg.wd1.myworkdayjobs.com/PCG_External_Careers/job/United-States-Remote/Grant-Reporting-and-Budget-Compliance-Project-Manager_JR102297"
+  },
+  {
+   "org": "Personnel Readiness Management Agency",
+   "title": "Personnel Research Psychologist",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/895484300"
+  },
+  {
+   "org": "Personnel Readiness Management Agency",
+   "title": "Personnel Research Psychologist",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/895481500"
   }
  ]
 }

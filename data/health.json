@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T20:54:57+00:00",
+  "generated_at": "2026-12-14T02:54:36+00:00",
   "sources": [
     {
       "org": "Zearn",
@@ -216,7 +216,7 @@
       "tier": 2,
       "platform": "workday",
       "token": "tntp.wd5.myworkdayjobs.com|tntp|TNTP",
-      "found_by": "cached",
+      "found_by": "careers page",
       "status": "fetch failed: HTTP 429",
       "total": 0,
       "relevant": 0
@@ -328,7 +328,7 @@
       "token": "coursera",
       "found_by": "cached",
       "status": "ok",
-      "total": 44,
+      "total": 45,
       "relevant": 1
     },
     {
@@ -350,7 +350,7 @@
       "token": "renaissancelearning-nam",
       "found_by": "cached",
       "status": "ok",
-      "total": 9,
+      "total": 6,
       "relevant": 0
     },
     {
@@ -505,7 +505,7 @@
       "token": "egpy.fa.us2.oraclecloud.com|JoinAbt",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 29,
+      "total": 28,
       "relevant": 5
     },
     {
@@ -1078,7 +1078,7 @@
       "token": "HarvardUniversity",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 358,
+      "total": 360,
       "relevant": 3
     },
     {
@@ -1089,8 +1089,8 @@
       "token": "careersearch.stanford.edu|stanford",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 249,
-      "relevant": 6
+      "total": 248,
+      "relevant": 5
     },
     {
       "org": "Brown University",
@@ -1111,9 +1111,9 @@
       "platform": "workday",
       "token": "uchicago.wd5.myworkdayjobs.com|uchicago|External",
       "found_by": "orgs.csv",
-      "status": "fetch failed: HTTP 429",
-      "total": 0,
-      "relevant": 0
+      "status": "ok",
+      "total": 373,
+      "relevant": 3
     },
     {
       "org": "University of Pennsylvania",
@@ -1156,7 +1156,7 @@
       "token": "ecsr.fa.us2.oraclecloud.com|CX_1",
       "found_by": "cached",
       "status": "ok",
-      "total": 128,
+      "total": 127,
       "relevant": 5
     },
     {
@@ -1310,7 +1310,7 @@
       "token": "eppr.fa.us2.oraclecloud.com|CX_2",
       "found_by": "cached",
       "status": "ok",
-      "total": 303,
+      "total": 305,
       "relevant": 15
     },
     {
@@ -1332,7 +1332,7 @@
       "token": "msk.wd108.myworkdayjobs.com|msk|MSKCC_Careers_Primary",
       "found_by": "cached",
       "status": "ok",
-      "total": 110,
+      "total": 112,
       "relevant": 9
     },
     {
@@ -1365,7 +1365,7 @@
       "token": "all",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 1796,
+      "total": 1778,
       "relevant": 18
     },
     {
@@ -1376,7 +1376,7 @@
       "token": "https://cuny.jobs/jobs/feed/rss/",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 375,
+      "total": 370,
       "relevant": 26
     },
     {
@@ -1649,7 +1649,7 @@
       "tier": 2,
       "platform": null,
       "token": null,
-      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x75c78f22c170>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
+      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x7d58d9bb0350>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
       "status": "no supported platform found",
       "total": 0,
       "relevant": 0
@@ -1695,8 +1695,8 @@
       "token": "careers-pnnl.icims.com",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 73,
-      "relevant": 7
+      "total": 71,
+      "relevant": 6
     },
     {
       "org": "AE Studio",
@@ -1996,8 +1996,8 @@
     {
       "org": "USAJOBS",
       "status": "ok",
-      "total": 507,
-      "relevant": 119
+      "total": 509,
+      "relevant": 118
     },
     {
       "org": "The Muse",
