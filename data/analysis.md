@@ -1,250 +1,248 @@
 # What the collected postings ask for
 
-Based on 879 postings with descriptions (collection run 2026-12-14T10:09:39+00:00).
+Based on 813 postings with descriptions (collection run 2026-12-14T22:57:16+00:00).
 
-## All postings (879 postings)
-median experience asked: 2 yrs (60% ask 2 or fewer; 663 state a number); median top of pay range: $120,000 (750 list pay); master's or PhD required: 13% (PhD: 8%)
+## All postings (813 postings)
+median experience asked: 2.0 yrs (63% ask 2 or fewer; 626 state a number); median top of pay range: $118,250 (714 list pay); master's or PhD required: 14% (PhD: 8%)
 
 | Mentioned | Share |
 |---|---|
-| Writing / reports | 78% |
-| Qualitative methods | 38% |
-| AI / LLM tools | 36% |
-| Master's preferred or required | 22% |
-| Data visualization / dashboards | 22% |
-| Excel | 22% |
-| Python | 22% |
-| SQL | 19% |
-| Machine learning | 11% |
+| Writing / reports | 77% |
+| Qualitative methods | 39% |
+| AI / LLM tools | 30% |
+| Excel | 23% |
+| Master's preferred or required | 23% |
+| Data visualization / dashboards | 21% |
+| Python | 20% |
+| SQL | 18% |
 | Explaining to non-technical audiences | 11% |
-| R | 10% |
-| Psychometrics (IRT, validity, reliability) | 9% |
+| R | 11% |
+| Machine learning | 9% |
 | Survey methods | 9% |
-| Power BI | 8% |
-| Tableau | 7% |
-| K-12 or school experience | 5% |
+| Psychometrics (IRT, validity, reliability) | 8% |
+| Power BI | 7% |
+| Tableau | 6% |
+| K-12 or school experience | 6% |
 | GIS | 5% |
-| AWS | 4% |
 | SAS | 4% |
-| Git/GitHub | 3% |
-| Causal inference / quasi-experimental | 3% |
 | Regression | 3% |
+| Causal inference / quasi-experimental | 3% |
 | Experiments / RCTs | 3% |
-| dbt | 3% |
+| Git/GitHub | 3% |
 | Stata | 2% |
+| AWS | 2% |
 | Administrative data | 2% |
-| Snowflake | 2% |
-| BigQuery / GCP | 2% |
+| dbt | 2% |
+| BigQuery / GCP | 1% |
 | Looker | 1% |
 | SPSS | 1% |
+| Snowflake | 1% |
 
-Most postings from: Anthropic (81), Reuters (73), Dept Of Health/Mental Hygiene (57), ICF (34), CUNY (26), Office Of Management & Budget (23), Office Of The Mayor (21), Department Of Transportation (16)
+Most postings from: Anthropic (79), Dept Of Health/Mental Hygiene (57), ICF (31), CUNY (26), Office Of Management & Budget (23), Office Of The Mayor (21), Department Of Transportation (16), Dept Of Environment Protection (15)
 
-## General data analysis (351 postings)
-median experience asked: 2 yrs (64% ask 2 or fewer; 281 state a number); median top of pay range: $110,000 (299 list pay); master's or PhD required: 10% (PhD: 5%)
+## General data analysis (324 postings)
+median experience asked: 1.5 yrs (67% ask 2 or fewer; 266 state a number); median top of pay range: $110,120 (287 list pay); master's or PhD required: 11% (PhD: 5%)
 
 | Mentioned | Share |
 |---|---|
-| Writing / reports | 79% |
+| Writing / reports | 77% |
 | Qualitative methods | 39% |
-| AI / LLM tools | 34% |
-| Excel | 29% |
-| Data visualization / dashboards | 23% |
+| Excel | 31% |
+| AI / LLM tools | 26% |
 | Master's preferred or required | 23% |
-| SQL | 21% |
-| Python | 17% |
+| Data visualization / dashboards | 21% |
+| SQL | 19% |
+| Python | 15% |
 | Explaining to non-technical audiences | 12% |
-| Power BI | 11% |
-| Tableau | 8% |
-| R | 7% |
+| Power BI | 10% |
+| R | 8% |
 | Psychometrics (IRT, validity, reliability) | 7% |
-| Machine learning | 5% |
+| Tableau | 7% |
 | Survey methods | 5% |
+| Machine learning | 4% |
 
-Most postings from: Reuters (34), Anthropic (31), Office Of Management & Budget (18), ICF (14), Dept Of Health/Mental Hygiene (13), CUNY (11), Dept Of Environment Protection (11), Northwell Health (10)
+Most postings from: Anthropic (30), Office Of Management & Budget (18), Dept Of Health/Mental Hygiene (13), ICF (13), CUNY (11), Dept Of Environment Protection (11), Northwell Health (9), HR&A Advisors (9)
 
-## Other (246 postings)
-median experience asked: 2 yrs (67% ask 2 or fewer; 191 state a number); median top of pay range: $114,090 (217 list pay); master's or PhD required: 18% (PhD: 12%)
+## Other (237 postings)
+median experience asked: 1 yrs (69% ask 2 or fewer; 187 state a number); median top of pay range: $112,883 (211 list pay); master's or PhD required: 18% (PhD: 11%)
 
 | Mentioned | Share |
 |---|---|
-| Writing / reports | 75% |
+| Writing / reports | 73% |
 | Qualitative methods | 34% |
-| AI / LLM tools | 28% |
 | Master's preferred or required | 28% |
-| Excel | 20% |
-| Python | 14% |
-| Machine learning | 11% |
-| Data visualization / dashboards | 9% |
-| K-12 or school experience | 8% |
+| AI / LLM tools | 24% |
+| Excel | 21% |
+| Python | 11% |
+| K-12 or school experience | 9% |
+| Machine learning | 8% |
+| Data visualization / dashboards | 8% |
 | Survey methods | 8% |
 | GIS | 7% |
 | SQL | 6% |
 | R | 6% |
 | Psychometrics (IRT, validity, reliability) | 5% |
-| AWS | 4% |
+| Tableau | 3% |
 
-Most postings from: Dept Of Health/Mental Hygiene (25), Anthropic (22), Reuters (16), Department Of City Planning (13), Office Of The Mayor (12), CUNY (11), Department Of Transportation (10), Campaign Finance Board (9)
+Most postings from: Dept Of Health/Mental Hygiene (25), Anthropic (22), Department Of City Planning (13), Office Of The Mayor (12), CUNY (11), Department Of Transportation (10), Campaign Finance Board (9), Stanford University (5)
 
-## Policy & social research (142 postings)
-median experience asked: 2.0 yrs (56% ask 2 or fewer; 96 state a number); median top of pay range: $131,571 (114 list pay); master's or PhD required: 16% (PhD: 14%)
+## Policy & social research (133 postings)
+median experience asked: 2.0 yrs (59% ask 2 or fewer; 92 state a number); median top of pay range: $128,995 (109 list pay); master's or PhD required: 17% (PhD: 14%)
 
 | Mentioned | Share |
 |---|---|
-| Writing / reports | 80% |
-| Qualitative methods | 41% |
-| AI / LLM tools | 31% |
-| Data visualization / dashboards | 24% |
-| Python | 23% |
-| Survey methods | 20% |
-| Master's preferred or required | 18% |
-| R | 18% |
-| Excel | 18% |
-| SQL | 11% |
+| Writing / reports | 82% |
+| Qualitative methods | 43% |
+| AI / LLM tools | 28% |
+| Data visualization / dashboards | 26% |
+| Python | 24% |
+| Survey methods | 22% |
+| Master's preferred or required | 20% |
+| R | 20% |
+| Excel | 20% |
+| SQL | 12% |
+| Explaining to non-technical audiences | 11% |
 | Machine learning | 11% |
-| Explaining to non-technical audiences | 9% |
-| Psychometrics (IRT, validity, reliability) | 9% |
+| Stata | 9% |
 | Causal inference / quasi-experimental | 8% |
-| Stata | 8% |
+| Psychometrics (IRT, validity, reliability) | 8% |
 
-Most postings from: Anthropic (16), Dept Of Health/Mental Hygiene (13), American Institutes for Research (8), Mathematica (7), Office Of The Mayor (7), Police Department (5), Reuters (5), ICF (4)
+Most postings from: Anthropic (15), Dept Of Health/Mental Hygiene (13), American Institutes for Research (8), Mathematica (7), Office Of The Mayor (7), Police Department (5), Department Of Transportation (3), NYS Financial Services, Department of (3)
 
-## Data science (35 postings)
-median experience asked: 2 yrs (58% ask 2 or fewer; 19 state a number); median top of pay range: $156,500 (32 list pay); master's or PhD required: 6% (PhD: 6%)
+## Data science (31 postings)
+median experience asked: 2 yrs (67% ask 2 or fewer; 15 state a number); median top of pay range: $170,900 (28 list pay); master's or PhD required: 6% (PhD: 6%)
 
 | Mentioned | Share |
 |---|---|
-| Python | 77% |
-| AI / LLM tools | 66% |
-| Machine learning | 66% |
-| Writing / reports | 57% |
-| SQL | 57% |
-| Explaining to non-technical audiences | 49% |
-| Qualitative methods | 46% |
-| Data visualization / dashboards | 37% |
-| R | 31% |
+| Python | 74% |
+| AI / LLM tools | 61% |
+| Machine learning | 61% |
+| Writing / reports | 55% |
+| SQL | 52% |
+| Qualitative methods | 45% |
+| Explaining to non-technical audiences | 42% |
+| Data visualization / dashboards | 29% |
+| R | 29% |
 | Psychometrics (IRT, validity, reliability) | 23% |
-| Causal inference / quasi-experimental | 17% |
-| Git/GitHub | 14% |
-| Tableau | 14% |
-| GIS | 14% |
-| Master's preferred or required | 14% |
+| Causal inference / quasi-experimental | 19% |
+| Tableau | 16% |
+| GIS | 16% |
+| Experiments / RCTs | 16% |
+| Git/GitHub | 13% |
 
-Most postings from: Reuters (3), Anthropic (3), Pacific Northwest National Laboratory (3), ICF (2), Office of the Inspector General, USPS (2), Blue Rose Research (2), Duolingo (2), Headway (2)
+Most postings from: Anthropic (3), Pacific Northwest National Laboratory (3), ICF (2), Office of the Inspector General, USPS (2), Blue Rose Research (2), Duolingo (2), Headway (2), Risk Management Agency (1)
 
-## Program evaluation (31 postings)
-median experience asked: 2.0 yrs (55% ask 2 or fewer; 22 state a number); median top of pay range: $142,350 (26 list pay); master's or PhD required: 10% (PhD: 10%)
-
-| Mentioned | Share |
-|---|---|
-| Writing / reports | 97% |
-| AI / LLM tools | 42% |
-| Python | 23% |
-| Qualitative methods | 23% |
-| Data visualization / dashboards | 19% |
-| K-12 or school experience | 19% |
-| SQL | 16% |
-| R | 13% |
-| Psychometrics (IRT, validity, reliability) | 13% |
-| Causal inference / quasi-experimental | 13% |
-| Regression | 13% |
-| Survey methods | 10% |
-| Master's preferred or required | 10% |
-| SAS | 10% |
-| Explaining to non-technical audiences | 6% |
-
-Most postings from: Reuters (5), Anthropic (5), Curriculum Associates (5), U.S. Coast Guard (4), Dept Of Health/Mental Hygiene (3), Vanderbilt University (2), American Institutes for Research (2), Center for Justice Innovation (1)
-
-## Product & business analytics (30 postings)
-median experience asked: 3 yrs (29% ask 2 or fewer; 21 state a number); median top of pay range: $138,549 (24 list pay); master's or PhD required: 3% (PhD: 0%)
+## Product & business analytics (26 postings)
+median experience asked: 3 yrs (26% ask 2 or fewer; 19 state a number); median top of pay range: $138,549 (23 list pay); master's or PhD required: 4% (PhD: 0%)
 
 | Mentioned | Share |
 |---|---|
-| Writing / reports | 87% |
-| AI / LLM tools | 60% |
-| Data visualization / dashboards | 57% |
-| Qualitative methods | 57% |
-| SQL | 47% |
-| Explaining to non-technical audiences | 30% |
-| Excel | 30% |
-| Tableau | 27% |
-| Python | 23% |
-| dbt | 17% |
-| Power BI | 13% |
-| R | 13% |
-| Machine learning | 10% |
-| Master's preferred or required | 7% |
-| AWS | 7% |
-
-Most postings from: ICF (5), Reuters (4), Figma (3), The New York Times (2), Anthropic (2), NPR (2), NYC Public Schools Central Office (1), The University of Arizona (1)
-
-## Data engineering & analytics engineering (21 postings)
-median experience asked: 4.0 yrs (12% ask 2 or fewer; 16 state a number); median top of pay range: $167,644 (19 list pay); master's or PhD required: 10% (PhD: 5%)
-
-| Mentioned | Share |
-|---|---|
-| SQL | 86% |
-| AI / LLM tools | 81% |
-| Python | 62% |
+| Writing / reports | 88% |
 | Qualitative methods | 62% |
-| Writing / reports | 57% |
-| Data visualization / dashboards | 43% |
-| dbt | 38% |
-| AWS | 29% |
+| AI / LLM tools | 58% |
+| Data visualization / dashboards | 54% |
+| SQL | 50% |
+| Explaining to non-technical audiences | 27% |
+| Tableau | 27% |
+| Excel | 27% |
+| Python | 23% |
+| dbt | 19% |
+| R | 15% |
+| Power BI | 12% |
+| Machine learning | 12% |
+| Master's preferred or required | 8% |
+| AWS | 8% |
+
+Most postings from: ICF (5), Figma (3), The New York Times (2), Anthropic (2), NPR (2), NYC Public Schools Central Office (1), The University of Arizona (1), Office of the Inspector General, USPS (1)
+
+## Program evaluation (25 postings)
+median experience asked: 2.0 yrs (56% ask 2 or fewer; 18 state a number); median top of pay range: $118,250 (23 list pay); master's or PhD required: 12% (PhD: 12%)
+
+| Mentioned | Share |
+|---|---|
+| Writing / reports | 96% |
+| AI / LLM tools | 32% |
+| Data visualization / dashboards | 24% |
+| K-12 or school experience | 24% |
+| Qualitative methods | 20% |
+| R | 16% |
+| SQL | 16% |
+| Python | 16% |
+| Causal inference / quasi-experimental | 16% |
+| Regression | 16% |
+| Survey methods | 12% |
+| SAS | 12% |
+| Master's preferred or required | 12% |
+| Explaining to non-technical audiences | 8% |
+| Psychometrics (IRT, validity, reliability) | 8% |
+
+Most postings from: Anthropic (5), Curriculum Associates (5), Dept Of Health/Mental Hygiene (3), Vanderbilt University (2), American Institutes for Research (2), U.S. Coast Guard (2), Center for Justice Innovation (1), NYS Attorney General, Office of the (1)
+
+## Data engineering & analytics engineering (17 postings)
+median experience asked: 3.5 yrs (14% ask 2 or fewer; 14 state a number); median top of pay range: $167,644 (17 list pay); master's or PhD required: 12% (PhD: 6%)
+
+| Mentioned | Share |
+|---|---|
+| SQL | 82% |
+| AI / LLM tools | 76% |
+| Qualitative methods | 65% |
+| Python | 59% |
+| Writing / reports | 47% |
+| Data visualization / dashboards | 29% |
 | Git/GitHub | 29% |
-| Power BI | 24% |
-| Master's preferred or required | 19% |
-| Snowflake | 19% |
-| Tableau | 19% |
-| Explaining to non-technical audiences | 19% |
-| Psychometrics (IRT, validity, reliability) | 19% |
+| dbt | 29% |
+| AWS | 24% |
+| Master's preferred or required | 24% |
+| Explaining to non-technical audiences | 18% |
+| Power BI | 12% |
+| Psychometrics (IRT, validity, reliability) | 12% |
+| Machine learning | 12% |
+| GIS | 6% |
 
-Most postings from: ICF (4), Reuters (4), Dept Of Health/Mental Hygiene (3), Anthropic (2), Headway (2), Abt Global (1), Ad Hoc (1), Department Of Finance (1)
+Most postings from: ICF (4), Dept Of Health/Mental Hygiene (3), Anthropic (2), Headway (2), Abt Global (1), Ad Hoc (1), Department Of Finance (1), Central Intelligence Agency (1)
 
-## Assessment & measurement (13 postings)
-median experience asked: 3 yrs (22% ask 2 or fewer; 9 state a number); median top of pay range: $110,000 (9 list pay); master's or PhD required: 31% (PhD: 15%)
+## Assessment & measurement (11 postings)
+median experience asked: 3.0 yrs (25% ask 2 or fewer; 8 state a number); median top of pay range: $95,839 (7 list pay); master's or PhD required: 27% (PhD: 9%)
 
 | Mentioned | Share |
 |---|---|
 | Writing / reports | 100% |
-| Data visualization / dashboards | 62% |
-| Psychometrics (IRT, validity, reliability) | 46% |
-| R | 46% |
-| AI / LLM tools | 38% |
-| Python | 38% |
-| Qualitative methods | 31% |
-| K-12 or school experience | 31% |
-| Explaining to non-technical audiences | 31% |
-| Master's preferred or required | 23% |
-| Survey methods | 23% |
-| SQL | 23% |
-| SAS | 15% |
-| Power BI | 15% |
-| Machine learning | 8% |
+| Data visualization / dashboards | 64% |
+| AI / LLM tools | 45% |
+| R | 36% |
+| Qualitative methods | 36% |
+| Psychometrics (IRT, validity, reliability) | 36% |
+| Python | 27% |
+| Explaining to non-technical audiences | 27% |
+| Survey methods | 27% |
+| K-12 or school experience | 18% |
+| SAS | 18% |
+| Master's preferred or required | 18% |
+| Power BI | 18% |
+| SQL | 18% |
+| Administrative data | 9% |
 
-Most postings from: Pearson (2), National Defense University (2), The New York Times (2), Cambium Assessment (1), Ascend Learning (1), Khan Academy (1), Mathematica (1), RTI International (1)
+Most postings from: National Defense University (2), The New York Times (2), Cambium Assessment (1), Pearson (1), Ascend Learning (1), Mathematica (1), RTI International (1), Cambium Learning Group (1)
 
-## Learning science & engineering (7 postings)
-median experience asked: 3 yrs (40% ask 2 or fewer; 5 state a number); median top of pay range: $145,000 (7 list pay); master's or PhD required: 0% (PhD: 0%)
+## Learning science & engineering (6 postings)
+median experience asked: 2.5 yrs (50% ask 2 or fewer; 4 state a number); median top of pay range: $152,500 (6 list pay); master's or PhD required: 0% (PhD: 0%)
 
 | Mentioned | Share |
 |---|---|
-| Python | 86% |
-| Machine learning | 86% |
-| AI / LLM tools | 86% |
-| Writing / reports | 71% |
-| Psychometrics (IRT, validity, reliability) | 57% |
-| Qualitative methods | 29% |
-| SQL | 29% |
-| Explaining to non-technical audiences | 14% |
-| AWS | 14% |
-| Git/GitHub | 14% |
-| Data visualization / dashboards | 14% |
-| R | 14% |
-| K-12 or school experience | 14% |
-| Survey methods | 14% |
+| Python | 100% |
+| AI / LLM tools | 83% |
+| Machine learning | 83% |
+| Psychometrics (IRT, validity, reliability) | 67% |
+| Writing / reports | 67% |
+| SQL | 33% |
+| Qualitative methods | 17% |
+| Data visualization / dashboards | 17% |
+| R | 17% |
+| Git/GitHub | 17% |
+| K-12 or school experience | 17% |
+| Survey methods | 17% |
 
-Most postings from: Reuters (2), Schrödinger (2), Savvas Learning Company (1), Blue Rose Research (1), McGraw Hill (1)
+Most postings from: Schrödinger (2), Reuters (1), Savvas Learning Company (1), Blue Rose Research (1), McGraw Hill (1)
 
 ## Institutional research (3 postings)
 median experience asked: 4 yrs (33% ask 2 or fewer; 3 state a number); median top of pay range: $102,408 (3 list pay); master's or PhD required: 0% (PhD: 0%)
@@ -253,8 +251,8 @@ median experience asked: 4 yrs (33% ask 2 or fewer; 3 state a number); median to
 |---|---|
 | Writing / reports | 100% |
 | Survey methods | 67% |
-| Qualitative methods | 33% |
 | Data visualization / dashboards | 33% |
+| Qualitative methods | 33% |
 | SQL | 33% |
 | Master's preferred or required | 33% |
 | Tableau | 33% |

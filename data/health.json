@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T10:09:39+00:00",
+  "generated_at": "2026-12-14T22:57:16+00:00",
   "sources": [
     {
       "org": "Zearn",
@@ -42,7 +42,7 @@
       "token": "amplify",
       "found_by": "cached",
       "status": "ok",
-      "total": 19,
+      "total": 20,
       "relevant": 2
     },
     {
@@ -108,8 +108,8 @@
       "token": "careers.curriculumassociates.com|curriculumassociates.com",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 56,
-      "relevant": 0
+      "total": 57,
+      "relevant": 1
     },
     {
       "org": "NWEA (HMH)",
@@ -130,8 +130,8 @@
       "token": "khanacademy",
       "found_by": "cached",
       "status": "ok",
-      "total": 6,
-      "relevant": 2
+      "total": 5,
+      "relevant": 1
     },
     {
       "org": "Newsela",
@@ -152,7 +152,7 @@
       "token": "donorschoose",
       "found_by": "cached",
       "status": "ok",
-      "total": 5,
+      "total": 4,
       "relevant": 0
     },
     {
@@ -185,7 +185,7 @@
       "token": "codeorg",
       "found_by": "cached",
       "status": "ok",
-      "total": 1,
+      "total": 2,
       "relevant": 1
     },
     {
@@ -251,7 +251,7 @@
       "token": "teachinglab",
       "found_by": "cached",
       "status": "ok",
-      "total": 3,
+      "total": 2,
       "relevant": 0
     },
     {
@@ -304,7 +304,7 @@
       "tier": 2,
       "platform": null,
       "token": null,
-      "found_by": "careers page failed (HTTP 504)",
+      "found_by": "not found on careers page",
       "status": "no supported platform found",
       "total": 0,
       "relevant": 0
@@ -328,8 +328,8 @@
       "token": "coursera",
       "found_by": "cached",
       "status": "ok",
-      "total": 45,
-      "relevant": 1
+      "total": 41,
+      "relevant": 0
     },
     {
       "org": "Brilliant",
@@ -383,8 +383,8 @@
       "token": "hccz.fa.em3.oraclecloud.com|CX_2",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 189,
-      "relevant": 3
+      "total": 190,
+      "relevant": 2
     },
     {
       "org": "College Board",
@@ -416,7 +416,7 @@
       "token": "mathematica|4",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 22,
+      "total": 24,
       "relevant": 13
     },
     {
@@ -505,8 +505,8 @@
       "token": "egpy.fa.us2.oraclecloud.com|JoinAbt",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 28,
-      "relevant": 5
+      "total": 27,
+      "relevant": 6
     },
     {
       "org": "Education Development Center",
@@ -593,7 +593,7 @@
       "token": "5690b998-5a2d-4792-b2de-97f5fca569c2",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 6,
+      "total": 5,
       "relevant": 0
     },
     {
@@ -703,7 +703,7 @@
       "token": "navapbc",
       "found_by": "cached",
       "status": "ok",
-      "total": 20,
+      "total": 19,
       "relevant": 2
     },
     {
@@ -769,8 +769,8 @@
       "token": "anthropic",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 721,
-      "relevant": 81
+      "total": 716,
+      "relevant": 79
     },
     {
       "org": "Chan Zuckerberg Initiative",
@@ -857,7 +857,7 @@
       "token": "kiddom",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 19,
+      "total": 20,
       "relevant": 2
     },
     {
@@ -1010,10 +1010,9 @@
       "platform": "workday",
       "token": "icf.wd5.myworkdayjobs.com|icf|ICFExternal_Career_Site",
       "found_by": "linked page https://careers.icf.com/us/en/digital-modernization-jobs",
-      "status": "fetch failed: HTTP 429",
-      "total": 0,
-      "relevant": 0,
-      "carried_over": 34
+      "status": "ok",
+      "total": 287,
+      "relevant": 31
     },
     {
       "org": "Teachers College Columbia",
@@ -1067,8 +1066,8 @@
       "token": "https://nychb.teacherssupportnetwork.com/guest/ShowVacancies.do?externalOnly=yes",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 81,
-      "relevant": 7
+      "total": 86,
+      "relevant": 9
     },
     {
       "org": "Harvard University",
@@ -1078,7 +1077,7 @@
       "token": "HarvardUniversity",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 360,
+      "total": 362,
       "relevant": 3
     },
     {
@@ -1089,7 +1088,7 @@
       "token": "careersearch.stanford.edu|stanford",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 248,
+      "total": 247,
       "relevant": 5
     },
     {
@@ -1099,10 +1098,9 @@
       "platform": "workday",
       "token": "brown.wd5.myworkdayjobs.com|brown|staff-careers-brown",
       "found_by": "linked page http://www.brown.edu/careers",
-      "status": "fetch failed: HTTP 429",
-      "total": 0,
-      "relevant": 0,
-      "carried_over": 1
+      "status": "ok",
+      "total": 72,
+      "relevant": 1
     },
     {
       "org": "University of Chicago",
@@ -1124,7 +1122,7 @@
       "token": "wd1.myworkdaysite.com|upenn|careers-at-penn",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 307,
+      "total": 308,
       "relevant": 2
     },
     {
@@ -1157,7 +1155,7 @@
       "token": "ecsr.fa.us2.oraclecloud.com|CX_1",
       "found_by": "cached",
       "status": "ok",
-      "total": 126,
+      "total": 133,
       "relevant": 5
     },
     {
@@ -1289,8 +1287,8 @@
       "token": "careers-rtiinc.icims.com",
       "found_by": "cached",
       "status": "ok",
-      "total": 24,
-      "relevant": 5
+      "total": 26,
+      "relevant": 6
     },
     {
       "org": "NYU Langone Health",
@@ -1311,8 +1309,8 @@
       "token": "eppr.fa.us2.oraclecloud.com|CX_2",
       "found_by": "cached",
       "status": "ok",
-      "total": 301,
-      "relevant": 12
+      "total": 304,
+      "relevant": 13
     },
     {
       "org": "NewYork-Presbyterian",
@@ -1333,7 +1331,7 @@
       "token": "msk.wd108.myworkdayjobs.com|msk|MSKCC_Careers_Primary",
       "found_by": "cached",
       "status": "ok",
-      "total": 115,
+      "total": 113,
       "relevant": 9
     },
     {
@@ -1366,7 +1364,7 @@
       "token": "all",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 1766,
+      "total": 1816,
       "relevant": 18
     },
     {
@@ -1388,7 +1386,7 @@
       "token": "jobs.nynmedia.com",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 4,
+      "total": 10,
       "relevant": 0
     },
     {
@@ -1399,8 +1397,8 @@
       "token": "jobs.cityandstateny.com",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 15,
-      "relevant": 2
+      "total": 16,
+      "relevant": 3
     },
     {
       "org": "NYS Office of the Attorney General",
@@ -1410,8 +1408,8 @@
       "token": "all",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 20,
-      "relevant": 5
+      "total": 18,
+      "relevant": 4
     },
     {
       "org": "TransitCenter",
@@ -1564,7 +1562,7 @@
       "token": "figma",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 147,
+      "total": 151,
       "relevant": 13
     },
     {
@@ -1575,7 +1573,7 @@
       "token": "headway",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 76,
+      "total": 73,
       "relevant": 6
     },
     {
@@ -1585,9 +1583,9 @@
       "platform": "workday",
       "token": "finra.wd1.myworkdayjobs.com|finra|FINRA",
       "found_by": "orgs.csv",
-      "status": "fetch failed: HTTP 429",
-      "total": 0,
-      "relevant": 0
+      "status": "ok",
+      "total": 47,
+      "relevant": 2
     },
     {
       "org": "Natural Resources Defense Council",
@@ -1650,7 +1648,7 @@
       "tier": 2,
       "platform": null,
       "token": null,
-      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x7eba8dd124b0>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
+      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x7de46e43c950>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
       "status": "no supported platform found",
       "total": 0,
       "relevant": 0
@@ -1663,7 +1661,7 @@
       "token": "via",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 180,
+      "total": 176,
       "relevant": 1
     },
     {
@@ -1696,7 +1694,7 @@
       "token": "careers-pnnl.icims.com",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 71,
+      "total": 78,
       "relevant": 6
     },
     {
@@ -1729,7 +1727,7 @@
       "token": "arizona|4",
       "found_by": "cached",
       "status": "ok",
-      "total": 455,
+      "total": 446,
       "relevant": 3
     },
     {
@@ -1762,7 +1760,7 @@
       "platform": "workday",
       "token": "osv-edf.wd5.myworkdayjobs.com|osv-edf|EDF_External_Careers",
       "found_by": "careers page",
-      "status": "fetch failed: HTTP 429",
+      "status": "fetch failed: HTTP 422",
       "total": 0,
       "relevant": 0
     },
@@ -1840,7 +1838,7 @@
       "token": "thenewyorktimes",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 119,
+      "total": 124,
       "relevant": 15
     },
     {
@@ -1851,8 +1849,8 @@
       "token": "propublica",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 4,
-      "relevant": 1
+      "total": 5,
+      "relevant": 2
     },
     {
       "org": "THE CITY",
@@ -1927,10 +1925,9 @@
       "platform": "workday",
       "token": "thomsonreuters.wd5.myworkdayjobs.com|thomsonreuters|External_Career_Site",
       "found_by": "orgs.csv",
-      "status": "fetch failed: HTTP 429",
-      "total": 0,
-      "relevant": 0,
-      "carried_over": 73
+      "status": "ok",
+      "total": 427,
+      "relevant": 66
     },
     {
       "org": "Law360",
@@ -1939,8 +1936,8 @@
       "platform": "workday",
       "token": "relx.wd3.myworkdayjobs.com|relx|Law360",
       "found_by": "orgs.csv",
-      "status": "ok",
-      "total": 1,
+      "status": "fetch failed: HTTP 429",
+      "total": 0,
       "relevant": 0
     },
     {
@@ -1973,7 +1970,7 @@
       "token": "8a7883c691e3132e01921f902a632cb4",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 2,
+      "total": 3,
       "relevant": 0
     },
     {
@@ -1997,8 +1994,8 @@
     {
       "org": "USAJOBS",
       "status": "ok",
-      "total": 515,
-      "relevant": 126
+      "total": 517,
+      "relevant": 127
     },
     {
       "org": "The Muse",
@@ -2022,7 +2019,7 @@
       "category": "Discovered",
       "status": "ok",
       "total": 120,
-      "relevant": 39
+      "relevant": 38
     },
     {
       "org": "HigherEdJobs",

@@ -55,6 +55,10 @@
     "platform": "icims",
     "token": "careers-brookings.icims.com"
   },
+  "Brown University": {
+    "platform": "workday",
+    "token": "brown.wd5.myworkdayjobs.com|brown|staff-careers-brown"
+  },
   "CUNY (cuny.jobs)": {
     "platform": "cuny_rss",
     "token": "https://cuny.jobs/jobs/feed/rss/"
@@ -163,6 +167,10 @@
     "platform": "paycor",
     "token": "8a7883c691e3132e01921f902a632cb4"
   },
+  "FINRA": {
+    "platform": "workday",
+    "token": "finra.wd1.myworkdayjobs.com|finra|FINRA"
+  },
   "Figma": {
     "platform": "greenhouse",
     "token": "figma"
@@ -187,6 +195,10 @@
     "platform": "ashby",
     "token": "headway"
   },
+  "ICF": {
+    "platform": "workday",
+    "token": "icf.wd5.myworkdayjobs.com|icf|ICFExternal_Career_Site"
+  },
   "Illustrative Mathematics": {
     "platform": "jazzhr",
     "token": "illustrativemathematics"
@@ -210,10 +222,6 @@
   "Kiddom": {
     "platform": "ashby",
     "token": "kiddom"
-  },
-  "Law360": {
-    "platform": "workday",
-    "token": "relx.wd3.myworkdayjobs.com|relx|Law360"
   },
   "MDRC": {
     "platform": "ukgready",
@@ -354,6 +362,10 @@
   "Research for Action": {
     "platform": "adp",
     "token": "672697df-5c45-42d2-9198-e958445cada6"
+  },
+  "Reuters": {
+    "platform": "workday",
+    "token": "thomsonreuters.wd5.myworkdayjobs.com|thomsonreuters|External_Career_Site"
   },
   "Robin Hood": {
     "platform": "adp",
