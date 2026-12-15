@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T06:22:23+00:00",
+  "generated_at": "2026-12-15T16:14:42+00:00",
   "sources": [
     {
       "org": "Zearn",
@@ -295,7 +295,7 @@
       "token": "sagaeducation",
       "found_by": "cached",
       "status": "ok",
-      "total": 10,
+      "total": 11,
       "relevant": 0
     },
     {
@@ -328,7 +328,7 @@
       "token": "coursera",
       "found_by": "cached",
       "status": "ok",
-      "total": 41,
+      "total": 39,
       "relevant": 0
     },
     {
@@ -372,7 +372,7 @@
       "token": "https://careers.mheducation.com",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 77,
+      "total": 76,
       "relevant": 7
     },
     {
@@ -383,7 +383,7 @@
       "token": "hccz.fa.em3.oraclecloud.com|CX_2",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 191,
+      "total": 190,
       "relevant": 2
     },
     {
@@ -416,8 +416,8 @@
       "token": "mathematica|4",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 24,
-      "relevant": 13
+      "total": 25,
+      "relevant": 14
     },
     {
       "org": "American Institutes for Research",
@@ -427,8 +427,8 @@
       "token": "americaninstitutesforresearch",
       "found_by": "cached",
       "status": "ok",
-      "total": 22,
-      "relevant": 10
+      "total": 23,
+      "relevant": 11
     },
     {
       "org": "RAND",
@@ -437,9 +437,10 @@
       "platform": "workday",
       "token": "rand.wd5.myworkdayjobs.com|rand|External_Career_Site",
       "found_by": "orgs.csv",
-      "status": "ok",
-      "total": 8,
-      "relevant": 2
+      "status": "fetch failed: HTTP 429",
+      "total": 0,
+      "relevant": 0,
+      "carried_over": 2
     },
     {
       "org": "Urban Institute",
@@ -614,7 +615,7 @@
       "token": "bfa63131-def5-44e4-b58b-93b120048fdf",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 7,
+      "total": 8,
       "relevant": 1
     },
     {
@@ -647,7 +648,7 @@
       "token": "innovatingjustice",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 61,
+      "total": 60,
       "relevant": 1
     },
     {
@@ -746,7 +747,7 @@
       "token": "ad-hoc",
       "found_by": "cached",
       "status": "ok",
-      "total": 12,
+      "total": 11,
       "relevant": 1
     },
     {
@@ -768,7 +769,7 @@
       "token": "anthropic",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 718,
+      "total": 717,
       "relevant": 81
     },
     {
@@ -1008,7 +1009,7 @@
       "tier": 2,
       "platform": "workday",
       "token": "icf.wd5.myworkdayjobs.com|icf|ICFExternal_Career_Site",
-      "found_by": "cached",
+      "found_by": "linked page https://careers.icf.com/us/en/digital-modernization-jobs",
       "status": "fetch failed: HTTP 429",
       "total": 0,
       "relevant": 0,
@@ -1066,8 +1067,8 @@
       "token": "https://nychb.teacherssupportnetwork.com/guest/ShowVacancies.do?externalOnly=yes",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 84,
-      "relevant": 9
+      "total": 89,
+      "relevant": 10
     },
     {
       "org": "Harvard University",
@@ -1077,7 +1078,7 @@
       "token": "HarvardUniversity",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 361,
+      "total": 360,
       "relevant": 3
     },
     {
@@ -1088,7 +1089,7 @@
       "token": "careersearch.stanford.edu|stanford",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 248,
+      "total": 247,
       "relevant": 5
     },
     {
@@ -1097,7 +1098,7 @@
       "tier": 2,
       "platform": "workday",
       "token": "brown.wd5.myworkdayjobs.com|brown|staff-careers-brown",
-      "found_by": "cached",
+      "found_by": "linked page http://www.brown.edu/careers",
       "status": "fetch failed: HTTP 429",
       "total": 0,
       "relevant": 0,
@@ -1110,10 +1111,9 @@
       "platform": "workday",
       "token": "uchicago.wd5.myworkdayjobs.com|uchicago|External",
       "found_by": "orgs.csv",
-      "status": "fetch failed: HTTP 429",
-      "total": 0,
-      "relevant": 0,
-      "carried_over": 3
+      "status": "ok",
+      "total": 382,
+      "relevant": 3
     },
     {
       "org": "University of Pennsylvania",
@@ -1123,7 +1123,7 @@
       "token": "wd1.myworkdaysite.com|upenn|careers-at-penn",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 308,
+      "total": 300,
       "relevant": 2
     },
     {
@@ -1156,8 +1156,8 @@
       "token": "ecsr.fa.us2.oraclecloud.com|CX_1",
       "found_by": "cached",
       "status": "ok",
-      "total": 132,
-      "relevant": 5
+      "total": 133,
+      "relevant": 4
     },
     {
       "org": "University of Michigan",
@@ -1244,7 +1244,7 @@
       "token": "open-up-resources",
       "found_by": "cached",
       "status": "ok",
-      "total": 2,
+      "total": 1,
       "relevant": 0
     },
     {
@@ -1310,7 +1310,7 @@
       "token": "eppr.fa.us2.oraclecloud.com|CX_2",
       "found_by": "cached",
       "status": "ok",
-      "total": 308,
+      "total": 320,
       "relevant": 12
     },
     {
@@ -1332,8 +1332,8 @@
       "token": "msk.wd108.myworkdayjobs.com|msk|MSKCC_Careers_Primary",
       "found_by": "cached",
       "status": "ok",
-      "total": 116,
-      "relevant": 9
+      "total": 114,
+      "relevant": 10
     },
     {
       "org": "Hartford HealthCare",
@@ -1365,8 +1365,8 @@
       "token": "all",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 1765,
-      "relevant": 18
+      "total": 1787,
+      "relevant": 19
     },
     {
       "org": "CUNY (cuny.jobs)",
@@ -1541,7 +1541,7 @@
       "token": "schrdinger",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 38,
+      "total": 37,
       "relevant": 6
     },
     {
@@ -1563,7 +1563,7 @@
       "token": "figma",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 151,
+      "total": 154,
       "relevant": 13
     },
     {
@@ -1650,7 +1650,7 @@
       "tier": 2,
       "platform": null,
       "token": null,
-      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x7f3f5c7e8aa0>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
+      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x79e3f115cec0>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
       "status": "no supported platform found",
       "total": 0,
       "relevant": 0
@@ -1663,7 +1663,7 @@
       "token": "via",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 176,
+      "total": 178,
       "relevant": 1
     },
     {
@@ -1729,7 +1729,7 @@
       "token": "arizona|4",
       "found_by": "cached",
       "status": "ok",
-      "total": 443,
+      "total": 442,
       "relevant": 3
     },
     {
@@ -1752,7 +1752,7 @@
       "token": "centralreach",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 16,
+      "total": 18,
       "relevant": 1
     },
     {
@@ -1762,7 +1762,7 @@
       "platform": "workday",
       "token": "osv-edf.wd5.myworkdayjobs.com|osv-edf|EDF_External_Careers",
       "found_by": "careers page",
-      "status": "fetch failed: HTTP 429",
+      "status": "fetch failed: HTTP 422",
       "total": 0,
       "relevant": 0
     },
@@ -1840,8 +1840,8 @@
       "token": "thenewyorktimes",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 124,
-      "relevant": 15
+      "total": 125,
+      "relevant": 14
     },
     {
       "org": "ProPublica",
@@ -1997,8 +1997,8 @@
     {
       "org": "USAJOBS",
       "status": "ok",
-      "total": 514,
-      "relevant": 121
+      "total": 510,
+      "relevant": 119
     },
     {
       "org": "The Muse",
@@ -2009,7 +2009,7 @@
       "org": "Remotive",
       "category": "Discovered",
       "status": "ok",
-      "total": 22,
+      "total": 20,
       "relevant": 0
     },
     {

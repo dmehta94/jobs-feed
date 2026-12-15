@@ -1,24 +1,66 @@
 {
- "generated_at": "2026-12-15T06:22:23+00:00",
- "screened_at": "2026-12-15T06:22:28+00:00",
- "window_start": "2026-12-08T06:22:28+00:00",
+ "generated_at": "2026-12-15T16:14:42+00:00",
+ "screened_at": "2026-12-15T16:14:47+00:00",
+ "window_start": "2026-12-08T16:14:47+00:00",
  "sources_ok": 118,
  "sources_total": 187,
  "candidate_count": 200,
  "teaching_lead_count": 0,
  "dropped_count": 76,
  "dropped_by_reason": {
-  "policing, corrections, intelligence, or military employer or role": 26,
-  "advanced degree required": 21,
-  "5+ years required": 17,
+  "policing, corrections, intelligence, or military employer or role": 25,
+  "advanced degree required": 22,
+  "5+ years required": 18,
   "pay below the $60K floor": 4,
-  "finance or sales title": 3,
+  "finance or sales title": 2,
   "DC-area role that is fully on-site": 2,
   "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken": 1,
   "defense contractor": 1,
   "charter or private school": 1
  },
  "candidates": [
+  {
+   "id": "2c07af1d0948",
+   "org": "Memorial Sloan Kettering Cancer Center",
+   "category": "Health",
+   "tier": 2,
+   "source": "workday",
+   "title": "Research Administrator Professionals",
+   "location": "New York, NY",
+   "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Administrator-Professionals_105197",
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "first_seen_at": "2026-12-15T16:02:45+00:00",
+   "salary_min": 90000.0,
+   "salary_max": 115000.0,
+   "salary_text": "inistration (Medicine) Research Administrator salary range: $90,000-$115,000 Senior Research Adm",
+   "years_required": 3,
+   "flags": [],
+   "requirements_and_duties": "Key Qualifications: 3+ years of research administration experience in an academic, academic medical center, or research institute. Department-level pre-award and post-award experience is a plus. Experience with federal, state, foundation, industry, or privately sponsored research preferred. Working knowledge of federal sponsor requirements (e.g., NIH, NSF, DoD) and the Uniform Guidance (2 CFR 200). Senior Research Administrator level: typically 5+ years of experience, independent management of a complex, multi-sponsor portfolio, and ability to mentor colleagues. Certified Research Administrator (CRA) preferred; CGMS from NGMA or GMCP from Management Concepts also considered. Core Skills: Strong customer service orientation and ability to build trusted relationships with investigators and stakeholders. Sound judgment, attention to detail, and commitment to compliance and financial stewardship. Ability to interpret policies, analyze information, and develop practical solutions. Ability to manage multiple deadlines in a fast-paced environment, with an adaptable, continuous improvement mindset. Hybrid or Remote Schedule: Monday-Friday, 37.5 hrs, with flexibility to work 9 AM to 5 PM Eastern Time Zone Reporting to: Director, Research Initiatives OR Director, Hospital Operations & Head of Research Administration (Medicine) Research Administrator salary range: $90,000-$115,000 Senior Research Administrator salary range: $110,000-$135,000 Final title and compensation will be determined based on experience, qualifications, demonstrated expertise in research administration and applicable institutional compensation guidelines. Helpful Links: Compensation Philosophy Benefits Pay Range: $77,100.00 - $148,400.00 FSLA Status:",
+   "description_chars": 6396
+  },
+  {
+   "id": "e38623c0d17c",
+   "org": "NYS Insurance Fund, State",
+   "category": "NYS Government",
+   "tier": 2,
+   "source": "statejobsny",
+   "title": "Data Analyst 1",
+   "location": "Manhattan, NY",
+   "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=230718",
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "first_seen_at": "2026-12-15T16:02:45+00:00",
+   "department": "Insurance Fund, State",
+   "salary_min": 74114.0,
+   "salary_max": 93120.0,
+   "salary_text": "Professional, Scientific, and Technical (PEF) Salary Range $74,114 - $93,120 Annually Employment",
+   "years_required": 2,
+   "post_until": "2026-12-30",
+   "flags": [],
+   "requirements_and_duties": "Engineering, Sciences Salary Grade 18 Bargaining Unit PS&T - Professional, Scientific, and Technical (PEF) Salary Range $74,114 - $93,120 Annually Employment Type Full-Time Appointment Type Permanent Internship No Jurisdictional Class Non-competitive Class Travel Percentage 10% Schedule Workweek Mon-Fri Hours Per Week 37.50 Workday From 8 AM To 5 PM Flextime allowed? No Telecommuting allowed? Four years of experience* in data visualization, and statistical models and data mining tools and satisfactory completion of a two-year traineeship; OR six years of experience* in data visualization, and statistical models and data mining tools. *An associate’s degree may substitute for two years of general experience; or a bachelor’s degree may substitute for four years of general experience. A master’s degree in data or computer science, informatics, economics, statistics, mathematics, or a related field, may substitute for one year of general experience; or a Ph.D. in these fields may substitute for two years of general experience. Preferred Qualifications: • Advanced proficiency in Excel, developing dashboards and charts. • Strong analytical reasoning. • Attention to detail and strong organizational skills. • Experience maintaining audit-ready records, tracking deadlines, and documenting follow-ups. • Experience with process improvement. Additional Comments Please note, the salary range displayed includes special salary treatments, such as location pay. For candidates new to NYS, the starting salary for this position will be the bottom of the range displayed and is not subject to negotiation. For candidates that are current NYS employees, salaries are calculated in accordance with NYS Civil Service Law, OSC Payroll rules and regulations, and negotiated union contracts. Affordable health insurance plans • Possibility of hybrid telecommuting, flextime, and Alternative Work Schedules (AWS) About NYSIF: For more information about NYSIF, including our mission, commitment to diversity, equity, and inclusion, and efforts to fulfill Executive Order 31, please visit www.nysif.com.",
+   "description_chars": 5172
+  },
   {
    "id": "a25d0270127f",
    "org": "Instructure",
@@ -583,7 +625,7 @@
    "title": "Research Security Analyst",
    "location": "",
    "url": "https://uchicago.wd5.myworkdayjobs.com/External/job/Research-Security-Analyst_JR36003",
-   "posted": "2026-11-26",
+   "posted": "2026-11-25",
    "first_seen": "2026-12-14",
    "first_seen_at": "2026-12-14T02:43:28+00:00",
    "salary_min": 74000.0,
@@ -779,7 +821,7 @@
    "title": "Research Technician, Mouse Genetics Core",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Technician--Mouse-Genetics-Core_103637",
-   "posted": "2026-12-12",
+   "posted": "2026-12-11",
    "first_seen": "2026-12-11",
    "first_seen_at": "2026-12-11T21:59:45+00:00",
    "flags": [
@@ -1031,8 +1073,8 @@
    "flags": [
     "location outside NYC and DC with no remote statement found; check it"
    ],
-   "requirements_and_duties": "You will serve as a Program Analyst (Program Management Improvement) with Office of the Secretary of Interior. Location negotiable, but selectee will remain at their current physical duty location. Pay will vary based on the duty location for which selected. First time hires to the Federal government normally start at the step 1 rate. Qualifications: All qualifications must be met by the closing date of this announcement - 12/29/2026-unless otherwise stated in this vacancy announcement. Competitive candidates must also meet Time-in-Grade requirements as defined in 5 CFR 300, Subpart F. For current Federal employees, if hours worked per week are not included on your resume, you must submit a non-award SF-50 as part of your application to be used to validate your work schedule and determine the amount of specialized experience that you will be granted. An award SF-50 will not be acceptable documentation for which to consider your amount of qualifying experience. For periods of time that reflect military service, the DD-214 or Statement of Service is sufficient to meet the work schedule requirement as the service dates will be reflected. For all other applicants who are not current federal employees, your resume must state either \"full-time\" (or \"40 hours a week\") or \"part-time\" with the number of hours worked per week to ensure proper crediting of specialized experience. Minimum Qualification Requirements: To qualify for this position at GS-15 level, you must possess one of the following minimum qualifications by close of the announcement: EXPERIENCE: At least one year of Specialized Experience equivalent to the GS-14 level, or higher. Specialized Experience demonstrates the knowledge, skills and abilities necessary to successfully perform the duties of an Environmental Protection Specialist. Specialized Experience includes experience leading the development or implementation of enterprise-wide portfolio, program, or project management policies, standards, governance practices, or management frameworks; planning or conducting reviews of major programs or portfolios to assess strategic alignment, management effectiveness, performance, risk, resources, cost, schedule, scope, or delivery capability; analyzing complex, cross-organizational program-delivery problems and developing corrective actions, alternatives, or recommendations for senior executives; integrating program-management information with strategic planning, performance measurement, enterprise risk management, evaluation, budget, acquisition, workforce, or other organizational management processes; and communicating authoritative findings and recommendations to senior leaders and coordinating sensitive or complex matters across organizational boundaries or with external stakeholders. Volunteer Experience: Experience refers to paid and unpaid experience, including volunteer work done through National Service programs (e.g., Peace Corps, AmeriCorps) and other organizations (e.g., professional; philanthropic; religious; spiritual; community, student, social). Volunteer work helps build critical competencies, knowledge, and skills and can provide valuable training and experience that translates directly to paid employment. You will receive credit for all qualifying experience, including volunteer experience.",
-   "description_chars": 3321
+   "requirements_and_duties": "You will serve as a Program Analyst (Program Management Improvement) with Office of the Secretary of Interior. Location negotiable after selection clarification: Selectee will remain in an existing DOI or DOI sponsored duty location. Pay will vary based on the duty location for which selected. First time hires to the Federal government normally start at the step 1 rate. Qualifications: All qualifications must be met by the closing date of this announcement - 12/29/2026-unless otherwise stated in this vacancy announcement. Competitive candidates must also meet Time-in-Grade requirements as defined in 5 CFR 300, Subpart F. For current Federal employees, if hours worked per week are not included on your resume, you must submit a non-award SF-50 as part of your application to be used to validate your work schedule and determine the amount of specialized experience that you will be granted. An award SF-50 will not be acceptable documentation for which to consider your amount of qualifying experience. For periods of time that reflect military service, the DD-214 or Statement of Service is sufficient to meet the work schedule requirement as the service dates will be reflected. For all other applicants who are not current federal employees, your resume must state either \"full-time\" (or \"40 hours a week\") or \"part-time\" with the number of hours worked per week to ensure proper crediting of specialized experience. Minimum Qualification Requirements: To qualify for this position at GS-15 level, you must possess one of the following minimum qualifications by close of the announcement: EXPERIENCE: At least one year of Specialized Experience equivalent to the GS-14 level, or higher. Specialized Experience demonstrates the knowledge, skills and abilities necessary to successfully perform the duties of an Environmental Protection Specialist. Specialized Experience includes experience leading the development or implementation of enterprise-wide portfolio, program, or project management policies, standards, governance practices, or management frameworks; planning or conducting reviews of major programs or portfolios to assess strategic alignment, management effectiveness, performance, risk, resources, cost, schedule, scope, or delivery capability; analyzing complex, cross-organizational program-delivery problems and developing corrective actions, alternatives, or recommendations for senior executives; integrating program-management information with strategic planning, performance measurement, enterprise risk management, evaluation, budget, acquisition, workforce, or other organizational management processes; and communicating authoritative findings and recommendations to senior leaders and coordinating sensitive or complex matters across organizational boundaries or with external stakeholders. Volunteer Experience: Experience refers to paid and unpaid experience, including volunteer work done through National Service programs (e.g., Peace Corps, AmeriCorps) and other organizations (e.g., professional; philanthropic; religious; spiritual; community, student, social). Volunteer work helps build critical competencies, knowledge, and skills and can provide valuable training and experience that translates directly to paid employment. You will receive credit for all qualifying experience, including volunteer experience.",
+   "description_chars": 3357
   },
   {
    "id": "2bcd962bd704",
@@ -4506,57 +4548,17 @@
    ],
    "requirements_and_duties": "This position is located in the Risk Management Agency (RMA), Business Analytics Division (BAD). The incumbent delivers measurable improvements in crop insurance program integrity, data quality, risk detection, processing efficiency, and decision accuracy by developing scalable predictive, geospatial, and machine-learning solutions; defines performance metrics and tracks results to strengthen policy and operations. Qualifications: In order to qualify, you must meet the eligibility and qualifications requirements as defined below by the closing date of the announcement. For more information on the qualifications for this position, visit the Office of Personnel Management's General Schedule Qualification Standards. Time-in-Grade Requirement: If you are a current federal employee in the General Schedule (GS) pay plan and applying for a promotion opportunity, you must meet time-in-grade (TIG) requirements of 52 weeks of service at the next lower grade level in the normal line of progression for the position being filled. You must meet this requirement by the closing date of this announcement. Your application and resume must clearly show that you possess the experience requirements. If education is required or being used to qualify, you must submit a copy of your transcripts. Basic Requirement: GS-1501: Degree: Mathematics, statistics, or actuarial science. The degree must be in a major field of study (at least at the baccalaureate level) that is appropriate for the position. or Combination of education and experience: Courses equivalent to a major field of study as shown in paragraph A above, plus additional education or appropriate experience. In addition to meeting the basic requirement, you must also possess experience and/or directly related education listed below. Specialized Experience Requirement For the GS-14 grade level: You must have one year of specialized experience equivalent to the GS-13 grade level in federal service or comparable experience not gained through federal service. Specialized experience is defined as: Applying knowledge of advanced geospatial and agricultural analytics by: Integrating, transforming, validating, and analyzing geospatial, satellite, imagery, crop insurance, and production-agriculture data. Applying knowledge of statistical programming and predictive modeling by: Developing, testing, validating, and documenting statistical, machine learning, simulation, optimization, classification, time-series, or predictive models that address complex program and operational issues. Applying knowledge of enterprise data engineering and scalable analytics by: Building and automating scalable data pipelines, integrating multi-structured, and spatial datasets, and improving data quality, processing efficiency, and analytical reproducibility. Establishing methodologies and performance measures, reviewing technical work, and translating complex findings into actionable recommendations that influence policy, program integrity, operations, or organizational performance. Leading multidisciplinary analytics projects and serving as a technical authority on ArcGIS Pro, FME, Databricks, R, Python, SAS, SPSS and related analytical tools or comparable software. Experience refers to paid and unpaid experience, including volunteer work done through National Service programs (e.g., Peace Corps, AmeriCorps) and other organizations (e.g., professional, philanthropic, religious, spiritual, community, student, social). Volunteer …",
    "description_chars": 3771
-  },
-  {
-   "id": "a63d8e4bd615",
-   "org": "Department of State Headquarters",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Policy Analyst",
-   "location": "Washington, District of Columbia",
-   "url": "https://www.usajobs.gov:443/job/895590300",
-   "posted": "2026-12-08",
-   "first_seen": "2026-12-08",
-   "first_seen_at": "2026-12-08T07:44:42+00:00",
-   "employment_type": "",
-   "department": "Department of State",
-   "salary_min": 143913.0,
-   "salary_max": 187093.0,
-   "salary_text": "$143913–$187093 Per Year",
-   "years_required": 1,
-   "flags": [
-    "DC area: check in-office days"
-   ],
-   "requirements_and_duties": "This position is in the Visa Services Office, Bureau of Consular Affairs (CA/VO). CA/VO functions and responsibilities encompass all aspects of visa policy, procedures and information related to U.S. visa issuance to foreign citizens, who are applying at U.S. Embassies and Consulates worldwide seeking to come to the United States. Qualifications: Applicants must meet all the required qualification requirements described below by the closing date of this announcement. NOTE: Applicants must meet time-in-grade and time after competitive appointment requirements, by the closing date of this announcement. Time-In-Grade Requirements: Federal applicants must have served 52 weeks at the next lower grade to satisfy time-in-grade restrictions, per 5CFR 300, Subpart F. Applicants must have 1 year of specialized experience equivalent to the GS-13 level in the Federal service which provided the applicant with the particular knowledge, skills and abilities to perform the duties of the position. Qualifying specialized experience must demonstrate the following: Experience drafting, coordinating, and reviewing proposed and final rules, regulatory documents, and Federal Register notices to ensure compliance with applicable laws and procedures. Experience managing information collections, preparing Federal Register notices and supporting documentation, coordinating OMB approvals, and ensuring compliance with PRA requirements. Experience analyzing laws, regulations, executive orders, and proposed legislation to develop policy recommendations, regulatory guidance, and briefing materials for leadership. Experience coordinating regulatory actions and information collections with federal agencies, resolving issues, and facilitating the review and clearance process. There is no substitute of education for specialized experience for the GS-14 position.",
-   "description_chars": 1858
-  },
-  {
-   "id": "89c13a6965b4",
-   "org": "Library of Congress",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Analyst in U.S. Defense Policy",
-   "location": "Washington, District of Columbia",
-   "url": "https://www.usajobs.gov:443/job/895615600",
-   "posted": "2026-12-08",
-   "first_seen": "2026-12-08",
-   "first_seen_at": "2026-12-08T07:44:42+00:00",
-   "employment_type": "Flexitime, Compflex",
-   "department": "Legislative Branch",
-   "salary_min": 121785.0,
-   "salary_max": 158322.0,
-   "salary_text": "$121785–$158322 Per Year",
-   "flags": [
-    "DC area: check in-office days"
-   ],
-   "requirements_and_duties": "The Library of Congress shares its vast collections of books, manuscripts, photographs, maps, audiovisual materials, and priceless artifacts to cultivate curiosity and spark imagination. We engage, inspire, and inform Congress and the American people with a universal and enduring source of knowledge and creativity. We seek highly talented professionals to join a vibrant and collaborative community. Your work here will have lasting impact on the Library and its users well into the future. Qualifications: Applicants must have had progressively responsible experience and training sufficient in sc",
-   "description_chars": 1197
   }
  ],
  "teaching_leads": [],
  "dropped": [
+  {
+   "org": "NYC Public Schools Central Office",
+   "title": "Borough Outreach Research Manager, OSE - 27507",
+   "reason": "advanced degree required",
+   "detail": "PhD",
+   "url": "https://nychb.teacherssupportnetwork.com/guest/ShowVacancyDetails.do?vacancyId=27507"
+  },
   {
    "org": "NYC Public Schools Central Office",
    "title": "District Planning Analyst, ODP - 27260",
@@ -4584,6 +4586,13 @@
    "reason": "5+ years required",
    "detail": "7 years",
    "url": "https://jobs.ashbyhq.com/ad-hoc/977a2f21-3456-4a2d-aa41-236ba3088a9a"
+  },
+  {
+   "org": "American Institutes for Research",
+   "title": "Senior Researcher, Quality Measurement",
+   "reason": "5+ years required",
+   "detail": "7 years",
+   "url": "https://job-boards.greenhouse.io/americaninstitutesforresearch/jobs/5509599008"
   },
   {
    "org": "Anthropic",
@@ -5038,22 +5047,10 @@
    "url": "https://www.usajobs.gov:443/job/879740500"
   },
   {
-   "org": "U.S. Coast Guard",
-   "title": "Senior Merchant Mariner Course Evaluator (Deck)",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/879747100"
-  },
-  {
    "org": "U.S. Secret Service",
    "title": "Supervisory Financial Management Analyst",
    "reason": "finance or sales title",
    "url": "https://www.usajobs.gov:443/job/895997500"
-  },
-  {
-   "org": "CUNY",
-   "title": "Finance Reporting Analyst",
-   "reason": "finance or sales title",
-   "url": "https://cuny.jobs/0C8B8600FEA74801819E1A5EADE2B09625"
   }
  ]
 }

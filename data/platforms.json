@@ -323,10 +323,6 @@
     "platform": "recruitee",
     "token": "protectdemocracy"
   },
-  "RAND": {
-    "platform": "workday",
-    "token": "rand.wd5.myworkdayjobs.com|rand|External_Career_Site"
-  },
   "RTI International": {
     "platform": "icims",
     "token": "careers-rtiinc.icims.com"
@@ -422,6 +418,10 @@
   "Udacity": {
     "platform": "greenhouse",
     "token": "udacity"
+  },
+  "University of Chicago": {
+    "platform": "workday",
+    "token": "uchicago.wd5.myworkdayjobs.com|uchicago|External"
   },
   "University of Pennsylvania": {
     "platform": "workday",
