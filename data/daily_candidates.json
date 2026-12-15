@@ -1,24 +1,90 @@
 {
- "generated_at": "2026-12-14T22:57:16+00:00",
- "screened_at": "2026-12-14T22:57:25+00:00",
- "window_start": "2026-12-07T22:57:25+00:00",
- "sources_ok": 121,
+ "generated_at": "2026-12-15T06:22:23+00:00",
+ "screened_at": "2026-12-15T06:22:28+00:00",
+ "window_start": "2026-12-08T06:22:28+00:00",
+ "sources_ok": 118,
  "sources_total": 187,
- "candidate_count": 205,
+ "candidate_count": 200,
  "teaching_lead_count": 0,
- "dropped_count": 82,
+ "dropped_count": 76,
  "dropped_by_reason": {
   "policing, corrections, intelligence, or military employer or role": 26,
   "advanced degree required": 21,
-  "5+ years required": 20,
+  "5+ years required": 17,
   "pay below the $60K floor": 4,
-  "finance or sales title": 4,
-  "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken": 3,
+  "finance or sales title": 3,
   "DC-area role that is fully on-site": 2,
+  "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken": 1,
   "defense contractor": 1,
   "charter or private school": 1
  },
  "candidates": [
+  {
+   "id": "a25d0270127f",
+   "org": "Instructure",
+   "category": "Discovered",
+   "tier": 3,
+   "source": "edtech.com",
+   "title": "Customer Service Operations Analyst",
+   "location": "Remote",
+   "remote": true,
+   "url": "https://www.edtech.com/jobs/customer-service-operations-analyst-50541",
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "first_seen_at": "2026-12-15T06:13:31+00:00",
+   "employment_type": "FULL_TIME",
+   "years_required": 3,
+   "flags": [
+    "data-handling bridge trial",
+    "pay not listed"
+   ],
+   "requirements_and_duties": "At Instructure , we believe in the power of people to grow and succeed throughout their lives. Our goal is to amplify that power by creating intuitive products that simplify learning and personal development, facilitate meaningful relationships, and inspire people to go further in their education and careers. We do this by giving smart, creative, passionate people opportunities to create awesome. What You'll Do Parchment Operational Lead: Own the post-sale operational alignment for Parchment. You will ensure that data flows correctly between Salesforce and Gainsight, and that the Customer Experience teams have the tooling they need to hit integration milestones. \"Scrappy\" Problem Solving: You are the first responder for CX operational blockers. Whether it’s a manual data cleanup to ensure accurate renewal forecasting or a quick Salesforce workflow fix, you are willing to roll up your sleeves to get the job done. What We're Looking For 3–5 years of experience in Sales Ops, Customer Success Ops, or a similar GTM operational role. Basic Excel/Google Sheets mastery is a given. While they vary by location, here's a general idea of what you can expect: Competitive compensation, plus all full-time employees participate in our ownership program - because everyone should have a stake in our success. Our remote, hybrid and in-office collaboration spaces vary by role, team and location. Candidates may be asked to verify their legal name, current physical location, and provide a valid contact number and residential address, in accordance with local data privacy laws.",
+   "description_chars": 5313
+  },
+  {
+   "id": "082b8406911c",
+   "org": "National Oceanic and Atmospheric Administration",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Physical Scientist",
+   "location": "Multiple Locations",
+   "url": "https://www.usajobs.gov:443/job/896503300",
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "first_seen_at": "2026-12-15T06:13:31+00:00",
+   "employment_type": "",
+   "department": "Department of Commerce",
+   "salary_min": 142452.0,
+   "salary_max": 187093.0,
+   "salary_text": "$142452–$187093 Per Year",
+   "years_required": 1,
+   "flags": [],
+   "requirements_and_duties": "This position is located in the National Oceanic and Atmospheric Administration (NOAA), National Weather Service (NWS), with 1 vacancy in Silver Spring, MD or Norton, MA. Qualifications: Qualification requirements in the vacancy announcements are based on the U.S. Office of Personnel Management (OPM) Qualification Standards Handbook, which contains federal qualification standards. This handbook is available on the Office of Personnel Management's website located at: https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/ BASIC REQUIREMENTS: This position requires applicants to meet a Basic Education Requirement in addition to at least one full year (52 weeks) of specialized experience in order to be found minimally qualified. Transcripts must be submitted with your application package. You MUST meet one of the following basic education requirements: To qualify for the 1301 series: EDUCATION: A. Degree: physical science, engineering, or mathematics that included 24 semester hours in physical science and/or related engineering science such as mechanics, dynamics, properties of materials, and electronics. OR B. Combination of education and experience: education equivalent to one of the majors shown in A above that included at least 24 semester hours in physical science and/or related engineering science, plus appropriate experience or additional education. -AND- SPECIALIZED EXPERIENCE: Applicants must possess one year of specialized experience equivalent in difficulty and responsibility to the next lower grade level in the Federal Service. Specialized experience is experience that has equipped the applicant with the particular competencies/knowledge, skills and abilities to successfully perform the duties of the position. This experience need not have been in the federal government. Experience refers to paid and unpaid experience, including volunteer work done through National Service programs (e.g., Peace Corps, AmeriCorps) and other organizations e.g., professional; philanthropic, religious; spiritual; community, student, social). Volunteer work helps build critical competencies; knowledge, and skills and can provide valuable training and experience that translates directly to paid employment. You will receive credit for all qualifying experience, including volunteer experience. To qualify at the GS-14 level: SPECIALIZED EXPERIENCE: In addition to meeting the Basic Requirements above, applicants must also possess one full year (52 weeks) of specialized experience equivalent to the GS-13 in the Federal service. Specialized experience MUST include all of the following: Coordinating projects for a program related to improving decision support services for weather forecast operations; and Providing guidance on strategies, plans or policies related to enhancing decision support services for weather forecast operations.",
+   "description_chars": 2922
+  },
+  {
+   "id": "d722319b9d6e",
+   "org": "Office of the Secretary of Health and Human Services",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Management and Program Analyst",
+   "location": "Multiple Locations",
+   "url": "https://www.usajobs.gov:443/job/896637300",
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "first_seen_at": "2026-12-15T06:13:31+00:00",
+   "employment_type": "",
+   "department": "Department of Health and Human Services",
+   "salary_min": 63795.0,
+   "salary_max": 82938.0,
+   "salary_text": "$63795–$82938 Per Year",
+   "years_required": 1,
+   "flags": [],
+   "requirements_and_duties": "This position is located in the Department of Health and Human Services, Assistant Secretary for Administration, headquartered in Washington, District of Columbia. This announcement will close at 11:59 PM, on the day that 50 applications have been received or the closing date of the announcement, whichever comes first. Qualifications: Minimum Qualifications: You must have one-year specialized experience to perform successfully the duties of the position. To be creditable, specialized experience must have been equivalent to at least the GS-9 grade level in the Federal service performing or ALL of the following: Analyzing administrative program data, and identifying opportunities to improve operations Maintaining records and supporting compliance reviews Preparing reports and coordinating activities with internal staff OR Have a Master's or equivalent graduate degree, or 2 full years of progressively higher-level graduate education leading to such a degree, or LL.B. or J.D., if related. OR Have a combination of experience and education as described above that meets 100% of the qualification requirements for this position. Documenting experience: IN DESCRIBING YOUR EXPERIENCE, PLEASE BE CLEAR AND SPECIFIC. WE WILL NOT MAKE ASSUMPTIONS REGARDING YOUR EXPERIENCE. Qualifications are based on breadth/level of experience. In addition to describing duties performed, applicants must provide the exact dates of each period of employment (from MM/YY to MM/YY) and the number of hours worked per week if part time. As qualification determinations cannot be made when resumes do not include the required information, failure to provide this information may result in disqualification. Applicants are encouraged to use the USAJOBS Resume Builder to develop their federal resume. Do not copy and paste the duties, specialized experience, or occupational application questionnaire from this announcement into your resume as that will not be considered a demonstration of your qualifications for this position. In accordance with Office of Personnel Management policy, federal employees are assumed to have gained experience by performing duties and responsibilities appropriate for their official series and grade level as described in their position description. Experience that would not normally be part of the employee's position is creditable, however, when documented by satisfactory evidence, such as a signed memorandum from the employee's supervisor or an SF-50 or SF-52 documenting an official detail or other official assignment. The documentation must indicate whether the duties were performed full time or, if part time, the \"percentage of times\" the other duties were performed. It is expected that this documentation is included in the employee's official personnel record. In order to receive credit for experience in your resume that is not within the official series and grade level of your official position, you must provide a copy of the appropriate documentation of such experience as indicated above. Experience refers to paid and unpaid experience, including volunteer work done through national Service programs (e.g., Peace Corps, AmeriCorps) and other organizations (e.g., professional; philanthropic; religious; community; student; social). Volunteer work helps build critical competencies, knowledge, and skills and can provide valuable training and experience that translates directly to gain employment. You will receive credit for all qualifying experience, …",
+   "description_chars": 3765
+  },
   {
    "id": "717119bbc249",
    "org": "NYC Public Schools Central Office",
@@ -367,6 +433,30 @@
    "description_chars": 6247
   },
   {
+   "id": "158110833835",
+   "org": "Animal and Plant Health Inspection Service",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Program Analyst",
+   "location": "Location Negotiable After Selection",
+   "url": "https://www.usajobs.gov:443/job/896377100",
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-14",
+   "first_seen_at": "2026-12-14T10:00:05+00:00",
+   "employment_type": "",
+   "department": "Department of Agriculture",
+   "salary_min": 106437.0,
+   "salary_max": 133060.0,
+   "salary_text": "$106437–$133060 Per Year",
+   "years_required": 1,
+   "flags": [
+    "location outside NYC and DC with no remote statement found; check it"
+   ],
+   "requirements_and_duties": "This position is located in the Office of the Associate Deputy Administrator (ADA), Field Operations (FiOps), Veterinary Services (VS). Serving as the Deputy Chief of Staff, the incumbent performs work supporting the ADA's Office on sensitive issues that are of a national VS policy level. The employee performs functional assignments and special studies relating to overall planning, policy formulation, staff coordination, and program management for VS, FiOps. Qualifications: Applicants must meet all qualifications and eligibility requirements by the closing date of the announcement, including specialized experience and/or education, as defined below. FOR THE GS-13 LEVEL: Applicants must have one year of specialized experience (equivalent to the GS-12 level) that may have been obtained in the private or public (local, county, state, Federal) sectors which demonstrates: Project management to assign, coordinate, track, and review assignments with staff across the program and agency.",
+   "description_chars": 2251
+  },
+  {
    "id": "540bedbbc26a",
    "org": "Department of Energy Headquarters",
    "category": "Federal Government",
@@ -689,7 +779,7 @@
    "title": "Research Technician, Mouse Genetics Core",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Technician--Mouse-Genetics-Core_103637",
-   "posted": "2026-12-11",
+   "posted": "2026-12-12",
    "first_seen": "2026-12-11",
    "first_seen_at": "2026-12-11T21:59:45+00:00",
    "flags": [
@@ -1375,28 +1465,6 @@
    "description_chars": 4722
   },
   {
-   "id": "1ea9a428c17f",
-   "org": "Veterans Benefits Administration",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Lead Management & Program Analyst",
-   "location": "Multiple Locations",
-   "url": "https://www.usajobs.gov:443/job/896090100",
-   "posted": "2026-12-10",
-   "first_seen": "2026-12-10",
-   "first_seen_at": "2026-12-10T20:54:02+00:00",
-   "employment_type": "",
-   "department": "Department of Veterans Affairs",
-   "salary_min": 107446.0,
-   "salary_max": 139684.0,
-   "salary_text": "$107446–$139684 Per Year",
-   "years_required": 1,
-   "flags": [],
-   "requirements_and_duties": "This position is in Compensation Service, Consistency and Oversight Review Staff. This position serves as the non-supervisory lead to the Consistency and Oversight Review Staff for Compensation Service. The incumbent is responsible for providing a variety of management support services essential to the operation of the Consistency and Oversight Review Staff. The incumbent will also serve as a mentor, trainer, and provide oversight in the absence of the supervisor, and other duties. Qualifications: To qualify for this position, applicants must meet all requirements by the closing date of this announcement:12/14/2026. TIME-IN-GRADE REQUIREMENT: As a current Federal, GS employee you must meet time-in-grade requirements by the closing date of this announcement. For a GS-14 position you must have served 52 weeks at the GS-13 level. If you are a current VBA employee requesting reassignment or change to lower grade via this vacancy announcement, you must currently hold the GS- 14 or higher and the promotion potential of your current position must be at least GS-14. The grade may have been in any occupation, but must have been held in the Federal service. An SF-50 that shows your time-in-grade eligibility must be submitted with your application materials. If the most recent SF-50 has an effective date within the past year, it may not clearly demonstrate you possess one-year time-in-grade, as required by the announcement. In this instance, you must provide an additional SF-50 that clearly demonstrates one-year time-in-grade. MINIMUM QUALIFICATION REQUIREMENT: You may qualify based on your experience as described below: GS-14 Grade Level: applicants must have one year of specialized experience equivalent to at least the next lower grade (GS-13) in the normal line of progression for the occupation in the organization. Specialized Experience: is experience that has equipped the applicant with the particular knowledge, skills, and abilities to successfully perform the duties of the position(s), and that is typically IN OR RELATED TO the work of the position to be filled. The applicant must document knowledge of a complex field of laws, regulations and Federal legislation pertaining to the full range of veterans benefits and a comprehensive and thorough knowledge of state, federal and local benefit programs in order to be able to explain them, both orally and in writing, to individuals of all educational backgrounds. Volunteer Experience: Experience refers to paid and unpaid experience, including volunteer work done through National Service programs (e.g., Peace Corps, AmeriCorps) and other organizations (e.g., professional; philanthropic; religions; spiritual; community; student; social). Volunteer work helps build critical competencies, knowledge, and skills and can provide valuable training and experience that translates directly to paid employment. You will receive credit for all qualifying experience, including volunteer experience. Full vs. Part-Time Employment: Full-time employment is considered to be at least 35 hours per week. Part-time experience will be credited on a pro-rated basis; when including part-time employment in your resume you must specify the average hours worked per week. Physical Requirements: Work is primarily sedentary but involves use of a personal computer so a degree of manual dexterity and visual acuity sufficient to use these tools is required. Occasional standing, bending, walking, and stooping are also necessary. …",
-   "description_chars": 3901
-  },
-  {
    "id": "1e8423e7456f",
    "org": "Veterans Health Administration",
    "category": "Federal Government",
@@ -1458,6 +1526,30 @@
    ],
    "requirements_and_duties": "Job Location: Candidate must reside and work within the US. Job Responsibilities: Psychometric Support/Research Assistants support and assist Assessment division Psychometricians and Statisticians Generating and producing materials for item review and standard setting meetings Running data analysis programs Performing quality assurance checks on analysis outputs Preparation of technical reports and development Assist with validity studies and review of all field test and operational test forms. Job Requirements: Bachelor's degree in a field related to behavioral and social sciences, including psychology, economics and sociology. Self-motivated and willing to take initiative. Highly organized and detailed oriented. Conscientious, high attention to detail and able to take responsibility for ensuring the successful completion of assigned tasks. Interest in education. Strong written and oral communication skills. R knowledge (a plus) . To learn more about our organization and the exciting work we do, visit https://www.cambiumassessment.com/ Remote First Work Environment Our Remote First approach gives employees the flexibility and trust they need to effectively balance work with life. It creates a culture in which all employees are valued and where success is measured in results. It allows us to work collaboratively, inclusively and for greater positive impact, regardless of our individual locations. If you will be working remotely, either occasionally or on a permanent basis, you must have a reliable internet connection through a cable or fiber-optic broadband service with minimum speeds of 10 Mbps download and 5 Mbps upload. The successful candidate will be expected to actively participate in video-based interviews during the recruiting process and ongoing virtual meetings with their camera on, as part of their role. To maintain confidentiality and ensure a fair evaluation process, the use of note-taking tools, reference materials, or AI-powered tools (including generative AI, language models, or similar technologies) during interviews or other selection activities is prohibited unless prior written approval has been obtained from the People Experience team. If you require an exception for medical, accessibility, or other reasons, please contact your Talent Acquisition team member to discuss accommodations in advance. As part of our Remote-First benefits, Cambium offers reimbursement to help cover the cost of setting up your home or remote office. An Equal Opportunity Employer We are dedicated to fostering a culture that celebrates unique backgrounds, ideas, and experiences. All qualified applicants will receive consideration for employment without discrimination on the basis of race, color, age, religion, sex (including pregnancy, gender, gender identity/expression, or sexual orientation), national origin, protected veteran status, disability, or genetic information (including family medical history). We will provide reasonable accommodations for qualified individuals with disabilities. You may request an accommodation during the recruiting process with your Talent Acquisition team member.",
    "description_chars": 3770
+  },
+  {
+   "id": "69e003711b3d",
+   "org": "DHS Headquarters",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Supervisory Policy Analyst",
+   "location": "Washington, District of Columbia",
+   "url": "https://www.usajobs.gov:443/job/895919700",
+   "posted": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "first_seen_at": "2026-12-10T10:27:52+00:00",
+   "employment_type": "",
+   "department": "Department of Homeland Security",
+   "salary_min": 169279.0,
+   "salary_max": 197200.0,
+   "salary_text": "$169279–$197200 Per Year",
+   "years_required": 1,
+   "flags": [
+    "DC area: check in-office days"
+   ],
+   "requirements_and_duties": "This position is located in the Department of Homeland Security (DHS), Office of Strategy, Policy, and Plans (PLCY), Counterterrorism & Homeland Threats (CTHT). The primary purpose of this position is to serve as a Supervisory Policy Analyst directing policy development related to DHS's use of biometrics and other identity verifcation and management techniques and technologies. Qualifications: Specialized Experience: To qualify for the GS-15, you must possess one year of specialized experience equivalent to the GS-14 level in the Federal service, or comparable experience not gained through federal service. For this position, specialized experience is defined as: Serving in a leadership role for a team or organization responsible for terrorism watchlisting, screening and vetting procedures and/or biometrics, identity management or credentialing programs. Working with federal departments and agencies providing expertise on screening and vetting programs, including biometrics programs, and serve as the primary liaison for interagency screening and vetting efforts. Developing policies, goals, and objectives of biometrics, identity management and/or credentialing programs, and criteria for evaluating the effectiveness of the programs. Substitution of education in lieu of specialized experience may not be used for this grade level. All qualifications and eligibility requirements must be met by the closing date of the announcement. Note: Current or former Federal employees MUST submit a copy of their SF-50 Form which shows competitive service appointment (\"position occupied\" block 34 on the SF-50 should show a \"1\"), tenure group (block 24 should show a 1 or 2), grade, and salary. If you are applying for a higher grade, please provide the SF-50 Form which shows the length of time you have been in your current/highest grade (examples of appropriate SF-50s include promotions, With-in Grade/Range Increases, and SF-50s dated a year apart within the same grade/job). If you are currently, or have been within the last 5 years, a political Schedule A, Schedule C, Non-career SES or Presidential Appointee employee in the Executive Branch, you must disclose this information to the Human Resources Office.",
+   "description_chars": 3551
   },
   {
    "id": "25d440037f60",
@@ -1732,7 +1824,7 @@
     "worksite not stated"
    ],
    "requirements_and_duties": "Title: Product Manager, Weather Data Systems (Weather Initiative) Location: India (remote). Salary: Salary will be competitive and commensurate with the candidate's skills, experience, and the local labor market in India Position: Responsibilities: Work with forecast science, technology, and dissemination teams to design and oversee a pipeline that converts real-time scientific forecast data into location-specific farmer messages automatically Design the pipeline to be so it is adaptable to different dissemination vendors and channels (voice, SMS, WhatsApp, apps, LLM-powered advisory systems, or combinations), accommodating how each system ingests data. Ensure fast, error-free delivery of time-sensitive forecast information to farmers by minimizing latencies in data transformations or other aspects of the pipeline. Own the technical and process requirements for making the pipeline replicable across geographies, rather than custom-built for a single location or use case Translate scientific forecast outputs and technical system constraints for research and program teams, and vice versa, so each side understands what the other needs Oversee data management, quality checks, and testing of the pipeline as it scales Document the pipeline's architecture, decision logic, and rationale so it can be maintained, audited, and extended by others Coordinate with dissemination teams to ensure automated messages meet the standards developed by the field research team Guide teams on data quality and technical rigor as the pipeline scales to new use cases or geographies Provide guidance to Associate and Manager level staff supporting the pipeline Contribute to funding proposals and reports on the technical build Contribute to PxD's institutional knowledge management on weather data systems What You’ll Bring: Degree in a technical, quantitative, or data-related field (computer science, data science, engineering, statistics, or similar); economics or agricultural economics backgrounds with strong technical skills also considered Experience building or managing a data pipeline, ideally one involving real-time or automated data processing Working knowledge of the tools and languages needed to build and maintain such a pipeline (e.g., Python, SQL, or similar) Ability to work across technical and non-technical teams, translating between forecast science, engineering, and program needs Experience designing systems meant to be replicated or scaled, not just built once Strong documentation habits: the ability to make a technical system legible to people who didn't build it Strong writing and oral communication skills in English About Precision Development (PxD): PxD is a rapidly scaling global nonprofit working with governments across Africa and Asia to close the last-mile gap in smallholder farming. We deliver evidence-based information and tools, from timely farming and weather guidance to climate-resilient inputs, that millions of farmers use to improve their lives. In the last 12 months alone, we reached over 61 million farmers at a cost of just $0.43 per farmer per year, with our flagship program in India delivering a benefit-cost ratio of 12:1–19:1. Operating in Ethiopia, India, Indonesia, Kenya, and Nigeria, the majority of our team is based in our program countries, working directly alongside government partners and farming communities toward our goal of improving the lives of 100 million farmers by 2030. Applications may be reviewed as they are …",
-   "description_chars": 5530
+   "description_chars": 5527
   },
   {
    "id": "3998238f20d9",
@@ -4416,6 +4508,30 @@
    "description_chars": 3771
   },
   {
+   "id": "a63d8e4bd615",
+   "org": "Department of State Headquarters",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Policy Analyst",
+   "location": "Washington, District of Columbia",
+   "url": "https://www.usajobs.gov:443/job/895590300",
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "first_seen_at": "2026-12-08T07:44:42+00:00",
+   "employment_type": "",
+   "department": "Department of State",
+   "salary_min": 143913.0,
+   "salary_max": 187093.0,
+   "salary_text": "$143913–$187093 Per Year",
+   "years_required": 1,
+   "flags": [
+    "DC area: check in-office days"
+   ],
+   "requirements_and_duties": "This position is in the Visa Services Office, Bureau of Consular Affairs (CA/VO). CA/VO functions and responsibilities encompass all aspects of visa policy, procedures and information related to U.S. visa issuance to foreign citizens, who are applying at U.S. Embassies and Consulates worldwide seeking to come to the United States. Qualifications: Applicants must meet all the required qualification requirements described below by the closing date of this announcement. NOTE: Applicants must meet time-in-grade and time after competitive appointment requirements, by the closing date of this announcement. Time-In-Grade Requirements: Federal applicants must have served 52 weeks at the next lower grade to satisfy time-in-grade restrictions, per 5CFR 300, Subpart F. Applicants must have 1 year of specialized experience equivalent to the GS-13 level in the Federal service which provided the applicant with the particular knowledge, skills and abilities to perform the duties of the position. Qualifying specialized experience must demonstrate the following: Experience drafting, coordinating, and reviewing proposed and final rules, regulatory documents, and Federal Register notices to ensure compliance with applicable laws and procedures. Experience managing information collections, preparing Federal Register notices and supporting documentation, coordinating OMB approvals, and ensuring compliance with PRA requirements. Experience analyzing laws, regulations, executive orders, and proposed legislation to develop policy recommendations, regulatory guidance, and briefing materials for leadership. Experience coordinating regulatory actions and information collections with federal agencies, resolving issues, and facilitating the review and clearance process. There is no substitute of education for specialized experience for the GS-14 position.",
+   "description_chars": 1858
+  },
+  {
    "id": "89c13a6965b4",
    "org": "Library of Congress",
    "category": "Federal Government",
@@ -4437,232 +4553,6 @@
    ],
    "requirements_and_duties": "The Library of Congress shares its vast collections of books, manuscripts, photographs, maps, audiovisual materials, and priceless artifacts to cultivate curiosity and spark imagination. We engage, inspire, and inform Congress and the American people with a universal and enduring source of knowledge and creativity. We seek highly talented professionals to join a vibrant and collaborative community. Your work here will have lasting impact on the Library and its users well into the future. Qualifications: Applicants must have had progressively responsible experience and training sufficient in sc",
    "description_chars": 1197
-  },
-  {
-   "id": "f0183a8c59db",
-   "org": "Amplify",
-   "category": "Education",
-   "tier": 1,
-   "source": "ashby",
-   "title": "Manager, T&D Reporting & Special Projects",
-   "location": "Remote - United States",
-   "remote": true,
-   "url": "https://jobs.ashbyhq.com/amplify/85e979f1-95fb-4db4-aecd-b14445d6b120",
-   "posted": "2026-12-07",
-   "first_seen": "2026-12-08",
-   "first_seen_at": "2026-12-08T02:43:25+00:00",
-   "employment_type": "FullTime",
-   "department": "Professional Services",
-   "salary_min": 85000,
-   "salary_max": 95000,
-   "salary_text": "$85K – $95K",
-   "flags": [],
-   "requirements_and_duties": "About Amplify Amplify helps teachers bring delight and rigor to students every day. We have become a leader in K–12 literacy, biliteracy, math, and science by building inspiring teaching and learning experiences based on research. The Amplify Classroom platform combines curriculum, assessment, and supplemental learning into one coherent high-quality instructional system. A pioneer in education since 2000, Amplify has developed deep relationships in states and districts by partnering with educators to drive implementation quality and improved outcomes. Today, Amplify serves more than 18 million Job Description: We are seeking a detail-oriented, execution-focused operations professional to join our Training & Development Data & Operations team. This role develops and manages data and reporting for the Training team, maintains and improves training calendars across servicing teams, and leads the planning and execution for major Training initiatives, including annual contractor onboarding and recertification, Professional Learning Specialist onsites, and other cross-functional projects. Role Overview As a Manager, T&D Reporting & Special Projects within the Customer Experience department at Amplify, you'll spend part of your time digging into data - building reports, troubleshooting discrepancies, and making sure training calendars reflect what teams are actually planning. The rest of your time will focus on supporting the project management of major Training initiatives, from annual contractor onboarding and recertification to large-scale onsite trainings. Essential Responsibilities: Data & Operations (~50%) Day-to-Day Operations - Lead the design, creation, and continuous maintenance of separate, up-to-date training calendars for full-time and contractor teams, ensuring calendars are accessible to both T&D and servicing teams, and proactively identifying overlapping initiatives, capacity constraints, and periods of elevated risk. - Consistently implement quality control measures, including regular audits of training calendar entries, spot-checks of data inputs, and reviews of onboarding completion records, to maintain high standards across all operational systems and processes. Data Development, Management and Analysis - Data quality assurance — Establish and regularly execute procedures to ensure the accuracy, completeness, and integrity of all data. - Data development — Design, build, maintain, and improve data and reporting solutions that address the Training team's operational and business needs. - Data analysis and reporting — Develop and engage in data analysis routines to extract insights, identify trends, and support strategic decision-making across the team. Generate regular reports and dashboards and communicate key findings to stakeholders. - Database management — Oversee and directly execute database administration tasks, including inputting, updating, and troubleshooting data. - Continuous improvement — Stay current with industry trends, emerging technologies, and best practices in data management. Identify opportunities for process improvement and innovation to enhance data capabilities and drive operational efficiency. Operational Process Development & Improvement - Lead the design, documentation, and optimization of new processes that accelerate the T&D team's work, ensuring each effort directly targets high-priority inefficiencies, removes bottlenecks, and addresses the areas of greatest operational need. - Measure the …",
-   "description_chars": 10311
-  },
-  {
-   "id": "c5530404b7ee",
-   "org": "NYS Attorney General, Office of the",
-   "category": "NYS Government",
-   "tier": 2,
-   "source": "statejobsny",
-   "title": "Technologist: Evaluate Current & Emerging Technologies(6474)",
-   "location": "Manhattan, NY",
-   "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=230268",
-   "posted": "2026-12-07",
-   "first_seen": "2026-12-08",
-   "first_seen_at": "2026-12-08T02:43:25+00:00",
-   "department": "Attorney General, Office of the",
-   "salary_min": 97466.0,
-   "salary_max": 97466.0,
-   "salary_text": "M/C - Managerial/Confidential (Unrepresented) Salary Range $97,466 - $97,466 Annually Employment",
-   "years_required": 3,
-   "post_until": "2027-01-15",
-   "flags": [],
-   "requirements_and_duties": "Engineering, Sciences Salary Grade NS Bargaining Unit M/C - Managerial/Confidential (Unrepresented) Salary Range $97,466 - $97,466 Annually Employment Type Full-Time Appointment Type Permanent Internship No Jurisdictional Class Exempt Class Travel Percentage 0% Schedule Workweek Mon-Fri Hours Per Week 37.5 Workday From 8:30 AM To 5 PM Flextime allowed? Yes Telecommuting allowed? RAD_NYC_TECH_6474 Application Deadline is January 15, 2027 Salary is $93,316 + $4,150 in location pay To be considered for this opportunity, submit a complete application online at https://ag.ny.gov/job-postings/other Goal? The Research and Data Science team (RAD) in the Office of the New York State Attorney General (OAG) is seeking candidates for a full-time Technologist position to support investigations, policy initiatives, and strategic projects involving data, emerging technologies, artificial intelligence, and digital systems. Duties: Evaluating technologies and conducting technical research: • Researching current and emerging technologies, including artificial intelligence, algorithmic systems, digital platforms, software products, and data-driven services • Analyzing technical systems, products, datasets, and documentation to identify relevant facts, risks, and investigative leads • Conducting technical reviews of systems, processes, and methodologies used by organizations subject to investigation • Conducting literature reviews of academic, technical, policy, and industry publications • Translating complex technical concepts for non-technical audiences, including attorneys, investigators, and policymakers Supporting investigations and policy development: • Assisting investigative and case teams in understanding technical evidence and digital records, supporting the development of case theories, and aiding in the creation of effective remedies • Partnering with attorneys to develop policy solutions for technical governance, artificial intelligence, privacy, and digital markets • Collaborating with internal and external subject matter experts on technical and policy issues • Preparing written analyses, memoranda, reports, visualizations, and presentations Developing tools, workflows, and analytical capabilities: • Developing reproducible investigative workflows, including using programming and scripting languages where appropriate • Designing and managing pilot projects and technical initiatives, including project scoping, milestone development, success measurement, and retrospective analyses to evaluate effectiveness and inform future investments in tooling • Building tools and applications that support investigations, research, and operational effectiveness • Evaluating new technologies and technical approaches that could improve the work of OAG Minimum Qualifications Qualifications: • A bachelor's degree and at least three (3) years of relevant professional experience; or an advanced degree in a related field such as computer science, data science, information science, public policy, or economics • Demonstrated technical, analytical, or research experience • Experience with programming or scripting languages such as Python, SQL, JavaScript, R, or comparable technologies • Strong quantitative and problem-solving abilities • Strong oral, written, and presentation communication skills • Ability to explain technical concepts to non-technical audiences • Ability to independently learn unfamiliar technologies, tools, and technical domains • Highly …",
-   "description_chars": 10601
-  },
-  {
-   "id": "7bbfae85d5d0",
-   "org": "Stanford University",
-   "category": "Higher Ed",
-   "tier": 2,
-   "source": "oracle",
-   "title": "Research Administrator 2",
-   "location": "Stanford, CA, United States",
-   "remote": true,
-   "url": "https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/stanford/job/201973",
-   "posted": "2026-12-07",
-   "first_seen": "2026-12-08",
-   "first_seen_at": "2026-12-08T02:43:25+00:00",
-   "salary_min": 102428.0,
-   "salary_max": 119626.0,
-   "salary_text": "alary: The budgeted base salary range for this positio n is $102,428 to $119,626 per a nnum This rol",
-   "years_required": 3,
-   "flags": [],
-   "requirements_and_duties": "Work Arrangement: This position is eligible for a remote work arrangement with occasional visits to the Stanford campus, subject to operational needs. Budgeted Salary: The budgeted base salary range for this positio n is $102,428 to $119,626 per a nnum This role is open to candidates anywhere in the United States. The compensation for this position will be based on the location of the successful candidate. The School of Engineering (SoE) Stanford Engineering has been at the forefront of innovation for nearly a century, creating pivotal technologies that have transformed the worlds of information technology, communications, health care, energy, business and beyond. Our faculty and students are creative risk-takers who pursue excellence across a breadth of disciplines. Our alumni include some of the world's most successful leaders in technology and business. Our staff are critical to enabling Stanford Engineering to accomplish its mission: seeking solutions to some of the world's most urgent challenges and educating leaders who will make the world a better place through the power of engineering principles, techniques and systems. Are you ready for the next step in your research administration career? If you have three years of research administration experience, this role may be perfect for you. On behalf of eight SoE academic departments, the Engineering Research Administration (ERA) administers over 700 annual awards and $175 million in annual sponsored research. ERA is a high-volume and productive administrative unit, and the ERA staff collectively manage the pre- and post-award activities for a large and diverse portfolio of sponsoring agencies (over 230 different agencies). ERA is looking for a Research Administrator (RA) who will provide a full range of administrative, financial and other tasks associated with pre- and post-award sponsored research activities and services, including proposal preparation and post-award management of funds and budgets. The RA will manage the proposal preparation and post-award activities on routine sponsored projects such as federal grants, foundation grants, and industrial contracts. This position is eligible for remote work. The RA has an option to be remote, hybrid, or entirely in the office. The RA will be asked to attend certain in-person work events during the year regardless of remote status. Core Duties : Participate with principal investigator in the preparation of the administrative components of proposals within parameters of sponsored and non-sponsored research guidelines. Oversee and communicate submission process, both paper and electronic; review documents for completeness and compliance. Develop, prepare, and finalize project budgets, and provide budget justification. Serve as liaison and active partner between principal investigators, Office of Sponsored Research, research groups, and other departments; respond to sponsor inquiries. Collaborate with Office of Sponsored Research to ensure awards are set up properly and cost-sharing requirements are fulfilled; initiate cost transfers. Review and approve expenditures, advise on post award spending and commitment activity, and oversee compliance related to fund and revenue. Develop and communicate reports supporting project status; create effective forecasting and decision aides. Participate in contract closeout process; submit final reports and certificates. Compile information and documents needed for audit inquiries. Understand, …",
-   "description_chars": 5589
-  },
-  {
-   "id": "866fc91746be",
-   "org": "University of Pennsylvania",
-   "category": "Higher Ed",
-   "tier": 2,
-   "source": "workday",
-   "title": "Part time Clinical Research Coordinator A",
-   "location": "3535 Market",
-   "remote": true,
-   "url": "https://wd1.myworkdaysite.com/recruiting/upenn/careers-at-penn/job/3535-Market/Part-time-Clinical-Research-Coordinator-A_JR00131182-2",
-   "posted": "2026-12-07",
-   "first_seen": "2026-12-08",
-   "first_seen_at": "2026-12-08T02:43:25+00:00",
-   "years_required": 1,
-   "flags": [
-    "pay not listed"
-   ],
-   "requirements_and_duties": "University Overview The University of Pennsylvania, the largest private employer in Philadelphia, is a world-renowned leader in education, research, and innovation. This historic, Ivy League school consistently ranks among the top 10 universities in the annual U.S. News & World Report survey. Penn has 12 highly-regarded schools that provide opportunities for undergraduate, graduate and continuing education, all influenced by Penn’s distinctive interdisciplinary approach to scholarship and learning. As an employer Penn has been ranked nationally on many occasions with the most recent award from Time Away from Work : Penn provides you with a substantial amount of time away from work during the course of the year. Flexible Work Hours : Flexible work options offer creative approaches for completing work while promoting balance between work and personal commitments. These approaches involve use of non-traditional work hours, locations, and/or job structures.",
-   "description_chars": 6683
-  },
-  {
-   "id": "3efc8e2a0de9",
-   "org": "Jovia Financial Credit Union",
-   "category": "Discovered",
-   "tier": 3,
-   "source": "edtech.com",
-   "title": "Learning Operations Analyst",
-   "location": "Westbury, NY",
-   "url": "https://www.edtech.com/jobs/learning-operations-analyst-45832",
-   "posted": "2026-12-07",
-   "first_seen": "2026-12-08",
-   "first_seen_at": "2026-12-08T02:43:25+00:00",
-   "employment_type": "FULL_TIME",
-   "salary_min": 62298,
-   "salary_max": 73292,
-   "salary_text": "$62,298–$73,292",
-   "flags": [
-    "data-handling bridge trial",
-    "pay tops out below $80K: bridge track only"
-   ],
-   "requirements_and_duties": "Learning Operations Analyst We’re proud to be recognized as one of Long Island's Top Workplaces for 2026! This recognition reflects our commitment to creating a workplace where people feel valued, supported and empowered to grow. We are looking for talented and motivated individuals to join our team and build a rewarding career with an organization that truly believes our people and our culture are the heart of our success. Come grow with us and discover what makes Jovia a great place to build your career. We are Jovia Financial Credit Union. Our name evokes joy, a feeling of optimism, trust, Work From Home and Hybrid Requirements: This particular position is Hybrid and requires in-office / plus work from home days to our offices in Westbury, New York: Internet speed of 100mbps or higher required (you can test this by going to www.speedtest.net)Able to dedicate a quiet space for daily work that is free of sound interruptions.All equipment will be provided by Jovia (Computer, Monitor, Headset)Be part of a growing not-for-profit organization where People are Everything—You are important to us. Help our members meet their financial goals and achieve their dreams. Let’s talk! At Jovia, we celebrate innovation, diversity, teamwork, excellence, and integrity. We are an equal opportunity employer and offer competitive compensation and benefits packages to recruit, retain, and reward top talent. We would like to be your partner in success and happiness! We provide a competitive salary that aligns with qualifications and experience. Compensation may differ based on factors including experience, skill set, and current performance (if applicable). While candidates who do not fulfill the minimum requirements may be considered, this may require a position level, salary, or salary grade adjustment to reflect current experience. Equal Opportunity Employer/Protected Veterans/Individuals with Disabilities The contractor will not discharge or in any other manner discriminate against employees or applicants because they have inquired about, discussed, or disclosed their own pay or the pay of another employee or applicant. However, employees who have access to the compensation information of other employees or applicants as a part of their essential job functions cannot disclose the pay of other employees or applicants to individuals who do not otherwise have access to compensation information, unless the disclosure is (a) in response to a formal complaint or charge, (b) in furtherance of an investigation, proceeding, hearing, or action, including an investigation conducted by the employer, or (c) consistent with the contractor’s legal duty to furnish information. 41 CFR 60-1.35(c) Pay Range: $62,298 - $73,292 per year",
-   "description_chars": 6511
-  },
-  {
-   "id": "1f3ef0fcb975",
-   "org": "Moses/Weitzman Health System",
-   "category": "Discovered",
-   "tier": 3,
-   "source": "edtech.com",
-   "title": "Instructional Design Specialist",
-   "location": "Remote",
-   "remote": true,
-   "url": "https://www.edtech.com/jobs/instructional-design-specialist-31328",
-   "posted": "2026-12-07",
-   "first_seen": "2026-12-08",
-   "first_seen_at": "2026-12-08T02:43:25+00:00",
-   "employment_type": "FULL_TIME",
-   "salary_min": 70000,
-   "salary_max": 80000,
-   "salary_text": "$70,000–$80,000",
-   "years_required": 2,
-   "flags": [],
-   "requirements_and_duties": "Instructional Design Specialist Remote, Arizona, 99999 Remote, Kansas, 99999 Remote, Michigan, 99999 Remote, Maine, 99999 Remote, Massachusetts, 99999 Remote, Louisiana, 99999 Remote, Indiana, 99999 Remote, Hawaii, 99999 Remote, Georgia, 99999 Remote, Florida, 99999 Remote, Connecticut, 99999 Remote, Texas, 99999 Remote, Illinois, 99999 Remote, Idaho, 99999 Remote, Iowa, 99999 Remote, Delaware, 99999 Remote, Arkansas, 99999 Remote, California, 99999 Remote, Colorado, 99999 Remote, District of Columbia, 99999 Remote, South Dakota, 99999 Remote, West Virginia, 99999 Remote, Wisconsin, 99999 Remo Organizational Summary: The Moses/Weitzman Health System is a global leader addressing challenges faced by organizations caring for the poor and diverse populations, and is home to programs focusing on education, research, and process improvement support for safety net providers. The system delivers primary care to more than 150,000 patients in Connecticut, and extends access to specialty care for more than 2.5 million individuals across the U.S. It is a national accrediting body for organizations training advanced practice providers, and offers accredited education and training for Medical Assistants in multiple states. As an incubator for new ideas in areas including social justice, the environment, and social determinants of health, the MWHS is addressing challenges faced by providers caring for underserved communities, creating innovative and impactful initiatives led by nationally and internationally recognized experts. As it forges pathways into the future of primary care, the MWHS honors Lillian Reba Moses (1924-2012), a granddaughter of slaves, and Gerard (Gerry) Weitzman (1938-1999), whose ancestors escaped pogroms in Eastern Europe. Their vision and commitment to justice and equity in healthcare is the foundation upon which the Moses/Weitzman Health System was built. Time Type: Full time Compensation and Benefits: $70-80,000 annually At Moses/Weitzman Health System, we are committed to supporting the health, well-being, professional growth, and financial security of our employees.",
-   "description_chars": 6379
-  },
-  {
-   "id": "281ec0a9f4b6",
-   "org": "Office of Planning, Evaluation and Policy Development",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Management and Program Analyst, GS-0343-11/12 (DE)",
-   "location": "Washington, District of Columbia",
-   "url": "https://www.usajobs.gov:443/job/895570200",
-   "posted": "2026-12-07",
-   "first_seen": "2026-12-08",
-   "first_seen_at": "2026-12-08T02:43:25+00:00",
-   "employment_type": "",
-   "department": "Department of Education",
-   "salary_min": 85447.0,
-   "salary_max": 133142.0,
-   "salary_text": "$85447–$133142 Per Year",
-   "years_required": 1,
-   "flags": [
-    "DC area: check in-office days"
-   ],
-   "requirements_and_duties": "This position is located in the U.S. Department of Education, Office of Planning, Evaluation and Policy Development, Execution, Formulation and Reporting Branch. OPEPD serves as the principal adviser to the Secretary on all matters relating to policy development, implementation, evaluation, and review, budget proposals and processes, data strategy and governance, and student privacy. Qualifications: Minimum Qualification Requirements You may meet the minimum qualifications for the GS-11, if you possess the specialize experience, education, or a combination of the two. Specialized Experience fo r the GS-11: One year of experience in either federal service that is equivalent to at least a GS-09 performing two (2) out of three (3) of the following duties or work assignments: 1. Specialized Experience for the GS-12: One year of experience in either federal service that is equivalent to at least a GS-11 performing two (2) out of three (3) of the following duties or work assignments: 1.",
-   "description_chars": 3052
-  },
-  {
-   "id": "6b8fc2c25cd9",
-   "org": "Office of Planning, Evaluation and Policy Development",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Management and Program Analyst, GS-0343-11/12 (ST)",
-   "location": "Washington, District of Columbia",
-   "url": "https://www.usajobs.gov:443/job/895577600",
-   "posted": "2026-12-07",
-   "first_seen": "2026-12-08",
-   "first_seen_at": "2026-12-08T02:43:25+00:00",
-   "employment_type": "",
-   "department": "Department of Education",
-   "salary_min": 85447.0,
-   "salary_max": 133142.0,
-   "salary_text": "$85447–$133142 Per Year",
-   "years_required": 1,
-   "flags": [
-    "DC area: check in-office days"
-   ],
-   "requirements_and_duties": "This position is located in the U.S. Department of Education, Office of Planning, Evaluation and Policy Development, Execution, Formulation and Reporting Branch. OPEPD serves as the principal adviser to the Secretary on all matters relating to policy development, implementation, evaluation, and review, budget proposals and processes, data strategy and governance, and student privacy. Qualifications: Minimum Qualification Requirements You may meet the minimum qualifications for the GS-11, if you possess the specialize experience, education, or a combination of the two. Specialized Experience fo r the GS-11: One year of experience in either federal service that is equivalent to at least a GS-09 performing two (2) out of three (3) of the following duties or work assignments: 1. Specialized Experience for the GS-12: One year of experience in either federal service that is equivalent to at least a GS-11 performing two (2) out of three (3) of the following duties or work assignments: 1.",
-   "description_chars": 3052
-  },
-  {
-   "id": "17f0fb136fdb",
-   "org": "Trade and Development Agency",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Program Analyst",
-   "location": "Arlington, Virginia",
-   "url": "https://www.usajobs.gov:443/job/895548000",
-   "posted": "2026-12-07",
-   "first_seen": "2026-12-08",
-   "first_seen_at": "2026-12-08T02:43:25+00:00",
-   "employment_type": "",
-   "department": "Other Agencies and Independent Organizations",
-   "salary_min": 70623.0,
-   "salary_max": 133142.0,
-   "salary_text": "$70623–$133142 Per Year",
-   "years_required": 1,
-   "flags": [
-    "DC area: check in-office days"
-   ],
-   "requirements_and_duties": "Known organizationally as the Program Evaluation Manager, the incumbent monitors and evaluates USTDA programs and assessing the outcomes and impact of the agency's investments. This requires using evaluation industry methods such as outcome evaluations and other approaches to systematically determine whether USTDA's funding helps to achieve its mission. Qualifications: At the GS-09 level, you must meet one of the following qualifications: A. Have one year of specialized experience equivalent to at least the GS-07 level. Specialized experience is defined as experience that is in or related to the line of work of this position and has equipped you with the particular knowledge, skills, abilities, and competencies to successfully perform the duties of this position. More specifically, this requirement involves experience More specifically, this requirement involves experience in conducting outcome evaluations for international infrastructure programs and at least two of the following areas: experience evaluating U.S. foreign assistance programs intended to promote U.S. exports and/or economic growth in developing and middle-income countries; experience applying qualitative and quantitative evaluation processes and procedures to analyze programmatic performance; developing and utilizing complex databases, spreadsheets, charts, graphs, reports, and tables in order to present findings and conclusions. OR B. Have a master's or equivalent graduate degree; or 2 full years of progressively higher-level graduate education leading to such a degree; or LL.B. or J.D., if related (business, finance, statistics, or social sciences); (Note: Applicants who select this response must provide transcripts as verification of their education.) OR C. Have a combination of specialized experience and graduate level education as defined above which equals at least 100%. (e.g. 6 months of specialized experience and 1 year and 6 months of graduate level education (i.e. 41 quarter hours or 27 semester hours of education)). (Note: Applicants who select this response must provide transcripts as verification of their education). At the GS-11 level, you must meet one of the following qualifications: A. Have one year of specialized experience equivalent to at least the GS-9 level. Specialized experience is defined as experience that is in or related to the line of work of this position and has equipped you with the particular knowledge, skills, abilities, and competencies to successfully perform the duties of this position. More specifically, this requirement involves experience in conducting outcome evaluations for international infrastructure programs and at least three of the areas: evaluation of U.S. foreign assistance programs intended to promote U.S. exports and/or economic growth in developing and middle-income countries; experience applying qualitative and quantitative evaluation processes and procedures to analyze programmatic performance; experience with collecting data (or direct observation of data collection) and the ability to synthesize and judge/evaluate multiple forms of evidence; professional-level industry-specific program evaluation related to infrastructure development and other large-scale development projects. OR B. Have a Ph.D. or equivalent doctoral degree; or 3 full years of progressively higher-level graduate education leading to such a degree; or LL.M., if related (business, finance, statistics, or social sciences). (Note: Applicants who …",
-   "description_chars": 6302
-  },
-  {
-   "id": "647df85cfb9d",
-   "org": "Trade and Development Agency",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Program Analyst",
-   "location": "Arlington, Virginia",
-   "url": "https://www.usajobs.gov:443/job/895550500",
-   "posted": "2026-12-07",
-   "first_seen": "2026-12-08",
-   "first_seen_at": "2026-12-08T02:43:25+00:00",
-   "employment_type": "",
-   "department": "Other Agencies and Independent Organizations",
-   "salary_min": 70623.0,
-   "salary_max": 133142.0,
-   "salary_text": "$70623–$133142 Per Year",
-   "years_required": 1,
-   "flags": [
-    "DC area: check in-office days"
-   ],
-   "requirements_and_duties": "Known organizationally as the Program Evaluation Manager, the incumbent monitors and evaluates USTDA programs and assessing the outcomes and impact of the agency's investments. This requires using evaluation industry methods such as outcome evaluations and other approaches to systematically determine whether USTDA's funding helps to achieve its mission. Qualifications: At the GS-09 level, you must meet one of the following qualifications: A. Have one year of specialized experience equivalent to at least the GS-07 level. Specialized experience is defined as experience that is in or related to t Have a master's or equivalent graduate degree; or 2 full years of progressively higher-level graduate education leading to such a degree; or LL.B. 6 months of specialized experience and 1 year and 6 months of graduate level education (i.e. Have one year of specialized experience equivalent to at least the GS-9 level. Have a Ph.D. or equivalent doctoral degree; or 3 full years of progressively higher-level graduate education leading to such a degree; or LL.M., if related (business, finance, statistics, or social sciences). 6 months of specialized experience and 2 years and 6 months of graduate level education (i.e. At the GS-12 level, you must meet the following qualification: One year of specialized experience equivalent to at least the GS-11 level. Only experience and education obtained by the closing date of this announcement will be considered.",
-   "description_chars": 5952
   }
  ],
  "teaching_leads": [],
@@ -4697,17 +4587,17 @@
   },
   {
    "org": "Anthropic",
+   "title": "Manager, Applied AI, Beneficial Deployments (Global Education & Economic Mobility)",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509053008"
+  },
+  {
+   "org": "Anthropic",
    "title": "Policy Development, Competition",
    "reason": "5+ years required",
    "detail": "10 years",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508116008"
-  },
-  {
-   "org": "Anthropic",
-   "title": "Research Engineer, Visual Safety",
-   "reason": "5+ years required",
-   "detail": "7 years",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503602008"
   },
   {
    "org": "Anthropic",
@@ -4722,6 +4612,13 @@
    "reason": "5+ years required",
    "detail": "5 years",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504612008"
+  },
+  {
+   "org": "Anthropic",
+   "title": "Workday Business Systems Analyst, PATT",
+   "reason": "5+ years required",
+   "detail": "7 years",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509366008"
   },
   {
    "org": "Brookings Institution",
@@ -4739,7 +4636,7 @@
   },
   {
    "org": "CUNY",
-   "title": "CUNY Office Assistant - Health Administration Research & Technology (Provisional)",
+   "title": "CUNY Office Assistant: Level 1- Health Administration Research & Technology (Provisional)",
    "reason": "pay below the $60K floor",
    "detail": "tops out at $36,700",
    "url": "https://cuny.jobs/15F0485487364675AF07121DDBECD0C525"
@@ -4750,12 +4647,6 @@
    "reason": "5+ years required",
    "detail": "6 years",
    "url": "https://cuny.jobs/35716C070D97406CA2D0715E4291DF6A25"
-  },
-  {
-   "org": "CUNY",
-   "title": "Finance Reporting Analyst",
-   "reason": "finance or sales title",
-   "url": "https://cuny.jobs/0C8B8600FEA74801819E1A5EADE2B09625"
   },
   {
    "org": "Center for Justice Innovation",
@@ -4845,13 +4736,6 @@
    "reason": "5+ years required",
    "detail": "5 years",
    "url": "https://finra.wd1.myworkdayjobs.com/FINRA/job/Rockville-MD-Job-Posting/Senior-Payroll-Analyst_R-010476"
-  },
-  {
-   "org": "Great Minds",
-   "title": "Lead Financial Planning Analyst",
-   "reason": "5+ years required",
-   "detail": "7 years",
-   "url": "https://greatminds.org/careers?gh_jid=4538644009"
   },
   {
    "org": "ICF",
@@ -4956,13 +4840,6 @@
    "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Senior-Applied-Scientist_JREQ198518-1"
   },
   {
-   "org": "Stanford University",
-   "title": "Research Finance Administrator 3 (Remote Opportunity)",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/stanford/job/201972"
-  },
-  {
    "org": "Administrative Office of the U.S. Courts",
    "title": "Public Affairs Specialist (Civics Education Outreach Coordinator)",
    "reason": "5+ years required",
@@ -5035,12 +4912,6 @@
    "org": "Defense Information Systems Agency",
    "title": "Management Analyst",
    "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/895307600"
-  },
-  {
-   "org": "Defense Information Systems Agency",
-   "title": "Management Analyst",
-   "reason": "policing, corrections, intelligence, or military employer or role",
    "url": "https://www.usajobs.gov:443/job/896295200"
   },
   {
@@ -5068,22 +4939,10 @@
    "url": "https://www.usajobs.gov:443/job/892246300"
   },
   {
-   "org": "Internal Revenue Service",
-   "title": "Revenue Officer (Senior Program Analyst)",
-   "reason": "finance or sales title",
-   "url": "https://www.usajobs.gov:443/job/895467500"
-  },
-  {
    "org": "Military Treatment Facilities under DHA",
    "title": "Budget Analyst",
    "reason": "policing, corrections, intelligence, or military employer or role",
    "url": "https://www.usajobs.gov:443/job/894741700"
-  },
-  {
-   "org": "Missile Defense Agency",
-   "title": "Budget Analyst",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/896177200"
   },
   {
    "org": "National Defense University",
@@ -5098,6 +4957,12 @@
    "reason": "advanced degree required",
    "detail": "PhD",
    "url": "https://www.usajobs.gov:443/job/889003500"
+  },
+  {
+   "org": "Naval Air Systems Command",
+   "title": "FINANCIAL MANAGEMENT ANALYST",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/896410000"
   },
   {
    "org": "Naval Systems Management Activity",
@@ -5142,26 +5007,6 @@
    "url": "https://www.usajobs.gov:443/job/896370600"
   },
   {
-   "org": "Ryder System, Inc.",
-   "title": "Instructional Designer II",
-   "reason": "5+ years required",
-   "detail": "8 years",
-   "url": "https://www.edtech.com/jobs/instructional-designer-ii-30283"
-  },
-  {
-   "org": "Ryder System, Inc.",
-   "title": "Instructional Designer II",
-   "reason": "5+ years required",
-   "detail": "8 years",
-   "url": "https://www.edtech.com/jobs/instructional-designer-ii-41919"
-  },
-  {
-   "org": "Secretary of the Navy Offices (SECNAV)",
-   "title": "FMS PROGRAM ANALYST TEAM LEAD",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/895878800"
-  },
-  {
    "org": "Stride",
    "title": "School Operations Analyst",
    "reason": "pay below the $60K floor",
@@ -5175,10 +5020,28 @@
    "url": "https://www.edtech.com/jobs/strategy-operations-analyst-23163"
   },
   {
-   "org": "U.S. Marine Corps",
-   "title": "MILITARY OPERATIONS ANALYST (USMC DECEPTION PLANNER)",
+   "org": "U.S. Coast Guard",
+   "title": "Merchant Mariner Evaluation Specialist (Engine)",
    "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/895539700"
+   "url": "https://www.usajobs.gov:443/job/878327400"
+  },
+  {
+   "org": "U.S. Coast Guard",
+   "title": "Merchant Mariner Evaluation Specialist (Engine)",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/878330400"
+  },
+  {
+   "org": "U.S. Coast Guard",
+   "title": "Senior Merchant Mariner Course Evaluator (Deck)",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/879740500"
+  },
+  {
+   "org": "U.S. Coast Guard",
+   "title": "Senior Merchant Mariner Course Evaluator (Deck)",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/879747100"
   },
   {
    "org": "U.S. Secret Service",
@@ -5187,22 +5050,10 @@
    "url": "https://www.usajobs.gov:443/job/895997500"
   },
   {
-   "org": "United States Fleet Forces Command",
-   "title": "MANAGEMENT & PROGRAM ANALYST",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/895853700"
-  },
-  {
-   "org": "Veterans Health Administration",
-   "title": "Lead Clinical Laboratory Scientist",
-   "reason": "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken",
-   "url": "https://www.usajobs.gov:443/job/895598400"
-  },
-  {
-   "org": "Veterans Health Administration",
-   "title": "Program Analyst - Clinic Profile Manager",
-   "reason": "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken",
-   "url": "https://www.usajobs.gov:443/job/895806000"
+   "org": "CUNY",
+   "title": "Finance Reporting Analyst",
+   "reason": "finance or sales title",
+   "url": "https://cuny.jobs/0C8B8600FEA74801819E1A5EADE2B09625"
   }
  ]
 }
