@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:23:13+00:00",
+  "generated_at": "2026-12-16T16:09:07+00:00",
   "sources": [
     {
       "org": "Zearn",
@@ -185,8 +185,8 @@
       "token": "codeorg",
       "found_by": "cached",
       "status": "ok",
-      "total": 2,
-      "relevant": 1
+      "total": 3,
+      "relevant": 2
     },
     {
       "org": "CommonLit",
@@ -328,7 +328,7 @@
       "token": "coursera",
       "found_by": "cached",
       "status": "ok",
-      "total": 32,
+      "total": 25,
       "relevant": 0
     },
     {
@@ -350,7 +350,7 @@
       "token": "renaissancelearning-nam",
       "found_by": "cached",
       "status": "ok",
-      "total": 7,
+      "total": 6,
       "relevant": 0
     },
     {
@@ -372,7 +372,7 @@
       "token": "https://careers.mheducation.com",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 72,
+      "total": 71,
       "relevant": 6
     },
     {
@@ -383,7 +383,7 @@
       "token": "hccz.fa.em3.oraclecloud.com|CX_2",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 191,
+      "total": 190,
       "relevant": 4
     },
     {
@@ -449,8 +449,8 @@
       "platform": "workday",
       "token": "urban.wd115.myworkdayjobs.com|urban|Urban-Careers",
       "found_by": "careers page",
-      "status": "fetch failed: HTTP 429",
-      "total": 0,
+      "status": "ok",
+      "total": 6,
       "relevant": 0
     },
     {
@@ -505,7 +505,7 @@
       "token": "egpy.fa.us2.oraclecloud.com|JoinAbt",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 25,
+      "total": 26,
       "relevant": 6
     },
     {
@@ -769,7 +769,7 @@
       "token": "anthropic",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 720,
+      "total": 713,
       "relevant": 82
     },
     {
@@ -1067,7 +1067,7 @@
       "token": "https://nychb.teacherssupportnetwork.com/guest/ShowVacancies.do?externalOnly=yes",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 87,
+      "total": 88,
       "relevant": 11
     },
     {
@@ -1078,7 +1078,7 @@
       "token": "HarvardUniversity",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 359,
+      "total": 360,
       "relevant": 3
     },
     {
@@ -1157,7 +1157,7 @@
       "token": "ecsr.fa.us2.oraclecloud.com|CX_1",
       "found_by": "cached",
       "status": "ok",
-      "total": 129,
+      "total": 128,
       "relevant": 4
     },
     {
@@ -1311,7 +1311,7 @@
       "token": "eppr.fa.us2.oraclecloud.com|CX_2",
       "found_by": "cached",
       "status": "ok",
-      "total": 324,
+      "total": 325,
       "relevant": 14
     },
     {
@@ -1333,8 +1333,8 @@
       "token": "msk.wd108.myworkdayjobs.com|msk|MSKCC_Careers_Primary",
       "found_by": "cached",
       "status": "ok",
-      "total": 120,
-      "relevant": 13
+      "total": 119,
+      "relevant": 12
     },
     {
       "org": "Hartford HealthCare",
@@ -1366,7 +1366,7 @@
       "token": "all",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 1784,
+      "total": 1812,
       "relevant": 20
     },
     {
@@ -1399,7 +1399,7 @@
       "token": "jobs.cityandstateny.com",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 17,
+      "total": 16,
       "relevant": 3
     },
     {
@@ -1598,7 +1598,7 @@
       "token": "careers-nrdc.icims.com",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 23,
+      "total": 24,
       "relevant": 2
     },
     {
@@ -1651,7 +1651,7 @@
       "tier": 2,
       "platform": null,
       "token": null,
-      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x72bed47eac30>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
+      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x71f2ec55ce00>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
       "status": "no supported platform found",
       "total": 0,
       "relevant": 0
@@ -1664,7 +1664,7 @@
       "token": "via",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 180,
+      "total": 184,
       "relevant": 1
     },
     {
@@ -1730,7 +1730,7 @@
       "token": "arizona|4",
       "found_by": "cached",
       "status": "ok",
-      "total": 431,
+      "total": 429,
       "relevant": 3
     },
     {
@@ -1740,10 +1740,9 @@
       "platform": "workday",
       "token": "pcg.wd1.myworkdayjobs.com|pcg|PCG_External_Careers",
       "found_by": "careers page",
-      "status": "fetch failed: HTTP 429",
-      "total": 0,
-      "relevant": 0,
-      "carried_over": 9
+      "status": "ok",
+      "total": 51,
+      "relevant": 8
     },
     {
       "org": "CentralReach",
@@ -1885,7 +1884,7 @@
       "token": "nationalpublicradioinc",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 12,
+      "total": 13,
       "relevant": 2
     },
     {
@@ -1998,7 +1997,7 @@
     {
       "org": "USAJOBS",
       "status": "ok",
-      "total": 516,
+      "total": 515,
       "relevant": 118
     },
     {
@@ -2010,7 +2009,7 @@
       "org": "Remotive",
       "category": "Discovered",
       "status": "ok",
-      "total": 20,
+      "total": 22,
       "relevant": 0
     },
     {
@@ -2023,7 +2022,7 @@
       "category": "Discovered",
       "status": "ok",
       "total": 120,
-      "relevant": 42
+      "relevant": 41
     },
     {
       "org": "HigherEdJobs",

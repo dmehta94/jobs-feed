@@ -4925,6 +4925,11 @@
     "first_seen_at": "2026-10-21T00:00:00+00:00",
     "last_seen": "2026-12-16"
   },
+  "https://job-boards.greenhouse.io/codeorg/jobs/4764269005": {
+    "first_seen": "2026-12-16",
+    "first_seen_at": "2026-12-16T15:58:56+00:00",
+    "last_seen": "2026-12-16"
+  },
   "https://job-boards.greenhouse.io/coursera/jobs/6219592004": {
     "first_seen": "2026-10-30",
     "first_seen_at": "2026-10-30T00:00:00+00:00",
@@ -5648,17 +5653,17 @@
   "https://pcg.wd1.myworkdayjobs.com/PCG_External_Careers/job/US-HI-Remote/Business-Analyst_JR102274": {
     "first_seen": "2026-12-07",
     "first_seen_at": "2026-12-07T17:00:28+00:00",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-16"
   },
   "https://pcg.wd1.myworkdayjobs.com/PCG_External_Careers/job/US-PA-Remote/Quality-Assurance-Analyst-1_JR102100": {
     "first_seen": "2026-12-07",
     "first_seen_at": "2026-12-07T17:00:28+00:00",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-16"
   },
   "https://pcg.wd1.myworkdayjobs.com/PCG_External_Careers/job/US-Remote-Client/Apprentice-Business-Analyst_JR102024": {
     "first_seen": "2026-12-07",
     "first_seen_at": "2026-12-07T17:00:28+00:00",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-16"
   },
   "https://pcg.wd1.myworkdayjobs.com/PCG_External_Careers/job/US-VA-Remote/Supports-Intensity-Scale--SIS--Assessor--Tazewell-County--VA-_JR102136": {
     "first_seen": "2026-12-07",
@@ -5668,17 +5673,17 @@
   "https://pcg.wd1.myworkdayjobs.com/PCG_External_Careers/job/United-States-Remote/Apprentice-Business-Analyst_JR102255": {
     "first_seen": "2026-12-07",
     "first_seen_at": "2026-12-07T17:00:28+00:00",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-16"
   },
   "https://pcg.wd1.myworkdayjobs.com/PCG_External_Careers/job/United-States-Remote/Business-Analyst_JR102258": {
     "first_seen": "2026-12-07",
     "first_seen_at": "2026-12-07T17:00:28+00:00",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-16"
   },
   "https://pcg.wd1.myworkdayjobs.com/PCG_External_Careers/job/United-States-Remote/Business-Data-Analyst-1_JR102261": {
     "first_seen": "2026-12-07",
     "first_seen_at": "2026-12-07T17:00:28+00:00",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-16"
   },
   "https://pcg.wd1.myworkdayjobs.com/PCG_External_Careers/job/United-States-Remote/Grant-Reporting-and-Budget-Compliance-Project-Manager_JR102297": {
     "first_seen": "2026-12-07",
@@ -5688,12 +5693,12 @@
   "https://pcg.wd1.myworkdayjobs.com/PCG_External_Careers/job/United-States-Remote/System-Integration-Business-Analyst_JR102308": {
     "first_seen": "2026-12-07",
     "first_seen_at": "2026-12-07T17:00:28+00:00",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-16"
   },
   "https://pcg.wd1.myworkdayjobs.com/PCG_External_Careers/job/United-States-Remote/Technical-Business-Analyst_JR102298": {
     "first_seen": "2026-12-07",
     "first_seen_at": "2026-12-07T17:00:28+00:00",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-16"
   },
   "https://postdoc-pnnl.icims.com/jobs/12817/login": {
     "first_seen": "2026-11-27",
@@ -9865,6 +9870,26 @@
   "https://www.usajobs.gov:443/job/896835100": {
     "first_seen": "2026-12-16",
     "first_seen_at": "2026-12-16T06:13:31+00:00",
+    "last_seen": "2026-12-16"
+  },
+  "https://www.usajobs.gov:443/job/896840200": {
+    "first_seen": "2026-12-16",
+    "first_seen_at": "2026-12-16T15:58:56+00:00",
+    "last_seen": "2026-12-16"
+  },
+  "https://www.usajobs.gov:443/job/896841000": {
+    "first_seen": "2026-12-16",
+    "first_seen_at": "2026-12-16T15:58:56+00:00",
+    "last_seen": "2026-12-16"
+  },
+  "https://www.usajobs.gov:443/job/896843600": {
+    "first_seen": "2026-12-16",
+    "first_seen_at": "2026-12-16T15:58:56+00:00",
+    "last_seen": "2026-12-16"
+  },
+  "https://www.usajobs.gov:443/job/896882200": {
+    "first_seen": "2026-12-16",
+    "first_seen_at": "2026-12-16T15:58:56+00:00",
     "last_seen": "2026-12-16"
   }
 }
