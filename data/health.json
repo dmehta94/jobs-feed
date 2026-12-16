@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T16:14:42+00:00",
+  "generated_at": "2026-12-16T01:22:25+00:00",
   "sources": [
     {
       "org": "Zearn",
@@ -42,8 +42,8 @@
       "token": "amplify",
       "found_by": "cached",
       "status": "ok",
-      "total": 20,
-      "relevant": 2
+      "total": 12,
+      "relevant": 1
     },
     {
       "org": "Illustrative Mathematics",
@@ -108,7 +108,7 @@
       "token": "careers.curriculumassociates.com|curriculumassociates.com",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 57,
+      "total": 64,
       "relevant": 1
     },
     {
@@ -141,8 +141,8 @@
       "token": "newsela",
       "found_by": "cached",
       "status": "ok",
-      "total": 9,
-      "relevant": 2
+      "total": 7,
+      "relevant": 0
     },
     {
       "org": "DonorsChoose",
@@ -317,7 +317,7 @@
       "token": "duolingo",
       "found_by": "cached",
       "status": "ok",
-      "total": 61,
+      "total": 60,
       "relevant": 7
     },
     {
@@ -328,7 +328,7 @@
       "token": "coursera",
       "found_by": "cached",
       "status": "ok",
-      "total": 39,
+      "total": 32,
       "relevant": 0
     },
     {
@@ -372,8 +372,8 @@
       "token": "https://careers.mheducation.com",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 76,
-      "relevant": 7
+      "total": 75,
+      "relevant": 6
     },
     {
       "org": "Pearson",
@@ -383,8 +383,8 @@
       "token": "hccz.fa.em3.oraclecloud.com|CX_2",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 190,
-      "relevant": 2
+      "total": 191,
+      "relevant": 4
     },
     {
       "org": "College Board",
@@ -416,8 +416,8 @@
       "token": "mathematica|4",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 25,
-      "relevant": 14
+      "total": 27,
+      "relevant": 16
     },
     {
       "org": "American Institutes for Research",
@@ -427,8 +427,8 @@
       "token": "americaninstitutesforresearch",
       "found_by": "cached",
       "status": "ok",
-      "total": 23,
-      "relevant": 11
+      "total": 25,
+      "relevant": 12
     },
     {
       "org": "RAND",
@@ -637,8 +637,8 @@
       "token": "verainstituteofjustice",
       "found_by": "cached",
       "status": "ok",
-      "total": 7,
-      "relevant": 2
+      "total": 6,
+      "relevant": 1
     },
     {
       "org": "Center for Justice Innovation",
@@ -747,7 +747,7 @@
       "token": "ad-hoc",
       "found_by": "cached",
       "status": "ok",
-      "total": 11,
+      "total": 14,
       "relevant": 1
     },
     {
@@ -769,8 +769,8 @@
       "token": "anthropic",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 717,
-      "relevant": 81
+      "total": 721,
+      "relevant": 82
     },
     {
       "org": "Chan Zuckerberg Initiative",
@@ -1057,7 +1057,7 @@
       "found_by": "orgs.csv",
       "status": "ok",
       "total": 150,
-      "relevant": 8
+      "relevant": 7
     },
     {
       "org": "NYC Public Schools Central Office",
@@ -1067,8 +1067,8 @@
       "token": "https://nychb.teacherssupportnetwork.com/guest/ShowVacancies.do?externalOnly=yes",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 89,
-      "relevant": 10
+      "total": 91,
+      "relevant": 11
     },
     {
       "org": "Harvard University",
@@ -1078,7 +1078,7 @@
       "token": "HarvardUniversity",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 360,
+      "total": 359,
       "relevant": 3
     },
     {
@@ -1089,7 +1089,7 @@
       "token": "careersearch.stanford.edu|stanford",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 247,
+      "total": 244,
       "relevant": 5
     },
     {
@@ -1111,9 +1111,10 @@
       "platform": "workday",
       "token": "uchicago.wd5.myworkdayjobs.com|uchicago|External",
       "found_by": "orgs.csv",
-      "status": "ok",
-      "total": 382,
-      "relevant": 3
+      "status": "fetch failed: HTTP 429",
+      "total": 0,
+      "relevant": 0,
+      "carried_over": 3
     },
     {
       "org": "University of Pennsylvania",
@@ -1123,7 +1124,7 @@
       "token": "wd1.myworkdaysite.com|upenn|careers-at-penn",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 300,
+      "total": 302,
       "relevant": 2
     },
     {
@@ -1156,7 +1157,7 @@
       "token": "ecsr.fa.us2.oraclecloud.com|CX_1",
       "found_by": "cached",
       "status": "ok",
-      "total": 133,
+      "total": 129,
       "relevant": 4
     },
     {
@@ -1255,7 +1256,7 @@
       "token": "https://www.mathforamerica.org/careers",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 1,
+      "total": 0,
       "relevant": 0
     },
     {
@@ -1310,8 +1311,8 @@
       "token": "eppr.fa.us2.oraclecloud.com|CX_2",
       "found_by": "cached",
       "status": "ok",
-      "total": 320,
-      "relevant": 12
+      "total": 330,
+      "relevant": 14
     },
     {
       "org": "NewYork-Presbyterian",
@@ -1332,8 +1333,8 @@
       "token": "msk.wd108.myworkdayjobs.com|msk|MSKCC_Careers_Primary",
       "found_by": "cached",
       "status": "ok",
-      "total": 114,
-      "relevant": 10
+      "total": 119,
+      "relevant": 12
     },
     {
       "org": "Hartford HealthCare",
@@ -1365,8 +1366,8 @@
       "token": "all",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 1787,
-      "relevant": 19
+      "total": 1836,
+      "relevant": 21
     },
     {
       "org": "CUNY (cuny.jobs)",
@@ -1387,7 +1388,7 @@
       "token": "jobs.nynmedia.com",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 10,
+      "total": 11,
       "relevant": 0
     },
     {
@@ -1398,7 +1399,7 @@
       "token": "jobs.cityandstateny.com",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 16,
+      "total": 17,
       "relevant": 3
     },
     {
@@ -1530,8 +1531,8 @@
       "token": "skylighthq",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 13,
-      "relevant": 1
+      "total": 14,
+      "relevant": 2
     },
     {
       "org": "Schrödinger",
@@ -1563,7 +1564,7 @@
       "token": "figma",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 154,
+      "total": 153,
       "relevant": 13
     },
     {
@@ -1574,7 +1575,7 @@
       "token": "headway",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 72,
+      "total": 71,
       "relevant": 6
     },
     {
@@ -1650,7 +1651,7 @@
       "tier": 2,
       "platform": null,
       "token": null,
-      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x79e3f115cec0>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
+      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x7abfe6f53740>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
       "status": "no supported platform found",
       "total": 0,
       "relevant": 0
@@ -1663,7 +1664,7 @@
       "token": "via",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 178,
+      "total": 180,
       "relevant": 1
     },
     {
@@ -1696,7 +1697,7 @@
       "token": "careers-pnnl.icims.com",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 74,
+      "total": 81,
       "relevant": 5
     },
     {
@@ -1729,7 +1730,7 @@
       "token": "arizona|4",
       "found_by": "cached",
       "status": "ok",
-      "total": 442,
+      "total": 431,
       "relevant": 3
     },
     {
@@ -1762,7 +1763,7 @@
       "platform": "workday",
       "token": "osv-edf.wd5.myworkdayjobs.com|osv-edf|EDF_External_Careers",
       "found_by": "careers page",
-      "status": "fetch failed: HTTP 422",
+      "status": "fetch failed: HTTP 429",
       "total": 0,
       "relevant": 0
     },
@@ -1840,8 +1841,8 @@
       "token": "thenewyorktimes",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 125,
-      "relevant": 14
+      "total": 123,
+      "relevant": 12
     },
     {
       "org": "ProPublica",
@@ -1884,7 +1885,7 @@
       "token": "nationalpublicradioinc",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 11,
+      "total": 12,
       "relevant": 2
     },
     {
@@ -1991,14 +1992,14 @@
       "org": "NYC Jobs (NYC Open Data)",
       "category": "NYC Government",
       "status": "ok",
-      "total": 1415,
-      "relevant": 258
+      "total": 1505,
+      "relevant": 276
     },
     {
       "org": "USAJOBS",
       "status": "ok",
-      "total": 510,
-      "relevant": 119
+      "total": 509,
+      "relevant": 117
     },
     {
       "org": "The Muse",
@@ -2022,7 +2023,7 @@
       "category": "Discovered",
       "status": "ok",
       "total": 120,
-      "relevant": 39
+      "relevant": 42
     },
     {
       "org": "HigherEdJobs",
