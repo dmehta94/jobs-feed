@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:22:25+00:00",
+  "generated_at": "2026-12-16T06:23:13+00:00",
   "sources": [
     {
       "org": "Zearn",
@@ -350,7 +350,7 @@
       "token": "renaissancelearning-nam",
       "found_by": "cached",
       "status": "ok",
-      "total": 6,
+      "total": 7,
       "relevant": 0
     },
     {
@@ -372,7 +372,7 @@
       "token": "https://careers.mheducation.com",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 75,
+      "total": 72,
       "relevant": 6
     },
     {
@@ -505,7 +505,7 @@
       "token": "egpy.fa.us2.oraclecloud.com|JoinAbt",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 26,
+      "total": 25,
       "relevant": 6
     },
     {
@@ -769,7 +769,7 @@
       "token": "anthropic",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 721,
+      "total": 720,
       "relevant": 82
     },
     {
@@ -1067,7 +1067,7 @@
       "token": "https://nychb.teacherssupportnetwork.com/guest/ShowVacancies.do?externalOnly=yes",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 91,
+      "total": 87,
       "relevant": 11
     },
     {
@@ -1311,7 +1311,7 @@
       "token": "eppr.fa.us2.oraclecloud.com|CX_2",
       "found_by": "cached",
       "status": "ok",
-      "total": 330,
+      "total": 324,
       "relevant": 14
     },
     {
@@ -1333,8 +1333,8 @@
       "token": "msk.wd108.myworkdayjobs.com|msk|MSKCC_Careers_Primary",
       "found_by": "cached",
       "status": "ok",
-      "total": 119,
-      "relevant": 12
+      "total": 120,
+      "relevant": 13
     },
     {
       "org": "Hartford HealthCare",
@@ -1366,8 +1366,8 @@
       "token": "all",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 1836,
-      "relevant": 21
+      "total": 1784,
+      "relevant": 20
     },
     {
       "org": "CUNY (cuny.jobs)",
@@ -1377,8 +1377,8 @@
       "token": "https://cuny.jobs/jobs/feed/rss/",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 371,
-      "relevant": 25
+      "total": 372,
+      "relevant": 26
     },
     {
       "org": "NYN Jobs",
@@ -1651,7 +1651,7 @@
       "tier": 2,
       "platform": null,
       "token": null,
-      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x7abfe6f53740>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
+      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x72bed47eac30>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
       "status": "no supported platform found",
       "total": 0,
       "relevant": 0
@@ -1753,7 +1753,7 @@
       "token": "centralreach",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 18,
+      "total": 17,
       "relevant": 1
     },
     {
@@ -1998,8 +1998,8 @@
     {
       "org": "USAJOBS",
       "status": "ok",
-      "total": 509,
-      "relevant": 117
+      "total": 516,
+      "relevant": 118
     },
     {
       "org": "The Muse",
