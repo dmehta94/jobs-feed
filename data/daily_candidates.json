@@ -1,23 +1,315 @@
 {
- "generated_at": "2026-12-16T16:09:07+00:00",
- "screened_at": "2026-12-16T16:09:15+00:00",
- "window_start": "2026-12-09T16:09:15+00:00",
- "sources_ok": 119,
+ "generated_at": "2026-12-17T02:41:22+00:00",
+ "screened_at": "2026-12-17T02:41:33+00:00",
+ "window_start": "2026-12-10T02:41:33+00:00",
+ "sources_ok": 120,
  "sources_total": 187,
- "candidate_count": 134,
+ "candidate_count": 139,
  "teaching_lead_count": 0,
- "dropped_count": 82,
+ "dropped_count": 79,
  "dropped_by_reason": {
-  "policing, corrections, intelligence, or military employer or role": 28,
-  "5+ years required": 19,
-  "advanced degree required": 18,
+  "5+ years required": 23,
+  "policing, corrections, intelligence, or military employer or role": 23,
+  "advanced degree required": 16,
   "finance or sales title": 9,
   "pay below the $60K floor": 4,
   "DC-area role that is fully on-site": 2,
-  "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken": 1,
-  "charter or private school": 1
+  "charter or private school": 1,
+  "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken": 1
  },
  "candidates": [
+  {
+   "id": "e4f8847883b7",
+   "org": "MDRC",
+   "category": "Research & Policy",
+   "tier": 1,
+   "source": "ukgready",
+   "title": "2026-04: Research Analyst - Data Science",
+   "location": "New York, NY",
+   "url": "https://secure6.saashr.com/ta/6162152.careers?ShowJob=772160192",
+   "first_seen": "2026-12-17",
+   "first_seen_at": "2026-12-17T02:30:07+00:00",
+   "flags": [
+    "pay not listed"
+   ],
+   "requirements_and_duties": "Are you interested in applying data science, artificial intelligence, and modern data practices to improve social policy research and programs? Join MDRC’s mission-driven, multidisciplinary staff and help turn research findings into better public polici...",
+   "description_chars": 256
+  },
+  {
+   "id": "3a7581a3f7e8",
+   "org": "American Institutes for Research",
+   "category": "Research & Policy",
+   "tier": 2,
+   "source": "greenhouse",
+   "title": "Quantitative Researcher, Healthcare Systems, Value, & Policy",
+   "location": "US-Remote | US-VA-Arlington | US-NC-Chapel Hill | US-IL-Chicago | US-CA-Sacramento | US-TX-Austin",
+   "remote": true,
+   "url": "https://job-boards.greenhouse.io/americaninstitutesforresearch/jobs/5513221008",
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "first_seen_at": "2026-12-17T02:30:07+00:00",
+   "department": "R10 - Healthcare Innovations",
+   "salary_min": 87000.0,
+   "salary_max": 110000.0,
+   "salary_text": "based in the United States. Anticipated Annual Salary Range $87,000 — $110,000 USD",
+   "years_required": 4,
+   "flags": [],
+   "requirements_and_duties": "AIR is seeking a Quantitative Researcher to join our Healthcare Innovations team. The Quantitative Researcher will support applied quantitative research, data analytics, and implementation activities related to Medicare and Medicaid programs, innovative healthcare payment models, and healthcare financing. In this role, you will work with multidisciplinary teams to develop analytical methodologies, analyze complex healthcare datasets, and translate program and policy requirements into technical specifications and practical analytical approaches. You will also support the development and validat Responsibilities: The responsibilities for the position include: Conduct quantitative analyses to support research, implementation, and monitoring activities for federal healthcare programs and innovative payment models. Analyze large healthcare datasets, including Medicare and Medicaid claims, enrollment, provider, and prescription drug data. Develop and document analytical methodologies and technical specifications to support healthcare financing, utilization, reimbursement, and payment analyses. Translate policy and program requirements into analytical specifications, data mappings, and calculation logic, working closely with researchers, programmers, and healthcare policy experts. Conduct data quality assessments, validate analytical results, investigate discrepancies, and recommend solutions to data-related issues. Support analyses of healthcare expenditures, payment arrangements, and outcomes, including innovative payment models and outcomes-based agreements. Prepare technical documentation, methodological specifications, reports, presentations, and other materials that communicate analytical approaches and findings to technical and nontechnical audiences. Coordinate assigned analytical activities, including tracking milestones, collaborating with multidisciplinary teams, and ensuring the timely completion of technical deliverables. Contribute to proposal development and other business development activities, including developing analytical approaches and technical content. Qualifications: Education, Knowledge, and Experience Required Master’s degree in economics, statistics, public policy, public health, health services research, or a related quantitative discipline, with at least four years of relevant experience; or a PhD in a related field. Experience conducting applied quantitative research or data analysis, preferably in healthcare, health policy, or healthcare financing. Experience working with large administrative datasets, including healthcare claims, enrollment, provider, prescription drug, or other complex datasets. Experience developing and implementing quantitative analytical methodologies. Experience using statistical or data analysis software such as SAS, Stata, R, Python, or SQL. Experience conducting data validation, quality assurance, and troubleshooting analytical or data-related issues. Experience developing technical documentation, methodological specifications, or analytical reports. Experience collaborating with multidisciplinary teams, including programmers, analysts, researchers, and policy experts. Preferred Experience working with Medicaid data, including Transformed Medicaid Statistical Information System (T-MSIS) Analytic Files (TAF). Familiarity with Medicaid prescription drug policy, drug reimbursement, supplemental rebates, or pharmaceutical payment arrangements. Experience analyzing healthcare utilization, …",
+   "description_chars": 8407
+  },
+  {
+   "id": "f875297ea408",
+   "org": "Anthropic",
+   "category": "AI & Tech",
+   "tier": 2,
+   "source": "greenhouse",
+   "title": "Policy Development, Technical AI Governance",
+   "location": "New York City, NY; San Francisco, CA",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499863008",
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "first_seen_at": "2026-12-17T02:30:07+00:00",
+   "department": "Public Policy",
+   "salary_min": 265000.0,
+   "salary_max": 295000.0,
+   "salary_text": "target and annual base salary for the role. Annual Salary: $265,000 — $295,000 USD Logistics Minim",
+   "flags": [],
+   "requirements_and_duties": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role Anthropic believes AI capabilities are improving rapidly, and that AI safety policy needs to keep pace. Our Policy Development team translates technical insights into workable new policy ideas for governing frontier AI. As a member of the Policy D Annual Salary: $265,000 — $295,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training, and/or experience Required field of study: A field relevant to the role as demonstrated through coursework, training, or professional experience Minimum years of experience: Years of experience required will correlate with the internal job level requirements for the position Location-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.",
+   "description_chars": 7209
+  },
+  {
+   "id": "b2fc2d9a00aa",
+   "org": "Anthropic",
+   "category": "AI & Tech",
+   "tier": 2,
+   "source": "greenhouse",
+   "title": "Product Policy Manager, Customer Engagement",
+   "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509597008",
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "first_seen_at": "2026-12-17T02:30:07+00:00",
+   "department": "Safeguards (Trust & Safety)",
+   "salary_min": 285000.0,
+   "salary_max": 330000.0,
+   "salary_text": "target and annual base salary for the role. Annual Salary: $285,000 — $330,000 USD Logistics Minim",
+   "flags": [],
+   "requirements_and_duties": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role Anthropic's Safeguards organization builds the policies, evaluations, and enforcement systems that define and hold the limits on how Claude can be used. As more customers build on Claude, they have questions about what our policies allow, issues t For sales roles, the range provided is the role’s On Target Earnings (\"OTE\") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role. Annual Salary: $285,000 — $330,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training, and/or experience Required field of study: A field relevant to the role as demonstrated through coursework, training, or professional experience Minimum years of experience: Years of experience required will correlate with the internal job level requirements for the position Location-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.",
+   "description_chars": 9568
+  },
+  {
+   "id": "3b0405c9a732",
+   "org": "Anthropic",
+   "category": "AI & Tech",
+   "tier": 2,
+   "source": "greenhouse",
+   "title": "Research Scientist, Life Sciences (Infectious Disease)",
+   "location": "San Francisco, CA | New York City, NY",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5512426008",
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "first_seen_at": "2026-12-17T02:30:07+00:00",
+   "department": "AI Research & Engineering",
+   "salary_min": 300000.0,
+   "salary_max": 320000.0,
+   "salary_text": "target and annual base salary for the role. Annual Salary: $300,000 — $320,000 USD Logistics Minim",
+   "flags": [],
+   "requirements_and_duties": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role We're seeking an exceptional Research Scientist to join our Life Science team at Anthropic. Our team is organized around the north star goal of accelerating progress in the life sciences, from early discovery through translation, by an order of ma Annual Salary: $300,000 — $320,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training, and/or experience Required field of study: A field relevant to the role as demonstrated through coursework, training, or professional experience Minimum years of experience: Years of experience required will correlate with the internal job level requirements for the position Location-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.",
+   "description_chars": 8365
+  },
+  {
+   "id": "619abc99307b",
+   "org": "ICF",
+   "category": "Research & Policy",
+   "tier": 2,
+   "source": "workday",
+   "title": "Public Health Data Analyst",
+   "location": "Nationwide Remote Office (US99)",
+   "remote": true,
+   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Nationwide-Remote-Office-US99/Public-Health-Data-Analyst_R2604124",
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-17",
+   "first_seen_at": "2026-12-17T02:30:07+00:00",
+   "salary_min": 61232.0,
+   "salary_max": 104094.0,
+   "salary_text": "y range for this position based on full-time employment is: $61,232.00 - $104,094.00 Nationwide Remote O",
+   "years_required": 2,
+   "flags": [],
+   "requirements_and_duties": "We are seeking a Public Health Data Analyst to support data analysis, data quality, visualization, and epidemiologic activities for public health surveillance programs. This position combines hands-on quantitative analysis with an understanding of epidemiology, surveillance systems, and public health data. The ideal candidate will bring a strong foundation in either public health surveillance, including syndromic surveillance and ESSENCE, or analytical programming and data analysis using R or comparable tools. This role offers the opportunity to apply those skills to meaningful public health s Basic Qualifications Bachelor's degree in Public Health, Epidemiology, Biostatistics, Data Science, Informatics, Statistics, or a related quantitative field and 2-4 years of relevant professional experience in public health, epidemiology, healthcare data analysis, surveillance, or a related analytical field. 3+ years experience with either public health or syndromic surveillance, including ESSENCE or comparable surveillance systems; or 3+ years experience with analytical programming and data analysis using R, or comparable tools. Must be able to obtain and maintain a Public Trust clearance. Master's degree in Epidemiology, Public Health, Biostatistics, Data Science, Informatics, Statistics, or a related quantitative field. Pay Range There are multiple factors that are considered in determining final pay for a position, including, but not limited to, relevant work experience, skills, certifications and competencies that align to the specified role, geographic location, education and certifications as well as contract provisions regarding labor categories that are specific to the position. The pay range for this position based on full-time employment is: $61,232.00 - $104,094.00 Nationwide Remote Office (US99)",
+   "description_chars": 6930
+  },
+  {
+   "id": "67026e7e7640",
+   "org": "NYS Information Technology Services, Office of",
+   "category": "NYS Government",
+   "tier": 2,
+   "source": "statejobsny",
+   "title": "Technology Analyst 2 (Product Management) - 17715",
+   "location": "Manhattan, NY",
+   "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=230881",
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "first_seen_at": "2026-12-17T02:30:07+00:00",
+   "department": "Information Technology Services, Office of",
+   "salary_min": 100671.0,
+   "salary_max": 126875.0,
+   "salary_text": "Professional, Scientific, and Technical (PEF) Salary Range $100,671 - $126,875 Annually Employment",
+   "years_required": 3,
+   "post_until": "2026-12-31",
+   "flags": [],
+   "requirements_and_duties": "Engineering, Sciences Salary Grade 25 Bargaining Unit PS&T - Professional, Scientific, and Technical (PEF) Salary Range $100,671 - $126,875 Annually Employment Type Full-Time Appointment Type Contingent Permanent Internship No Jurisdictional Class Competitive Class Travel Percentage 0% Schedule Workweek Mon-Fri Hours Per Week 37.5 Workday From 8 AM To 5 PM Flextime allowed? No Telecommuting allowed? Yes Location County New York Street Address 44 Holland Avenue City Albany State NY Zip Code 12208 Job Specifics Duties Description The New York State Office of Information Technology Services (ITS) provides operational support 24 hours a day, 7 days a week, 365 days of the year, supporting more than 4,900 applications for 53 New York State Agencies. Duties will include, but are not limited to, the following: • Develop, manage, and optimize secure and efficient customer IT products and services to meet client agency business needs. • Gather requests for quotes under state contracts or other IT vendors as needed. • Assist with the development of LOI’s, B1184 requests, and Procurement Request Forms on behalf of the ITS/OMH/OASAS dedicated model. • Review business processes and customer interactions and suggest suitable ITS product and service solutions. • Provide support for the development of Statements of Work as needed. • Assist with Statewide Financial System (SFS) reviews as needed. • Collaborate with business managers and IT professionals to leverage existing IT products and services to help client agencies enhance their interactions with customers. • Perform vendor management including participating in vendor meetings pertaining to current and prospective procurements. • Assist with contract amendments and extensions as required. • Interface with ITS Vendor Services Management, Budget and Accounts Payable on procurements as needed. • Complete P-Card Purchases as requested and reconcile charges monthly through SFS. • Lead and facilitate team meetings, provide recommendations, identify risks, and facilitate reviews. • Responsible for escalations for priority requests • Must be able to work in a fast-paced environment and multi-task high priority projects and assignments • Perform a full range of supervisory duties, including developing training plans and performance evaluations • Meets with customer stakeholders (including executives) to coordinate priorities, provide status updates, and align product delivery Minimum Qualifications Six (6) years of information technology experience, two (2) years of which must be within the discipline of product management. Associate’s degree with 15 semester credit hours in computer science or a related field substitutes for one year of general information technology experience. Candidates in a bachelor’s degree program with at least 15 semester credit hours in computer science or a related field can substitute for one year of general information technology experience. Bachelor’s degree in any field including or supplemented by fifteen (15) semester credit hours in computer science or a related field substitutes for three years substitutes for three (3) years of general information technology experience. Bachelor’s degree in any field substitutes for two (2) years of general information technology experience. Master’s degree or higher in computer science or related field substitutes for one year of general information technology experience. 3+ years of experience with Microsoft Dynamics Power Platform …",
+   "description_chars": 7176
+  },
+  {
+   "id": "eebc965f8d83",
+   "org": "Northwell Health",
+   "category": "Health",
+   "tier": 2,
+   "source": "oracle",
+   "title": "Compensation Analyst",
+   "location": "Lake Success, Nassau, United States",
+   "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/206523",
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "first_seen_at": "2026-12-17T02:30:07+00:00",
+   "years_required": 1,
+   "flags": [
+    "pay not listed"
+   ],
+   "requirements_and_duties": "Job Description Analyzes, verifies, tracks and reports on compensation programs including job evaluation and analysis for assigned functional areas. Job Responsibility Analyzes, verifies, tracks and reports on compensation programs. Evaluates jobs by reviewing job descriptions, analyzing best practice and benchmark data both internally and externally to ensure the health system's job design is commensurate with market and internally equitable. Coordinates with department heads in developing and modifying job descriptions in accordance with requirements. Continually reviews the health system's comparative position relative to market data and determines appropriate salary grades and attributes of jobs. Completes timely and accurate salary surveys and analyzes results, as necessary. Job Qualification Bachelor's Degree required, or equivalent combination of education and related experience. 1-3 years of relevant experience, required. *Additional Salary Detail The salary range and/or hourly rate listed is a good faith determination of potential base compensation that may be offered to a successful applicant for this position at the time of this job advertisement and may be modified in the future. When determining a team member's base salary and/or rate, several factors may be considered as applicable (e.g., location, specialty, service line, years of relevant experience, education, credentials, negotiated contracts, budget and internal equity).",
+   "description_chars": 2317
+  },
+  {
+   "id": "b152c4c2bd49",
+   "org": "Northwell Health",
+   "category": "Health",
+   "tier": 2,
+   "source": "oracle",
+   "title": "Staffing Analyst",
+   "location": "Manhasset, Nassau, United States",
+   "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/206561",
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "first_seen_at": "2026-12-17T02:30:07+00:00",
+   "years_required": 1,
+   "flags": [
+    "pay not listed"
+   ],
+   "requirements_and_duties": "Job Description Analyzes, verifies, tracks and reports on employee schedules to ensure that the facility is appropriately staffed to meet patient care needs. Works under supervision, to conduct payroll functions in the software and prepares relevant reports to identify cost saving opportunities. Job Responsibility Analyzes, verifies, tracks and reports employee schedules for accuracy; prepares software-based time utilization reports and reviews with team leaders to identify trends in staff scheduling and cost saving opportunities. Develops schedules for nurses, aides, therapists, or other pati Reviews overtime and signs off on payroll with management prior to submission deadline to Corporate Payroll. Partners with team leaders to ensure accuracy of position control and licenses/certifications. Job Qualification Bachelor's Degree required, or equivalent combination of education and related experience. 1-3 years of relevant experience, required.",
+   "description_chars": 2512
+  },
+  {
+   "id": "f2cc0fee16dc",
+   "org": "Public Consulting Group",
+   "category": "Research & Policy",
+   "tier": 2,
+   "source": "workday",
+   "title": "Project Specialist - Medicaid Cost Reporting",
+   "location": "United States (Remote)",
+   "remote": true,
+   "url": "https://pcg.wd1.myworkdayjobs.com/PCG_External_Careers/job/United-States-Remote/Project-Specialist---Medicaid-Cost-Reporting_JR102336",
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-17",
+   "first_seen_at": "2026-12-17T02:30:07+00:00",
+   "salary_min": 66800.0,
+   "salary_max": 76800.0,
+   "salary_text": "efits, 401k, PTO, parental leave, bereavement leave. Range: $66,800 - $76,800 PCG does not sponso",
+   "flags": [
+    "pay tops out below $80K: bridge track only"
+   ],
+   "requirements_and_duties": "Public Consulting Group LLC (PCG) is a leading public sector solutions implementation and operations improvement firm that partners with health, education, and human services agencies to improve lives. Founded in 1986, PCG employs approximately 2,000 professionals throughout the U.S.—all committed to delivering solutions that change lives for the better. The firm is a member of a family of companies with experience in all 50 states, and clients in three Canadian provinces and Europe. PCG offers clients a multidisciplinary approach to meet challenges, pursue opportunities, and serve constituent Compensation: Compensation for roles at Public Consulting Group varies depending on a wide array of factors including, but not limited to, the specific office location, role, skill set, and level of experience. As required by applicable law, PCG provides a reasonable range of compensation for this role. In addition, PCG provides a range of benefits for this role, including medical and dental care benefits, 401k, PTO, parental leave, bereavement leave. Range: $66,800 - $76,800 PCG does not sponsor newly hired foreign national workers for work authorization, including H-1B sponsorship.",
+   "description_chars": 5971
+  },
+  {
+   "id": "9ed63471bf7f",
+   "org": "Ensemble Health Partners",
+   "category": "Discovered",
+   "tier": 3,
+   "source": "edtech.com",
+   "title": "Instructional Designer",
+   "location": "Remote",
+   "remote": true,
+   "url": "https://www.edtech.com/jobs/instructional-designer-70688",
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "first_seen_at": "2026-12-17T02:30:07+00:00",
+   "employment_type": "FULL_TIME",
+   "salary_min": 62500,
+   "salary_max": 87500,
+   "salary_text": "$62,500–$87,500",
+   "years_required": 2,
+   "flags": [],
+   "requirements_and_duties": "Instructional Designer Remote - Nationwide Full time Thank you for considering a career at Ensemble! Ensemble is a leading provider of technology-enabled revenue cycle management solutions for health systems, including hospitals and affiliated physician groups. They offer end-to-end revenue cycle solutions as well as a comprehensive suite of point solutions to clients across the country. Ensemble keeps communities healthy by keeping hospitals healthy. We recognize that healthcare requires a human touch, and we believe that every touch should be meaningful. This is why our people are the most i Total Base Pay Range: $62,500.00-$87,500.00 The Opportunity: The Instructional Designer creates practical, engaging learning experiences that help Ensemble associates build skills and improve performance. What you’ll do Design useful learning: Create e-learning, facilitator materials, job aids, microlearning, videos and interactive performance support. Own recurring required training: Support frequent annual compliance and cybersecurity requests with accuracy, consistency and timely delivery. Manage work from start to finish: Balance multiple projects, shifting priorities and firm deadlines while maintaining quality and documentation. Two to four years of relevant experience, including independently developing learning solutions. Helpful, but not required Bachelor’s degree in a relevant field. Each associate will earn a professional certification relevant to their field and can obtain tuition reimbursement. Compensation decisions consider many job-related factors, including but not limited to geographic location; knowledge; skills; relevant experience; education; licensure; internal equity; time in position.",
+   "description_chars": 8154
+  },
+  {
+   "id": "457cd686c102",
+   "org": "Greystar",
+   "category": "Discovered",
+   "tier": 3,
+   "source": "edtech.com",
+   "title": "Curriculum Designer",
+   "location": "Remote",
+   "remote": true,
+   "url": "https://www.edtech.com/jobs/curriculum-designer-98968",
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "first_seen_at": "2026-12-17T02:30:07+00:00",
+   "employment_type": "FULL_TIME",
+   "salary_min": 73000,
+   "salary_max": 88000,
+   "salary_text": "$73,000–$88,000",
+   "years_required": 2,
+   "flags": [],
+   "requirements_and_duties": "Curriculum Designer Full time Remote United States ABOUT GREYSTAR Greystar is a leading, fully integrated global real estate platform offering expertise in property management, investment management, development, and construction services in institutional-quality rental housing. Headquartered in Charleston, South Carolina, Greystar manages and operates over $350 billion of real estate in more than 260 markets globally with offices throughout North America, Europe, South America, and the Asia-Pacific region. Greystar is the largest operator of apartments in the United States, managing over one JOB DESCRIPTION KEY RESPONSIBILITIES: Build the ILT Suite Design and develop ILT and VILT presentations from scripts or content outlines, determining the instructional design and visual treatment that best supports the learning objectives. Design Facilitator Guides with clear talking points, timing, activity instructions, discussion questions, anticipated learner responses, and transitions. Design participant workbooks and playbooks, creating reflection opportunities, scenario-based activities, and reference materials aligned with learning objectives. Analyze SME content, scripts, and legacy presentations and synthesize them into complete, organized, production-ready instructional materials. Quality Assurance and Maintenance Evaluate learning materials for content accuracy, formatting, accessibility, and usability before delivery, and recommend improvements. Coordinate version control and alignment across presentations, Facilitator Guides, and participant resources as content changes. Evaluate stakeholder feedback and design updates and determine how to incorporate them while preserving instructional accuracy. Partner with the Manager of Core Curriculum Development to recommend course structure refinements and to identify and resolve content gaps before production. BASIC KNOWLEDGE & QUALIFICATIONS: 2+ years of experience in instructor-led training development, instructional design, or a related learning development role. Working knowledge of adult learning principles and instructional design practices. Experience designing and developing ILT presentations, Facilitator Guides, and participant materials. Ability to evaluate and align instructional content and learning activities with learning objectives. Strong visual design skills, including layout, alignment, typography, and consistency across learning materials. Ability to analyze and organize varied or incomplete source content into clear, usable instructional materials. Strong written communication, attention to detail, and organizational skills. Ability to provide work samples demonstrating ILT development, instructional organization, and visual design skills. Samples may be redacted to protect confidential information. SPECIALIZED SKILLS: Evaluate existing visual design systems from reference materials, including layouts, fonts, colors, and graphics, and determine how to apply them across new content. Select and adapt approved visual assets to maintain consistency and efficiency across learning materials. Plan and manage multiple instructional documents, ensuring accuracy and alignment throughout development and revisions. Diagnose and resolve underlying formatting, layout, and production issues through ongoing quality review. Design and adapt instructional materials for virtual delivery, including interactive elements such as polls, chat activities, and breakout rooms. Advanced proficiency …",
+   "description_chars": 8974
+  },
+  {
+   "id": "b990ed6cd0e4",
+   "org": "ICF",
+   "category": "Discovered",
+   "tier": 3,
+   "source": "edtech.com",
+   "title": "Instructional Designer - On-call (Future Opportunity)",
+   "location": "Remote (Reston, VA)",
+   "remote": true,
+   "url": "https://www.edtech.com/jobs/instructional-designer-on-call-future-opportunity-48211",
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "first_seen_at": "2026-12-17T02:30:07+00:00",
+   "employment_type": "FULL_TIME",
+   "salary_min": 61232,
+   "salary_max": 104094,
+   "salary_text": "$61,232–$104,094",
+   "years_required": 2,
+   "flags": [],
+   "requirements_and_duties": "Instructional Designer - On-call (Future Opportunity) Location Reston, Virginia, United States of America Category Human Resources Job Id R2604115 Job Type Full time Previous job Next job Description ICF is currently seeking an Instructional Designer. We aren’t generic contractors; we are expert consultants. We work with our clients to determine the ideal solution to their problems. We seek candidates who can help us create dynamic, engaging, and experiential learning content with an emphasis on user-centered design, user experience (UX), and accessibility for all learners. This requires candi Responsibilities: Work as part of an instructional design team under the supervision of a Lead Instructional Designer or Project Manager. Design, develop, and document instructor-led, paper-based, and digital learning curricula and performance support solutions. Participate in the development and review of products for adherence to style and storyboard guidelines, writing standards, course/task flow, and designing for standards such as SCORM conformance and Section 508 compliance. Basic Qualifications: 3+ years of relevant work experience 2+ years of instructional design experience Bachelor’s degree Preferred Skills/Experience: Experience in the full life cycle of the instructional systems design (ISD) process with experience in developing engaging, experiential instructor-led training as well as web-based and blended learning solutions that are Section 508-compliant and SCORM-conformant Ability to develop clear and concise linear and non-linear storyboards for programmers/online developers, including graphics concepts, audio scripts, user interactions, navigation, and other related elements Proficiency with word-processing, spreadsheet, and presentation tools (e.g., Microsoft Word, Excel, and PowerPoint) Superior use of the English language including the ability to read, comprehend, and communicate information and ideas effectively. Knowledge of the field of human-computer interaction and performance-centered design. Ability to apply instructional design principles to gaming and simulation environments. Experience and working knowledge of at least one rapid development tool (e.g., Articulate Storyline, Articulate Rise). Detailed knowledge of Section 508 requirements and the ability to apply them to course design and development. Experience serving Federal clients. Experience working in consulting firm environments. Working at ICF ICF is a global advisory and technology services provider, but we’re not your typical consultants. We combine unmatched expertise with cutting-edge technology to help clients solve their most complex challenges, navigate change, and shape the future. We can only solve the world's toughest challenges by building a workplace that allows everyone to thrive. We are an equal opportunity employer. Together, our employees are empowered to share their expertise and collaborate with others to achieve personal and professional goals. For more information, please read our EEO policy. We will consider for employment qualified applicants with arrest and conviction records. Work Authorization and Sponsorship All candidates must be authorized to work in the United States. This position is not eligible for new H-1B visa sponsorship by ICF. Candidates who currently hold valid work authorization may be considered for a change of employer petition, subject to company policy and applicable immigration requirements. Reasonable …",
+   "description_chars": 6610
+  },
+  {
+   "id": "fa49d990b49f",
+   "org": "Office of Management and Budget",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Statistician (Detail)",
+   "location": "Washington, District of Columbia",
+   "url": "https://www.usajobs.gov:443/job/896960900",
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "first_seen_at": "2026-12-17T02:30:07+00:00",
+   "employment_type": "",
+   "department": "Executive Office of the President",
+   "salary_min": 121785.0,
+   "salary_max": 197200.0,
+   "salary_text": "$121785–$197200 Per Year",
+   "years_required": 1,
+   "flags": [
+    "DC area: check in-office days"
+   ],
+   "requirements_and_duties": "This detail position is located in the Office of Management and Budget, Office of Information and Regulatory Affairs, within the Statistical and Science Policy Branch. The incumbent will serve as an Expert, with expertise in economic statistics, survey methods, complex quantitative analysis methods, super intelligence, or related fields. To apply for this position, you must submit the documentation specified in the Required Documents section to MBX.OMB.Recruitment@OMB.eop.gov. Qualifications: GRADE REQUIREMENT: This is NOT a promotion. Applicant MUST currently be at the grade level advertised. SPECIALIZED EXPERIENCE: Applicants must have a minimum of one year of specialized experience at a level of difficulty and responsibility comparable to the next lower grade or comparable pay band in the Federal service or equivalent experience in the private sector. For the GS-13: Must currently hold a GS-13 grade level or comparable pay band in the Federal service or equivalent experience related to the duties listed in this announcement. For the GS-14: Must currently hold a GS-14 grade level or comparable pay band in the Federal service or equivalent experience related to the duties listed in this announcement. For the GS-15: Must currently hold a GS-15 grade level or comparable pay band in the Federal service or equivalent experience related to the duties listed in this announcement.",
+   "description_chars": 1397
+  },
   {
    "id": "aab6cc822382",
    "org": "Code.org",
@@ -1294,7 +1586,7 @@
    "title": "Research Administrator Professionals",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Administrator-Professionals_105197",
-   "posted": "2026-12-15",
+   "posted": "2026-12-16",
    "first_seen": "2026-12-15",
    "first_seen_at": "2026-12-15T16:02:45+00:00",
    "salary_min": 90000.0,
@@ -1420,7 +1712,7 @@
    "title": "Junior International Labor Analyst (Hybrid, DC Area)",
    "location": "Reston, VA",
    "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Junior-International-Labor-Analyst--Hybrid--DC-Area-_R2604039",
-   "posted": "2026-12-14",
+   "posted": "2026-12-15",
    "first_seen": "2026-12-14",
    "first_seen_at": "2026-12-14T22:41:23+00:00",
    "salary_min": 67355.0,
@@ -1441,7 +1733,7 @@
    "location": "Reston, VA",
    "remote": true,
    "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Salesforce-Business-Analyst_R2604096",
-   "posted": "2026-12-11",
+   "posted": "2026-12-12",
    "first_seen": "2026-12-14",
    "first_seen_at": "2026-12-14T22:41:23+00:00",
    "salary_min": 67355.0,
@@ -2065,7 +2357,7 @@
    "title": "Research Technician, Mouse Genetics Core",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Technician--Mouse-Genetics-Core_103637",
-   "posted": "2026-12-11",
+   "posted": "2026-12-12",
    "first_seen": "2026-12-11",
    "first_seen_at": "2026-12-11T21:59:45+00:00",
    "flags": [
@@ -2552,7 +2844,7 @@
    "location": "Reston, VA",
    "remote": true,
    "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/AI-Delivery-Lead---Scrum-Master---Business-Analyst--Remote_R2603905-1",
-   "posted": "2026-11-30",
+   "posted": "2026-12-01",
    "first_seen": "2026-12-10",
    "first_seen_at": "2026-12-10T20:54:02+00:00",
    "salary_min": 81499.0,
@@ -2572,7 +2864,7 @@
    "title": "Project Analyst, SETA 1 (Future Opportunity)",
    "location": "Alexandria, VA",
    "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Alexandria-VA/Manager--Research-and-Development--SETA-1-_R2600587",
-   "posted": "2026-12-08",
+   "posted": "2026-12-09",
    "first_seen": "2026-12-10",
    "first_seen_at": "2026-12-10T20:54:02+00:00",
    "salary_min": 61232.0,
@@ -2592,7 +2884,7 @@
    "location": "Reston, VA",
    "remote": true,
    "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Salesforce-Business-Analyst--Housing-and-Community-Development--REMOTE-ROLE-_R2603985-1",
-   "posted": "2026-12-11",
+   "posted": "2026-12-12",
    "first_seen": "2026-12-10",
    "first_seen_at": "2026-12-10T20:54:02+00:00",
    "salary_min": 74090.0,
@@ -2613,7 +2905,7 @@
    "location": "Reston, VA",
    "remote": true,
    "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Senior-Data-Engineer---Remote--USA-_R2604053",
-   "posted": "2026-12-09",
+   "posted": "2026-12-10",
    "first_seen": "2026-12-10",
    "first_seen_at": "2026-12-10T20:54:02+00:00",
    "salary_min": 98614.0,
@@ -2767,30 +3059,6 @@
    "description_chars": 3770
   },
   {
-   "id": "69e003711b3d",
-   "org": "DHS Headquarters",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Supervisory Policy Analyst",
-   "location": "Washington, District of Columbia",
-   "url": "https://www.usajobs.gov:443/job/895919700",
-   "posted": "2026-12-10",
-   "first_seen": "2026-12-10",
-   "first_seen_at": "2026-12-10T10:27:52+00:00",
-   "employment_type": "",
-   "department": "Department of Homeland Security",
-   "salary_min": 169279.0,
-   "salary_max": 197200.0,
-   "salary_text": "$169279–$197200 Per Year",
-   "years_required": 1,
-   "flags": [
-    "DC area: check in-office days"
-   ],
-   "requirements_and_duties": "This position is located in the Department of Homeland Security (DHS), Office of Strategy, Policy, and Plans (PLCY), Counterterrorism & Homeland Threats (CTHT). The primary purpose of this position is to serve as a Supervisory Policy Analyst directing policy development related to DHS's use of biometrics and other identity verifcation and management techniques and technologies. Qualifications: Specialized Experience: To qualify for the GS-15, you must possess one year of specialized experience equivalent to the GS-14 level in the Federal service, or comparable experience not gained through federal service. For this position, specialized experience is defined as: Serving in a leadership role for a team or organization responsible for terrorism watchlisting, screening and vetting procedures and/or biometrics, identity management or credentialing programs. Working with federal departments and agencies providing expertise on screening and vetting programs, including biometrics programs, and serve as the primary liaison for interagency screening and vetting efforts. Developing policies, goals, and objectives of biometrics, identity management and/or credentialing programs, and criteria for evaluating the effectiveness of the programs. Substitution of education in lieu of specialized experience may not be used for this grade level. All qualifications and eligibility requirements must be met by the closing date of the announcement. Note: Current or former Federal employees MUST submit a copy of their SF-50 Form which shows competitive service appointment (\"position occupied\" block 34 on the SF-50 should show a \"1\"), tenure group (block 24 should show a 1 or 2), grade, and salary. If you are applying for a higher grade, please provide the SF-50 Form which shows the length of time you have been in your current/highest grade (examples of appropriate SF-50s include promotions, With-in Grade/Range Increases, and SF-50s dated a year apart within the same grade/job). If you are currently, or have been within the last 5 years, a political Schedule A, Schedule C, Non-career SES or Presidential Appointee employee in the Executive Branch, you must disclose this information to the Human Resources Office.",
-   "description_chars": 3551
-  },
-  {
    "id": "25d440037f60",
    "org": "Ellucian",
    "category": "Discovered",
@@ -2810,27 +3078,6 @@
    ],
    "requirements_and_duties": "About Ellucian Ellucian powers innovation for higher education, partnering with approximately 3,000 customers across 50 countries, serving more than 21 million students. Ellucian's AI-powered platform, trained on the richest dataset available in higher education, drives efficiency, personalized experiences, and strengthened engagement for all students, faculty and staff. Fueled by decades of experience with a singular focus on the unique needs of learning institutions, the Ellucian platform features best-in-class SaaS capabilities and delivers insights needed now and into the future. These sol",
    "description_chars": 5558
-  },
-  {
-   "id": "1660464ca3e5",
-   "org": "Southern New Hampshire University",
-   "category": "Discovered",
-   "tier": 3,
-   "source": "edtech.com",
-   "title": "Client Services Analyst",
-   "location": "Remote",
-   "remote": true,
-   "url": "https://www.edtech.com/jobs/client-services-analyst-45066",
-   "posted": "2026-12-10",
-   "first_seen": "2026-12-10",
-   "first_seen_at": "2026-12-10T10:27:52+00:00",
-   "employment_type": "FULL_TIME",
-   "years_required": 3,
-   "flags": [
-    "pay not listed"
-   ],
-   "requirements_and_duties": "Southern New Hampshire University is a team of innovators. World changers. Individuals who believe in progress with purpose. Since 1932, our people-centered strategy has defined us — and helped us grow a team that now serves over 180,000 learners worldwide. Our mission to transform lives is made possible by talented people who bring diverse industry experience, backgrounds and skills to the university. And today, we're ready to expand our reach. All we need is you. Make an impact — from near or far At SNHU, you'll have the option to work remotely in the following states: Alabama, Arizona, Arka What we're looking for: 3+ years of relevant Information Technology experience. Bachelor's degree in Computer Science, Information Systems, or related field or experience in lieu of degree is acceptable Experience with IT Service Desk organization and operational processes. Compensation The hourly pay range for this position is $23.93 - $38.27. We expect this position to be hired in the following target hiring range $26.43 - $35.76. As a full-time employee at SNHU, you'll get: High-quality, low-deductible medical insurance Low to no-cost dental and vision plans 5 weeks of paid time off (plus almost a dozen paid holidays) Employer-funded retirement Free tuition program Parental leave Mental health and wellbeing resources",
-   "description_chars": 6385
   },
   {
    "id": "4f42221c3835",
@@ -2916,6 +3163,28 @@
    "description_chars": 8711
   },
   {
+   "id": "5276a918ba74",
+   "org": "Newsela",
+   "category": "Education",
+   "tier": 2,
+   "source": "greenhouse",
+   "title": "Senior FP&A Analyst, GTM (Remote, US)",
+   "location": "Remote - US",
+   "remote": true,
+   "url": "https://job-boards.greenhouse.io/newsela/jobs/8463782",
+   "posted": "2026-12-09",
+   "first_seen": "2026-12-10",
+   "first_seen_at": "2026-12-10T02:43:30+00:00",
+   "department": "FP&A",
+   "salary_min": 82600.0,
+   "salary_max": 105000.0,
+   "salary_text": "centive stock options and benefits. Base Compensation Range $82,600 — $105,000 USD",
+   "years_required": 4,
+   "flags": [],
+   "requirements_and_duties": "What You'll Do: Own budgeting, forecasting and variance analysis for Sales, Marketing and services expenses (Customer Success, Professional Development, Support, Onboarding and Operations), including headcount, the commission model and accruals, and run the expense reviews with budget owners yourself. Build and maintain the unit cost and gross margin model for our Core curriculum business, track vendor costs against budget, and support pricing and inventory decisions. Partner with leaders on our eCommerce business, with a focus on new bookings, expansion and gross revenue retention (GRR): forecast each, explain what drives it, and flag risks early. Help prepare the board deck, contributing forecast, expense, ecommerce and printing margin content and the commentary behind the numbers. Support business reviews with analysis, KPI reporting and dashboards where needed. What You'll Be Doing: Own budgeting, forecasting, and variance analysis for Sales, Marketing and services expenses (Customer Success, Professional Development, Support, Onboarding and Operations), including headcount, the commission model and accruals, and run the expense reviews with budget owners yourself. Build and maintain the unit cost and gross margin model for our Core curriculum business, track vendor costs against budget, and support pricing and inventory decisions. Partner with leaders on our eCommerce business, with a focus on new bookings, expansion and gross revenue retention (GRR): forecast each, explain what drives it, and flag risks early. Help prepare the board deck, contributing forecast, expense, ecommerce and printing margin content and the commentary behind the numbers. Support business reviews with analysis, KPI reporting, and dashboards where needed. About You: You have 4-7 years of FP&A experience, including owning expense budgets and forecasts end to end and running the reviews with budget owners yourself, preferably supporting Sales organizations in a B2B SaaS or subscription environment. Experience with unit costing is a plus. You have built forecasts, bookings and revenue bridges, and retention (GRR) analysis, and you understand budgeting, close and accruals You have managed a Sales or go-to-market P&L, and you have experience with capacity or headcount modeling You have built cost or margin models, ideally for physical products, fulfillment or print (education publishing experience is a plus) You have advanced Excel skills and technical depth with Adaptive, Tableau and Salesforce; SQL is a plus. You are curious about AI and/or have used tools like Claude and Gemini to speed up analysis, commentary and everyday workflows. You are analytical by nature and approach analysis with curiosity: you connect the dots, question assumptions, and flag risks and opportunities before they surface You are detail-oriented, a strong communicator, and able to explain finance to non-finance partners All offers of employment are contingent upon the successful completion of a background check as part of our pre-employment process. Work From Home: We are a fully remote company. We provide a monthly tech stipend to support your WFH needs! #LI-Remote Final compensation will be determined based on the candidate’s individual skills, qualifications, and experience. Base Compensation Range $82,600 — $105,000 USD",
+   "description_chars": 5884
+  },
+  {
    "id": "786982fa9567",
    "org": "The University of Arizona",
    "category": "Higher Ed",
@@ -2953,181 +3222,6 @@
    ],
    "requirements_and_duties": "Be a Part of our Team! Teaching Strategies is an innovative EdTech organization focused on connecting teachers, children, and families. As front runners in the early childhood education market, we build dynamic, top-quality digital products that integrate all of the essential elements of a high-quality solution: curriculum, assessment, professional development, and family engagement. Our team is made up of mission-driven, results-oriented individuals who will thrive in a collaborative, work-hard/play-hard culture. We pride ourselves on the impact we have on the early childhood field through su",
    "description_chars": 1633
-  },
-  {
-   "id": "370e7af55416",
-   "org": "J-PAL North America",
-   "category": "Research & Policy",
-   "tier": 2,
-   "source": "bamboohr",
-   "title": "Product Manager, Weather Data Systems",
-   "location": "",
-   "url": "https://precisiondev.bamboohr.com/careers/213",
-   "first_seen": "2026-12-09",
-   "first_seen_at": "2026-12-09T18:58:36+00:00",
-   "employment_type": "Full-Time",
-   "department": "Data and Technology",
-   "flags": [
-    "pay not listed",
-    "worksite not stated"
-   ],
-   "requirements_and_duties": "Title: Product Manager, Weather Data Systems (Weather Initiative) Location: India (remote). Salary: Salary will be competitive and commensurate with the candidate's skills, experience, and the local labor market in India Position: Responsibilities: Work with forecast science, technology, and dissemination teams to design and oversee a pipeline that converts real-time scientific forecast data into location-specific farmer messages automatically Design the pipeline to be so it is adaptable to different dissemination vendors and channels (voice, SMS, WhatsApp, apps, LLM-powered advisory systems, or combinations), accommodating how each system ingests data. Ensure fast, error-free delivery of time-sensitive forecast information to farmers by minimizing latencies in data transformations or other aspects of the pipeline. Own the technical and process requirements for making the pipeline replicable across geographies, rather than custom-built for a single location or use case Translate scientific forecast outputs and technical system constraints for research and program teams, and vice versa, so each side understands what the other needs Oversee data management, quality checks, and testing of the pipeline as it scales Document the pipeline's architecture, decision logic, and rationale so it can be maintained, audited, and extended by others Coordinate with dissemination teams to ensure automated messages meet the standards developed by the field research team Guide teams on data quality and technical rigor as the pipeline scales to new use cases or geographies Provide guidance to Associate and Manager level staff supporting the pipeline Contribute to funding proposals and reports on the technical build Contribute to PxD's institutional knowledge management on weather data systems What You’ll Bring: Degree in a technical, quantitative, or data-related field (computer science, data science, engineering, statistics, or similar); economics or agricultural economics backgrounds with strong technical skills also considered Experience building or managing a data pipeline, ideally one involving real-time or automated data processing Working knowledge of the tools and languages needed to build and maintain such a pipeline (e.g., Python, SQL, or similar) Ability to work across technical and non-technical teams, translating between forecast science, engineering, and program needs Experience designing systems meant to be replicated or scaled, not just built once Strong documentation habits: the ability to make a technical system legible to people who didn't build it Strong writing and oral communication skills in English About Precision Development (PxD): PxD is a rapidly scaling global nonprofit working with governments across Africa and Asia to close the last-mile gap in smallholder farming. We deliver evidence-based information and tools, from timely farming and weather guidance to climate-resilient inputs, that millions of farmers use to improve their lives. In the last 12 months alone, we reached over 61 million farmers at a cost of just $0.43 per farmer per year, with our flagship program in India delivering a benefit-cost ratio of 12:1–19:1. Operating in Ethiopia, India, Indonesia, Kenya, and Nigeria, the majority of our team is based in our program countries, working directly alongside government partners and farming communities toward our goal of improving the lives of 100 million farmers by 2030. Applications may be reviewed as they are …",
-   "description_chars": 5527
-  },
-  {
-   "id": "3998238f20d9",
-   "org": "Mathematica",
-   "category": "Research & Policy",
-   "tier": 2,
-   "source": "csod",
-   "title": "Global Health Researcher",
-   "location": "",
-   "url": "https://mathematica.csod.com/ux/ats/careersite/4/home/requisition/417?c=mathematica",
-   "posted": "2026-12-09",
-   "first_seen": "2026-12-09",
-   "first_seen_at": "2026-12-09T18:58:36+00:00",
-   "flags": [
-    "pay not listed",
-    "worksite not stated"
-   ],
-   "requirements_and_duties": "About Mathematica Global Mathematica Global applies expertise at the intersection of data, methods, policy, and practice to address complex social challenges and improve well-being around the world. We create and use evidence to help our public and private sector partners improve programs, refine strategies, and advance knowledge. Over the past two decades, we have developed a large portfolio of international development work that spans more than 60 countries across Africa, Asia, Latin America, and Europe. Our work provides actionable learning to guide decision-making and improve outcomes in a We are looking for experience in the following areas: Designing and leading the implementation of monitoring, evaluation, and learning (MEL) systems and rigorous mixed-methods evaluations of global health programs and initiatives in low- and middle-income countries. Designing fit-for-purpose evaluations that maintain methodological rigor while adapting to programmatic, operational, and contextual constraints in real-world settings. Designing quantitative and qualitative data collection strategies and instruments—including population-based surveys, facility assessments, client exit interviews, interview and focus group guides—developing sampling approaches, and overseeing data quality assurance in low- and middle-income country contexts. Applying rigorous quantitative methods to evaluate programs, assess performance, and inform programmatic and strategic decisions, with sensitivity to partner capacities, data availability, and health system constraints. Developing and applying impact models and conducting cost analyses to inform strategic decision-making, resource allocation, and scale-up decisions in global health programs. Using health management information systems (HMIS), administrative health data, survey data (e.g., DHS, MICS), and other large-scale datasets to inform strategy, program improvement, and policy decisions. Synthesizing quantitative and qualitative evidence from multiple sources to inform program and portfolio strategies, investment decisions, and programmatic learning and adaptation. Conducting evidence reviews and synthesizing findings to inform programmatic and strategic decisions. Experience contributing to or leading multidisciplinary research teams, including mentoring junior staff and engaging directly with clients or implementing partners to understand learning needs and translate evidence into actionable guidance. Facilitating meetings and engagements with diverse stakeholders, including government agencies, foundations, international organizations, and consultants. Providing the energy, organization, coordination, and quality control needed to keep projects on time and on budget. Experience leading business development tasks such as technical proposal writing and budgeting. Responsibilities may include: Leading interdisciplinary, multi-location research teams to design and implement mixed-methods evaluations, performance measurement, and other research and learning efforts. Leading quantitative components of international development projects, including evaluation design, analytical framework development, sampling strategies, data collection protocols, data collection oversight, and data quality assurance. Conducting or overseeing rigorous statistical analyses, such as for experimental/quasi-experimental evaluations and predictive modeling efforts. Applying analytic rigor to the interpretation of quantitative and/or …",
-   "description_chars": 8005
-  },
-  {
-   "id": "bac149a4d3a1",
-   "org": "NYS Public Service, Department of",
-   "category": "NYS Government",
-   "tier": 2,
-   "source": "statejobsny",
-   "title": "Senior Advisor for Policy Implementation, NS-M6",
-   "location": "Manhattan, NY",
-   "remote": true,
-   "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=230401",
-   "posted": "2026-12-09",
-   "first_seen": "2026-12-09",
-   "first_seen_at": "2026-12-09T18:58:36+00:00",
-   "department": "Public Service, Department of",
-   "salary_min": 163811.0,
-   "salary_max": 206043.0,
-   "salary_text": "M/C - Managerial/Confidential (Unrepresented) Salary Range $163,811 - $206,043 Annually Employment",
-   "years_required": 2,
-   "post_until": "2026-12-27",
-   "flags": [],
-   "requirements_and_duties": "Yes Telecommuting allowed? Minimum Qualifications Bachelor’s degree and nine years of progressively responsible experience* with engineering, law, program development, or business backgrounds and experience with government or public service. Preferred candidates will possess a master’s degree or higher in a relevant subject area and an understanding of the energy, water, and telecommunications utility industries. *Substitutions: four years of specialized experience or associate’s degree and two years of specialized experience may substitute for bachelor’s degree; master’s degree may substitute for one year of specialized experience; J.D. may substitute for two years of specialized experience; Ph.D. may substitute for three years of specialized experience. Remarks: Salary will be commensurate with experience. If the position is filled in the New York City location, the salary range above would increase by the Downstate Adjustment of $4,150.",
-   "description_chars": 8465
-  },
-  {
-   "id": "ec578403852b",
-   "org": "The University of Arizona",
-   "category": "Higher Ed",
-   "tier": 2,
-   "source": "csod",
-   "title": "IT Business Analyst III (Extended Temporary Employment) (Multiple Positions)",
-   "location": "",
-   "url": "https://arizona.csod.com/ux/ats/careersite/4/home/requisition/27940?c=arizona",
-   "posted": "2026-12-09",
-   "first_seen": "2026-12-09",
-   "first_seen_at": "2026-12-09T18:58:36+00:00",
-   "flags": [
-    "pay not listed",
-    "worksite not stated"
-   ],
-   "requirements_and_duties": "Outstanding U of A benefits include health, dental, and vision insurance plans; life insurance and disability programs; paid vacation, sick leave, and holidays; U of A/ASU/NAU tuition reduction for the employee and qualified family members; retirement plans; access to U of A recreation and cultural activities; and more! The University of Arizona has been recognized for our innovative work-life programs. For more information about working at the University of Arizona and relocations services, please click here Participate in vendor implementations, update installations, and testing of the Emplo",
-   "description_chars": 1962
-  },
-  {
-   "id": "b5afb2b45133",
-   "org": "Citizenship and Immigration Services",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Supervisory Management and Program Analyst",
-   "location": "Multiple Locations",
-   "url": "https://www.usajobs.gov:443/job/895862400",
-   "posted": "2026-12-09",
-   "first_seen": "2026-12-09",
-   "first_seen_at": "2026-12-09T18:58:36+00:00",
-   "employment_type": "",
-   "department": "Department of Homeland Security",
-   "salary_min": 107446.0,
-   "salary_max": 139684.0,
-   "salary_text": "$107446–$139684 Per Year",
-   "years_required": 1,
-   "flags": [],
-   "requirements_and_duties": "Protect your homeland and defend your culture. Join USCIS, America's frontline defense against illegal foreign infiltration and fraud. As a Supervisory Management and Program Analyst, you will will lead projects to improve District Field Office performance and balance and equitably distribute workload among subordinate Field Offices. Qualifications: The qualifications for this position must be met by 11:59 PM (Eastern Time) on 12/21/2026. Current Federal employees must have served 52 weeks at the lower grade or equivalent grade band in the Federal service. The Time-in-Grade requirement must be met by 11:59 PM (Eastern Time) on 12/21/2026. GS-14: You qualify at the GS-14 level if you possess one (1) year of specialized experience, which is equivalent to at least the GS-13 level in the federal government, that equipped you with the skills needed to successfully perform the duties of the position. You must have experience performing the majority of the following duties: Providing technical and/or administrative guidance to a staff engaged in programs administering the data analysis of production and operations functions. Coordinating and directing the accomplishment of difficult and diverse functions or issues. Analyzing and implementing issues related to the establishment of program goals and objectives. Establishing long-range work plans and determining the actions necessary to accomplish these objectives. Please read the following important information to ensure you submit everything we need to consider your application: It is your responsibility to ensure that you submit your responses and appropriate documentation prior to 12/21/2026. You must upload your resume under the \"Resume\" category. Resumes submitted under the \"Other Documents\" category will not be considered. Your most recently submitted resume will be used to determine your qualifications for the position advertised in this announcement. Therefore, your resume must highlight your most relevant, significant experience related to the requirements found in the qualification section of this announcement, as well as any applicable education. Limit your resume to no more than two pages. The USAJOBS database will not allow an applicant to submit an application that includes a resume over two pages. To help ensure your resume remains clear and easy to read, we recommend using margins of at least 0.8 inches and a font size of at least 11 point. Be clear and specific when describing your work history since Human Resources cannot make assumptions regarding your experience. Your application will be rated and ranked based on your responses to the online questions. Please ensure EACH work history includes ALL of the following information: Job Title (include series and grade if Federal Job) Duties (be specific in describing your duties) Employer's name and address Supervisor name and phone number Start and end dates including month, day and year (e.g. June 18 2007 to April 05 2008) Start and end dates for each grade/pay level if you've held a federal position. Full-time or part-time status (include hours worked per week) Salary Determining length of General or Specialized Experience is dependent on the above information and failure to provide the above information may result in a finding of ineligible. Federal Experience: If you are using current or prior federal experience as a basis for qualifying for this position, the grade levels and length of employment (mm/dd/year) at each grade …",
-   "description_chars": 4339
-  },
-  {
-   "id": "ccedfd0c1125",
-   "org": "Office of the Secretary of Transportation",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Transportation Policy Analyst (Open to both U.S. Citizens and Federal Employees)",
-   "location": "Washington, District of Columbia",
-   "url": "https://www.usajobs.gov:443/job/895851900",
-   "posted": "2026-12-09",
-   "first_seen": "2026-12-09",
-   "first_seen_at": "2026-12-09T18:58:36+00:00",
-   "employment_type": "Full Time",
-   "department": "Department of Transportation",
-   "salary_min": 121785.0,
-   "salary_max": 187093.0,
-   "salary_text": "$121785–$187093 Per Year",
-   "years_required": 1,
-   "flags": [
-    "DC area: check in-office days"
-   ],
-   "requirements_and_duties": "The Office of Infrastructure Deployment seek a Transportation Policy Analyst to support the coordination and development of transportation infrastructure policies, priorities, and objectives across all modes of transportation. You will support programs involving grant-related initiatives for transportation and public works projects such as bridges, railroads, navigable waterways, roads, and tolls to strengthen the nation's infrastructure framework for the movement of both people and goods. Qualifications: To meet the minimum qualifications for this position, you must meet the Individual Occupational Requirement (IOR) and the specialized experience requirements. Individual Occupational Requirement (IOR) - Specialized Experience (for positions above GS-5): Experience that demonstrated a knowledge of the transportation function(s) of the position to be filled. In addition to meeting the IOR requirement for this position, to qualify for the Grade 13, you must have at least one year of specialized experience equal or equivalent to the GS-12, it must include: Experience conducting research and quantitative/qualitative analytical studies on transportation infrastructure policies, programs, or grant initiatives (e.g., highways, bridges, transit, rail, aviation, or maritime/waterways); AND Experience reviewing and analyzing legislation, regulations, or policy proposals to assess their programmatic or operational impact on transportation systems; AND Experience preparing written policy reports, briefing materials, or recommendation for senior officials and collaborating with internal or external stakeholders. In addition to meeting the IOR requirement for this position, to qualify for the Grade 14, you must have at least one year of specialized experience equal or equivalent to the GS-13, it must include: Experience leading and coordinating complex, multi-modal analytical studies to formulate, evaluate, or redirect major national transportation infrastructure policies, programs, or grant initiatives; AND Experience interpreting and advising executive leadership on the impact of complex or controversial legislative and regulatory proposals across multiple transportation modes or government jurisdictions; AND Experience representing an organization in negotiations or high-level policy discussions with senior agency officials, congressional staff, or external stakeholders to resolve conflicting viewpoints and secure consensus on policy recommendations. KNOWLEDGE, SKILLS AND ABILITIES (KSAs): Your qualifications will be evaluated on the basis of your level of knowledge, skills, abilities and/or competencies in the following areas: Technical Competence - Uses knowledge that is acquired through formal training or extensive on-the-job experience to perform one's job; works with, understands, and evaluates technical information related to the job; advises others on technical issues. Project Management - Knowledge of the principles, methods, or tools for developing, scheduling, coordinating, and managing projects and resources, including monitoring and inspecting costs, work, and contractor performance. Transportation - Knowledge of principles and methods for moving people or goods by air, rail, sea, or road, including costs and limits. Written/Oral Communication - Expresses information (for example, ideas or facts) to individuals or groups effectively, taking into account the audience and nature of the information (for example, technical, sensitive, …",
-   "description_chars": 4370
-  },
-  {
-   "id": "fd113c981ed2",
-   "org": "U.S. International Trade Commission",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "International Trade Analyst",
-   "location": "Washington, District of Columbia",
-   "url": "https://www.usajobs.gov:443/job/895886200",
-   "posted": "2026-12-09",
-   "first_seen": "2026-12-09",
-   "first_seen_at": "2026-12-09T18:58:36+00:00",
-   "employment_type": "",
-   "department": "Other Agencies and Independent Organizations",
-   "salary_min": 169279.0,
-   "salary_max": 197200.0,
-   "salary_text": "$169279–$197200 Per Year",
-   "years_required": 1,
-   "flags": [
-    "DC area: check in-office days"
-   ],
-   "requirements_and_duties": "The U.S. International Trade Commission is an independent Federal agency that provides the President and Congress with high-quality analysis and technical support on international trade, tariff and competitiveness issues; investigates and makes determinations in proceedings involving imports claimed to injure a domestic industry or violate U.S. intellectual property rights; and maintains the U.S. Harmonized Tariff Schedule. Qualifications: You must meet all the requirements below by the closing date of the announcement and they must be clearly identified in your application, resume, or support BASIC REQUIREMENT To qualify at the GS-15 level, you must have one year of specialized experience comparable in scope and responsibility at, or equivalent to, the GS-14 level obtained in the Federal service or in the private or non-profit sector.",
-   "description_chars": 2748
-  },
-  {
-   "id": "db5ca2246c8a",
-   "org": "U.S. International Trade Commission",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "International Trade Analyst",
-   "location": "Washington, District of Columbia",
-   "url": "https://www.usajobs.gov:443/job/895889200",
-   "posted": "2026-12-09",
-   "first_seen": "2026-12-09",
-   "first_seen_at": "2026-12-09T18:58:36+00:00",
-   "employment_type": "",
-   "department": "Other Agencies and Independent Organizations",
-   "salary_min": 169279.0,
-   "salary_max": 197200.0,
-   "salary_text": "$169279–$197200 Per Year",
-   "years_required": 1,
-   "flags": [
-    "DC area: check in-office days"
-   ],
-   "requirements_and_duties": "The U.S. International Trade Commission is an independent Federal agency that provides the President and Congress with high-quality analysis and technical support on international trade, tariff and competitiveness issues; investigates and makes determinations in proceedings involving imports claimed to injure a domestic industry or violate U.S. intellectual property rights; and maintains the U.S. Harmonized Tariff Schedule. Qualifications: You must meet all the requirements below by the closing date of the announcement and they must be clearly identified in your application, resume, or supporting documents. This includes any general and specialized experience, education, and/or selective placement factors mentioned. These are used to determine if you possess the knowledge, skills, and/or abilities to successfully perform in this position. BASIC REQUIREMENT: To qualify at the GS-15 level, you must have one year of specialized experience comparable in scope and responsibility at, or equivalent to, the GS-14 level obtained in the Federal service or in the private or non-profit sector. Specialized experience would include experience in four or more of the following: (a) providing expertise and advice identifying economic issues related to cross-cutting trade issues affecting the goods and services industries covered by the Office, including but not limited to investment, labor, environment, standards, customs and trade facilitation, international regulatory and tax practices, and/or complex government policies; (b) writing on complex assignments supporting the Office's factfinding investigations related to international competition, trade, and/or investment; (c) representing the agency before other federal agencies, foreign governments, industry representatives, and other stakeholders for the purpose of obtaining information, securing cooperation, or developing and negotiating agreements; (d) experience developing elements of continuing work programs, with particular attention to how policies and issues affect U.S. trade and competitiveness; (e) experience providing leadership and authoritative direction to Commission staff, mentoring those staff gathering, analyzing, interpreting, and publishing on an array of economic data and issues, and reviewing written and statistical products for quality control; and (f) working on the most complex issues arising in international trade flows and investment, solving technical, theoretical, and empirical problems, and using a practical knowledge of microeconomic and macroeconomic theory, industrial organization, statistics, industry and country data, international treaties, and/or domestic laws to identify and analyze impacts on U.S. industries and the U.S. economy.",
-   "description_chars": 2749
   }
  ],
  "teaching_leads": [],
@@ -3138,20 +3232,6 @@
    "reason": "advanced degree required",
    "detail": "PhD",
    "url": "https://nychb.teacherssupportnetwork.com/guest/ShowVacancyDetails.do?vacancyId=27507"
-  },
-  {
-   "org": "NYC Public Schools Central Office",
-   "title": "District Planning Analyst, ODP - 27260",
-   "reason": "advanced degree required",
-   "detail": "PhD",
-   "url": "https://nychb.teacherssupportnetwork.com/guest/ShowVacancyDetails.do?vacancyId=27260"
-  },
-  {
-   "org": "Abt Global",
-   "title": "Business Systems Analyst 4",
-   "reason": "5+ years required",
-   "detail": "7 years",
-   "url": "https://egpy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/JoinAbt/job/107418"
   },
   {
    "org": "Ad Hoc",
@@ -3166,6 +3246,13 @@
    "reason": "5+ years required",
    "detail": "7 years",
    "url": "https://job-boards.greenhouse.io/americaninstitutesforresearch/jobs/5509599008"
+  },
+  {
+   "org": "Anthropic",
+   "title": "Geopolitics Analyst, Policy",
+   "reason": "5+ years required",
+   "detail": "7 years",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5477723008"
   },
   {
    "org": "Anthropic",
@@ -3222,12 +3309,6 @@
    "reason": "5+ years required",
    "detail": "6 years",
    "url": "https://cuny.jobs/35716C070D97406CA2D0715E4291DF6A25"
-  },
-  {
-   "org": "Center for Justice Innovation",
-   "title": "Youth Impact Manager",
-   "reason": "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken",
-   "url": "https://innovatingjustice.applytojob.com/apply/sNdXE5wBNh/Youth-Impact-Manager"
   },
   {
    "org": "Department Of Correction",
@@ -3318,17 +3399,31 @@
   },
   {
    "org": "ICF",
-   "title": "Senior Data Scientist",
+   "title": "Data Scientist - Child Welfare Analytics",
    "reason": "5+ years required",
    "detail": "5 years",
-   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Bethesda-MD/Senior-Data-Scientist_R2603971"
+   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Nationwide-Remote-Office-US99/Data-Scientist---Child-Welfare-Analytics_R2604107"
   },
   {
    "org": "ICF",
-   "title": "Senior SAS Programmer/Data Manager (Remote)",
+   "title": "Project Analyst, SETA 1 (Small Business Focus)",
    "reason": "5+ years required",
    "detail": "5 years",
-   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Senior-SAS-Programmer-Data-Manager--Remote-_R2604015-1"
+   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Arlington-VA/Project-Analyst--SETA-1--Small-Business-Focus-_R2602249"
+  },
+  {
+   "org": "ICF",
+   "title": "Senior CCWIS Systems Analyst",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Nationwide-Remote-Office-US99/Senior-CCWIS-Systems-Analyst_R2604111"
+  },
+  {
+   "org": "ICF",
+   "title": "Senior Databricks Data Engineer",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Nationwide-Remote-Office-US99/Senior-Databricks-Data-Engineer_R2604110"
   },
   {
    "org": "Mathematica",
@@ -3407,13 +3502,6 @@
    "reason": "5+ years required",
    "detail": "5 years",
    "url": "https://job-boards.greenhouse.io/propublica/jobs/4616205006"
-  },
-  {
-   "org": "RTI International",
-   "title": "Agriculture Economics and Policy Analyst",
-   "reason": "advanced degree required",
-   "detail": "Master's",
-   "url": "https://uscareers-rtiinc.icims.com/jobs/14890/login"
   },
   {
    "org": "Reuters",
@@ -3499,12 +3587,6 @@
   },
   {
    "org": "Defense Logistics Agency",
-   "title": "Management Analyst (Audit Sustainment)",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/896819400"
-  },
-  {
-   "org": "Defense Logistics Agency",
    "title": "Strategic Analyst",
    "reason": "policing, corrections, intelligence, or military employer or role",
    "url": "https://www.usajobs.gov:443/job/896317400"
@@ -3527,6 +3609,13 @@
    "title": "RESEARCH PSYCHOLOGIST",
    "reason": "policing, corrections, intelligence, or military employer or role",
    "url": "https://www.usajobs.gov:443/job/892246300"
+  },
+  {
+   "org": "Judicial Branch Headquarters",
+   "title": "Research Associate",
+   "reason": "advanced degree required",
+   "detail": "PhD",
+   "url": "https://www.usajobs.gov:443/job/896963300"
   },
   {
    "org": "Military Treatment Facilities under DHA",
@@ -3559,12 +3648,6 @@
    "title": "OPERATIONS RESEARCH ANALYST",
    "reason": "policing, corrections, intelligence, or military employer or role",
    "url": "https://www.usajobs.gov:443/job/896221200"
-  },
-  {
-   "org": "Non-DOD And Other Support",
-   "title": "PROGRAM ANALYST",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/895450300"
   },
   {
    "org": "Occupational Safety and Health Administration",
@@ -3615,55 +3698,50 @@
    "url": "https://www.edtech.com/jobs/strategy-operations-analyst-23163"
   },
   {
-   "org": "U.S. Coast Guard",
-   "title": "Merchant Mariner Evaluation Specialist (Engine)",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/878327400"
-  },
-  {
-   "org": "U.S. Coast Guard",
-   "title": "Merchant Mariner Evaluation Specialist (Engine)",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/878330400"
-  },
-  {
-   "org": "U.S. Coast Guard",
-   "title": "Senior Merchant Mariner Course Evaluator (Deck)",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/879740500"
-  },
-  {
-   "org": "U.S. Coast Guard",
-   "title": "Senior Merchant Mariner Course Evaluator (Deck)",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/879747100"
-  },
-  {
    "org": "U.S. Secret Service",
    "title": "Supervisory Financial Management Analyst",
    "reason": "finance or sales title",
    "url": "https://www.usajobs.gov:443/job/895997500"
   },
   {
+   "org": "NYC Public Schools Central Office",
+   "title": "District Planning Analyst, ODP - 27260",
+   "reason": "advanced degree required",
+   "detail": "PhD",
+   "url": "https://nychb.teacherssupportnetwork.com/guest/ShowVacancyDetails.do?vacancyId=27260"
+  },
+  {
    "org": "Abt Global",
-   "title": "Client Lead- Medicaid Data Analytics & Operations",
+   "title": "Business Systems Analyst 4",
    "reason": "5+ years required",
-   "detail": "12 years",
-   "url": "https://egpy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/JoinAbt/job/107249"
+   "detail": "7 years",
+   "url": "https://egpy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/JoinAbt/job/107418"
   },
   {
-   "org": "NYS Financial Services, Department of",
-   "title": "Climate Policy Summer Intern",
-   "reason": "advanced degree required",
-   "detail": "Master's",
-   "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=230373"
+   "org": "Center for Justice Innovation",
+   "title": "Youth Impact Manager",
+   "reason": "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken",
+   "url": "https://innovatingjustice.applytojob.com/apply/sNdXE5wBNh/Youth-Impact-Manager"
   },
   {
-   "org": "NYS Financial Services, Department of",
-   "title": "Innovation Policy Summer Intern",
-   "reason": "advanced degree required",
-   "detail": "Master's",
-   "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=230402"
+   "org": "ICF",
+   "title": "Senior Data Scientist",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Bethesda-MD/Senior-Data-Scientist_R2603971"
+  },
+  {
+   "org": "ICF",
+   "title": "Senior SAS Programmer/Data Manager (Remote)",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Senior-SAS-Programmer-Data-Manager--Remote-_R2604015-1"
+  },
+  {
+   "org": "Non-DOD And Other Support",
+   "title": "PROGRAM ANALYST",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/895450300"
   }
  ]
 }
