@@ -3102,7 +3102,7 @@
   "https://cuny.jobs/08007E308EAF451BA5D34DEF0078B68525": {
     "first_seen": "2026-11-26",
     "first_seen_at": "2026-11-26T17:48:06+00:00",
-    "last_seen": "2026-12-04"
+    "last_seen": "2026-12-17"
   },
   "https://cuny.jobs/0C8B8600FEA74801819E1A5EADE2B09625": {
     "first_seen": "2026-12-08",
@@ -7576,7 +7576,7 @@
   "https://www.usajobs.gov:443/job/878327400": {
     "first_seen": "2026-12-15",
     "first_seen_at": "2026-12-15T06:13:31+00:00",
-    "last_seen": "2026-12-16"
+    "last_seen": "2026-12-17"
   },
   "https://www.usajobs.gov:443/job/878330400": {
     "first_seen": "2026-12-15",
@@ -7646,7 +7646,7 @@
   "https://www.usajobs.gov:443/job/886911800": {
     "first_seen": "2026-11-09",
     "first_seen_at": "2026-11-09T00:00:00+00:00",
-    "last_seen": "2026-12-16"
+    "last_seen": "2026-12-17"
   },
   "https://www.usajobs.gov:443/job/887071800": {
     "first_seen": "2026-11-09",
@@ -8623,7 +8623,7 @@
   "https://www.usajobs.gov:443/job/893626500": {
     "first_seen": "2026-11-23",
     "first_seen_at": "2026-11-23T00:00:00+00:00",
-    "last_seen": "2026-11-28"
+    "last_seen": "2026-12-17"
   },
   "https://www.usajobs.gov:443/job/893628400": {
     "first_seen": "2026-11-23",
@@ -9955,7 +9955,7 @@
   "https://www.usajobs.gov:443/job/896819400": {
     "first_seen": "2026-12-16",
     "first_seen_at": "2026-12-16T01:12:52+00:00",
-    "last_seen": "2026-12-16"
+    "last_seen": "2026-12-17"
   },
   "https://www.usajobs.gov:443/job/896835100": {
     "first_seen": "2026-12-16",
@@ -9982,6 +9982,16 @@
     "first_seen_at": "2026-12-16T15:58:56+00:00",
     "last_seen": "2026-12-17"
   },
+  "https://www.usajobs.gov:443/job/896923500": {
+    "first_seen": "2026-12-17",
+    "first_seen_at": "2026-12-17T11:41:54+00:00",
+    "last_seen": "2026-12-17"
+  },
+  "https://www.usajobs.gov:443/job/896960400": {
+    "first_seen": "2026-12-17",
+    "first_seen_at": "2026-12-17T11:41:54+00:00",
+    "last_seen": "2026-12-17"
+  },
   "https://www.usajobs.gov:443/job/896960900": {
     "first_seen": "2026-12-17",
     "first_seen_at": "2026-12-17T02:30:07+00:00",
@@ -9990,6 +10000,16 @@
   "https://www.usajobs.gov:443/job/896963300": {
     "first_seen": "2026-12-17",
     "first_seen_at": "2026-12-17T02:30:07+00:00",
+    "last_seen": "2026-12-17"
+  },
+  "https://www.usajobs.gov:443/job/897009300": {
+    "first_seen": "2026-12-17",
+    "first_seen_at": "2026-12-17T11:41:54+00:00",
+    "last_seen": "2026-12-17"
+  },
+  "https://www.usajobs.gov:443/job/897032500": {
+    "first_seen": "2026-12-17",
+    "first_seen_at": "2026-12-17T11:41:54+00:00",
     "last_seen": "2026-12-17"
   }
 }

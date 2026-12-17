@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T02:41:22+00:00",
+  "generated_at": "2026-12-17T11:50:41+00:00",
   "sources": [
     {
       "org": "Zearn",
@@ -216,9 +216,9 @@
       "tier": 2,
       "platform": "workday",
       "token": "tntp.wd5.myworkdayjobs.com|tntp|TNTP",
-      "found_by": "careers page",
-      "status": "ok",
-      "total": 3,
+      "found_by": "cached",
+      "status": "fetch failed: HTTP 429",
+      "total": 0,
       "relevant": 0
     },
     {
@@ -328,7 +328,7 @@
       "token": "coursera",
       "found_by": "cached",
       "status": "ok",
-      "total": 15,
+      "total": 9,
       "relevant": 0
     },
     {
@@ -416,7 +416,7 @@
       "token": "mathematica|4",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 29,
+      "total": 28,
       "relevant": 18
     },
     {
@@ -448,7 +448,7 @@
       "tier": 2,
       "platform": "workday",
       "token": "urban.wd115.myworkdayjobs.com|urban|Urban-Careers",
-      "found_by": "cached",
+      "found_by": "careers page",
       "status": "fetch failed: HTTP 429",
       "total": 0,
       "relevant": 0
@@ -769,7 +769,7 @@
       "token": "anthropic",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 720,
+      "total": 719,
       "relevant": 86
     },
     {
@@ -1009,10 +1009,11 @@
       "tier": 2,
       "platform": "workday",
       "token": "icf.wd5.myworkdayjobs.com|icf|ICFExternal_Career_Site",
-      "found_by": "linked page https://careers.icf.com/us/en/digital-modernization-jobs",
-      "status": "ok",
-      "total": 298,
-      "relevant": 36
+      "found_by": "cached",
+      "status": "fetch failed: HTTP 429",
+      "total": 0,
+      "relevant": 0,
+      "carried_over": 36
     },
     {
       "org": "Teachers College Columbia",
@@ -1066,7 +1067,7 @@
       "token": "https://nychb.teacherssupportnetwork.com/guest/ShowVacancies.do?externalOnly=yes",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 88,
+      "total": 87,
       "relevant": 11
     },
     {
@@ -1077,7 +1078,7 @@
       "token": "HarvardUniversity",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 358,
+      "total": 361,
       "relevant": 3
     },
     {
@@ -1156,7 +1157,7 @@
       "token": "ecsr.fa.us2.oraclecloud.com|CX_1",
       "found_by": "cached",
       "status": "ok",
-      "total": 129,
+      "total": 130,
       "relevant": 4
     },
     {
@@ -1288,7 +1289,7 @@
       "token": "careers-rtiinc.icims.com",
       "found_by": "cached",
       "status": "ok",
-      "total": 25,
+      "total": 24,
       "relevant": 4
     },
     {
@@ -1310,7 +1311,7 @@
       "token": "eppr.fa.us2.oraclecloud.com|CX_2",
       "found_by": "cached",
       "status": "ok",
-      "total": 328,
+      "total": 324,
       "relevant": 16
     },
     {
@@ -1332,7 +1333,7 @@
       "token": "msk.wd108.myworkdayjobs.com|msk|MSKCC_Careers_Primary",
       "found_by": "cached",
       "status": "ok",
-      "total": 126,
+      "total": 119,
       "relevant": 11
     },
     {
@@ -1365,7 +1366,7 @@
       "token": "all",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 1859,
+      "total": 1796,
       "relevant": 21
     },
     {
@@ -1376,8 +1377,8 @@
       "token": "https://cuny.jobs/jobs/feed/rss/",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 372,
-      "relevant": 26
+      "total": 375,
+      "relevant": 27
     },
     {
       "org": "NYN Jobs",
@@ -1563,7 +1564,7 @@
       "token": "figma",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 154,
+      "total": 155,
       "relevant": 13
     },
     {
@@ -1574,7 +1575,7 @@
       "token": "headway",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 70,
+      "total": 71,
       "relevant": 5
     },
     {
@@ -1650,7 +1651,7 @@
       "tier": 2,
       "platform": null,
       "token": null,
-      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x70d82c83c500>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
+      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x7f590d7363f0>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
       "status": "no supported platform found",
       "total": 0,
       "relevant": 0
@@ -1739,9 +1740,10 @@
       "platform": "workday",
       "token": "pcg.wd1.myworkdayjobs.com|pcg|PCG_External_Careers",
       "found_by": "cached",
-      "status": "ok",
-      "total": 51,
-      "relevant": 9
+      "status": "fetch failed: HTTP 429",
+      "total": 0,
+      "relevant": 0,
+      "carried_over": 9
     },
     {
       "org": "CentralReach",
@@ -1996,8 +1998,8 @@
     {
       "org": "USAJOBS",
       "status": "ok",
-      "total": 516,
-      "relevant": 113
+      "total": 514,
+      "relevant": 116
     },
     {
       "org": "The Muse",

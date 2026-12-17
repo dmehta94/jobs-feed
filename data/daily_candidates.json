@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-17T02:41:22+00:00",
- "screened_at": "2026-12-17T02:41:33+00:00",
- "window_start": "2026-12-10T02:41:33+00:00",
- "sources_ok": 120,
+ "generated_at": "2026-12-17T11:50:41+00:00",
+ "screened_at": "2026-12-17T11:50:48+00:00",
+ "window_start": "2026-12-10T11:50:48+00:00",
+ "sources_ok": 117,
  "sources_total": 187,
- "candidate_count": 139,
+ "candidate_count": 131,
  "teaching_lead_count": 0,
- "dropped_count": 79,
+ "dropped_count": 80,
  "dropped_by_reason": {
-  "5+ years required": 23,
-  "policing, corrections, intelligence, or military employer or role": 23,
+  "policing, corrections, intelligence, or military employer or role": 25,
+  "5+ years required": 22,
   "advanced degree required": 16,
   "finance or sales title": 9,
   "pay below the $60K floor": 4,
@@ -18,6 +18,76 @@
   "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken": 1
  },
  "candidates": [
+  {
+   "id": "22b217f914fd",
+   "org": "Bureau of Indian Education",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Education Program Administrator",
+   "location": "Location Negotiable After Selection",
+   "url": "https://www.usajobs.gov:443/job/896923500",
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-17",
+   "first_seen_at": "2026-12-17T11:41:54+00:00",
+   "employment_type": "",
+   "department": "Department of the Interior",
+   "salary_min": 125776.0,
+   "salary_max": 197200.0,
+   "salary_text": "$125776–$197200 Per Year",
+   "years_required": 1,
+   "flags": [
+    "location outside NYC and DC with no remote statement found; check it"
+   ],
+   "requirements_and_duties": "This position is part of the ADD Tribally Controlled Schools, Bureau of Indian Education (BIE), Department of the Interior (DOI). As a Education Program Administrator you will be responsible serving as the program and education administrator responsible for the instructional leadership, management, administration, oversight and operating efficiency and effectiveness of assigned BIE education programs. Qualifications: Applicants must meet the qualification requirements contained in the OPM Standards. For this position, they are listed below. BASIC REQUIREMENTS: Degree: that was supplemented by professional teaching or staff experience at the elementary or secondary levels that demonstrated thorough knowledge of the operation of educational programs at the elementary or secondary levels, and completion of at least one semester or the equivalent of graduate-level course work in school administration or school management, and/or curriculum development. OR Possession of a permanent license or certificate for school administrator (either elementary or secondary) issued by a State, the District of Columbia, or one of the territories or possessions of the United States. In addition to meeting the Basic Requirement, you must also meet the Minimum Qualifications requirements below. SPECIALIZED EXPERIENCE: Experience that equipped the applicant with the particular knowledge, skills, and abilities to perform successfully the duties of the position, and that is typically in or related to the work of the position to be filled. To be creditable, specialized experience must have been equivalent to at least the next lower grade level in the normal line of progression for the occupation in the organization. GS-14: Applicants must have one (1) year of specialized experience equivalent to at least the GS-13 grade level in the Federal service that includes: Provided instructional leadership, direction, management, administration and oversight in the operation of an education program or school system; developed and executed action plans in consonance with the Corrective Action Plan (CAP), Government Performance and Results Act (GPRA), and other initiatives designed to provide maximum and optimal education services to the students focusing on improved student academic achievement; implement policies, procedures and processes to address violence, drugs, continuity of operations, educational and overall student safety. GS-15: Applicants must have one (1) year of specialized experience equivalent to at least the GS-14 grade level in the Federal service that includes: Provided instructional leadership, direction, management, administration and oversight in the operation of a large education program or school system; developed plans and executed Government Performance and Results Act (GPRA), and other initiatives designed to provide maximum and optimal education services to the Indian students focusing on improved student academic achievement; developed, monitored, and implemented a sanctions and rewards program for schools that failed or succeeded in achieving academic excellence; developed and administered policies on hiring and curriculum management; developed and recommended educational and operating policies; wrote and implemented policies, procedures and processes to address violence, drugs, continuity of operations, and overall student safety. Time-In-Grade Requirements: Merit Promotion (status) candidates must have completed one year (52 weeks) of service …",
+   "description_chars": 3655
+  },
+  {
+   "id": "90293030b45c",
+   "org": "Department of State Headquarters",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Program Analyst  (Data Analyst)",
+   "location": "Washington, District of Columbia",
+   "url": "https://www.usajobs.gov:443/job/897009300",
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-17",
+   "first_seen_at": "2026-12-17T11:41:54+00:00",
+   "employment_type": "",
+   "department": "Department of State",
+   "salary_min": 143913.0,
+   "salary_max": 187093.0,
+   "salary_text": "$143913–$187093 Per Year",
+   "years_required": 1,
+   "flags": [
+    "DC area: check in-office days"
+   ],
+   "requirements_and_duties": "Located in the Program Analysis and Evaluation Division (PAE), Office of Strategy, Resources and Policy (SRP), Bureau of Administration's Directorate of Domestic Operations and Emergency Services (A/DOES) at the U.S. Department of State. SRP provides administrative and program planning services. PAE evaluates space management program utilization for A/DOES offices. The incumbent serves as a senior program analyst and data analytics expert in data-driven solutions. Qualifications: Applicants must meet all the required qualification requirements described below by the closing date of this announcement. NOTE: Applicants must meet time-in-grade and time after competitive appointment requirements, by the closing date of this announcement. Time-In-Grade Requirements: Federal applicants must have served 52 weeks at the next lower grade to satisfy time-in-grade restrictions, per 5CFR 300, Subpart F. Applicants must have 1 year of specialized experience equivalent to the GS-13 level in the Federal service which provided the applicant with the particular knowledge, skills and abilities to perform the duties of the position. Qualifying specialized experience must demonstrate the following: Experience developing, implementing, and maintaining long range strategic plans for real property programs for a federal agency Experience developing, implementing, and managing complex enterprise data initiatives by completing quantitative analysis to measure results There is no substitute of education for specialized experience for the GS-14 position.",
+   "description_chars": 1553
+  },
+  {
+   "id": "7174bee07311",
+   "org": "Internal Revenue Service",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Management & Program Analyst",
+   "location": "IRS Nationwide Locations",
+   "url": "https://www.usajobs.gov:443/job/897032500",
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-17",
+   "first_seen_at": "2026-12-17T11:41:54+00:00",
+   "employment_type": "Tour of Duty: Monday - Friday, Day Shift hours negotiable start time between 6:00am and end time by 6:00pm.",
+   "department": "Department of the Treasury",
+   "salary_min": 125776.0,
+   "salary_max": 197200.0,
+   "salary_text": "$125776–$197200 Per Year",
+   "years_required": 1,
+   "flags": [],
+   "requirements_and_duties": "WHAT IS SMALL BUSINESS/SELF EMPLOYED (SB/SE) DIVISION? One year of experience refers to full-time work; part-timework is considered on a prorated basis. To ensure full credit for your work experience, please indicate dates of employment by month/day/year, and indicate number of hours worked per week, on your resume. You must meet the following requirements by the closing date of this announcement. SPECIALIZED EXPERIENCE GS-14: To qualify for this position, you must have 1 year of specialized experience at a level of difficulty and responsibility equivalent to the GS-13 grade level in the Federal service. AND You must also meet the following requirement(s): TIME AFTER COMPETITIVE APPOINTMENT (TACA): Current civilian employees must have completed at least 90 days of federal civilian sxervice since their latest non-temporary appointment from a competitive referral certificate, known as time after competitive appointment. For this requirement, a competitive appointment is one where you applied to and were appointed from an announcement open to \"All US Citizens\". One year (52 weeks) at the next lower grade level is required to meet the time-in-grade requirements for the grade you are applying for.",
+   "description_chars": 2982
+  },
   {
    "id": "e4f8847883b7",
    "org": "MDRC",
@@ -1586,7 +1656,7 @@
    "title": "Research Administrator Professionals",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Administrator-Professionals_105197",
-   "posted": "2026-12-16",
+   "posted": "2026-12-15",
    "first_seen": "2026-12-15",
    "first_seen_at": "2026-12-15T16:02:45+00:00",
    "salary_min": 90000.0,
@@ -2357,7 +2427,7 @@
    "title": "Research Technician, Mouse Genetics Core",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Technician--Mouse-Genetics-Core_103637",
-   "posted": "2026-12-12",
+   "posted": "2026-12-11",
    "first_seen": "2026-12-11",
    "first_seen_at": "2026-12-11T21:59:45+00:00",
    "flags": [
@@ -2633,29 +2703,6 @@
    "flags": [],
    "requirements_and_duties": "Joining the Secret Service, Office of Field Operations, will allow you to plan, conduct, and coordinate complex analytical assignments and research projects in support of diverse investigations to include financial crimes, cybercrime, and protective intelligence activities. For definitions of terms found in this announcement, please click here. Qualifications: To be considered qualified for this position you must meet the following qualification requirements for the respective grade level in which you are applying. You qualify for the GS-12 level if you possess one year of specialized experience equivalent to the GS-11 level performing duties such as: Researching and analyzing criminal investigative reports. Evaluating information and preparing comprehensive analytical data in support of criminal investigations. Analyzing data from a variety of sources to conduct field and statistical research on potential and past crime targets. You qualify for the GS-13 level if you possess one year of specialized experience equivalent to the GS-12 level performing duties such as: Processing and evaluating analytical assignments and/or researching projects in support of criminal investigations. Analyzing investigative or intelligence information from a variety of sources to conduct research on targets. Identifying statistical and analytical approaches for data retrieval. Time-in-Grade Requirements: Under competitive merit promotion procedures, any individual who is currently holding, or who has held within the previous 52 weeks, a General Schedule position under a non-temporary appointment in the competitive or excepted service, must meet \"time-in-grade\" requirements (have served 52 weeks at the next lower grade of the grade for which you are applying). Time-In-Grade requirements also apply to current competitive service employees applying for a Veterans Employment Opportunities Act of 1998 (VEOA) appointment. The qualification requirements listed above must be met by the closing date of this announcement. If you are currently, or have been within the last 5 years, a political Schedule A, Schedule C, Non-career SES or Presidential Appointee employee in the Executive Branch, you must disclose this information to the Human Resources Office.",
    "description_chars": 3291
-  },
-  {
-   "id": "55e308add7b8",
-   "org": "Veterans Benefits Administration",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Data Scientist",
-   "location": "Washington, District of Columbia",
-   "url": "https://www.usajobs.gov:443/job/896362600",
-   "posted": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "first_seen_at": "2026-12-11T21:59:45+00:00",
-   "employment_type": "",
-   "department": "Department of Veterans Affairs",
-   "salary_min": 143913.0,
-   "salary_max": 187093.0,
-   "salary_text": "$143913–$187093 Per Year",
-   "flags": [
-    "DC area: check in-office days"
-   ],
-   "requirements_and_duties": "This position is the full performance level in the Department of Veterans Affairs (VA), Veterans Benefits Administration (VBA, Loan Guaranty Service (LGY). The incumbent serves as a non-supervisory technical expert in LGY's Business Insight and Data Solutions (BIDS) group ensuring authoritative data is prepared and available to stakeholders in support of data-informed decision making. Qualifications: To qualify for this position, applicants must meet all requirements by the closing date of this announcement:12/16/2026. TIME-IN-GRADE REQUIREMENT: As a current Federal, GS employee you must meet time-in-grade requirements by the closing date of this announcement. For a GS-14 position you must have served 52 weeks at the GS-13 level. If you are a current VBA employee requesting reassignment or change to lower grade via this vacancy announcement, you must currently hold the GS-13 or higher and the promotion potential of your current position must be at least None. The grade may have been in any occupation, but must have been held in the Federal service. An SF-50 that shows your time-in-grade eligibility must be submitted with your application materials. If the most recent SF-50 has an effective date within the past year, it may not clearly demonstrate you possess one-year time-in-grade, as required by the announcement. In this instance, you must provide an additional SF-50 that clearly demonstrates one-year time-in-grade. MINIMUM QUALIFICATION REQUIREMENT: You may qualify based on your experience and/or education as described below: GS-14 Grade Level: Specialized Experience: It is defined as experience that equipped the applicant with the knowledge, skills and abilities (KSA's) and other characteristics to perform successful duties of the position, and typically in or related to the work of the position. Degree: Mathematics, statistics, computer science, data science, or a field directly related to the position. The degree must be in a major field of study (at least at the baccalaureate level) that is appropriate for the position; OR B. Combination of Education and Experience: Courses equivalent to a major field of study (30 semesters) as described above, plus additional education or appropriate experience. Combining Education & Experience: If you do not fully meet the length of experience and education described for a specific grade level (e.g. have six months of experience and some coursework but not a degree), the two can be combined to total 100% of the requirement. Click here for more information. Volunteer Experience: Experience refers to paid and unpaid experience, including volunteer work done through National Service programs (e.g., Peace Corps, AmeriCorps) and other organizations (e.g., professional; philanthropic; religions; spiritual; community; student; social). Volunteer work helps build critical competencies, knowledge, and skills and can provide valuable training and experience that translates directly to paid employment. You will receive credit for all qualifying experience, including volunteer experience. Full vs. Part-Time Employment: Full-time employment is considered to be at least 35 hours per week. Part-time experience will be credited on a pro-rated basis; when including part-time employment in your resume you must specify the average hours worked per week. Physical Requirements: The work is primarily sedentary. Some carrying of light items may be required. For more information on these qualification standards, …",
-   "description_chars": 4357
   },
   {
    "id": "4806462cdc77",
@@ -3018,210 +3065,6 @@
    ],
    "requirements_and_duties": "The position is located in Pathology and Laboratory Medicine Service at the VA New York Harbor Healthcare System. The incumbent serves as Lead Clinical Laboratory Scientist. He or she facilitates team or unit processes by working in collaboration with team members to ensure that task, priorities, goals, and achievements are coordinated with management. Qualifications: Applicants pending the completion of educational or certification/licensure requirements may be referred and tentatively selected but may not be hired until all requirements are met. Basic Requirements: United States Citizenship: Non-citizens may only be appointed when it is not possible to recruit qualified citizens in accordance with VA Policy. English Language Proficiency. Candidates must be proficient in spoken and written English in accordance with 38 U.S.C. § 7403 (f). Education. A bachelor's degree or higher from an accredited college or university. Foreign Education. To be creditable, education completed outside the U.S. must be deemed at least equivalent to that gained in a conventional U.S. program by a private organization specializing in the interpretation of foreign educational credentials. Graduates of foreign baccalaureate degree programs meet the educational requirements if they meet either of the following: (1) Foreign transcripts are evaluated by an acceptable evaluation agency, and the degree is found to be equivalent to a NAACLS-approved U.S. clinical laboratory science degree program. OR (2) The applicant submits a letter from ASCP BOC or AMT stating the individual is eligible to take the certification examination. NOTE: Possession of a certification identified in 4c above automatically determines the foreign education as creditable and no further documentation or proof of equivalency is needed. Certification: Candidates must meet one of the certification options below. (a) Generalist certification as an MLS given by ASCP BOC or AMT. (b) Generalist certification as an MT given by ASCP BOR or AMT. (c) Categorical certification or Specialist certification by ASCP or AMT. NOTE: Categorical and specialist certifications are not acceptable for CLS Generalist positions or lab sections unrelated to the categorical or specialist certification held. One year of creditable experience equivalent to the next lower grade level is required for all GS-12 assignments. Preferred Experience: Two years of experience as Lead Tech. Physical Requirements: See VA Directive and Handbook 5019, Employee Occupational Health Service for requirements.",
    "description_chars": 4497
-  },
-  {
-   "id": "29dc8f379452",
-   "org": "Advocates for Children of NY",
-   "category": "Research & Policy",
-   "tier": 2,
-   "source": "greenhouse",
-   "title": "Summer Law Student Intern Program in Education Advocacy",
-   "location": "New York, NY",
-   "url": "https://job-boards.greenhouse.io/afcvolunteers/jobs/5213859007",
-   "posted": "2026-08-19",
-   "first_seen": "2026-12-10",
-   "first_seen_at": "2026-12-10T10:27:52+00:00",
-   "department": "Legal Intern Summer Hiring",
-   "flags": [
-    "pay not listed"
-   ],
-   "requirements_and_duties": "Advocates For Children (AFC) is a dynamic social justice organization that strives to ensure a high-quality education for New York students who face barriers to academic success, focusing on students from low-income backgrounds. AFC works on behalf of children and youth who are at greatest risk of academic failure due to poverty, race, ethnicity, disability, homelessness, immigration status/limited English proficiency, or involvement in the child welfare or juvenile/criminal legal systems. We use uniquely integrated strategies to advance systemic reform, empower families and communities, and a Expertise: W e ground our advocacy in more than 50 years of experience with the NYC public schools and deep knowledge of the legal and education systems affecting the students and families we serve. Law students who apply by October 12, 2026 at 11:59pm will be considered for interviews taking place on October 22, 2026 and October 23, 2026. Law students who apply by January 3, 2027 at 11:59 pm will be considered for interviews taking place on January 13, 2027 and January 14, 2027. This position is expected to work at least 2 days a week in the office and remotely on the remaining days. ADDITIONAL INFORMATION AFC’s office is located by Penn Station in Manhattan, and we use a hybrid approach. Currently, interns are expected to work at least 2 days a week in the office and remotely on the remaining days.",
-   "description_chars": 7809
-  },
-  {
-   "id": "d057514ca4a6",
-   "org": "Cambium Assessment",
-   "category": "Education",
-   "tier": 2,
-   "source": "edtech.com",
-   "title": "Psychometric Support Assistant",
-   "location": "Remote",
-   "remote": true,
-   "url": "https://www.edtech.com/jobs/psychometric-support-assistant-89394",
-   "posted": "2026-12-10",
-   "first_seen": "2026-12-10",
-   "first_seen_at": "2026-12-10T10:27:52+00:00",
-   "employment_type": "FULL_TIME",
-   "flags": [
-    "pay not listed"
-   ],
-   "requirements_and_duties": "Job Location: Candidate must reside and work within the US. Job Responsibilities: Psychometric Support/Research Assistants support and assist Assessment division Psychometricians and Statisticians Generating and producing materials for item review and standard setting meetings Running data analysis programs Performing quality assurance checks on analysis outputs Preparation of technical reports and development Assist with validity studies and review of all field test and operational test forms. Job Requirements: Bachelor's degree in a field related to behavioral and social sciences, including psychology, economics and sociology. Self-motivated and willing to take initiative. Highly organized and detailed oriented. Conscientious, high attention to detail and able to take responsibility for ensuring the successful completion of assigned tasks. Interest in education. Strong written and oral communication skills. R knowledge (a plus) . To learn more about our organization and the exciting work we do, visit https://www.cambiumassessment.com/ Remote First Work Environment Our Remote First approach gives employees the flexibility and trust they need to effectively balance work with life. It creates a culture in which all employees are valued and where success is measured in results. It allows us to work collaboratively, inclusively and for greater positive impact, regardless of our individual locations. If you will be working remotely, either occasionally or on a permanent basis, you must have a reliable internet connection through a cable or fiber-optic broadband service with minimum speeds of 10 Mbps download and 5 Mbps upload. The successful candidate will be expected to actively participate in video-based interviews during the recruiting process and ongoing virtual meetings with their camera on, as part of their role. To maintain confidentiality and ensure a fair evaluation process, the use of note-taking tools, reference materials, or AI-powered tools (including generative AI, language models, or similar technologies) during interviews or other selection activities is prohibited unless prior written approval has been obtained from the People Experience team. If you require an exception for medical, accessibility, or other reasons, please contact your Talent Acquisition team member to discuss accommodations in advance. As part of our Remote-First benefits, Cambium offers reimbursement to help cover the cost of setting up your home or remote office. An Equal Opportunity Employer We are dedicated to fostering a culture that celebrates unique backgrounds, ideas, and experiences. All qualified applicants will receive consideration for employment without discrimination on the basis of race, color, age, religion, sex (including pregnancy, gender, gender identity/expression, or sexual orientation), national origin, protected veteran status, disability, or genetic information (including family medical history). We will provide reasonable accommodations for qualified individuals with disabilities. You may request an accommodation during the recruiting process with your Talent Acquisition team member.",
-   "description_chars": 3770
-  },
-  {
-   "id": "25d440037f60",
-   "org": "Ellucian",
-   "category": "Discovered",
-   "tier": 3,
-   "source": "edtech.com",
-   "title": "Deal Desk Analyst",
-   "location": "Reston, VA",
-   "url": "https://www.edtech.com/jobs/deal-desk-analyst-8020",
-   "posted": "2026-12-10",
-   "first_seen": "2026-12-10",
-   "first_seen_at": "2026-12-10T10:27:52+00:00",
-   "employment_type": "FULL_TIME",
-   "years_required": 2,
-   "flags": [
-    "pay not listed",
-    "DC area: check in-office days"
-   ],
-   "requirements_and_duties": "About Ellucian Ellucian powers innovation for higher education, partnering with approximately 3,000 customers across 50 countries, serving more than 21 million students. Ellucian's AI-powered platform, trained on the richest dataset available in higher education, drives efficiency, personalized experiences, and strengthened engagement for all students, faculty and staff. Fueled by decades of experience with a singular focus on the unique needs of learning institutions, the Ellucian platform features best-in-class SaaS capabilities and delivers insights needed now and into the future. These sol",
-   "description_chars": 5558
-  },
-  {
-   "id": "4f42221c3835",
-   "org": "Abt Global",
-   "category": "Research & Policy",
-   "tier": 2,
-   "source": "oracle",
-   "title": "Data Engineer 3",
-   "location": "United States",
-   "remote": true,
-   "url": "https://egpy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/JoinAbt/job/107420",
-   "posted": "2026-12-09",
-   "first_seen": "2026-12-10",
-   "first_seen_at": "2026-12-10T02:43:30+00:00",
-   "salary_min": 96000.0,
-   "salary_max": 109000.0,
-   "salary_text": "rs an anticipated annual base salary range of approximately $96,000 to $109,000 and may vary by ten",
-   "years_required": 3,
-   "flags": [],
-   "requirements_and_duties": "The Opportunity The Data Engineer III will design, develop, maintain, and validate scalable data pipelines, database structures, and integration workflows supporting enterprise data migration, modernization, and analytics initiatives for the Department of Veterans Affairs (VA). This role will support the extraction, transformation, validation, and integration of data across legacy and modernized systems to ensure reliable, accurate, and secure data operations. This position will work within an AI-enabled environment utilizing Driftless, an AI-powered platform that leverages autonomous agents t citizens or lawful permanent residents and be able to obtain and maintain the required Department of Veterans Affairs (VA) Public Trust eligibility. This position offers an anticipated annual base salary range of approximately $96,000 to $109,000 and may vary by ten percent depending on candidate geographic location. Salary offers are made based on internal equity and market analysis.",
-   "description_chars": 5387
-  },
-  {
-   "id": "333f82fa077d",
-   "org": "Abt Global",
-   "category": "Research & Policy",
-   "tier": 2,
-   "source": "oracle",
-   "title": "Data Migration Lead",
-   "location": "United States",
-   "remote": true,
-   "url": "https://egpy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/JoinAbt/job/107423",
-   "posted": "2026-12-09",
-   "first_seen": "2026-12-10",
-   "first_seen_at": "2026-12-10T02:43:30+00:00",
-   "salary_min": 96000.0,
-   "salary_max": 119000.0,
-   "salary_text": "rs an anticipated annual base salary range of approximately $96,000 to $119,000 and may vary by ten",
-   "years_required": 3,
-   "flags": [],
-   "requirements_and_duties": "The Opportunity The Data Migration Lead will provide senior-level technical leadership in data architecture, migration strategy, and enterprise data integration supporting the Department of Veterans Affairs (VA). This role will lead the design, planning, and oversight of data migration solutions supporting the transition of legacy enterprise applications into modernized VA systems, ensuring data integrity, security, interoperability, and alignment with enterprise architecture standards. This position will work within an AI-enabled environment utilizing Driftless, an AI-powered platform that le This position offers an anticipated annual base salary range of approximately $96,000 to $119,000 and may vary by ten percent depending on candidate geographic location. Salary offers are made based on internal equity and market analysis.",
-   "description_chars": 6718
-  },
-  {
-   "id": "c9d2492b38d0",
-   "org": "Abt Global",
-   "category": "Research & Policy",
-   "tier": 2,
-   "source": "oracle",
-   "title": "Functional Specification Analyst 3",
-   "location": "United States",
-   "remote": true,
-   "url": "https://egpy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/JoinAbt/job/107425",
-   "posted": "2026-12-09",
-   "first_seen": "2026-12-10",
-   "first_seen_at": "2026-12-10T02:43:30+00:00",
-   "salary_min": 73000.0,
-   "salary_max": 95000.0,
-   "salary_text": "rs an anticipated annual base salary range of approximately $73,000 to $95,000 and may vary by ten",
-   "years_required": 3,
-   "flags": [],
-   "requirements_and_duties": "The Opportunity The Functional Specification Analyst III will develop and validate detailed functional specifications for enterprise application modernization and system integration initiatives supporting the Department of Veterans Affairs (VA). This role translates business requirements into system functionality, workflows, and acceptance criteria that meet business, operational, and technical objectives. You will work in an AI-enabled development environment using Driftless, an AI-powered platform where autonomous agents accelerate requirements analysis, specification development, and softwa citizen or lawful permanent resident able to complete the VA background investigation and badging process Preferred Qualifications Experience supporting the Department of Veterans Affairs or other federal government IT modernization programs Existing Department of Veterans Affairs (VA) Public Trust preferred What We Offer We foster an environment where you can Thrive Your Way. This position offers an anticipated annual base salary range of approximately $73,000 to $95,000 and may vary by ten percent depending on candidate geographic location. Salary offers are made based on internal equity and market analysis.",
-   "description_chars": 4954
-  },
-  {
-   "id": "9c030e20ac09",
-   "org": "Anthropic",
-   "category": "AI & Tech",
-   "tier": 2,
-   "source": "greenhouse",
-   "title": "Safeguards Enforcement Analyst, Conventional Weapons",
-   "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503554008",
-   "posted": "2026-12-09",
-   "first_seen": "2026-12-10",
-   "first_seen_at": "2026-12-10T02:43:30+00:00",
-   "department": "Safeguards (Trust & Safety)",
-   "salary_min": 245000.0,
-   "salary_max": 285000.0,
-   "salary_text": "target and annual base salary for the role. Annual Salary: $245,000 — $285,000 USD Logistics Minim",
-   "flags": [],
-   "requirements_and_duties": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role As a Safeguards Enforcement Analyst focused on Conventional Weapons, your work spans detecting and mitigating attempts to misuse Anthropic's AI systems to facilitate real-world harm, specifically utilizing conventional weapons and dangerous techno For sales roles, the range provided is the role’s On Target Earnings (\"OTE\") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role. Annual Salary: $245,000 — $285,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training, and/or experience Required field of study: A field relevant to the role as demonstrated through coursework, training, or professional experience Minimum years of experience: Years of experience required will correlate with the internal job level requirements for the position Location-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.",
-   "description_chars": 8711
-  },
-  {
-   "id": "5276a918ba74",
-   "org": "Newsela",
-   "category": "Education",
-   "tier": 2,
-   "source": "greenhouse",
-   "title": "Senior FP&A Analyst, GTM (Remote, US)",
-   "location": "Remote - US",
-   "remote": true,
-   "url": "https://job-boards.greenhouse.io/newsela/jobs/8463782",
-   "posted": "2026-12-09",
-   "first_seen": "2026-12-10",
-   "first_seen_at": "2026-12-10T02:43:30+00:00",
-   "department": "FP&A",
-   "salary_min": 82600.0,
-   "salary_max": 105000.0,
-   "salary_text": "centive stock options and benefits. Base Compensation Range $82,600 — $105,000 USD",
-   "years_required": 4,
-   "flags": [],
-   "requirements_and_duties": "What You'll Do: Own budgeting, forecasting and variance analysis for Sales, Marketing and services expenses (Customer Success, Professional Development, Support, Onboarding and Operations), including headcount, the commission model and accruals, and run the expense reviews with budget owners yourself. Build and maintain the unit cost and gross margin model for our Core curriculum business, track vendor costs against budget, and support pricing and inventory decisions. Partner with leaders on our eCommerce business, with a focus on new bookings, expansion and gross revenue retention (GRR): forecast each, explain what drives it, and flag risks early. Help prepare the board deck, contributing forecast, expense, ecommerce and printing margin content and the commentary behind the numbers. Support business reviews with analysis, KPI reporting and dashboards where needed. What You'll Be Doing: Own budgeting, forecasting, and variance analysis for Sales, Marketing and services expenses (Customer Success, Professional Development, Support, Onboarding and Operations), including headcount, the commission model and accruals, and run the expense reviews with budget owners yourself. Build and maintain the unit cost and gross margin model for our Core curriculum business, track vendor costs against budget, and support pricing and inventory decisions. Partner with leaders on our eCommerce business, with a focus on new bookings, expansion and gross revenue retention (GRR): forecast each, explain what drives it, and flag risks early. Help prepare the board deck, contributing forecast, expense, ecommerce and printing margin content and the commentary behind the numbers. Support business reviews with analysis, KPI reporting, and dashboards where needed. About You: You have 4-7 years of FP&A experience, including owning expense budgets and forecasts end to end and running the reviews with budget owners yourself, preferably supporting Sales organizations in a B2B SaaS or subscription environment. Experience with unit costing is a plus. You have built forecasts, bookings and revenue bridges, and retention (GRR) analysis, and you understand budgeting, close and accruals You have managed a Sales or go-to-market P&L, and you have experience with capacity or headcount modeling You have built cost or margin models, ideally for physical products, fulfillment or print (education publishing experience is a plus) You have advanced Excel skills and technical depth with Adaptive, Tableau and Salesforce; SQL is a plus. You are curious about AI and/or have used tools like Claude and Gemini to speed up analysis, commentary and everyday workflows. You are analytical by nature and approach analysis with curiosity: you connect the dots, question assumptions, and flag risks and opportunities before they surface You are detail-oriented, a strong communicator, and able to explain finance to non-finance partners All offers of employment are contingent upon the successful completion of a background check as part of our pre-employment process. Work From Home: We are a fully remote company. We provide a monthly tech stipend to support your WFH needs! #LI-Remote Final compensation will be determined based on the candidate’s individual skills, qualifications, and experience. Base Compensation Range $82,600 — $105,000 USD",
-   "description_chars": 5884
-  },
-  {
-   "id": "786982fa9567",
-   "org": "The University of Arizona",
-   "category": "Higher Ed",
-   "tier": 2,
-   "source": "csod",
-   "title": "Postdoctoral Research Associate I (Experimental Particle Physics) (College of Science)",
-   "location": "",
-   "url": "https://arizona.csod.com/ux/ats/careersite/4/home/requisition/28017?c=arizona",
-   "posted": "2026-12-09",
-   "first_seen": "2026-12-10",
-   "first_seen_at": "2026-12-10T02:43:30+00:00",
-   "flags": [
-    "pay not listed",
-    "worksite not stated"
-   ],
-   "requirements_and_duties": "Assume a leading role in the UA physics program pursuing Exotic physics on ATLAS. Contribute to ongoing HL-LHC upgrade activities of common interest. Develop a small program to contribute to ATLAS performance or operations activities. Significant expertise in jet physics exists at UA. Develop and implement research initiatives, collaborations, publications, and/or conference talks as needed and relevant to research agendas. Collaborate with faculty and scholars in support of a welcoming and positive academic environment (including organizing collaborative meetings and mentoring graduate and un",
-   "description_chars": 782
-  },
-  {
-   "id": "9dfd0f8887b4",
-   "org": "Teaching Strategies",
-   "category": "Discovered",
-   "tier": 3,
-   "source": "edtech.com",
-   "title": "Associate Instructional Designer and Technical Writer (Remote)",
-   "location": "Remote",
-   "remote": true,
-   "url": "https://www.edtech.com/jobs/associate-instructional-designer-and-technical-writer-remote-44893",
-   "posted": "2026-12-10",
-   "first_seen": "2026-12-10",
-   "first_seen_at": "2026-12-10T02:43:30+00:00",
-   "employment_type": "FULL_TIME",
-   "flags": [
-    "pay not listed"
-   ],
-   "requirements_and_duties": "Be a Part of our Team! Teaching Strategies is an innovative EdTech organization focused on connecting teachers, children, and families. As front runners in the early childhood education market, we build dynamic, top-quality digital products that integrate all of the essential elements of a high-quality solution: curriculum, assessment, professional development, and family engagement. Our team is made up of mission-driven, results-oriented individuals who will thrive in a collaborative, work-hard/play-hard culture. We pride ourselves on the impact we have on the early childhood field through su",
-   "description_chars": 1633
   }
  ],
  "teaching_leads": [],
@@ -3587,6 +3430,12 @@
   },
   {
    "org": "Defense Logistics Agency",
+   "title": "Management Analyst (Audit Sustainment)",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/896819400"
+  },
+  {
+   "org": "Defense Logistics Agency",
    "title": "Strategic Analyst",
    "reason": "policing, corrections, intelligence, or military employer or role",
    "url": "https://www.usajobs.gov:443/job/896317400"
@@ -3622,6 +3471,12 @@
    "title": "Budget Analyst",
    "reason": "policing, corrections, intelligence, or military employer or role",
    "url": "https://www.usajobs.gov:443/job/894741700"
+  },
+  {
+   "org": "Military Treatment Facilities under DHA",
+   "title": "Clinical Laboratory Scientist",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/896960400"
   },
   {
    "org": "National Defense University",
@@ -3698,6 +3553,12 @@
    "url": "https://www.edtech.com/jobs/strategy-operations-analyst-23163"
   },
   {
+   "org": "U.S. Coast Guard",
+   "title": "Merchant Mariner Evaluation Specialist (Engine)",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/878327400"
+  },
+  {
    "org": "U.S. Secret Service",
    "title": "Supervisory Financial Management Analyst",
    "reason": "finance or sales title",
@@ -3709,13 +3570,6 @@
    "reason": "advanced degree required",
    "detail": "PhD",
    "url": "https://nychb.teacherssupportnetwork.com/guest/ShowVacancyDetails.do?vacancyId=27260"
-  },
-  {
-   "org": "Abt Global",
-   "title": "Business Systems Analyst 4",
-   "reason": "5+ years required",
-   "detail": "7 years",
-   "url": "https://egpy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/JoinAbt/job/107418"
   },
   {
    "org": "Center for Justice Innovation",
@@ -3736,12 +3590,6 @@
    "reason": "5+ years required",
    "detail": "5 years",
    "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Senior-SAS-Programmer-Data-Manager--Remote-_R2604015-1"
-  },
-  {
-   "org": "Non-DOD And Other Support",
-   "title": "PROGRAM ANALYST",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/895450300"
   }
  ]
 }
