@@ -1,23 +1,242 @@
 {
- "generated_at": "2026-12-17T11:50:41+00:00",
- "screened_at": "2026-12-17T11:50:48+00:00",
- "window_start": "2026-12-10T11:50:48+00:00",
- "sources_ok": 117,
+ "generated_at": "2026-12-18T01:43:48+00:00",
+ "screened_at": "2026-12-18T01:43:56+00:00",
+ "window_start": "2026-12-11T01:43:56+00:00",
+ "sources_ok": 110,
  "sources_total": 187,
- "candidate_count": 131,
+ "candidate_count": 129,
  "teaching_lead_count": 0,
- "dropped_count": 80,
+ "dropped_count": 81,
  "dropped_by_reason": {
   "policing, corrections, intelligence, or military employer or role": 25,
-  "5+ years required": 22,
+  "5+ years required": 23,
   "advanced degree required": 16,
-  "finance or sales title": 9,
+  "finance or sales title": 10,
   "pay below the $60K floor": 4,
   "DC-area role that is fully on-site": 2,
-  "charter or private school": 1,
-  "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken": 1
+  "charter or private school": 1
  },
  "candidates": [
+  {
+   "id": "d2a506cbcc73",
+   "org": "Brennan Center for Justice",
+   "category": "Research & Policy",
+   "tier": 2,
+   "source": "jazzhr",
+   "title": "Research Analyst, Elections and Government Program",
+   "location": "New York, NY",
+   "url": "https://brennancenter.applytojob.com/apply/JEuOUaAzTG/Research-Analyst-Elections-And-Government-Program",
+   "first_seen": "2026-12-18",
+   "first_seen_at": "2026-12-18T01:30:20+00:00",
+   "salary_min": 90000.0,
+   "salary_max": 105000.0,
+   "salary_text": "ee feedback. The salary range assigned for this position is $90,000 - $105,000. We determine our s",
+   "years_required": 4,
+   "flags": [],
+   "requirements_and_duties": "The Brennan Center for Justice at NYU School of Law is a nonpartisan law and policy institute that seeks to improve the systems of democracy and justice in the United States. We work to hold our political institutions and laws accountable to the twin American ideals of democracy and equal justice for all. The Brennan Center’s work ranges from voting rights to campaign finance reform, from ending mass incarceration to preserving constitutional protections in national security policies. Part think tank, part advocacy group, part cutting-edge communications hub, we start with rigorous research. W Position Overview: The Brennan Center’s Elections and Government Program works to reform campaign finance, combat corruption and amplify the voices of everyday people in politics; combat election disinformation and political violence; improve the administration of our elections so that they are free, fair, and secure for all voters; and put forward solutions to ensure that government institutions have the capacity to meet contemporary challenges, among other goals. This work aims to bring the ideal of representative self-government closer to reality by eliminating barriers to full and equal political participation and ensuring that public policy and institutions are effective and reflect the diverse voices and interests that make for a rich democracy. We seek a full-time Research Analyst to lead or support research projects to uncover patterns of government corruption and ethics abuses, document the flow of money in elections, track election-related mis- and disinformation, and explore other topics related to our program’s core areas of focus. This individual will report to a senior leader in the Elections and Government Program, with a dotted line to the Brennan Center’s Director of Research. They will also collaborate with other program staff and colleagues across the organization. Candidates with professional experience in journalism, politics, think tanks, or other related fields are strongly encouraged to apply. Responsibilities: Find, scope, and prioritize data analysis and other empirical research to uncover potential government corruption, track how money shapes the political process, and document patterns of mis- and disinformation, including from AI powered chatbots and on social media; Perform quantitative research, applying best practices for the collection, cleaning, and analysis of empirical data using statistical programs (such as R, Stata, or GIS). Perform qualitative research using a range of tools and methods, including interviews, public records requests, and review of media reports and other secondary sources. Help set an investigative and research agenda in line with the Elections and Government program’s priorities on money in politics, government corruption, ethics, and elections. Draft and edit writeups of research output, including reports, op-eds, academic journal articles, and other public communications as needed. Critically evaluate research and be able to communicate the strengths and weaknesses of research to diverse audiences. Develop and maintain a high level of knowledge about research and scholarship in primary areas of work. Collaborate with colleagues at the Brennan Center, including lawyers and other researchers, in the development and execution of research and advocacy projects. Engage with other researchers and diverse stakeholders to further ambitious research efforts that will help build the case for …",
+   "description_chars": 8000
+  },
+  {
+   "id": "86b86b19ff96",
+   "org": "Digital Promise",
+   "category": "Education",
+   "tier": 2,
+   "source": "rippling",
+   "title": "Learning Analytics Researcher",
+   "location": "Remote (United States)",
+   "remote": true,
+   "url": "https://ats.rippling.com/digital-promise/jobs/e1f7370d-655f-4886-a6fe-1b360de85cd4",
+   "first_seen": "2026-12-18",
+   "first_seen_at": "2026-12-18T01:30:20+00:00",
+   "department": "Center for Learning Sciences",
+   "flags": [
+    "pay not listed"
+   ],
+   "requirements_and_duties": "",
+   "description_chars": 0
+  },
+  {
+   "id": "71e52ad7daa5",
+   "org": "Digital Promise",
+   "category": "Education",
+   "tier": 2,
+   "source": "rippling",
+   "title": "Postsecondary Senior Researcher",
+   "location": "Remote (United States)",
+   "remote": true,
+   "url": "https://ats.rippling.com/digital-promise/jobs/35ad51a8-6af0-486b-89e4-6cc512bdd187",
+   "first_seen": "2026-12-18",
+   "first_seen_at": "2026-12-18T01:30:20+00:00",
+   "department": "Center for Learning Sciences",
+   "flags": [
+    "pay not listed"
+   ],
+   "requirements_and_duties": "",
+   "description_chars": 0
+  },
+  {
+   "id": "3d254aaac657",
+   "org": "Digital Promise",
+   "category": "Education",
+   "tier": 2,
+   "source": "rippling",
+   "title": "Project Manager, Student Impact Operations",
+   "location": "Remote (United States)",
+   "remote": true,
+   "url": "https://ats.rippling.com/digital-promise/jobs/eca3f7aa-ade7-470c-aebb-0270c0e2d832",
+   "first_seen": "2026-12-18",
+   "first_seen_at": "2026-12-18T01:30:20+00:00",
+   "department": "Powerful Learning",
+   "flags": [
+    "pay not listed"
+   ],
+   "requirements_and_duties": "",
+   "description_chars": 0
+  },
+  {
+   "id": "cf5d7b0d3595",
+   "org": "Digital Promise",
+   "category": "Education",
+   "tier": 2,
+   "source": "rippling",
+   "title": "Senior Reading Researcher",
+   "location": "Remote (United States)",
+   "remote": true,
+   "url": "https://ats.rippling.com/digital-promise/jobs/7b78bfa2-4798-4495-a300-0153b0a05ceb",
+   "first_seen": "2026-12-18",
+   "first_seen_at": "2026-12-18T01:30:20+00:00",
+   "department": "Center for Learning Sciences",
+   "flags": [
+    "pay not listed"
+   ],
+   "requirements_and_duties": "",
+   "description_chars": 0
+  },
+  {
+   "id": "6d315ff1050e",
+   "org": "Memorial Sloan Kettering Cancer Center",
+   "category": "Health",
+   "tier": 2,
+   "source": "workday",
+   "title": "Research Technician, Center for Lab Medicine",
+   "location": "New York, NY",
+   "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Technician--Center-for-Lab-Medicine_105217",
+   "posted": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "first_seen_at": "2026-12-18T01:30:20+00:00",
+   "flags": [
+    "pay not listed"
+   ],
+   "requirements_and_duties": "Key Qualifications: Bachelor's degree in Biology, Chemistry, Biochemistry, Molecular Biology, Biomedical Sciences, or a related scientific field. Foundational knowledge of laboratory techniques, scientific principles, and experimental procedures. Basic laboratory experience gained through academic coursework, internships, or research opportunities. Familiarity with standard laboratory equipment, such as microscopes, centrifuges, pipettes, and other research instruments. Ability to follow established laboratory protocols, maintain accurate records, and adhere to safety and compliance requirements. Basic computer proficiency, including Microsoft Office applications and the ability to organize and document experimental data. Core Skills: Communication: Communicate clearly and effectively with laboratory colleagues, researchers, and other team members. Additional Information: Schedule: Monday - Friday, 37.5 hours, between the hours of 10 AM to 6 PM Location: Onsite, 327 East 64th Street, New York, NY 10065 Reports To: Senior Manager, Laboratory Medicine Pay Range: $26.77 - $40.05 FSLA Status:",
+   "description_chars": 6184
+  },
+  {
+   "id": "8b5ab7220cea",
+   "org": "Northwell Health",
+   "category": "Health",
+   "tier": 2,
+   "source": "oracle",
+   "title": "Clinical Research Assistant - OBGYN",
+   "location": "New York, New York, United States",
+   "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/205242",
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-18",
+   "first_seen_at": "2026-12-18T01:30:20+00:00",
+   "flags": [
+    "pay not listed"
+   ],
+   "requirements_and_duties": "Job Description Participates and assists in research and academic activities. Collaborates with all members of the research program as well as nursing, physician, house staff, and ancillary staff related to academic activities of the department. Job Responsibility Participates in research activities; assists the research team in identifying appropriate potential candidates for research protocols and preparation of research documents. Interfaces and collaborates with the Medical Records and the auxiliary department as necessary. Retrieves academic/research articles from library; maintains organ Job Qualifications : High School Diploma or equivalent required. Bachelor's degree, highly preferred Any experience in research or doing lab work, preferred Area of Research: OB-GYN / maternal fetal medicine Working hours : Monday-Friday 10:00am- 6:00pm *Additional Salary Detail The salary range and/or hourly rate listed is a good faith determination of potential base compensation that may be offered to a successful applicant for this position at the time of this job advertisement and may be modified in the future.When determining a team member's base salary and/or rate, several factors may be considered as applicable (e.g., location, specialty, service line, years of relevant experience, education, credentials, negotiated contracts, budget and internal equity).",
+   "description_chars": 2175
+  },
+  {
+   "id": "a643a6c7e248",
+   "org": "Federal Energy Regulatory Commission",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Energy Industry Analyst (Electric)",
+   "location": "Washington, District of Columbia",
+   "url": "https://www.usajobs.gov:443/job/897141800",
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-18",
+   "first_seen_at": "2026-12-18T01:30:20+00:00",
+   "employment_type": "",
+   "department": "Department of Energy",
+   "salary_min": 149913.0,
+   "salary_max": 187093.0,
+   "salary_text": "$149913–$187093 Per Year",
+   "flags": [
+    "DC area: check in-office days"
+   ],
+   "requirements_and_duties": "The Federal Energy Regulatory Commission (FERC) is ranked within the top 5 mid-size agencies as a \"Best Place to Work\" in the Federal government! This Energy Industry Analyst (Electric) position is located in the Office of Energy Market Regulation. For more information visit: Office of Energy Market Regulation (OEMR) Qualifications: You must meet the qualification (experience and/or education) requirements by the closing date of this announcement. Time-in-grade requirements must be met within 30 days of the closing date of this announcement unless you are (1) eligible for a special hiring authority OR (2) reinstatement eligible. To view the eligibility and qualification requirements of a/n Energy Industry Analyst (Electric), GS-1101 -14 please visit: Energy Industry Analyst Series, 1101 You must have one full year of specialized experience at or equivalent to the GS-13 level. Specialized experience is defined as: experience in leading teams and conducting analysis addressing complex issues related to the regulation of the electric energy markets and utility tariffs. This experience should include work on matters involving electric energy and capacity markets, non-RTO bilateral electricity markets, electric power sales or changes to tariffs, generator interconnection proceedings, transmission planning and cost allocation, major Commission rulemakings, qualifying facilities, Electric Reliability Organization rules and budgets and/or electric utilities' transmission and ancillary service rates. Experience refers to paid and unpaid experience, including volunteer work done through National Service programs (e.g., Peace Corps, AmeriCorps) and other organizations (e.g., professional; philanthropic; religious; spiritual; community, student, social). Volunteer work helps build critical competencies, knowledge, and skills, and can provide valuable training and experience that translates directly to paid employment. You will receive credit for all qualifying experience, including any volunteer experience. Please do not cut and paste the position description, specialized experience, or occupational assessment questionnaire from this announcement into your resume, as this will not be considered a demonstration of your qualifications for this position.",
+   "description_chars": 2279
+  },
+  {
+   "id": "1e3b8428dbcd",
+   "org": "Library of Congress",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Supervisory Social Science Analyst",
+   "location": "Washington, District of Columbia",
+   "url": "https://www.usajobs.gov:443/job/897069500",
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-18",
+   "first_seen_at": "2026-12-18T01:30:20+00:00",
+   "employment_type": "Flexitime.",
+   "department": "Legislative Branch",
+   "salary_min": 169279.0,
+   "salary_max": 197200.0,
+   "salary_text": "$169279–$197200 Per Year",
+   "flags": [
+    "DC area: check in-office days"
+   ],
+   "requirements_and_duties": "The Library of Congress shares its vast collections of books, manuscripts, photographs, maps, audiovisual materials, and priceless artifacts to cultivate curiosity and spark imagination. We engage, inspire, and inform Congress and the American people with a universal and enduring source of knowledge and creativity. We seek highly talented professionals to join a vibrant and collaborative community. Your work here will have lasting impact on the Library and its users well into the future. Qualifications: Applicants must have had progressively responsible experience and training sufficient in sc",
+   "description_chars": 1036
+  },
+  {
+   "id": "a690e0876c97",
+   "org": "Oregon Health &amp; Science University",
+   "category": "Discovered",
+   "tier": 3,
+   "source": "edtech.com",
+   "title": "Research Data Analyst 2",
+   "location": "Remote",
+   "remote": true,
+   "url": "https://www.edtech.com/jobs/research-data-analyst-2-98477",
+   "posted": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "first_seen_at": "2026-12-18T01:30:20+00:00",
+   "employment_type": "PART_TIME",
+   "years_required": 2,
+   "flags": [
+    "pay not listed"
+   ],
+   "requirements_and_duties": "The Oregon Institute of Occupational Health Sciences is an independent research institute within OHSU that is dedicated to health and safety in the workplace. The Institute receives its base funding from the Oregon Workers' Compensation Fund and leverages this base funding to secure federal government grants in basic, clinical, and applied research. We perform biomedical/occupational research and innovation for a healthy workforce, aimed at promoting health and reducing disease and disability among workers across the nation, particularly in Oregon. This is an hourly, part-time (10-15 hours per This position will work on projects under the direction of Leslie Hammer, Ph.D., and is funded by a grant from the U.S. Master’s degree in a relevant field and 2 years of relevant experience; OR Bachelor’s degree in a relevant field and 4 years of relevant experience. Demonstrated ability to manage competing priorities and deadlines with consistent responsiveness, follow-through, attention to detail, and timely communication. Excellent written and verbal communication skills, including the ability to communicate priorities, deadlines, problems, and required actions clearly and promptly. Ph.D. This is an hourly, part-time (10 - 15 hours per week) position.",
+   "description_chars": 3591
+  },
+  {
+   "id": "ca27611fad3d",
+   "org": "Veterans Health Administration",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Program Analyst",
+   "location": "Multiple Locations",
+   "url": "https://www.usajobs.gov:443/job/897049200",
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-18",
+   "first_seen_at": "2026-12-18T01:30:20+00:00",
+   "employment_type": "",
+   "department": "Department of Veterans Affairs",
+   "salary_min": 89508.0,
+   "salary_max": 145468.0,
+   "salary_text": "$89508–$145468 Per Year",
+   "years_required": 1,
+   "flags": [],
+   "requirements_and_duties": "This is a staff position located in the Civilian Health and Medical Program of the Department of Veterans Affairs (CHAMPVA) Program, Veteran and Family Member Programs (VFMP) Directorate of the Department of Veterans Affairs (VA), Veterans Health Administration (VHA), Office of Integrated Veterans Care (IVC), Office of Integrated External Networks (IEN). This position will report to the Supervisory Management and Program Analyst for Knowledge Management and Data Analysis. Qualifications: To qualify for this position, applicants must meet all requirements by the closing date of this announcement, 12/28/2026. Time-In-Grade Requirement: Applicants who are current Federal employees and have held a GS grade any time in the past 52 weeks must also meet time-in-grade requirements by the closing date of this announcement. For a GS-12 position you must have served 52 weeks at the GS-11. The grade may have been in any occupation, but must have been held in the Federal service. An SF-50 that shows your time-in-grade eligibility must be submitted with your application materials. If the most recent SF-50 has an effective date within the past year, it may not clearly demonstrate you possess one-year time-in-grade, as required by the announcement. In this instance, you must provide an additional SF-50 that clearly demonstrates one-year time-in-grade . You may qualify based on your experience as described below: Specialized Experience: You must have one year of specialized experience equivalent to at least the next lower grade GS-11 in the normal line of progression for the occupation in the organization. Examples of specialized experience would typically include, but are not limited to: - Applying quantitative and qualitative analysis techniques to complete program objectives. - Performed preliminary analysis to identify potential issues, trends, or discrepancies, in order to prepare summaries or recommendations for higher-level specialists or supervisors. - Supported project activities by coordinating logistics, monitoring task progress, and drafting routine technical documents, reports. - Applied specialized knowledge of program requirements to complete recurring assignments. - Contributed to process improvement or policy-related tasks by documenting workflow steps, identifying inefficiencies, and drafting initial recommendations for supervisory review. For more information on these qualification standards, please visit the United States Office of Personnel Management's website at https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/.",
+   "description_chars": 2833
+  },
   {
    "id": "22b217f914fd",
    "org": "Bureau of Indian Education",
@@ -1656,7 +1875,7 @@
    "title": "Research Administrator Professionals",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Administrator-Professionals_105197",
-   "posted": "2026-12-15",
+   "posted": "2026-12-16",
    "first_seen": "2026-12-15",
    "first_seen_at": "2026-12-15T16:02:45+00:00",
    "salary_min": 90000.0,
@@ -1832,24 +2051,6 @@
    ],
    "requirements_and_duties": "Mathematica Global seeks a highly motivated and skilled research analyst with experience in topics related to international development, preferably in the health and/or agriculture sectors. The research analyst will work collaboratively in cross-disciplinary teams on projects that support strategy development, results measurement, program evaluation and improvement, and policy advancement for our clients. These teams often include staff from Mathematica and EDI Global, international consultants, and in-country partners. Ideal candidates will thrive in a collaborative, fast-paced, team-based en Conducting in-depth analysis of quantitative and qualitative data and preparing public use data sets; this might also include the application of innovative methods such as remote sensing.",
    "description_chars": 3917
-  },
-  {
-   "id": "cb4aa87ba083",
-   "org": "Northwell Health",
-   "category": "Health",
-   "tier": 2,
-   "source": "oracle",
-   "title": "Associate Epic Applications Analyst",
-   "location": "Lake Success, Nassau, United States",
-   "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/206110",
-   "posted": "2026-12-14",
-   "first_seen": "2026-12-14",
-   "first_seen_at": "2026-12-14T22:41:23+00:00",
-   "flags": [
-    "pay not listed"
-   ],
-   "requirements_and_duties": "Job Description Assists with the implementation, maintenance, and support of Epic EHR applications, focusing on basic components of specific modules. Operates under direct guidance, performing basic configuration, testing, and documentation activities, and provides initial troubleshooting. Participates in team discussions and supports collaborative efforts to ensure technical solutions align with fundamental business needs. Focus on learning Epic applications and healthcare IT concepts, contributing to team efforts, and building a foundation for further specialization. Job Responsibility 1.Ass Job Qualification 1.Bachelor's Degree required, or equivalent combination of education and related experience. (0-1) years of relevant experience, required. 3.Epic certification, required.",
-   "description_chars": 2455
   },
   {
    "id": "bffa2cd03385",
@@ -2427,7 +2628,7 @@
    "title": "Research Technician, Mouse Genetics Core",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Technician--Mouse-Genetics-Core_103637",
-   "posted": "2026-12-11",
+   "posted": "2026-12-12",
    "first_seen": "2026-12-11",
    "first_seen_at": "2026-12-11T21:59:45+00:00",
    "flags": [
@@ -2585,54 +2786,6 @@
    "flags": [],
    "requirements_and_duties": "WHAT IS Enterprise Control & Compliance Oversight? One year of experience refers to full-time work; part-timework is considered on a prorated basis. To ensure full credit for your work experience, please indicate dates of employment by month/day/year, and indicate number of hours worked per week, on your resume. You must meet the following requirements by the closing date of this announcement. SPECIALIZED EXPERIENCE FOR GS-15: To be eligible for this position at this grade level, you must have one (1) year of specialized experience at a level of difficulty and responsibility equivalent to the GS-14 grade level in the Federal service. Specialized experience for this position must include: Advising senior management on organizational issues, program risks, and governance concerns; developing analytical findings, alternatives, and recommendations to improve accountability and organizational performance. Developing, reviewing, interpreting, or recommending revisions to organizational policies, procedures, or governance standards using applicable laws, regulations, and authoritative guidance to identify gaps and support implementation. Applying organizational management, public administration, and program evaluation principles to assess program operations, internal controls, performance information, or oversight practices and recommend improvements. Coordinating with stakeholders to evaluate organizational processes, compare improvement alternatives, and recommend or implement changes to program delivery, governance, or operating practices. AND You must also meet the following requirement(s): TIME AFTER COMPETITIVE APPOINTMENT (TACA): By the closing date (or if this is an open continuous announcement, by the cut-off date) specified in this job announcement, current civilian employees must have completed at least 90 days of federal civilian service since their latest non-temporary appointment from a competitive referral certificate, known as time after competitive appointment. For this requirement, a competitive appointment is one where you applied to and were appointed from an announcement open to \"All US Citizens\" TIME IN GRADE (TIG): For positions above the GS-05, applicants must meet applicable time-in-­grade requirements to be considered eligible. One year (52 weeks) at the next lower grade level is required to meet the time-in-grade requirements for the grade you are applying for. For positions at the GS-05, you cannot advance to the GS-05 if you have held a GS-02 in the past 52 weeks. There is no TIG restriction for GS-02, 03 or 04 positions. For more information on qualifications please refer to OPM's Qualifications Standards.",
    "description_chars": 3215
-  },
-  {
-   "id": "a3e632f70f4e",
-   "org": "Office of the Secretary of Health and Human Services",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Policy Coordinator",
-   "location": "Washington, District of Columbia",
-   "url": "https://www.usajobs.gov:443/job/895849400",
-   "posted": "2026-12-10",
-   "first_seen": "2026-12-11",
-   "first_seen_at": "2026-12-11T21:59:45+00:00",
-   "employment_type": "",
-   "department": "Department of Health and Human Services",
-   "salary_min": 85447.0,
-   "salary_max": 111087.0,
-   "salary_text": "$85447–$111087 Per Year",
-   "years_required": 1,
-   "flags": [
-    "DC area: check in-office days"
-   ],
-   "requirements_and_duties": "This position is located in the Department of Health and Human Services, Immediate Office of the Secretary, headquartered in Washington, District of Columbia. This announcement will close at 11:59 PM, on the day that 75 applications have been received or the closing date of the announcement, whichever comes first. Qualifications: WHAT WE ARE LOOKING FOR Minimum Qualifications: You must have one year specialized experience to perform successfully the duties of the position. To be creditable, specialized experience must have been equivalent to at least the GS-09 grade level in the Federal service performing ALL of the following: Coordinating policy or regulatory activities. Gathering and analyzing information to identify procedural issues and recommend solutions. Preparing and coordinating documents for review across multiple offices to resolve issues and achieve consensus. Applying established regulations, guidance, Departmental policies, or procedures to review documents for completeness, accuracy, and compliance with procedural and publication requirements. Maintaining automated document management systems to track actions, monitor deadlines, or support timely document review and approval. OR Possess a Ph.D. or equivalent doctoral degree OR Have 3 full years of progressively higher-level graduate education leading to such a degree OR LL.M., if related OR Have a combination of specialized experience and graduate level education that meets 100% of the qualification requirements for this position. Documenting experience: IN DESCRIBING YOUR EXPERIENCE, PLEASE BE CLEAR AND SPECIFIC. WE WILL NOT MAKE ASSUMPTIONS REGARDING YOUR EXPERIENCE. Qualifications are based on breadth/level of experience. In addition to describing duties performed, applicants must provide the exact dates of each period of employment (from MM/YY to MM/YY) and the number of hours worked per week if part time. As qualification determinations cannot be made when resumes do not include the required information, failure to provide this information may result in disqualification. Applicants are encouraged to use the USAJOBS Resume Builder to develop their federal resume. Do not copy and paste the duties, specialized experience, or occupational application questionnaire from this announcement into your resume as that will not be considered a demonstration of your qualifications for this position. In accordance with Office of Personnel Management policy, federal employees are assumed to have gained experience by performing duties and responsibilities appropriate for their official series and grade level as described in their position description. Experience that would not normally be part of the employee's position is creditable, however, when documented by satisfactory evidence, such as a signed memorandum from the employee's supervisor or an SF-50 or SF-52 documenting an official detail or other official assignment. The documentation must indicate whether the duties were performed full time or, if part time, the \"percentage of times\" the other duties were performed. It is expected that this documentation is included in the employee's official personnel record. In order to receive credit for experience in your resume that is not within the official series and grade level of your official position, you must provide a copy of the appropriate documentation of such experience as indicated above. Experience refers to paid and unpaid experience, including volunteer work done …",
-   "description_chars": 4148
-  },
-  {
-   "id": "70dc8546212a",
-   "org": "Office of the Secretary of Health and Human Services",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Policy Coordinator",
-   "location": "Washington, District of Columbia",
-   "url": "https://www.usajobs.gov:443/job/895849600",
-   "posted": "2026-12-10",
-   "first_seen": "2026-12-11",
-   "first_seen_at": "2026-12-11T21:59:45+00:00",
-   "employment_type": "",
-   "department": "Department of Health and Human Services",
-   "salary_min": 70623.0,
-   "salary_max": 91815.0,
-   "salary_text": "$70623–$91815 Per Year",
-   "years_required": 1,
-   "flags": [
-    "DC area: check in-office days"
-   ],
-   "requirements_and_duties": "This position is located in the Department of Health and Human Services, Immediate Office of the Secretary, headquartered in Washington, District of Columbia. This announcement will close at 11:59 PM, on the day that 75 applications have been received or the closing date of the announcement, whichever comes first. Qualifications: WHAT WE ARE LOOKING FOR Minimum Qualifications: You must have one year specialized experience to perform successfully the duties of the position. To be creditable, specialized experience must have been equivalent to at least the GS-07 grade level in the Federal service performing ALL of the following: Assisting in coordinating policy or regulatory activities. Gathering and reviewing information on procedural or factual issues to support senior specialists. Assisting in preparing and managing the review of documents across multiple offices to resolve issues and achieve consensus. Applying established regulations or guidance, Departmental policies, or procedures to review documents for completeness, accuracy, and compliance with procedural requirements. Using automated document management system to support timely document review and approval. OR Possess a Master's or equivalent graduate degree OR 2 full years of progressively higher-level graduate education leading to such a degree OR a LL.B. or J.D., if related OR Have a combination of specialized experience and graduate level education that meets 100% of the qualification requirements for this position. Documenting experience: IN DESCRIBING YOUR EXPERIENCE, PLEASE BE CLEAR AND SPECIFIC. WE WILL NOT MAKE ASSUMPTIONS REGARDING YOUR EXPERIENCE. Qualifications are based on breadth/level of experience. In addition to describing duties performed, applicants must provide the exact dates of each period of employment (from MM/YY to MM/YY) and the number of hours worked per week if part time. As qualification determinations cannot be made when resumes do not include the required information, failure to provide this information may result in disqualification. Applicants are encouraged to use the USAJOBS Resume Builder to develop their federal resume. Do not copy and paste the duties, specialized experience, or occupational application questionnaire from this announcement into your resume as that will not be considered a demonstration of your qualifications for this position. In accordance with Office of Personnel Management policy, federal employees are assumed to have gained experience by performing duties and responsibilities appropriate for their official series and grade level as described in their position description. Experience that would not normally be part of the employee's position is creditable, however, when documented by satisfactory evidence, such as a signed memorandum from the employee's supervisor or an SF-50 or SF-52 documenting an official detail or other official assignment. The documentation must indicate whether the duties were performed full time or, if part time, the \"percentage of times\" the other duties were performed. It is expected that this documentation is included in the employee's official personnel record. In order to receive credit for experience in your resume that is not within the official series and grade level of your official position, you must provide a copy of the appropriate documentation of such experience as indicated above. Experience refers to paid and unpaid experience, including volunteer work done through national …",
-   "description_chars": 4131
   },
   {
    "id": "f9b5293f76e2",
@@ -2861,210 +3014,6 @@
    "flags": [],
    "requirements_and_duties": "Instructional Designer II Fully Remote • South Weber, UT 84405; Chandler, AZ 85286-6610; Sanger, TX 76266; Ogden, UT 84405; Ogden, UT 84405 Overview Salary Range $80,000.00 - $90,000.00 Salary Travel Percentage Up to 25% Description Job Title: Location: South Weber, UT or Remote (U.S.-based only) Employment Type: Full-time, Exempt (Salaried) Salary Range: $80,000 – $90,000 annually Final compensation is based on skills, experience, and geographic location. At Sure Steel, Inc., we are more than just a construction company – we are builders of success, integrity, and innovation. We have established ourselves as a trusted leader in the steel fabrication and construction industry. Our commitment to excellence, safety, and customer satisfaction has earned us a reputation for delivering top-quality projects on time and within budget. Our team is dedicated to delivering innovative solutions to meet the unique needs of each project, ensuring safety, efficiency, and client satisfaction. Key Responsibilities: Learning Needs Analysis: Partner with stakeholders from across the organization to identify business, performance, and learning needs. Conduct needs assessments and gap analyses to identify root causes and recommend appropriate learning and non-learning solutions. Translate business goals into measurable learning and performance objectives. Recommend learning strategies, delivery methods, and performance support solutions that align with organizational needs. Qualifications: Bachelor's degree in Instructional Design, Educational Technology, Learning & Development, or a related field. Equivalent experience may be considered in lieu of formal education. Master's degree or professional certification preferred. Minimum of 3–5 years of professional experience in instructional design, learning experience design, eLearning development, or a related field. Experience designing instructor-led, virtual, blended, self-paced, and performance support solutions. Experience partnering with stakeholders across multiple departments and functions. Experience with learning management systems (LMS), SCORM-compliant content, and authoring tools such as Articulate 360 (Rise and Storyline) or similar software. Proficiency with video recording and editing, as well as screen capture software such as Camtasia, SnagIt, or similar tools. Strong project management, communication, facilitation, and stakeholder management skills. Strong analytical and problem-solving skills with the ability to evaluate learning effectiveness using qualitative and quantitative data. Construction, manufacturing, industrial, or compliance-based learning experience preferred. Knowledge of accessibility standards and Universal Design for Learning (UDL) preferred. Ability to travel occasionally to jobsites, company locations, and training events as needed to support learning initiatives, stakeholder collaboration, and project needs. Sure Steel, Inc. is an equal opportunity organization. We recruit, employ, train, compensate, and promote without regard to race, religion, creed, color, national origin, age, gender, sexual orientation, gender identity, marital status, disability, veteran status, or any other basis protected by applicable federal, state, or local law.",
    "description_chars": 6968
-  },
-  {
-   "id": "fc644cb6101a",
-   "org": "NYC Public Schools Central Office",
-   "category": "Education",
-   "tier": 1,
-   "source": "links",
-   "title": "Data & Business Analyst - 27426",
-   "location": "",
-   "remote": true,
-   "url": "https://nychb.teacherssupportnetwork.com/guest/ShowVacancyDetails.do?vacancyId=27426",
-   "first_seen": "2026-12-10",
-   "first_seen_at": "2026-12-10T20:54:02+00:00",
-   "years_required": 3,
-   "flags": [
-    "pay not listed"
-   ],
-   "requirements_and_duties": "Vacancy Details Home | Customer Support Vacancy Details Applicants Please login using your personal email address Are you a recruiter or hiring manager? Please log in with your LAN ID (first part of your email before @schools.nyc.gov) Password: For Candidates Trouble logging in? For Hiring Managers & Recruiters Trouble logging in? Connect with Us Vacancy Details Position Type: Administrative and Central Office Office Title/Functional Title: Data & Business Analyst - 27426 Civil Service Title: Please Note: This is a temporary, part-time position. Position Summary: Teaching students to take care of their minds and their bodies builds a foundation for lifelong learning and ensures they have the skills needed to be physically, mentally, socially, and emotionally healthy. The New York City Department of Education’s Office of School Wellness Programs (OSWP) supports school communities in building strong structures and rich environments where Health Education and Physical Education (PE) thrive, and guides schools in teaching 1.1 million students what they need to know to make healthy, informed choices now and throughout their lives. The Office of School Wellness Programs (OSWP) is seeking a Data & Business Analyst to serve as a part-time consultant supporting enterprise reporting, data analysis, business intelligence initiatives, and process improvement efforts. This role combines technical data analysis capabilities with business analysis responsibilities to help drive informed decision-making across the organization. Working closely with the Senior Lead Data Architect, Business Intelligence & Analytics, the analyst will contribute to reporting modernization, data quality initiatives and investigations, dashboard development, requirements gathering, and business process optimization. The ideal candidate demonstrates strong analytical thinking, effective stakeholder communication, and the ability to translate data into meaningful business insights. This position is well-suited for an intermediate-level professional seeking to expand expertise in data analytics, business intelligence, and business analysis while contributing to enterprise-level reporting and strategic initiatives. Responsibilities: Data Analytics & Reporting (Primary Focus) Develop, maintain, and optimize SQL queries to support reporting, analysis, and operational decision-making. Analyze structured datasets to identify trends, anomalies, data quality issues, and opportunities for process improvement. Design, develop, and maintain dashboards, reports, and visualizations using Power BI, Tableau, or comparable business intelligence platforms. Translate analytical findings into actionable recommendations that support systems and business operations and strategic objectives. Ensure the integrity, consistency, and accuracy of reporting outputs and data sources. Support data governance efforts through maintenance of data definitions, business rules, documentation, and data dictionaries. Collaborate with the Senior Lead Data Architect to support enterprise reporting standards, scalable analytics solutions, and ongoing data initiatives. Assist with validation, testing, and quality assurance activities related to reporting and analytics deliverables. Business Analysis & Process Improvement (Supporting Focus) Gather, document, and validate business requirements for reporting, analytics, and operational improvement initiatives. Translate business objectives into technical specifications, …",
-   "description_chars": 8000
-  },
-  {
-   "id": "0e6c643f3cbf",
-   "org": "ICF",
-   "category": "Research & Policy",
-   "tier": 2,
-   "source": "workday",
-   "title": "AI Delivery Lead – Scrum Master & Business Analyst- Remote",
-   "location": "Reston, VA",
-   "remote": true,
-   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/AI-Delivery-Lead---Scrum-Master---Business-Analyst--Remote_R2603905-1",
-   "posted": "2026-12-01",
-   "first_seen": "2026-12-10",
-   "first_seen_at": "2026-12-10T20:54:02+00:00",
-   "salary_min": 81499.0,
-   "salary_max": 138549.0,
-   "salary_text": "y range for this position based on full-time employment is: $81,499.00 - $138,549.00 Nationwide Remote O",
-   "years_required": 3,
-   "flags": [],
-   "requirements_and_duties": "We are seeking an experienced AI Delivery Lead – Scrum Master & Business Analyst to lead Agile delivery across two software development teams while driving the adoption of AI-enabled practices throughout the software development lifecycle (SDLC). This hands-on position combines Scrum Master, Business Analyst, and proxy Product Owner responsibilities with leadership in AI-assisted software delivery. The ideal candidate will demonstrate advanced proficiency in Claude Code, Jira, and Confluence, leveraging AI to improve requirements analysis, user story development, acceptance criteria, estimatio Job Location: This position requires that the job be performed in the United States. If you accept this position, you should note that ICF does monitor employee work locations and blocks access from foreign locations/foreign IP addresses, and also prohibits personal VPN connections. What You Will Do: AI-Enabled SDLC Leadership & Coaching Serve as a hands-on subject matter expert in Claude Code, applying AI capabilities across requirements analysis, user story generation, acceptance criteria, estimation, technical documentation, and testing workflows. Lead the implementation and adoption of AI-assisted SDLC practices across client teams, identifying opportunities to improve delivery efficiency, requirements quality, and team productivity. Develop and maintain a shared AI-enabled SDLC playbook, reusable templates, prompts, and best practices to promote consistent adoption across teams. Design and facilitate training sessions, workshops, and hands-on coaching to build AI proficiency among client Product Owners, Business Analysts, Scrum Masters, UX professionals, and development teams. Coach client Product and UX teams on an integrated workflow connecting user journeys, prototypes, user stories, and backlog refinement, leveraging AI to improve collaboration and requirements development. Conduct dedicated Product and UX coaching sessions outside regular backlog refinement ceremonies to support adoption without disrupting delivery activities. Help client teams independently apply AI-enabled workflows while maintaining appropriate human oversight, quality controls, and organizational governance standards. Scrum Master & Agile Delivery Leadership Serve as Scrum Master for two Agile development teams, facilitating sprint planning, daily standups, backlog refinement, sprint reviews, retrospectives, and other Agile ceremonies. Coordinate team capacity, estimates, sprint commitments, and delivery milestones to ensure alignment with established project timelines. Partner with technical leads and developers to support AI-assisted estimation, validate assumptions, and improve planning accuracy. Track sprint progress, manage dependencies, identify delivery risks, and proactively resolve impediments. Utilize Jira and Confluence to maintain delivery transparency, monitor team performance, document decisions, and communicate progress to stakeholders. Apply SAFe principles and practices to support alignment with program-level planning, cross-team coordination, and broader delivery objectives. Drive continuous improvement through Agile metrics, retrospectives, and actionable process enhancements. Business Analysis, Backlog Management & Proxy Product Ownership Take full ownership of creating, documenting, and maintaining all user stories for two development teams in Jira, ensuring each story is complete, actionable, appropriately sized, and ready for development. …",
-   "description_chars": 12000
-  },
-  {
-   "id": "2881a997e08c",
-   "org": "ICF",
-   "category": "Research & Policy",
-   "tier": 2,
-   "source": "workday",
-   "title": "Project Analyst, SETA 1 (Future Opportunity)",
-   "location": "Alexandria, VA",
-   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Alexandria-VA/Manager--Research-and-Development--SETA-1-_R2600587",
-   "posted": "2026-12-09",
-   "first_seen": "2026-12-10",
-   "first_seen_at": "2026-12-10T20:54:02+00:00",
-   "salary_min": 61232.0,
-   "salary_max": 125954.0,
-   "salary_text": "y range for this position based on full-time employment is: $61,232.00 - $125,954.00 Virginia Remote Off",
-   "flags": [],
-   "requirements_and_duties": "Job Location: This role is hybrid in Alexandria, VA. What you will do: Support and implement a wide range of technology, research and development, and programmatic tasks. Manage grants, cooperative agreements, acquisitions, and award management, including coordination of review processes. Support and improve administrative business processes. Coordinate meetings between various participants involved in programmatic tasks. Demonstrate proficiency with project management tools, scheduling tools, and data analytic tools and processes. Coordinate and manage tasks, schedule programmatic meetings, and share data with program members and the data analytics team. Draw meaningful connections and information to inform business analysis decisions, improve processes, and support programmatic recommendations and goals. What You Will Bring With You: Minimum of 5 years of research and development expertise in grants management, project management, and supporting research projects. BS/BA degree or equivalent education and/or experience. Ability to obtain a Public Trust clearance What We Would Like You To Bring With You: Master’s or PHD degree in equivalent education Preferred experience working in the innovation ecosystem and/or familiarity with a federal government funding research agency in a Science, Engineering, and Technical Assistance (SETA) role. Preferred familiarity with NSF's partnerships landscape study. High proficiency using Microsoft Office tools. Demonstrated technical and analytical skills, including managing research projects, data analysis and visualization, survey implementation, project strategy and management. Proficiency in interpreting and executing industry-standard project management tools, technical note capture and reporting, and other administrative duties such as scheduling meetings and coordinating deliverable feedback. Professional Skills Excellent communication skills, with the ability to maintain effective communication channels with federal technical staff and programmatic contractor personnel. Strong multitasking abilities, familiar with a fast-paced environment. Working at ICF ICF is a global advisory and technology services provider, but we’re not your typical consultants. We combine unmatched expertise with cutting-edge technology to help clients solve their most complex challenges, navigate change, and shape the future. We can only solve the world's toughest challenges by building a workplace that allows everyone to thrive. We are an equal opportunity employer. Together, our employees are empowered to share their expertise and collaborate with others to achieve personal and professional goals. For more information, please read our EEO policy. We will consider for employment qualified applicants with arrest and conviction records. Work Authorization and Sponsorship All candidates must be authorized to work in the United States. This position is not eligible for new H-1B visa sponsorship by ICF. Candidates who currently hold valid work authorization may be considered for a change of employer petition, subject to company policy and applicable immigration requirements. Reasonable Accommodations Reasonable Accommodations are available, including, but not limited to, for disabled veterans, individuals with disabilities, and individuals with sincerely held religious beliefs, in all phases of the application and employment process. To request an accommodation, please email Candidateaccommodation@icf.com and we will be …",
-   "description_chars": 5879
-  },
-  {
-   "id": "d4e597ab2d30",
-   "org": "ICF",
-   "category": "Research & Policy",
-   "tier": 2,
-   "source": "workday",
-   "title": "Salesforce Business Analyst, Housing and Community Development (REMOTE ROLE)",
-   "location": "Reston, VA",
-   "remote": true,
-   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Salesforce-Business-Analyst--Housing-and-Community-Development--REMOTE-ROLE-_R2603985-1",
-   "posted": "2026-12-12",
-   "first_seen": "2026-12-10",
-   "first_seen_at": "2026-12-10T20:54:02+00:00",
-   "salary_min": 74090.0,
-   "salary_max": 125954.0,
-   "salary_text": "y range for this position based on full-time employment is: $74,090.00 - $125,954.00 Nationwide Remote O",
-   "years_required": 3,
-   "flags": [],
-   "requirements_and_duties": "Salesforce Business Analyst, Housing and Community Development Working at ICF means applying a passion for meaningful work with intellectual rigor to help solve the leading issues of our day. Smart, compassionate, innovative, and committed, ICF employees tackle challenges that benefit people, businesses, and governments around the globe. We believe in collaboration, mutual respect, open communication, and opportunities for growth. ICF is seeking a Salesforce Business Analyst to support the U.S. Department of Housing and Urban Development (HUD) in building an enterprise grants management platfo Job Location: Remote, within the U.S. Must support U.S. Eastern Time working hours. If you accept this position, please note that ICF monitors employee work locations, blocks access from foreign locations and foreign IP addresses, and prohibits personal VPN connections . What You Will Do: Plan and facilitate discovery and requirements sessions with HUD staff and program subject matter experts to document current-state processes, pain points, business rules, user roles, data needs, and future-state requirements across the grants lifecycle Translate validated needs into user stories and clear, testable acceptance criteria that support a configuration-first Salesforce approach Develop process maps, data models, field-level form mappings, wireframes, decision logs, and requirements traceability artifacts that create a shared understanding across program and technical audiences Define business, data, reporting, security, and integration requirements for exchanges with federal financial, identity, analytics, and legacy systems Partner with product leadership to refine and prioritize the backlog; collaborate with architects, Salesforce administrators, engineers, integration specialists, quality assurance analysts, and subject matter experts; and participate in Agile ceremonies Review Salesforce configurations, workflows, integrations, reports, dashboards, and role-based access against approved requirements and acceptance criteria Work with quality assurance analysts to develop test scenarios, support system and regression testing, and triage defects through resolution Plan and support solution demonstrations and user acceptance testing with HUD staff; synthesize feedback and translate approved changes into backlog items Produce clear client-facing deliverables, including requirements packages, decision summaries, review materials, user guides, release notes, and training content Support training, release readiness, adoption, and post-release validation as new functionality is deployed Contribute to security, privacy, records management, Section 508, and Authority to Operate (ATO) documentation Required Qualifications: Minimum 3 years of information technology or business analysis experience, including at least one Salesforce implementation Minimum 3 years gathering and documenting requirements, writing user stories and acceptance criteria, mapping business processes, and supporting backlog refinement Proficiency using Jira and Confluence, process mapping tools such as Visio and Lucidchart, collaboration tools such as Mural, and Microsoft Office (Word, PowerPoint, Outlook, Excel, Teams) Ability to obtain and maintain a federal Public Trust clearance Preferred Qualifications: Bachelor's degree Experience supporting HUD programs or federal housing and community development initiatives, including grants management, program operations, or technical …",
-   "description_chars": 10222
-  },
-  {
-   "id": "99af71aa389f",
-   "org": "ICF",
-   "category": "Research & Policy",
-   "tier": 2,
-   "source": "workday",
-   "title": "Senior Data Engineer - Remote (USA)",
-   "location": "Reston, VA",
-   "remote": true,
-   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Senior-Data-Engineer---Remote--USA-_R2604053",
-   "posted": "2026-12-10",
-   "first_seen": "2026-12-10",
-   "first_seen_at": "2026-12-10T20:54:02+00:00",
-   "salary_min": 98614.0,
-   "salary_max": 167644.0,
-   "salary_text": "y range for this position based on full-time employment is: $98,614.00 - $167,644.00 Nationwide Remote O",
-   "years_required": 4,
-   "flags": [],
-   "requirements_and_duties": "ICF is a mission-driven company filled with people who care deeply about improving the lives of others and making the world a better place. Our core values include Embracing Difference; we seek candidates who are passionate about building a culture that encourages, embraces, and hires dimensions of difference. Our Health Engineering Systems (HES) team works side by side with customers to articulate a vision for success, and then make it happen. We know success doesn't happen by accident. It takes the right team of people, working together on the right solutions for the customer. We are looking Responsibilities: Design, develop, and maintain scalable data pipelines using Spark, Hive, and Airflow Develop and deploy data processing workflows on the Databricks platform Develop API services to facilitate data access and integration Create interactive data visualizations and reports using AWS QuickSight Builds required infrastructure for optimal extraction, transformation and loading of data from various data sources using AWS and SQL technologies Monitor and optimize the performance of data infrastructure and processes Develop data quality and validation jobs Assembles large, complex sets of data that meet non-functional and functional business requirements Write unit and integration tests for all data processing code Work with DevOps engineers on CI, CD, and IaC Read specs and translate them into code and design documents Perform code reviews and develop processes for improving code quality Improve data availability and timeliness by implementing more frequent refreshes, tiered data storage, and optimizations of existing datasets Maintain security and privacy for data at rest and while in transit Other duties as assigned Minimum Qualifications: Bachelor's degree 7+ years of hands-on software development experience 4+ years of experience building data pipelines using Python, Java, and cloud technologies, with hands-on experience leveraging Spark and Hive for large-scale data processing. Candidate must be able to obtain and maintain a Public Trust clearance Candidate must reside in the US, be authorized to work in the US, and work must be performed in the US Must have lived in the US 3 full years out of the last 5 years Preferred Qualifications: Experience building job workflows with the Databricks platform Strong understanding of AWS products including S3, Redshift, RDS, EMR, AWS Glue, AWS Glue DataBrew, Jupyter Notebooks, Athena, QuickSight, EMR, and Amazon SNS Familiar with work to build processes that support data transformation, workload management, data structures, dependency and metadata Experienced in data governance process to ingest (batch, stream), curate, and share data with upstream and downstream data users. Experienced in data pipeline builder and data wrangler who enjoys optimizing data systems and building them from the ground up. Demonstrated understanding using software and tools including relational NoSQL and SQL databases including Cassandra and Postgres; workflow management and pipeline tools such as Airflow, Luigi and Azkaban; stream-processing systems like Spark-Streaming and Storm; and object function/object-oriented scripting languages including Scala, C++, Java and Python. Familiar with DevOps methodologies, including CI/CD pipelines (Github Actions) and IaC (Terraform) Ability to obtain and maintain a Public Trust; residing in the United States Experience with Agile methodology, using test-driven development. Job …",
-   "description_chars": 7185
-  },
-  {
-   "id": "5333ae0a8fb1",
-   "org": "NYS Office of the Attorney General",
-   "category": "NYS Government",
-   "tier": 2,
-   "source": "nys_ag",
-   "title": "Briefings and Research Coordinator",
-   "location": "New York City, NY",
-   "url": "https://ag.ny.gov/sites/default/files/2026-12/exec_nyc_brc_6469-web.pdf",
-   "first_seen": "2026-12-10",
-   "first_seen_at": "2026-12-10T20:54:02+00:00",
-   "department": "Executive",
-   "post_until": "2027-01-15",
-   "flags": [
-    "pay not listed"
-   ],
-   "requirements_and_duties": "Location: New York City, NY.",
-   "description_chars": 162
-  },
-  {
-   "id": "46a6ded3bc8d",
-   "org": "Northwell Health",
-   "category": "Health",
-   "tier": 2,
-   "source": "oracle",
-   "title": "Clinical Research Coordinator - Hepatology research",
-   "location": "Manhasset, Nassau, United States",
-   "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/204269",
-   "posted": "2026-12-10",
-   "first_seen": "2026-12-10",
-   "first_seen_at": "2026-12-10T20:54:02+00:00",
-   "years_required": 1,
-   "flags": [
-    "pay not listed"
-   ],
-   "requirements_and_duties": "Job Description Coordinates and monitors research trials; actively oversees the recruitment of study participants. May be required to perform venipuncture on study participants; collects, processes, and ships specimens according to protocol and training requirements. Adheres to good clinical practice, and complies with regulatory and grant agency requirements, and study protocol; maintains study records and collaborates with the institutional review board as necessary. Job Responsibility Responsible for coordination of a designated study or group of studies. In research projects, oversees recr Job Qualification Bachelor's Degree required, or equivalent combination of education and related experience.",
-   "description_chars": 3136
-  },
-  {
-   "id": "02214fac11ab",
-   "org": "Northwell Health",
-   "category": "Health",
-   "tier": 2,
-   "source": "oracle",
-   "title": "Senior Epic Applications Analyst - Women's Health",
-   "location": "Lake Success, Nassau, United States",
-   "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/203200",
-   "posted": "2026-12-10",
-   "first_seen": "2026-12-10",
-   "first_seen_at": "2026-12-10T20:54:02+00:00",
-   "years_required": 3,
-   "flags": [
-    "pay not listed"
-   ],
-   "requirements_and_duties": "Highly preferred Epic certificate: Ambulatory/ Stork Job Description Leads the comprehensive analysis, configuration, implementation, and optimization of complex Epic EHR applications. Independently resolves advanced, often cross-functional issues, driving significant enhancements and process improvements within specific application areas. Provides technical guidance and mentorship to junior team members, collaborating with diverse stakeholders to deliver advanced technical solutions that strategically align with business objectives. Job Responsibility 1.Leads the comprehensive analysis of cur Job Qualification 1.Bachelor's Degree required, or equivalent combination of education and related experience. 2.Three to five (3-5) years of relevant experience, required. 3.Epic certification, required.",
-   "description_chars": 2736
-  },
-  {
-   "id": "c9904ad5ea2e",
-   "org": "Department of Energy Headquarters",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Physical Scientist",
-   "location": "Multiple Locations",
-   "url": "https://www.usajobs.gov:443/job/896110900",
-   "posted": "2026-12-10",
-   "first_seen": "2026-12-10",
-   "first_seen_at": "2026-12-10T20:54:02+00:00",
-   "employment_type": "",
-   "department": "Department of Energy",
-   "salary_min": 106437.0,
-   "salary_max": 187093.0,
-   "salary_text": "$106437–$187093 Per Year",
-   "years_required": 1,
-   "flags": [],
-   "requirements_and_duties": "This position is part of the CMEI Assistant Secretary for Office of Critical Minerals and Energy Innovation, Department of Energy. As a Physical Scientist, you will develop competitive solicitations that align with program objectives and long-range work plans. Qualifications: You must meet both the Basic Requirement and the Specialized Experience to qualify for this series as described below. 1301-BASIC REQUIREMENT: A. Degree: physical science, engineering, or mathematics that included 24 semester hours in physical science and/or related engineering science such as mechanics, dynamics, properties of materials, and electronics. OR B. Combination of education and experience: education equivalent to one of the majors shown in A above that included at least 24 semester hours in physical science and/or related engineering science, plus appropriate experience or additional education. GS-13 SPECIALIZED EXPERIENCE REQUIREMENTS: A qualified candidate's online application and resume must demonstrate at least one year of specialized experience equivalent to the next lower grade level GS-12 in the Federal service. Specialized experience for this position is defined as meeting 2 of the 3 of the following: Applying advanced theories, concepts, and methods of engineering or physical sciences to analyze technical data, evaluate system performance, and solve novel or unconventional problems. Serving as a technical resource or advisor to management, colleagues, or external partners on specialized engineering or scientific matters, and presenting technical findings or recommendations to diverse audiences. Coordinating technical activities, resolving operational conflicts, and communicating project objectives with multidisciplinary teams, contractors, industry partners, or regulatory bodies. GS-14 SPECIALIZED EXPERIENCE REQUIREMENTS: A qualified candidate's online application and resume must demonstrate at least one year of specialized experience equivalent to the next lower grade level GS-13 in the Federal service. Specialized experience for this position is defined as meeting 2 of the 3 of the following: Applying specialized engineering or physical science principles, theories, and methods to analyze technical data, evaluate system performance, and solve novel or unconventional problems where standard precedents are insufficient. Serving as a technical advisor to management, colleagues, or external stakeholders on complex engineering or scientific matters, and presenting technical findings or recommendations through briefings or written reports. Coordinating technical activities, resolving operational conflicts, and communicating project objectives with multidisciplinary teams, contractors, industry partners, or regulatory bodies. \"Experience\" refers to paid and unpaid experience. Examples of qualifying unpaid experience may include: volunteer work done through National Service programs (such as Peace Corps and AmeriCorps); as well as work for other community-based philanthropic and social organizations. Volunteer work helps build critical competencies, knowledge, and skills; and can provide valuable training and experience that translates directly to paid employment. You will receive credit for all qualifying experience, including volunteer experience. You must meet all qualifications and eligibility requirements by the closing date of this announcement.",
-   "description_chars": 4722
-  },
-  {
-   "id": "1e8423e7456f",
-   "org": "Veterans Health Administration",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Lead Clinical Lab Scientist (Generalist)",
-   "location": "Kings, New York",
-   "url": "https://www.usajobs.gov:443/job/896113800",
-   "posted": "2026-12-10",
-   "first_seen": "2026-12-10",
-   "first_seen_at": "2026-12-10T20:54:02+00:00",
-   "employment_type": "",
-   "department": "Department of Veterans Affairs",
-   "salary_min": 128687.0,
-   "salary_max": 167297.0,
-   "salary_text": "$128687–$167297 Per Year",
-   "years_required": 1,
-   "flags": [
-    "location outside NYC and DC with no remote statement found; check it"
-   ],
-   "requirements_and_duties": "The position is located in Pathology and Laboratory Medicine Service at the VA New York Harbor Healthcare System. The incumbent serves as Lead Clinical Laboratory Scientist. He or she facilitates team or unit processes by working in collaboration with team members to ensure that task, priorities, goals, and achievements are coordinated with management. Qualifications: Applicants pending the completion of educational or certification/licensure requirements may be referred and tentatively selected but may not be hired until all requirements are met. Basic Requirements: United States Citizenship: Non-citizens may only be appointed when it is not possible to recruit qualified citizens in accordance with VA Policy. English Language Proficiency. Candidates must be proficient in spoken and written English in accordance with 38 U.S.C. § 7403 (f). Education. A bachelor's degree or higher from an accredited college or university. Foreign Education. To be creditable, education completed outside the U.S. must be deemed at least equivalent to that gained in a conventional U.S. program by a private organization specializing in the interpretation of foreign educational credentials. Graduates of foreign baccalaureate degree programs meet the educational requirements if they meet either of the following: (1) Foreign transcripts are evaluated by an acceptable evaluation agency, and the degree is found to be equivalent to a NAACLS-approved U.S. clinical laboratory science degree program. OR (2) The applicant submits a letter from ASCP BOC or AMT stating the individual is eligible to take the certification examination. NOTE: Possession of a certification identified in 4c above automatically determines the foreign education as creditable and no further documentation or proof of equivalency is needed. Certification: Candidates must meet one of the certification options below. (a) Generalist certification as an MLS given by ASCP BOC or AMT. (b) Generalist certification as an MT given by ASCP BOR or AMT. (c) Categorical certification or Specialist certification by ASCP or AMT. NOTE: Categorical and specialist certifications are not acceptable for CLS Generalist positions or lab sections unrelated to the categorical or specialist certification held. One year of creditable experience equivalent to the next lower grade level is required for all GS-12 assignments. Preferred Experience: Two years of experience as Lead Tech. Physical Requirements: See VA Directive and Handbook 5019, Employee Occupational Health Service for requirements.",
-   "description_chars": 4497
   }
  ],
  "teaching_leads": [],
@@ -3075,6 +3024,13 @@
    "reason": "advanced degree required",
    "detail": "PhD",
    "url": "https://nychb.teacherssupportnetwork.com/guest/ShowVacancyDetails.do?vacancyId=27507"
+  },
+  {
+   "org": "Abt Global",
+   "title": "Medicaid Data Scientist 4",
+   "reason": "advanced degree required",
+   "detail": "PhD",
+   "url": "https://egpy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/JoinAbt/job/107483"
   },
   {
    "org": "Ad Hoc",
@@ -3106,24 +3062,10 @@
   },
   {
    "org": "Anthropic",
-   "title": "Policy Development, Competition",
-   "reason": "5+ years required",
-   "detail": "10 years",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508116008"
-  },
-  {
-   "org": "Anthropic",
    "title": "Workday Business Systems Analyst, PATT",
    "reason": "5+ years required",
    "detail": "7 years",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509366008"
-  },
-  {
-   "org": "Brookings Institution",
-   "title": "Senior Policy Associate (Job ID: 2026-4024)",
-   "reason": "5+ years required",
-   "detail": "6 years",
-   "url": "https://careers-brookings.icims.com/jobs/4024/senior-policy-associate-%28job-id%3a-2026-4024%29/job"
   },
   {
    "org": "CUNY",
@@ -3134,24 +3076,10 @@
   },
   {
    "org": "CUNY",
-   "title": "Business Data and Reporting Analyst (Provisional)",
-   "reason": "pay below the $60K floor",
-   "detail": "tops out at $44,746",
-   "url": "https://cuny.jobs/BDAB855ED0F448F59A370FD6F2B8A33025"
-  },
-  {
-   "org": "CUNY",
    "title": "CUNY Office Assistant: Level 1- Health Administration Research & Technology (Provisional)",
    "reason": "pay below the $60K floor",
    "detail": "tops out at $36,700",
    "url": "https://cuny.jobs/15F0485487364675AF07121DDBECD0C525"
-  },
-  {
-   "org": "CUNY",
-   "title": "Finance Manager - Accounting and Reporting",
-   "reason": "5+ years required",
-   "detail": "6 years",
-   "url": "https://cuny.jobs/35716C070D97406CA2D0715E4291DF6A25"
   },
   {
    "org": "Department Of Correction",
@@ -3269,6 +3197,13 @@
    "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Nationwide-Remote-Office-US99/Senior-Databricks-Data-Engineer_R2604110"
   },
   {
+   "org": "KFF",
+   "title": "Senior Policy Analyst",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://kff.bamboohr.com/careers/122"
+  },
+  {
    "org": "Mathematica",
    "title": "Researcher- Health Care Financial Analysis",
    "reason": "finance or sales title",
@@ -3287,24 +3222,10 @@
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Specialist-II--Financial-Reporting_104158-1"
   },
   {
-   "org": "NYS Education Department, State",
-   "title": "Associate in Education Improvement Services (NY HELPS), (Brooklyn), Box OEP-350/63110",
-   "reason": "advanced degree required",
-   "detail": "Master's",
-   "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=230530"
-  },
-  {
    "org": "NYS State Comptroller, Office of the",
    "title": "Junior Investment Analyst (Special Investment Officer) Item #06889",
    "reason": "finance or sales title",
    "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=230739"
-  },
-  {
-   "org": "NYU",
-   "title": "Position Title Senior Research Network Engineer",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://uscareers-nyu.icims.com/jobs/15621/senior-research-network-engineer/job"
   },
   {
    "org": "Office Of Management & Budget",
@@ -3368,40 +3289,9 @@
   },
   {
    "org": "Air Force Civilian Career Training",
-   "title": "Computer Scientist",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/887073900"
-  },
-  {
-   "org": "Air Force Civilian Career Training",
    "title": "General Education and Training Specialist",
    "reason": "policing, corrections, intelligence, or military employer or role",
    "url": "https://www.usajobs.gov:443/job/896472700"
-  },
-  {
-   "org": "Air Force Civilian Career Training",
-   "title": "Management Analyst",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/886732200"
-  },
-  {
-   "org": "Air Force Civilian Career Training",
-   "title": "Management Analyst",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/886753300"
-  },
-  {
-   "org": "Ascend Learning",
-   "title": "Psychometrician",
-   "reason": "advanced degree required",
-   "detail": "PhD",
-   "url": "https://www.edtech.com/jobs/psychometrician-29858"
-  },
-  {
-   "org": "Central Intelligence Agency",
-   "title": "Data Engineer",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/759326100"
   },
   {
    "org": "Coteach",
@@ -3430,15 +3320,9 @@
   },
   {
    "org": "Defense Logistics Agency",
-   "title": "Management Analyst (Audit Sustainment)",
+   "title": "Data Scientist (AI)",
    "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/896819400"
-  },
-  {
-   "org": "Defense Logistics Agency",
-   "title": "Strategic Analyst",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/896317400"
+   "url": "https://www.usajobs.gov:443/job/897171300"
   },
   {
    "org": "Guidehouse",
@@ -3448,29 +3332,11 @@
    "url": "https://www.edtech.com/jobs/instructional-designer-12269"
   },
   {
-   "org": "HQ USAF and Support Elements",
-   "title": "PROGRAM ANALYST",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/895429400"
-  },
-  {
-   "org": "HQDA Field Operating Agencies and Staff Support Agencies",
-   "title": "RESEARCH PSYCHOLOGIST",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/892246300"
-  },
-  {
    "org": "Judicial Branch Headquarters",
    "title": "Research Associate",
    "reason": "advanced degree required",
    "detail": "PhD",
    "url": "https://www.usajobs.gov:443/job/896963300"
-  },
-  {
-   "org": "Military Treatment Facilities under DHA",
-   "title": "Budget Analyst",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/894741700"
   },
   {
    "org": "Military Treatment Facilities under DHA",
@@ -3486,29 +3352,10 @@
    "url": "https://www.usajobs.gov:443/job/896324500"
   },
   {
-   "org": "National Institute of Standards and Technology",
-   "title": "Summer Undergraduate Research Fellowship (SURF) Program - Gaithersburg, MD (STEM and Related Fields)",
-   "reason": "advanced degree required",
-   "detail": "PhD",
-   "url": "https://www.usajobs.gov:443/job/889003500"
-  },
-  {
    "org": "Naval Air Systems Command",
    "title": "FINANCIAL MANAGEMENT ANALYST",
    "reason": "policing, corrections, intelligence, or military employer or role",
    "url": "https://www.usajobs.gov:443/job/896410000"
-  },
-  {
-   "org": "Naval Systems Management Activity",
-   "title": "OPERATIONS RESEARCH ANALYST",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/896221200"
-  },
-  {
-   "org": "Occupational Safety and Health Administration",
-   "title": "Management Analyst",
-   "reason": "DC-area role that is fully on-site",
-   "url": "https://www.usajobs.gov:443/job/896131400"
   },
   {
    "org": "Office of Intelligence and Analysis",
@@ -3527,6 +3374,148 @@
    "title": "Budget Analyst",
    "reason": "finance or sales title",
    "url": "https://www.usajobs.gov:443/job/896773800"
+  },
+  {
+   "org": "Office of the Inspector General, USPS",
+   "title": "Investigative Analyst 13 - Criminal Intelligence and Prog Coord Division (CIPCD)",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://www.usajobs.gov:443/job/897134300"
+  },
+  {
+   "org": "Office of the Inspector General, USPS",
+   "title": "Investigative Analyst 13 - Criminal Intelligence and Prog Coord Division (CIPCD)",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://www.usajobs.gov:443/job/897159000"
+  },
+  {
+   "org": "Securities and Exchange Commission",
+   "title": "Financial Markets Research and Data Analyst",
+   "reason": "finance or sales title",
+   "url": "https://www.usajobs.gov:443/job/897119600"
+  },
+  {
+   "org": "U.S. Coast Guard",
+   "title": "Budget Analyst",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/897147200"
+  },
+  {
+   "org": "Anthropic",
+   "title": "Policy Development, Competition",
+   "reason": "5+ years required",
+   "detail": "10 years",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508116008"
+  },
+  {
+   "org": "Brookings Institution",
+   "title": "Senior Policy Associate (Job ID: 2026-4024)",
+   "reason": "5+ years required",
+   "detail": "6 years",
+   "url": "https://careers-brookings.icims.com/jobs/4024/senior-policy-associate-%28job-id%3a-2026-4024%29/job"
+  },
+  {
+   "org": "CUNY",
+   "title": "Business Data and Reporting Analyst (Provisional)",
+   "reason": "pay below the $60K floor",
+   "detail": "tops out at $44,746",
+   "url": "https://cuny.jobs/BDAB855ED0F448F59A370FD6F2B8A33025"
+  },
+  {
+   "org": "CUNY",
+   "title": "Finance Manager - Accounting and Reporting",
+   "reason": "5+ years required",
+   "detail": "6 years",
+   "url": "https://cuny.jobs/35716C070D97406CA2D0715E4291DF6A25"
+  },
+  {
+   "org": "NYS Education Department, State",
+   "title": "Associate in Education Improvement Services (NY HELPS), (Brooklyn), Box OEP-350/63110",
+   "reason": "advanced degree required",
+   "detail": "Master's",
+   "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=230530"
+  },
+  {
+   "org": "NYU",
+   "title": "Position Title Senior Research Network Engineer",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://uscareers-nyu.icims.com/jobs/15621/senior-research-network-engineer/job"
+  },
+  {
+   "org": "Air Force Civilian Career Training",
+   "title": "Computer Scientist",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/887073900"
+  },
+  {
+   "org": "Air Force Civilian Career Training",
+   "title": "Management Analyst",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/886732200"
+  },
+  {
+   "org": "Air Force Civilian Career Training",
+   "title": "Management Analyst",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/886753300"
+  },
+  {
+   "org": "Ascend Learning",
+   "title": "Psychometrician",
+   "reason": "advanced degree required",
+   "detail": "PhD",
+   "url": "https://www.edtech.com/jobs/psychometrician-29858"
+  },
+  {
+   "org": "Central Intelligence Agency",
+   "title": "Data Engineer",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/759326100"
+  },
+  {
+   "org": "Defense Logistics Agency",
+   "title": "Strategic Analyst",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/896317400"
+  },
+  {
+   "org": "HQ USAF and Support Elements",
+   "title": "PROGRAM ANALYST",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/895429400"
+  },
+  {
+   "org": "HQDA Field Operating Agencies and Staff Support Agencies",
+   "title": "RESEARCH PSYCHOLOGIST",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/892246300"
+  },
+  {
+   "org": "Military Treatment Facilities under DHA",
+   "title": "Budget Analyst",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/894741700"
+  },
+  {
+   "org": "National Institute of Standards and Technology",
+   "title": "Summer Undergraduate Research Fellowship (SURF) Program - Gaithersburg, MD (STEM and Related Fields)",
+   "reason": "advanced degree required",
+   "detail": "PhD",
+   "url": "https://www.usajobs.gov:443/job/889003500"
+  },
+  {
+   "org": "Naval Systems Management Activity",
+   "title": "OPERATIONS RESEARCH ANALYST",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/896221200"
+  },
+  {
+   "org": "Occupational Safety and Health Administration",
+   "title": "Management Analyst",
+   "reason": "DC-area role that is fully on-site",
+   "url": "https://www.usajobs.gov:443/job/896131400"
   },
   {
    "org": "Office of the Inspector General, USPS",
@@ -3553,43 +3542,10 @@
    "url": "https://www.edtech.com/jobs/strategy-operations-analyst-23163"
   },
   {
-   "org": "U.S. Coast Guard",
-   "title": "Merchant Mariner Evaluation Specialist (Engine)",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/878327400"
-  },
-  {
    "org": "U.S. Secret Service",
    "title": "Supervisory Financial Management Analyst",
    "reason": "finance or sales title",
    "url": "https://www.usajobs.gov:443/job/895997500"
-  },
-  {
-   "org": "NYC Public Schools Central Office",
-   "title": "District Planning Analyst, ODP - 27260",
-   "reason": "advanced degree required",
-   "detail": "PhD",
-   "url": "https://nychb.teacherssupportnetwork.com/guest/ShowVacancyDetails.do?vacancyId=27260"
-  },
-  {
-   "org": "Center for Justice Innovation",
-   "title": "Youth Impact Manager",
-   "reason": "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken",
-   "url": "https://innovatingjustice.applytojob.com/apply/sNdXE5wBNh/Youth-Impact-Manager"
-  },
-  {
-   "org": "ICF",
-   "title": "Senior Data Scientist",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Bethesda-MD/Senior-Data-Scientist_R2603971"
-  },
-  {
-   "org": "ICF",
-   "title": "Senior SAS Programmer/Data Manager (Remote)",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Senior-SAS-Programmer-Data-Manager--Remote-_R2604015-1"
   }
  ]
 }

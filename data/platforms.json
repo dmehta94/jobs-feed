@@ -51,10 +51,6 @@
     "platform": "lever",
     "token": "brilliant"
   },
-  "Brookings Institution": {
-    "platform": "icims",
-    "token": "careers-brookings.icims.com"
-  },
   "CUNY (cuny.jobs)": {
     "platform": "cuny_rss",
     "token": "https://cuny.jobs/jobs/feed/rss/"
@@ -118,10 +114,6 @@
   "Community Service Society of NY": {
     "platform": "adp",
     "token": "bfa63131-def5-44e4-b58b-93b120048fdf"
-  },
-  "Coursera": {
-    "platform": "greenhouse",
-    "token": "coursera"
   },
   "Curriculum Associates": {
     "platform": "eightfold",
@@ -223,10 +215,6 @@
     "platform": "csod",
     "token": "mathematica|4"
   },
-  "McGraw Hill": {
-    "platform": "jibe",
-    "token": "https://careers.mheducation.com"
-  },
   "Measurement Incorporated": {
     "platform": "site_links",
     "token": "https://www.measurementinc.com/careers/"
@@ -254,14 +242,6 @@
   "NYS Office of the Attorney General": {
     "platform": "nys_ag",
     "token": "all"
-  },
-  "NYU": {
-    "platform": "icims",
-    "token": "uscareers-nyu.icims.com"
-  },
-  "Natural Resources Defense Council": {
-    "platform": "icims",
-    "token": "careers-nrdc.icims.com"
   },
   "Nava PBC": {
     "platform": "greenhouse",
@@ -295,10 +275,6 @@
     "platform": "adp",
     "token": "04bec9b7-ccb5-4dd2-947d-4c34fc061de3"
   },
-  "Pacific Northwest National Laboratory": {
-    "platform": "icims",
-    "token": "careers-pnnl.icims.com"
-  },
   "Panorama Education": {
     "platform": "workable",
     "token": "panorama-education"
@@ -322,10 +298,6 @@
   "Protect Democracy": {
     "platform": "recruitee",
     "token": "protectdemocracy"
-  },
-  "RTI International": {
-    "platform": "icims",
-    "token": "careers-rtiinc.icims.com"
   },
   "Recidiviz": {
     "platform": "greenhouse",
