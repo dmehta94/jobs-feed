@@ -1,6 +1,6 @@
 # What the collected postings ask for
 
-Based on 835 postings with descriptions (collection run 2026-12-18T06:29:27+00:00).
+Based on 835 postings with descriptions (collection run 2026-12-18T11:34:56+00:00).
 
 ## All postings (835 postings)
 median experience asked: 2.0 yrs (63% ask 2 or fewer; 642 state a number); median top of pay range: $117,715 (726 list pay); master's or PhD required: 13% (PhD: 8%)
@@ -102,8 +102,8 @@ median experience asked: 2 yrs (55% ask 2 or fewer; 87 state a number); median t
 | Master's preferred or required | 16% |
 | Machine learning | 12% |
 | Stata | 11% |
-| Explaining to non-technical audiences | 10% |
 | SAS | 10% |
+| Explaining to non-technical audiences | 10% |
 | SQL | 10% |
 | Causal inference / quasi-experimental | 8% |
 
@@ -143,15 +143,15 @@ median experience asked: 3.0 yrs (36% ask 2 or fewer; 22 state a number); median
 | AI / LLM tools | 43% |
 | Data visualization / dashboards | 40% |
 | Excel | 30% |
-| Explaining to non-technical audiences | 20% |
 | Tableau | 20% |
+| Explaining to non-technical audiences | 20% |
 | Master's preferred or required | 17% |
 | Python | 17% |
 | dbt | 13% |
 | Power BI | 10% |
 | R | 10% |
-| Machine learning | 7% |
 | Causal inference / quasi-experimental | 7% |
+| Machine learning | 7% |
 
 Most postings from: Public Consulting Group (6), ICF (5), Figma (3), Anthropic (2), NPR (2), Department Of Buildings (1), NYC Public Schools Central Office (1), Department Of Finance (1)
 
@@ -185,8 +185,8 @@ median experience asked: 3.5 yrs (19% ask 2 or fewer; 16 state a number); median
 |---|---|
 | SQL | 83% |
 | AI / LLM tools | 67% |
-| Qualitative methods | 61% |
 | Python | 61% |
+| Qualitative methods | 61% |
 | Writing / reports | 56% |
 | Data visualization / dashboards | 39% |
 | Git/GitHub | 39% |
@@ -211,13 +211,13 @@ median experience asked: 5 yrs (11% ask 2 or fewer; 9 state a number); median to
 | AI / LLM tools | 50% |
 | Psychometrics (IRT, validity, reliability) | 42% |
 | Explaining to non-technical audiences | 33% |
-| R | 33% |
 | Python | 33% |
+| R | 33% |
 | SAS | 25% |
 | Survey methods | 25% |
 | Qualitative methods | 25% |
-| Power BI | 17% |
 | Master's preferred or required | 17% |
+| Power BI | 17% |
 | K-12 or school experience | 17% |
 | SQL | 17% |
 | Administrative data | 8% |
@@ -237,10 +237,10 @@ median experience asked: 2.5 yrs (50% ask 2 or fewer; 4 state a number); median 
 | SQL | 33% |
 | Survey methods | 17% |
 | Qualitative methods | 17% |
-| K-12 or school experience | 17% |
-| R | 17% |
-| Git/GitHub | 17% |
 | Data visualization / dashboards | 17% |
+| K-12 or school experience | 17% |
+| Git/GitHub | 17% |
+| R | 17% |
 
 Most postings from: Schrödinger (2), Blue Rose Research (1), McGraw Hill (1), Reuters (1), Savvas Learning Company (1)
 
@@ -251,11 +251,11 @@ median experience asked: 4 yrs (33% ask 2 or fewer; 3 state a number); median to
 |---|---|
 | Writing / reports | 100% |
 | Survey methods | 67% |
-| Tableau | 33% |
 | Data visualization / dashboards | 33% |
-| SQL | 33% |
 | Qualitative methods | 33% |
 | Master's preferred or required | 33% |
+| Tableau | 33% |
+| SQL | 33% |
 | Excel | 33% |
 
 Most postings from: CUNY (2), Dept Of Design & Construction (1)

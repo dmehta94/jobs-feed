@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T06:29:27+00:00",
+  "generated_at": "2026-12-18T11:34:56+00:00",
   "sources": [
     {
       "org": "Zearn",
@@ -371,7 +371,7 @@
       "platform": "jibe",
       "token": "https://careers.mheducation.com",
       "found_by": "orgs.csv",
-      "status": "fetch failed: ConnectTimeout: HTTPSConnectionPool(host='careers.mheducation.com', port=443): Max retries exceeded with url: /api/jobs?page=1&limit=100&sortBy=posted_date&descending=true (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.mheducation.com', port=443) at 0x7fda313d93d0>, 'Connection to careers.mheducation.com timed out. (connect timeout=25)'))",
+      "status": "fetch failed: ConnectTimeout: HTTPSConnectionPool(host='careers.mheducation.com', port=443): Max retries exceeded with url: /api/jobs?page=1&limit=100&sortBy=posted_date&descending=true (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.mheducation.com', port=443) at 0x7fe589c042c0>, 'Connection to careers.mheducation.com timed out. (connect timeout=25)'))",
       "total": 0,
       "relevant": 0,
       "carried_over": 5
@@ -771,7 +771,7 @@
       "token": "anthropic",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 720,
+      "total": 719,
       "relevant": 86
     },
     {
@@ -825,10 +825,9 @@
       "platform": "paylocity",
       "token": "17519654-d224-4f10-9a5f-2b7ad3cd5a77",
       "found_by": "orgs.csv",
-      "status": "fetch failed: HTTP 500",
-      "total": 0,
-      "relevant": 0,
-      "carried_over": 1
+      "status": "ok",
+      "total": 4,
+      "relevant": 1
     },
     {
       "org": "Project Evident",
@@ -849,7 +848,7 @@
       "token": "precisiondev",
       "found_by": "cached",
       "status": "ok",
-      "total": 9,
+      "total": 10,
       "relevant": 1
     },
     {
@@ -1082,7 +1081,7 @@
       "token": "HarvardUniversity",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 363,
+      "total": 364,
       "relevant": 3
     },
     {
@@ -1093,7 +1092,7 @@
       "token": "careersearch.stanford.edu|stanford",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 245,
+      "total": 244,
       "relevant": 1
     },
     {
@@ -1128,7 +1127,7 @@
       "token": "wd1.myworkdaysite.com|upenn|careers-at-penn",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 302,
+      "total": 301,
       "relevant": 2
     },
     {
@@ -1656,7 +1655,7 @@
       "tier": 2,
       "platform": null,
       "token": null,
-      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x7fda30edd970>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
+      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x7fe5894e92e0>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
       "status": "no supported platform found",
       "total": 0,
       "relevant": 0
@@ -1847,7 +1846,7 @@
       "token": "thenewyorktimes",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 121,
+      "total": 122,
       "relevant": 11
     },
     {
@@ -2016,7 +2015,7 @@
       "org": "Remotive",
       "category": "Discovered",
       "status": "ok",
-      "total": 22,
+      "total": 24,
       "relevant": 0
     },
     {

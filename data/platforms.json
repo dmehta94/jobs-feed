@@ -35,6 +35,10 @@
     "platform": "greenhouse",
     "token": "anthropic"
   },
+  "Arnold Ventures": {
+    "platform": "paylocity",
+    "token": "17519654-d224-4f10-9a5f-2b7ad3cd5a77"
+  },
   "Blue Rose Research": {
     "platform": "greenhouse",
     "token": "blueroseresearch"

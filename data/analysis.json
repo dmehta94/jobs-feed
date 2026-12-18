@@ -254,8 +254,8 @@
         "Master's preferred or required": 16,
         "Machine learning": 12,
         "Stata": 11,
-        "Explaining to non-technical audiences": 10,
         "SAS": 10,
+        "Explaining to non-technical audiences": 10,
         "SQL": 10,
         "Causal inference / quasi-experimental": 8,
         "Administrative data": 7,
@@ -405,15 +405,15 @@
         "AI / LLM tools": 43,
         "Data visualization / dashboards": 40,
         "Excel": 30,
-        "Explaining to non-technical audiences": 20,
         "Tableau": 20,
+        "Explaining to non-technical audiences": 20,
         "Master's preferred or required": 17,
         "Python": 17,
         "dbt": 13,
         "Power BI": 10,
         "R": 10,
-        "Machine learning": 7,
         "Causal inference / quasi-experimental": 7,
+        "Machine learning": 7,
         "Psychometrics (IRT, validity, reliability)": 3,
         "Survey methods": 3,
         "Git/GitHub": 3,
@@ -495,9 +495,9 @@
         "SPSS": 3,
         "Experiments / RCTs": 3,
         "Machine learning": 3,
+        "Looker": 3,
         "Git/GitHub": 3,
         "BigQuery / GCP": 3,
-        "Looker": 3,
         "Stata": 3
       },
       "years_required": {
@@ -551,8 +551,8 @@
       "term_share_pct": {
         "SQL": 83,
         "AI / LLM tools": 67,
-        "Qualitative methods": 61,
         "Python": 61,
+        "Qualitative methods": 61,
         "Writing / reports": 56,
         "Data visualization / dashboards": 39,
         "Git/GitHub": 39,
@@ -623,13 +623,13 @@
         "AI / LLM tools": 50,
         "Psychometrics (IRT, validity, reliability)": 42,
         "Explaining to non-technical audiences": 33,
-        "R": 33,
         "Python": 33,
+        "R": 33,
         "SAS": 25,
         "Survey methods": 25,
         "Qualitative methods": 25,
-        "Power BI": 17,
         "Master's preferred or required": 17,
+        "Power BI": 17,
         "K-12 or school experience": 17,
         "SQL": 17,
         "Administrative data": 8,
@@ -693,10 +693,10 @@
         "SQL": 33,
         "Survey methods": 17,
         "Qualitative methods": 17,
+        "Data visualization / dashboards": 17,
         "K-12 or school experience": 17,
-        "R": 17,
         "Git/GitHub": 17,
-        "Data visualization / dashboards": 17
+        "R": 17
       },
       "years_required": {
         "postings_stating": 4,
@@ -737,11 +737,11 @@
       "term_share_pct": {
         "Writing / reports": 100,
         "Survey methods": 67,
-        "Tableau": 33,
         "Data visualization / dashboards": 33,
-        "SQL": 33,
         "Qualitative methods": 33,
         "Master's preferred or required": 33,
+        "Tableau": 33,
+        "SQL": 33,
         "Excel": 33
       },
       "years_required": {
@@ -767,5 +767,5 @@
       ]
     }
   },
-  "generated_at": "2026-12-18T06:29:27+00:00"
+  "generated_at": "2026-12-18T11:34:56+00:00"
 }
