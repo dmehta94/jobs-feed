@@ -1,11 +1,11 @@
 {
-  "postings_with_descriptions": 853,
+  "postings_with_descriptions": 847,
   "overall": {
-    "postings": 853,
+    "postings": 847,
     "term_share_pct": {
       "Writing / reports": 79,
       "Qualitative methods": 39,
-      "AI / LLM tools": 29,
+      "AI / LLM tools": 30,
       "Excel": 24,
       "Master's preferred or required": 23,
       "Data visualization / dashboards": 20,
@@ -20,7 +20,7 @@
       "Tableau": 6,
       "K-12 or school experience": 6,
       "GIS": 5,
-      "SAS": 5,
+      "SAS": 4,
       "Regression": 4,
       "Causal inference / quasi-experimental": 3,
       "Stata": 3,
@@ -28,21 +28,21 @@
       "Administrative data": 2,
       "Experiments / RCTs": 2,
       "AWS": 2,
-      "SPSS": 2,
       "dbt": 2,
+      "SPSS": 1,
       "Snowflake": 1,
       "BigQuery / GCP": 1,
       "Looker": 1,
       "Longitudinal / panel data": 1
     },
     "years_required": {
-      "postings_stating": 652,
-      "median": 2.0,
+      "postings_stating": 645,
+      "median": 2,
       "share_0_to_2": 63
     },
     "salary_max": {
-      "postings_stating": 737,
-      "median": 118204.0
+      "postings_stating": 731,
+      "median": 117000.0
     },
     "phd_required_pct": 8,
     "advanced_degree_required_pct": 13,
@@ -65,7 +65,7 @@
       ],
       [
         "CUNY",
-        27
+        28
       ],
       [
         "Department Of Transportation",
@@ -83,31 +83,31 @@
   },
   "families": {
     "General data analysis": {
-      "postings": 327,
+      "postings": 319,
       "term_share_pct": {
         "Writing / reports": 82,
-        "Qualitative methods": 41,
+        "Qualitative methods": 42,
         "Excel": 35,
         "Master's preferred or required": 26,
-        "AI / LLM tools": 25,
+        "AI / LLM tools": 26,
         "Data visualization / dashboards": 24,
         "SQL": 20,
         "Python": 16,
-        "Explaining to non-technical audiences": 12,
         "Power BI": 12,
+        "Explaining to non-technical audiences": 12,
         "R": 8,
+        "Tableau": 7,
         "Psychometrics (IRT, validity, reliability)": 7,
-        "Tableau": 6,
         "Survey methods": 6,
-        "GIS": 4,
-        "SAS": 4,
         "Machine learning": 4,
+        "GIS": 4,
         "K-12 or school experience": 4,
+        "SAS": 3,
         "Regression": 3,
         "AWS": 2,
         "Git/GitHub": 2,
-        "Stata": 2,
         "SPSS": 1,
+        "Stata": 1,
         "Experiments / RCTs": 1,
         "Looker": 1,
         "Administrative data": 1,
@@ -117,15 +117,15 @@
         "BigQuery / GCP": 0
       },
       "years_required": {
-        "postings_stating": 269,
+        "postings_stating": 261,
         "median": 2,
         "share_0_to_2": 67
       },
       "salary_max": {
-        "postings_stating": 288,
-        "median": 104135.0
+        "postings_stating": 280,
+        "median": 104094.0
       },
-      "phd_required_pct": 6,
+      "phd_required_pct": 5,
       "advanced_degree_required_pct": 12,
       "orgs": [
         [
@@ -149,27 +149,27 @@
           11
         ],
         [
+          "CUNY",
+          10
+        ],
+        [
           "Department Of Transportation",
           9
         ],
         [
           "Northwell Health",
           9
-        ],
-        [
-          "CUNY",
-          9
         ]
       ]
     },
     "Other": {
-      "postings": 251,
+      "postings": 252,
       "term_share_pct": {
         "Writing / reports": 73,
-        "Qualitative methods": 34,
-        "Master's preferred or required": 26,
+        "Qualitative methods": 35,
+        "Master's preferred or required": 27,
         "AI / LLM tools": 23,
-        "Excel": 20,
+        "Excel": 19,
         "Python": 11,
         "K-12 or school experience": 9,
         "Survey methods": 8,
@@ -189,18 +189,18 @@
         "Git/GitHub": 1,
         "Stata": 1,
         "Snowflake": 0,
-        "BigQuery / GCP": 0,
         "AWS": 0,
+        "BigQuery / GCP": 0,
         "Causal inference / quasi-experimental": 0,
         "Administrative data": 0
       },
       "years_required": {
-        "postings_stating": 200,
-        "median": 2.0,
+        "postings_stating": 201,
+        "median": 2,
         "share_0_to_2": 71
       },
       "salary_max": {
-        "postings_stating": 217,
+        "postings_stating": 218,
         "median": 112883.0
       },
       "phd_required_pct": 9,
@@ -241,25 +241,25 @@
       ]
     },
     "Policy & social research": {
-      "postings": 134,
+      "postings": 132,
       "term_share_pct": {
-        "Writing / reports": 85,
+        "Writing / reports": 86,
         "Qualitative methods": 41,
         "AI / LLM tools": 33,
         "Data visualization / dashboards": 23,
-        "Python": 22,
-        "R": 19,
+        "Python": 21,
+        "R": 20,
         "Survey methods": 17,
         "Excel": 17,
-        "Master's preferred or required": 16,
+        "Master's preferred or required": 15,
         "Machine learning": 12,
         "Stata": 11,
-        "Explaining to non-technical audiences": 10,
-        "SAS": 10,
-        "SQL": 10,
+        "Explaining to non-technical audiences": 11,
+        "SAS": 11,
+        "SQL": 11,
         "Causal inference / quasi-experimental": 8,
-        "Administrative data": 7,
-        "Psychometrics (IRT, validity, reliability)": 7,
+        "Administrative data": 8,
+        "Psychometrics (IRT, validity, reliability)": 8,
         "Power BI": 7,
         "GIS": 6,
         "Tableau": 5,
@@ -269,21 +269,21 @@
         "SPSS": 2,
         "Longitudinal / panel data": 2,
         "BigQuery / GCP": 2,
+        "Looker": 2,
         "AWS": 1,
-        "Looker": 1,
         "Snowflake": 1
       },
       "years_required": {
-        "postings_stating": 86,
+        "postings_stating": 84,
         "median": 2.0,
-        "share_0_to_2": 56
+        "share_0_to_2": 55
       },
       "salary_max": {
-        "postings_stating": 108,
-        "median": 136275.0
+        "postings_stating": 106,
+        "median": 131068.5
       },
       "phd_required_pct": 11,
-      "advanced_degree_required_pct": 13,
+      "advanced_degree_required_pct": 14,
       "orgs": [
         [
           "Anthropic",
@@ -322,38 +322,38 @@
     "Data science": {
       "postings": 36,
       "term_share_pct": {
-        "Python": 69,
+        "Python": 67,
         "AI / LLM tools": 61,
         "Machine learning": 56,
-        "Writing / reports": 50,
+        "Writing / reports": 53,
         "SQL": 47,
         "Qualitative methods": 44,
         "Explaining to non-technical audiences": 36,
-        "Data visualization / dashboards": 31,
-        "R": 28,
+        "Data visualization / dashboards": 33,
         "Psychometrics (IRT, validity, reliability)": 25,
+        "R": 25,
         "Causal inference / quasi-experimental": 19,
         "Master's preferred or required": 14,
         "Tableau": 14,
         "Experiments / RCTs": 14,
-        "GIS": 14,
         "Power BI": 11,
         "Regression": 11,
+        "GIS": 11,
         "Snowflake": 8,
         "Survey methods": 8,
         "Git/GitHub": 8,
         "dbt": 8,
         "Administrative data": 6,
         "AWS": 6,
-        "SAS": 6,
+        "K-12 or school experience": 3,
         "Excel": 3,
         "BigQuery / GCP": 3,
-        "SPSS": 3
+        "SAS": 3
       },
       "years_required": {
-        "postings_stating": 18,
-        "median": 2.0,
-        "share_0_to_2": 61
+        "postings_stating": 17,
+        "median": 2,
+        "share_0_to_2": 59
       },
       "salary_max": {
         "postings_stating": 32,
@@ -396,6 +396,82 @@
         ]
       ]
     },
+    "Program evaluation": {
+      "postings": 33,
+      "term_share_pct": {
+        "Writing / reports": 88,
+        "Qualitative methods": 24,
+        "AI / LLM tools": 24,
+        "Data visualization / dashboards": 18,
+        "Excel": 18,
+        "Master's preferred or required": 15,
+        "K-12 or school experience": 15,
+        "Survey methods": 12,
+        "SAS": 12,
+        "Causal inference / quasi-experimental": 12,
+        "Python": 12,
+        "Regression": 12,
+        "SQL": 12,
+        "R": 12,
+        "Tableau": 6,
+        "Administrative data": 6,
+        "Explaining to non-technical audiences": 6,
+        "Longitudinal / panel data": 6,
+        "Psychometrics (IRT, validity, reliability)": 6,
+        "SPSS": 3,
+        "Experiments / RCTs": 3,
+        "Machine learning": 3,
+        "Looker": 3,
+        "BigQuery / GCP": 3,
+        "Git/GitHub": 3,
+        "Stata": 3
+      },
+      "years_required": {
+        "postings_stating": 25,
+        "median": 1,
+        "share_0_to_2": 72
+      },
+      "salary_max": {
+        "postings_stating": 29,
+        "median": 145468.0
+      },
+      "phd_required_pct": 15,
+      "advanced_degree_required_pct": 18,
+      "orgs": [
+        [
+          "U.S. Coast Guard",
+          8
+        ],
+        [
+          "Dept Of Health/Mental Hygiene",
+          5
+        ],
+        [
+          "Anthropic",
+          5
+        ],
+        [
+          "Curriculum Associates",
+          4
+        ],
+        [
+          "American Institutes for Research",
+          2
+        ],
+        [
+          "Vanderbilt University",
+          2
+        ],
+        [
+          "Office Of Management & Budget",
+          1
+        ],
+        [
+          "Kansas State University",
+          1
+        ]
+      ]
+    },
     "Product & business analytics": {
       "postings": 31,
       "term_share_pct": {
@@ -412,8 +488,8 @@
         "dbt": 13,
         "Power BI": 10,
         "R": 10,
-        "Causal inference / quasi-experimental": 6,
         "Machine learning": 6,
+        "Causal inference / quasi-experimental": 6,
         "Psychometrics (IRT, validity, reliability)": 3,
         "Survey methods": 3,
         "Snowflake": 3,
@@ -421,8 +497,8 @@
         "GIS": 3,
         "Regression": 3,
         "SPSS": 3,
-        "AWS": 3,
-        "Looker": 3
+        "Looker": 3,
+        "AWS": 3
       },
       "years_required": {
         "postings_stating": 22,
@@ -470,82 +546,6 @@
         ]
       ]
     },
-    "Program evaluation": {
-      "postings": 30,
-      "term_share_pct": {
-        "Writing / reports": 93,
-        "Qualitative methods": 27,
-        "AI / LLM tools": 27,
-        "Data visualization / dashboards": 23,
-        "Excel": 20,
-        "Master's preferred or required": 17,
-        "K-12 or school experience": 17,
-        "SAS": 13,
-        "Survey methods": 13,
-        "Causal inference / quasi-experimental": 13,
-        "Python": 13,
-        "Regression": 13,
-        "R": 13,
-        "SQL": 13,
-        "Tableau": 7,
-        "Administrative data": 7,
-        "Explaining to non-technical audiences": 7,
-        "Longitudinal / panel data": 7,
-        "Psychometrics (IRT, validity, reliability)": 7,
-        "SPSS": 3,
-        "Experiments / RCTs": 3,
-        "Machine learning": 3,
-        "Git/GitHub": 3,
-        "BigQuery / GCP": 3,
-        "Looker": 3,
-        "Stata": 3
-      },
-      "years_required": {
-        "postings_stating": 22,
-        "median": 2.0,
-        "share_0_to_2": 68
-      },
-      "salary_max": {
-        "postings_stating": 26,
-        "median": 134125.0
-      },
-      "phd_required_pct": 17,
-      "advanced_degree_required_pct": 20,
-      "orgs": [
-        [
-          "Dept Of Health/Mental Hygiene",
-          5
-        ],
-        [
-          "Anthropic",
-          5
-        ],
-        [
-          "Curriculum Associates",
-          4
-        ],
-        [
-          "U.S. Coast Guard",
-          4
-        ],
-        [
-          "American Institutes for Research",
-          2
-        ],
-        [
-          "Vanderbilt University",
-          2
-        ],
-        [
-          "Office Of Management & Budget",
-          1
-        ],
-        [
-          "Internal Revenue Service",
-          1
-        ]
-      ]
-    },
     "Data engineering & analytics engineering": {
       "postings": 18,
       "term_share_pct": {
@@ -559,8 +559,8 @@
         "Master's preferred or required": 28,
         "Power BI": 22,
         "Explaining to non-technical audiences": 22,
-        "dbt": 22,
         "AWS": 22,
+        "dbt": 22,
         "Psychometrics (IRT, validity, reliability)": 17,
         "Tableau": 11,
         "Machine learning": 11,
@@ -629,8 +629,8 @@
         "SAS": 19,
         "Survey methods": 19,
         "Qualitative methods": 19,
-        "Master's preferred or required": 12,
         "Power BI": 12,
+        "Master's preferred or required": 12,
         "SQL": 12,
         "Administrative data": 6,
         "Machine learning": 6,
@@ -687,16 +687,16 @@
       "postings": 6,
       "term_share_pct": {
         "Python": 100,
-        "AI / LLM tools": 83,
         "Machine learning": 83,
+        "AI / LLM tools": 83,
         "Psychometrics (IRT, validity, reliability)": 67,
         "Writing / reports": 67,
         "SQL": 33,
         "Survey methods": 17,
         "Qualitative methods": 17,
         "R": 17,
-        "K-12 or school experience": 17,
         "Data visualization / dashboards": 17,
+        "K-12 or school experience": 17,
         "Git/GitHub": 17
       },
       "years_required": {
@@ -739,9 +739,9 @@
         "Writing / reports": 100,
         "Master's preferred or required": 50,
         "Survey methods": 50,
+        "Qualitative methods": 25,
         "Data visualization / dashboards": 25,
         "Tableau": 25,
-        "Qualitative methods": 25,
         "SQL": 25,
         "Excel": 25
       },
@@ -772,5 +772,5 @@
       ]
     }
   },
-  "generated_at": "2026-12-19T01:37:00+00:00"
+  "generated_at": "2026-12-19T06:28:46+00:00"
 }

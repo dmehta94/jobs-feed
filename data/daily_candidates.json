@@ -1,20 +1,40 @@
 {
- "generated_at": "2026-12-19T01:37:00+00:00",
- "screened_at": "2026-12-19T01:37:10+00:00",
- "window_start": "2026-12-12T01:37:10+00:00",
- "sources_ok": 110,
+ "generated_at": "2026-12-19T06:28:46+00:00",
+ "screened_at": "2026-12-19T06:28:51+00:00",
+ "window_start": "2026-12-12T06:28:51+00:00",
+ "sources_ok": 111,
  "sources_total": 187,
- "candidate_count": 123,
+ "candidate_count": 121,
  "teaching_lead_count": 0,
- "dropped_count": 62,
+ "dropped_count": 65,
  "dropped_by_reason": {
-  "5+ years required": 19,
-  "policing, corrections, intelligence, or military employer or role": 16,
+  "policing, corrections, intelligence, or military employer or role": 20,
+  "5+ years required": 18,
   "advanced degree required": 14,
   "finance or sales title": 10,
-  "pay below the $60K floor": 3
+  "pay below the $60K floor": 2,
+  "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken": 1
  },
  "candidates": [
+  {
+   "id": "a8d52695296d",
+   "org": "CUNY Queensborough Community College",
+   "category": "Higher Ed",
+   "tier": 2,
+   "source": "cuny_rss",
+   "title": "Assistant Professor of Data Science or Computer Science",
+   "location": "Queens, NY",
+   "url": "https://cuny.jobs/4444C8696FBA4BEC9B6505C1C6EDBA6725",
+   "posted": "2026-12-19",
+   "first_seen": "2026-12-19",
+   "first_seen_at": "2026-12-19T06:13:50+00:00",
+   "salary_min": 89777.0,
+   "salary_max": 98231.0,
+   "salary_text": "ation, or grant development. **COMPENSATION** Annual salary $89,777 - $98,231 Salary commensurate",
+   "flags": [],
+   "requirements_and_duties": "Assistant Professor of Data Science or Computer Science **FACULTY VACANCY ANNOUNCEMENT** The Department of Mathematics and Computer Science at Queensborough Community College invites applications for a tenure-track Assistant Professor position in Data Science or Computer Science, beginning in Fall 2027. As a community college within the City University of New York (CUNY) system, Queensborough Community College offers a wide variety of courses for university transfer, general education, career preparation, and academic enrichment. The contractual teaching load is 24 contact hours per academic y Responsibilities include: + Teaches undergraduate courses in data science, computer science, and mathematics and performs related faculty functions. + Develops and employs effective instructional methods and strategies, including, but not limited to, student-centered learning, active learning, writing across the curriculum, learning communities, service learning, project-based learning, and the integration of relevant software, computational tools, and educational technology. + Provides academic support, advisement, and mentoring to students. + Supports the academic success of students from diverse educational, cultural, and socioeconomic backgrounds. + Participates in professional and faculty development opportunities, including workshops and college programs. + Engages in productive scholarship in data science or computer science or related disciplines. + Provides opportunities for students to participate in undergraduate research and applied projects. + Participates in departmental and college-wide committees and other institutional service activities. + Contributes to the development, enhancement, and promotion of the department’s academic programs in collaboration with other faculty members. + Contributes to curriculum development, grant preparation, and other departmental and college initiatives. + Participates in the review, assessment, and continuous improvement of departmental courses and academic programs. + Collaborates with colleagues to support departmental and institutional goals. + Evening or weekend teaching may be required. CUNY is an equal opportunity employer, is committed to increasing the diversity of its workforce and is dedicated to recruiting and retaining professionals who share the College’s commitment to equity. It welcomes nominations of, and applications from members of protected groups including minorities, women, veterans and individuals with disabilities, as well as others who would bring additional perspectives to the university’s mission. Candidates with demonstrated commitment to diversity and inclusiveness through their research, teaching and/or service are also encouraged to apply. One of Queensborough Community College’s greatest strengths, and a necessary element of excellence, is the diversity of our community. We strive to attract and nurture a talented and diverse faculty and staff that proudly reflect the unique character of the local Queens community, the most diverse county in the United States. **QUALIFICATIONS** Ph.D. in Data Science, Computer Science or a closely related field. **PREFERRED QUALIFICATIONS** + Prior college-level teaching experience, preferably in Data Science, Computer Science, or related fields. + Demonstrated knowledge and experience in Data Science, including areas such as machine learning, statistical modeling, data analysis, data visualization, database systems, and programming. …",
+   "description_chars": 6880
+  },
   {
    "id": "4a5eb2ba2ac0",
    "org": "NYC Public Schools Central Office",
@@ -2597,50 +2617,6 @@
    "description_chars": 1408
   },
   {
-   "id": "a8aa9005f155",
-   "org": "Internal Revenue Service",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Investigative Analyst",
-   "location": "Multiple Locations",
-   "url": "https://www.usajobs.gov:443/job/896488700",
-   "posted": "2026-12-14",
-   "first_seen": "2026-12-14",
-   "first_seen_at": "2026-12-14T22:41:23+00:00",
-   "employment_type": "Day Shift, Mon-Fri, Start and stop times between 6:00am-6:00pm.",
-   "department": "Department of the Treasury",
-   "salary_min": 50460.0,
-   "salary_max": 121371.0,
-   "salary_text": "$50460–$121371 Per Year",
-   "years_required": 1,
-   "flags": [],
-   "requirements_and_duties": "WHAT IS CRIMINAL INVESTIGATION? One year of experience refers to full-time work; part-timework is considered on a prorated basis. To ensure full credit for your work experience, please indicate dates of employment by month/day/year, and indicate number of hours worked per week, on your resume. You must meet the following requirements by the closing date of this announcement.. QUALIFICATION REQUIREMENTS: To qualify for this position, you must meet the qualification requirements outlined below: SPECIALIZED EXPERIENCE FOR GS-07: You must have 1 year of specialized experience at a level of difficulty and responsibility equivalent to the GS-05 grade level in the Federal service. Specialized experience for this position includes: a working knowledge and experience with sources and types of informational databases available to the law enforcement community; experience using fundamental analytical and research techniques sufficient to collect and evaluate relevant data and perform computations and analyses; experience using written communication techniques sufficient to clearly and concisely summarize data from various sources; and experience using graphs, charts, spreadsheets, and computer print outs to interpret data. OR You may substitute education for specialized experience as follows: 1 full academic year of graduate education in a related field of study; OR Superior Academic Achievement. Superior Academic Achievement may be met by having a bachelor's degree, with one of the following: A GPA of 3.0 or higher on a 4.0 scale for all completed undergraduate courses or those completed in the last 2 years of study, or a GPA of 3.5 or higher on a 4.0 scale for all courses in your major field of study or those courses in your major completed in the last 2 years of study, or rank in the upper one third of your class in the college, university, or major subdivision, or membership in a national honor society recognized by the Association of College Honor Societies. Or COMBINATION OF EXPERIENCE AND EDUCATION At least 1 year of combined graduate education and experience as defined in paragraphs above. SPECIALIZED EXPERIENCE FOR GS-09: You must have 1 year of specialized experience at a level of difficulty and responsibility equivalent to the GS-07 grade level in the Federal service. Specialized experience for this position includes: experience researching various informational databases to collect relevant data and other facts; experience investigating criminal violations and relevant legal and policy constraints; experience following disclosure requirements to ensure proper use of confidential information; experience using analytical and research techniques to identify and evaluate large amounts of data obtained from various sources and in preparing segments of reports; utilizing oral and written communication techniques to clearly and effectively communicate with individuals of all levels; experience in using graphs, charts, spreadsheets, and computer print outs to interpret data; and providing significant research, data, analysis and/or report(s) that caused an initiation of a criminal investigation case(s) and/or contributed to the development/completion of a criminal investigation case(s). OR You may substitute education for specialized experience as follows: master's or equivalent degree or 2 full academic years of progressively higher level graduate education leading to a degree in a related field of study from an accredited college or …",
-   "description_chars": 6859
-  },
-  {
-   "id": "cd2eb78375d3",
-   "org": "Internal Revenue Service",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "PROGRAM EVALUATION AND RISK ANALYST",
-   "location": "IRS Nationwide Locations",
-   "url": "https://www.usajobs.gov:443/job/896478600",
-   "posted": "2026-12-14",
-   "first_seen": "2026-12-14",
-   "first_seen_at": "2026-12-14T22:41:23+00:00",
-   "employment_type": "",
-   "department": "Department of the Treasury",
-   "salary_min": 106437.0,
-   "salary_max": 172980.0,
-   "salary_text": "$106437–$172980 Per Year",
-   "years_required": 1,
-   "flags": [],
-   "requirements_and_duties": "WHAT IS Chief Risk & Control Officer (CRCO)? One year of experience refers to full-time work; part-timework is considered on a prorated basis. To ensure full credit for your work experience, please indicate dates of employment by month/day/year, and indicate number of hours worked per week, on your resume. You must meet the following requirements by the closing date of this announcement. SPECIALIZED EXPERIENCE FOR GS-13: You must have 1 year of specialized experience at a level of difficulty and responsibility equivalent to the GS-12 Grade level in the Federal service. Specialized experience for this position includes: Utilizing project and team-management methods to plan and coordinate enterprise risk assessments, data calls, and cross-function assignments. Applying oral and written communication techniques to explain risk issues, resolve differing views, and present clear analyses and recommendations to varying levels of management. Preparing risk reports, spreadsheets, statistical tables, visualizations, and decision papers with the use of analytical, reporting, dashboard, and presentation applications. Refining analytical methods and developing practical options and action plans for senior leaders. AND You must also meet the following requirement(s): TIME AFTER COMPETITIVE APPOINTMENT (TACA): By the closing date (or if this is an open continuous announcement, by the cut-off date) specified in this job announcement, current civilian employees must have completed at least 90 days of federal civilian service since their latest non-temporary appointment from a competitive referral certificate, known as time after competitive appointment. For this requirement, a competitive appointment is one where you applied to and were appointed from an announcement open to \"All US Citizens\" TIME IN GRADE (TIG): For positions above the GS-05, applicants must meet applicable time-in-­grade requirements to be considered eligible. One year (52 weeks) at the next lower grade level is required to meet the time-in-grade requirements for the grade you are applying for. For positions at the GS-05, you cannot advance to the GS-05 if you have held a GS-02 in the past 52 weeks. There is no TIG restriction for GS-02, 03 or 04 positions. For more information on qualifications please refer to OPM's Qualifications Standards.",
-   "description_chars": 2901
-  },
-  {
    "id": "8525cee60c62",
    "org": "NYC Independent Budget Office",
    "category": "Discovered",
@@ -2659,30 +2635,6 @@
    "flags": [],
    "requirements_and_duties": "About the role: The New York City Independent Budget Office (IBO), a nonpartisan, independent agency that provides data driven fiscal and policy insights into New York City’s budget, economy, and operations, is seeking an analytical, self-motivated Data Manager to join our agency. Under the direction of the Assistant Director for Data Acquisition and Governance, the Data Manager will help oversee IBO’s data life cycle – from ingestion and cleaning to analysis, compliance, and quality assurance – ensuring that public reports and research are grounded in rigorous, high-quality data. Key Responsibilities: Identify, source, and import data from internal and external sources. Participate in development and documentation of standardized data collection and intake processes. Coordinate with researchers and external partners to obtain required datasets. Clean, validate, and standardize datasets to ensure accuracy and consistency. Manage multiple projects simultaneously. Rapid-Response Requests: Efficiently query and analyze datasets to help the team meet tight timelines for data requests from the media, government officials, and public. Qualifications: Experience and Education: Graduate degree in data analysis, computer science, public policy, economics, or a related quantitative field; OR Bachelor’s degree in a related field, plus 2 to 3 years of relevant post-graduation professional experience managing, processing, and analyzing large datasets; OR An equivalent combination of education, specialized training, and directly relevant professional experience. Technical Skills: Strong proficiency in programming languages used for data manipulation and statistical packages (such as R, Python, or SQL) and advanced Excel. Experience with version control tools (like Git/GitHub) or reproducible data workflows, and/or proficiency with SAS is a strong plus. The salary range is $80,000-$100,000, commensurate with education and work experience. Other Information: New York City residency must be established within 90 days of appointment and is required for the first two years of city service, after which employees may reside in Nassau, Orange, Putnam, Rockland, Suffolk, or Westchester Counties. Foreign nationals must have a valid permanent resident card (“green card”) or renewable work permit. IBO maintains hybrid work schedules.",
    "description_chars": 3983
-  },
-  {
-   "id": "158110833835",
-   "org": "Animal and Plant Health Inspection Service",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Program Analyst",
-   "location": "Location Negotiable After Selection",
-   "url": "https://www.usajobs.gov:443/job/896377100",
-   "posted": "2026-12-14",
-   "first_seen": "2026-12-14",
-   "first_seen_at": "2026-12-14T10:00:05+00:00",
-   "employment_type": "",
-   "department": "Department of Agriculture",
-   "salary_min": 106437.0,
-   "salary_max": 133060.0,
-   "salary_text": "$106437–$133060 Per Year",
-   "years_required": 1,
-   "flags": [
-    "location outside NYC and DC with no remote statement found; check it"
-   ],
-   "requirements_and_duties": "This position is located in the Office of the Associate Deputy Administrator (ADA), Field Operations (FiOps), Veterinary Services (VS). Serving as the Deputy Chief of Staff, the incumbent performs work supporting the ADA's Office on sensitive issues that are of a national VS policy level. The employee performs functional assignments and special studies relating to overall planning, policy formulation, staff coordination, and program management for VS, FiOps. Qualifications: Applicants must meet all qualifications and eligibility requirements by the closing date of the announcement, including specialized experience and/or education, as defined below. FOR THE GS-13 LEVEL: Applicants must have one year of specialized experience (equivalent to the GS-12 level) that may have been obtained in the private or public (local, county, state, Federal) sectors which demonstrates: Project management to assign, coordinate, track, and review assignments with staff across the program and agency.",
-   "description_chars": 2251
   },
   {
    "id": "540bedbbc26a",
@@ -2707,6 +2659,30 @@
    ],
    "requirements_and_duties": "This position is part of the Office of Nuclear Energy - Headquarters, Department of Energy. As a Interdisciplinary Physical Scientist, you will be responsible for research and development for the back end of the nuclear fuel cycle. Qualifications: BASIC REQUIREMENT: A. Degree: physical science, engineering, or mathematics that included 24 semester hours in physical science and/or related engineering science such as mechanics, dynamics, properties of materials, and electronics. OR B. Combination of education and experience: education equivalent to one of the majors shown in A above that included at least 24 semester hours in physical science and/or related engineering science, plus appropriate experience or additional education. GS-11 SPECIALIZED EXPERIENCE REQUIREMENTS: A qualified candidate's online application and resume must demonstrate at least one year of specialized experience equivalent to the next lower grade level GS-09 in the Federal service engineering or physical sciences (such as geology, geochemistry, geophysics, or a related field) Specialized experience for this position is defined as meeting 2 out of 3 of the following: Conducting engineering or physical science investigations, tests, or field assessments. Analyzing data or test results to identify trends, patterns, and anomalies. Drafting preliminary technical summaries, laboratory reports, or engineering evaluations. OR Three years of progressively higher level graduate education leading to a Ph.D. degree, or Ph.D., or equivalent doctoral degree; your education must demonstrate the knowledge, skills, and abilities necessary to do the work. For this position, this is defined as a degree in physical science, engineering, mathematics or a similarly related major. OR Combination of education and experience as described above. Less than one year of specialized experience may be combined with graduate education in excess of the amount required for the next lower grade level (i.e., credit hours beyond the first two years of full-time study may be credited). GS-12 SPECIALIZED EXPERIENCE REQUIREMENTS: A qualified candidate's online application and resume must demonstrate at least one year of specialized experience equivalent to the next lower grade level GS-11 in the Federal service engineering or physical sciences (such as geology, geochemistry, geophysics, or a related field). Specialized experience for this position is defined as meeting 2 out of 3 of the following: Coordinating technical phases of engineering or physical science projects in an applied energy, environmental, earth science, or industrial setting. Recommending technical solutions or modifications to standard engineering or scientific methods and equipment. Assisting in the preparation of project plans, technical requirements, or status reports, and communicating technical findings to team members and stakeholders. \"Experience\" refers to paid and unpaid experience. Examples of qualifying unpaid experience may include: volunteer work done through National Service programs (such as Peace Corps and AmeriCorps); as well as work for other community-based philanthropic and social organizations. Volunteer work helps build critical competencies, knowledge, and skills; and can provide valuable training and experience that translates directly to paid employment. You will receive credit for all qualifying experience, including volunteer experience. You must meet all qualifications and eligibility requirements by the …",
    "description_chars": 3884
+  },
+  {
+   "id": "8adc5e7ffd0d",
+   "org": "Department of State Headquarters",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Policy Advisor",
+   "location": "Washington, District of Columbia",
+   "url": "https://www.usajobs.gov:443/job/896433300",
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-14",
+   "first_seen_at": "2026-12-14T10:00:05+00:00",
+   "employment_type": "",
+   "department": "Department of State",
+   "salary_min": 143913.0,
+   "salary_max": 187093.0,
+   "salary_text": "$143913–$187093 Per Year",
+   "years_required": 1,
+   "flags": [
+    "DC area: check in-office days"
+   ],
+   "requirements_and_duties": "This position is located in the Front Office of the Directorate of Visa Services , Bureau of Consular Affairs (CA/VO/FO). Visa Office (VO) functions and responsibilities encompass all aspects of visa policy, procedures, screening, vetting, and information related to U.S. visa processing for foreign citizens who are applying for U.S. visas at U.S. Embassies and Consulates worldwide. Qualifications: Applicants must meet all the required qualification requirements described below by the closing date of this announcement. If you are qualifying based on education OR if there are mandatory education requirements listed below, you MUST submit a copy of your college transcript with your application. NOTE: Applicants must meet time-in-grade and time after competitive appointment requirements, by the closing date of this announcement. Time-In-Grade Requirements: Federal applicants must have served 52 weeks at the next lower grade to satisfy time-in-grade restrictions, per 5CFR 300, Subpart F. IN ADDITION to the basic requirements, this position requires one year of specialized experience equivalent to at least the GS-13 level in the Federal service which provided the applicant with the particular knowledge, skills and abilities to perform the duties of the position. Qualifying specialized experience must demonstrate the following: Experience in devising innovative policy solutions to address complex geopolitical challenges, including strategic competition with China and emerging global developments. Experience in utilizing negotiating strategies to advocate for organizational positions, defend analytical interpretations, and justify policy recommendations to internal and external stakeholders. Experience in leading and participating in senior-level briefings to articulate complex U.S. foreign policy matters and represent organizational interests in diverse forums. Experience in advising visa processing data analyses, guiding database selection, and presenting analytical metrics for executive talking points and strategic decision-making. Note: If you are qualifying based on education, you MUST submit transcripts as verification of educational requirement by the closing date of this announcement.",
+   "description_chars": 2390
   },
   {
    "id": "5c762bcfc067",
@@ -2839,30 +2815,6 @@
    "flags": [],
    "requirements_and_duties": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role As a Safeguards Enforcement Analyst focused on geo location operations, you'll build and run the enforcement workflows that govern access to our most sensitive capabilities. You'll help vet organizations applying for trusted access programs, monit Annual Salary: $245,000 — $285,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training, and/or experience Required field of study: A field relevant to the role as demonstrated through coursework, training, or professional experience Minimum years of experience: Years of experience required will correlate with the internal job level requirements for the position Location-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.",
    "description_chars": 7530
-  },
-  {
-   "id": "858e6a8b7a7b",
-   "org": "Department of State Headquarters",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Education Program Coordinator",
-   "location": "Arlington, Virginia",
-   "url": "https://www.usajobs.gov:443/job/896441200",
-   "posted": "2026-12-11",
-   "first_seen": "2026-12-12",
-   "first_seen_at": "2026-12-12T02:43:26+00:00",
-   "employment_type": "",
-   "department": "Department of State",
-   "salary_min": 121785.0,
-   "salary_max": 158322.0,
-   "salary_text": "$121785–$158322 Per Year",
-   "years_required": 1,
-   "flags": [
-    "DC area: check in-office days"
-   ],
-   "requirements_and_duties": "This position is in the Excepted Service under Section 704(a)(4)(B) of the Foreign Service Act of 1980 and appointments are made without regard to the requirements of the Competitive Service by laws, Executive order, or OPM regulations. This position is located in the National Foreign Affairs Training Center (NFATC), Office of Leadership and Workforce Training (LWT), Orientation Division (OR). NFATC furnishes training and instruction to personnel of the U.S. Department of State (DOS). Qualifications: Applicants must meet all the required qualification requirements described below by the closing date of this announcement. [If you are qualifying based on education OR if there are mandatory education requirements listed below, you MUST submit a copy of your college transcript with your application. Applicants must meet ONE of the required basic entry qualification requirements described below: BASIC REQUIREMENTS: A. Degree: that included or was supplemented by major study in education or in a subject-matter field appropriate to this position; OR B. Combination of education and experience -- courses equivalent to a major in education, OR in a subject-matter field appropriate to the position, PLUS appropriate experience OR additional course work that provided knowledge comparable to that normally acquired through the successful completion of the 4-year course of study described in A above. Note: All applicants WILL BE required to submit transcripts as verification of educational requirement by the closing date of this announcement. IN ADDITION to meeting one of the basic entry qualifications requirements listed above, you MUST have at least 1 year of specialized experience that has equipped you with the particular knowledge, skills, and abilities to successfully perform the duties of the position. Qualifying experience must demonstrate the following: Experience applying adult education principles and instructional techniques to develop and deliver engaging training. Experience using educational technologies, developing instructional materials, and communicating complex information effectively while incorporating relevant foreign policy priorities. Experience supporting diverse employees, collaborate, with subject-matter experts, and provide effective guidance, leadership, and customer service. There is no substitute of education for specialized experience for the GS-13 position.",
-   "description_chars": 3518
   }
  ],
  "teaching_leads": [],
@@ -2922,6 +2874,12 @@
    "reason": "advanced degree required",
    "detail": "PhD",
    "url": "https://cuny.jobs/1BDF288BBD814D5DB867C5E4EEEE11F325"
+  },
+  {
+   "org": "CUNY",
+   "title": "Lecturer (Doctoral) in Data Analytics",
+   "reason": "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken",
+   "url": "https://cuny.jobs/F2490F9702524879A74A6E1E9C09559925"
   },
   {
    "org": "CUNY",
@@ -3155,16 +3113,22 @@
    "url": "https://www.usajobs.gov:443/job/896218900"
   },
   {
-   "org": "Defense Health Agency",
-   "title": "PROCUREMENT & PURCHASING ANALYST",
+   "org": "Defense Information Systems Agency",
+   "title": "Management Analyst",
    "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/896622100"
+   "url": "https://www.usajobs.gov:443/job/896295200"
   },
   {
    "org": "Defense Logistics Agency",
    "title": "Data Scientist (AI)",
    "reason": "policing, corrections, intelligence, or military employer or role",
    "url": "https://www.usajobs.gov:443/job/897171300"
+  },
+  {
+   "org": "Defense Logistics Agency",
+   "title": "Management Analyst (Audit Sustainment)",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/896819400"
   },
   {
    "org": "Drug Enforcement Administration",
@@ -3203,12 +3167,6 @@
    "title": "INTERDISCIPLINARY OPERATIONS RESEARCH ANALYST/DATA SCIENTIST",
    "reason": "policing, corrections, intelligence, or military employer or role",
    "url": "https://www.usajobs.gov:443/job/897197500"
-  },
-  {
-   "org": "Office of Intelligence and Analysis",
-   "title": "Program Analyst",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/895735000"
   },
   {
    "org": "Office of the Inspector General, USPS",
@@ -3255,11 +3213,28 @@
    "url": "https://www.usajobs.gov:443/job/897147200"
   },
   {
-   "org": "Ad Hoc",
-   "title": "Open Talent Network: Senior AI Platform & Data Engineer",
-   "reason": "5+ years required",
-   "detail": "7 years",
-   "url": "https://jobs.ashbyhq.com/ad-hoc/977a2f21-3456-4a2d-aa41-236ba3088a9a"
+   "org": "U.S. Coast Guard",
+   "title": "Merchant Mariner Evaluation Specialist (Engine)",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/878327400"
+  },
+  {
+   "org": "U.S. Coast Guard",
+   "title": "Merchant Mariner Evaluation Specialist (Engine)",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/878330400"
+  },
+  {
+   "org": "U.S. Coast Guard",
+   "title": "Senior Merchant Mariner Course Evaluator (Deck)",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/879740500"
+  },
+  {
+   "org": "U.S. Coast Guard",
+   "title": "Senior Merchant Mariner Course Evaluator (Deck)",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/879747100"
   },
   {
    "org": "CUNY",
@@ -3267,13 +3242,6 @@
    "reason": "pay below the $60K floor",
    "detail": "tops out at $36,700",
    "url": "https://cuny.jobs/15F0485487364675AF07121DDBECD0C525"
-  },
-  {
-   "org": "Coteach",
-   "title": "Research Scientist, AI Evaluation",
-   "reason": "pay below the $60K floor",
-   "detail": "tops out at $15,000",
-   "url": "https://www.edtech.com/jobs/research-scientist-ai-evaluation-15099"
   }
  ]
 }
