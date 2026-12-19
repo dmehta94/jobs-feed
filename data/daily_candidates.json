@@ -1,21 +1,306 @@
 {
- "generated_at": "2026-12-18T11:34:56+00:00",
- "screened_at": "2026-12-18T11:35:03+00:00",
- "window_start": "2026-12-11T11:35:03+00:00",
+ "generated_at": "2026-12-19T01:37:00+00:00",
+ "screened_at": "2026-12-19T01:37:10+00:00",
+ "window_start": "2026-12-12T01:37:10+00:00",
  "sources_ok": 110,
  "sources_total": 187,
- "candidate_count": 125,
+ "candidate_count": 123,
  "teaching_lead_count": 0,
- "dropped_count": 78,
+ "dropped_count": 62,
  "dropped_by_reason": {
-  "policing, corrections, intelligence, or military employer or role": 25,
-  "5+ years required": 23,
-  "advanced degree required": 15,
-  "finance or sales title": 9,
-  "pay below the $60K floor": 4,
-  "DC-area role that is fully on-site": 2
+  "5+ years required": 19,
+  "policing, corrections, intelligence, or military employer or role": 16,
+  "advanced degree required": 14,
+  "finance or sales title": 10,
+  "pay below the $60K floor": 3
  },
  "candidates": [
+  {
+   "id": "4a5eb2ba2ac0",
+   "org": "NYC Public Schools Central Office",
+   "category": "Education",
+   "tier": 1,
+   "source": "links",
+   "title": "Data Analytics Consultant - 27518",
+   "location": "",
+   "url": "https://nychb.teacherssupportnetwork.com/guest/ShowVacancyDetails.do?vacancyId=27518",
+   "first_seen": "2026-12-19",
+   "first_seen_at": "2026-12-19T01:21:34+00:00",
+   "flags": [
+    "pay not listed",
+    "worksite not stated"
+   ],
+   "requirements_and_duties": "Vacancy Details Home | Customer Support Vacancy Details Applicants Please login using your personal email address Are you a recruiter or hiring manager? Please log in with your LAN ID (first part of your email before @schools.nyc.gov) Password: For Candidates Trouble logging in? For Hiring Managers & Recruiters Trouble logging in? Connect with Us Vacancy Details Position Type: Administrative and Central Office Office Title/Functional Title: Data Analytics Consultant - 27518 Civil Service Title: Please Note: This is a temporary, full-time position. Position Summary: The New York City Public Schools (NYCPS) is the largest public school system in the United States. It serves over one million students across more than 1,800 schools in the five boroughs of New York City. The system is responsible for managing public education from pre-kindergarten through 12th grade. Its mission is to provide a high-quality education that prepares every student for success in college, career, and life. The Office of Medicaid Operations (OMO) within the New York City Public Schools (NYCPS) is responsible for managing and overseeing Medicaid reimbursement for eligible special education services. It ensures that the NYCPS complies with federal and state regulations related to Medicaid claiming. The office collaborates closely with schools, providers, and other offices to collect the necessary documentation and data for billing Medicaid. Its goal is to support the city's educational and financial priorities by maximizing Medicaid revenue without compromising service quality or compliance standards. Under the direction of the Director of Medicaid Operations, the Data Analytics Consultant is responsible for analyzing and interpreting complex data to identify trends, generate insights, and support data-driven decision-making across NYCPS. Performs related work. Preferred Undergraduate degree, with major in Computer Science, Computer Engineering, or related fields. Interest in and knowledge about NYC government and policy efforts Salary: $60/Per Hour (Internal candidates who are selected for this position and who currently hold comparable or less senior positions within the DOE will not earn less than their current salary.) Please include a resume and cover letter with your application. * New York City Residency is NOT Required * We encourage all applicants from the New York City tri-state area to apply.",
+   "description_chars": 6204
+  },
+  {
+   "id": "6bc4f3138ec7",
+   "org": "NYC Public Schools Central Office",
+   "category": "Education",
+   "tier": 1,
+   "source": "links",
+   "title": "Operations Coordinator, Core Curriculum, OFDC - 27516",
+   "location": "",
+   "url": "https://nychb.teacherssupportnetwork.com/guest/ShowVacancyDetails.do?vacancyId=27516",
+   "first_seen": "2026-12-19",
+   "first_seen_at": "2026-12-19T01:21:34+00:00",
+   "salary_min": 82000.0,
+   "salary_max": 97203.0,
+   "salary_text": "sly. Fluency in Microsoft Office 365 applications. Salary : $82,000 - $97,203 (Internal candidate",
+   "years_required": 1,
+   "flags": [
+    "worksite not stated"
+   ],
+   "requirements_and_duties": "Vacancy Details Home | Customer Support Vacancy Details Applicants Please login using your personal email address Are you a recruiter or hiring manager? Please log in with your LAN ID (first part of your email before @schools.nyc.gov) Password: For Candidates Trouble logging in? For Hiring Managers & Recruiters Trouble logging in? Connect with Us Vacancy Details Position Type: Administrative and Central Office Office Title/Functional Title: Operations Coordinator, Core Curriculum, OFDC - 27516 Civil Service Title: Position Summary: The New York City Public School (NYCPS) system is the largest in the country, composed of approximately 800,000 students and 75,000+ teachers in nearly 1,600 schools. The Operations Coordinator assists the Senior Director with managing the operations of all departments overseen by the Executive Director, including Core Curriculum, Summer Rising, Service Center, and CI Publishing and will serve as a thought partner and provide critical operational support to the Senior Director, Director of Budget and Analytics, and other team members, as needed. The Operations Coordinator will coordinate logistics for various programs, including expenditure tracking for the Core Curriculum and Summer Rising programs, together serving nearly all K-12 in schools citywide. This position will ensure that all program operations, procurement, and logistics are delivered on time, within budget and with a high level of quality and service in addition to streamlining protocols and procedures across the various workstreams. Performs related work. Perform procurement steps including purchase order creation, increases, and certification. Qualification Requirements: Minimum A baccalaureate degree from an accredited college and two (2) years of experience in community work or community centered activities in an area related to the duties described above; or High school graduation or equivalent and six (6) years of experience in community work or community centered activities in an area related to the duties as described above; or Education and/or experience which is equivalent to “1” or “2” above. However, all candidates must have at least one (1) year of experience as described in “1” above. Preferred Experience in supporting cross functional initiatives in diverse organizational settings. Experience managing vendor relationships to implement high quality programs, products, or services. Familiarity with NYCPS resources and tools including FAMIS. Strong strategic thinking, problem solving and project management skills; strong detail orientation and organizational skills. Ability to balance the big picture with detailed steps to reach the end goal, and balance multiple projects simultaneously under tight deadlines. Ability to communicate effectively and confidently, both spoken and written to internal and external audiences. Excellent interpersonal skills and customer service orientation, including building and cultivating personal relationships and working effectively with diverse groups, including education and non-education personnel internal and external to the NYCPS. Ability to thrive in a team oriented, fast paced environment. Ability to work under pressure and meet frequent and changing deadlines. Ability to learn quickly and continuously. Fluency in Microsoft Office 365 applications. Salary : $82,000 - $97,203 (Internal candidates who are selected for this position and who currently hold comparable or less senior positions within …",
+   "description_chars": 8000
+  },
+  {
+   "id": "b345416705d0",
+   "org": "Duolingo",
+   "category": "Education",
+   "tier": 2,
+   "source": "greenhouse",
+   "title": "Senior AI Research Engineer, Chess",
+   "location": "New York, NY",
+   "url": "https://careers.duolingo.com/jobs/8992840002?gh_jid=8992840002",
+   "posted": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "first_seen_at": "2026-12-19T01:21:34+00:00",
+   "department": "AI + Machine Learning Engineering",
+   "salary_min": 197200.0,
+   "salary_max": 266800.0,
+   "salary_text": "mation related to compensation for this role! Salary Range: $197,200 — $266,800 USD Benefits: Take",
+   "flags": [],
+   "requirements_and_duties": "Duolingo is known for making learning fun - and for a green owl with a mind of his own. About the role Chess has reached millions of daily active learners since its launch two years ago – and we're just getting started! Advanced degree in Computer Science, Engineering, or a related field with a focus on machine learning or artificial intelligence, or equivalent experience. The offered salary is dependent upon several factors, including work experience, skills, and internal peer comparisons. For this role, base salary is supplemented by equity compensation. Salary Range: $197,200 — $266,800 USD Benefits: Take a peek at how we care for our employees' holistic well-being with our benefits here .",
+   "description_chars": 4977
+  },
+  {
+   "id": "bfb452599d1d",
+   "org": "Memorial Sloan Kettering Cancer Center",
+   "category": "Health",
+   "tier": 2,
+   "source": "workday",
+   "title": "Business Analyst - Development",
+   "location": "New York, NY",
+   "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Business-Analyst---Development_105239",
+   "posted": "2026-12-19",
+   "first_seen": "2026-12-19",
+   "first_seen_at": "2026-12-19T01:21:34+00:00",
+   "salary_min": 92700.0,
+   "salary_max": 148400.0,
+   "salary_text": "e from our careers site by Monday, December 28th Pay Range: $92,700.00 - $148,400.00 FSLA Status: Exempt",
+   "flags": [],
+   "requirements_and_duties": "Key Qualifications 0–2 years of experience in business analysis, data analysis, operations, application support, training, or a related area. Additional Information Schedule: 9:00 AM – 5:00 PM EST, Monday – Friday Location: Hybrid; 1-2 times a quarter on site in NYC with flexibility as needed. Compensation Philosophy Benefits Please Note: This role will be remove from our careers site by Monday, December 28th Pay Range: $92,700.00 - $148,400.00 FSLA Status:",
+   "description_chars": 6232
+  },
+  {
+   "id": "4398ce929bc8",
+   "org": "Memorial Sloan Kettering Cancer Center",
+   "category": "Health",
+   "tier": 2,
+   "source": "workday",
+   "title": "Research Assistant,Advanced Flow Cytometry and Immune Monitoring Solutions Core (CIMS) Facility",
+   "location": "New York, NY",
+   "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Assistant-Advanced-Flow-Cytometry-and-Immune-Monitoring-Solutions-Core--CIMS--Facility_104375",
+   "posted": "2026-12-19",
+   "first_seen": "2026-12-19",
+   "first_seen_at": "2026-12-19T01:21:34+00:00",
+   "salary_min": 69400.0,
+   "salary_max": 107600.0,
+   "salary_text": "elpful Links : Compensation Philosophy Benef its Pay Range: $69,400.00 - $107,600.00 FSLA Status: Exempt",
+   "years_required": 2,
+   "flags": [],
+   "requirements_and_duties": "Key Qualifications: Bachelor’s degree in biology, or related field with at least 4 years of experience or Master’s degree with 2 years of experience. Core Skills: Exceptional attention to detail and strong analytical skills. Ability to thrive in a fast-paced research environment, managing multiple projects while maintaining precision. Enthusiastic about learning opportunities in the lab. Critical thinking and problem-solving skills to troubleshoot experimental challenges. Outstanding interpersonal and communication skills and the ability to interact across all levels in a confident, concise, and professional manner. Comfortable with manual or automated processing. Enthusiasm and dedication to MSK's vision, mission, and values. NYC Schedule : Onsite, Monday to Friday Helpful Links : Compensation Philosophy Benef its Pay Range: $69,400.00 - $107,600.00 FSLA Status:",
+   "description_chars": 4436
+  },
+  {
+   "id": "b4cb5dead7c6",
+   "org": "Memorial Sloan Kettering Cancer Center",
+   "category": "Health",
+   "tier": 2,
+   "source": "workday",
+   "title": "Research Technician, Advanced Cytometry and Immune Monitoring Solutions (CIMS) Core Facility",
+   "location": "New York, NY",
+   "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Technician--Advanced-Cytometry-and-Immune-Monitoring-Solutions--CIMS--Core-Facility_104374-1",
+   "posted": "2026-12-19",
+   "first_seen": "2026-12-19",
+   "first_seen_at": "2026-12-19T01:21:34+00:00",
+   "flags": [
+    "pay not listed"
+   ],
+   "requirements_and_duties": "Key Qualifications: Bachelor’s degree in biology, or related field. Prior research experience in a laboratory setting. Core Skills: Attention to detail and strong record-keeping habits. Ability to follow protocols while troubleshooting when needed. Team-oriented approach to supporting postdocs and fellow researchers. Adaptability in a dynamic lab environment. Additional Information: Location: NYC; Schedule: Onsite; 37.5 hours per week Helpful Links : Compensation Philosophy Benefits Pay Range: $26.77 - $40.05 FSLA Status:",
+   "description_chars": 3484
+  },
+  {
+   "id": "b12e7711ba8b",
+   "org": "NPR",
+   "category": "News and media",
+   "tier": 2,
+   "source": "greenhouse",
+   "title": "Senior Manager, Government Affairs and Policy",
+   "location": "Washington, District of Columbia, United States",
+   "url": "https://job-boards.greenhouse.io/nationalpublicradioinc/jobs/4732999005",
+   "posted": "2026-09-25",
+   "first_seen": "2026-12-19",
+   "first_seen_at": "2026-12-19T01:21:34+00:00",
+   "department": "Policy & Representation - NTLAFF",
+   "salary_min": 147000.0,
+   "salary_max": 165000.0,
+   "salary_text": "anticipated U.S.-based salary range for this opportunity is $147,000-$165,000, plus benefits. The",
+   "flags": [],
+   "requirements_and_duties": "OVERVIEW A thriving, mission-driven multimedia organization, NPR produces award-winning news, information, and music programming in partnership with hundreds of independent public radio stations across the nation. The NPR audience values information, creativity, curiosity, and social responsibility – and our employees do too. We are innovators and leaders in diverse fields, from journalism and digital media to IT and development. Every day, our employees and member stations touch the lives of millions worldwide. Across our organization, we’re building a workplace where collaboration is essenti Compensation Salary Range : The anticipated U.S.-based salary range for this opportunity is $147,000-$165,000, plus benefits. The displayed range reflects the minimum and maximum salaries NPR expects to offer new hires for the position across all US locations. Regular, full-time employees scheduled to work 30 hours or more per week are eligible to enroll in NPR’s benefits options. #LI-HYBRID The range displayed reflects the minimum and maximum salaries NPR expects to provide for new hires for the position across all US locations. NPR Pay Range $147,000 — $165,000 USD NPR is an Equal Opportunity Employer .",
+   "description_chars": 7382
+  },
+  {
+   "id": "c218856bf6ab",
+   "org": "NYS Transportation, Department of",
+   "category": "NYS Government",
+   "tier": 2,
+   "source": "statejobsny",
+   "title": "Transportation Analyst/Trainee 1/Trainee 2 (NY HELPS)",
+   "location": "Manhattan, NY",
+   "remote": true,
+   "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=231079",
+   "posted": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "first_seen_at": "2026-12-19T01:21:34+00:00",
+   "department": "Transportation, Department of",
+   "salary_min": 56183.0,
+   "salary_max": 88970.0,
+   "salary_text": "Professional, Scientific, and Technical (PEF) Salary Range $56,183 - $88,970 Annually Employment",
+   "years_required": 4,
+   "post_until": "2027-01-04",
+   "flags": [],
+   "requirements_and_duties": "No Telecommuting allowed? Duties of a Transportation Analyst: 1. The qualifications are: Trainee Level 1: Four years of experience directly related to highways or transportation in either planning, engineering management, systems analysis or quantitative analysis of transportation or highway systems, and must have included direct responsibility for the preparation of written materials, such as narrative reports, letters of memoranda documenting the accomplishments, or supervision of such activity. Associate degree may substitute for two years of specialized experience; bachelor's degree may substitute for four years of specialized experience. Trainee Level 2: Five years of experience directly related to highways or transportation in either planning, engineering management, systems analysis or quantitative analysis of transportation or highway systems, and must have included direct responsibility for the preparation of written materials, such as narrative reports, letters of memoranda documenting the accomplishments, or supervision of such activity. Associate degree may substitute for two years of specialized experience; bachelor's degree may substitute for four years of specialized experience; master's degree may substitute for five years of specialized experience. Associate degree may substitute for two years of specialized experience; bachelor's degree may substitute for four years of specialized experience; master's degree may substitute five years of specialized experience; J.D. may substitute for six years of specialized experience. Additional Comments Additional Information Applicants must be currently authorized to work in the United States on a full-time basis. A list of companies that provide these services (fees must be paid to the company you choose) can be found at: http://www.cs.ny.gov/jobseeker/degrees.cfmt The salary range listed reflects the full range for this graded position. For new State employees appointed into graded positions, the annual salary is the hiring rate (beginning of the Salary Range) of the position. For more salary information, please visit https://oer.ny.gov/salary-schedules DOT is an equal opportunity employer. The Department will not sponsor a nonimmigrant for a temporary employment visa (H-1B or similar), OPT STEM, or for permanent residence.",
+   "description_chars": 8840
+  },
+  {
+   "id": "5c64f3269de9",
+   "org": "Northwell Health",
+   "category": "Health",
+   "tier": 2,
+   "source": "oracle",
+   "title": "Clinical Research Program Manager",
+   "location": "New Hyde Park, Queens, United States",
+   "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/206068",
+   "posted": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "first_seen_at": "2026-12-19T01:21:34+00:00",
+   "years_required": 1,
+   "flags": [
+    "pay not listed"
+   ],
+   "requirements_and_duties": "Job Description Leads clinical research activities within the department under the direction of a physician; exhibits technical and functional expertise in the area of research through the development of protocols, hypotheses and educational curricula. Coordinates daily activities of a designated study or group of studies and maintains industry, FDA, and granting agency relationships. Leads training of faculty physicians, residents, medical students and research staff on good clinical practice, IRB and regulatory and grant agency requirements. (Hybrid potential and travel expected between site Job Qualification Bachelor's Degree required, or equivalent combination of education and related experience. 1-3 years of relevant experience, required.",
+   "description_chars": 3893
+  },
+  {
+   "id": "5802ae7097f4",
+   "org": "Pearson",
+   "category": "Education",
+   "tier": 2,
+   "source": "oracle",
+   "title": "Associate, Scoring Service - Art | Chemistry | Dance | Earth Science | Geometry | Home Economics | Music | Physical Education | Agriculture | Multiple Subject Social Science",
+   "location": "Sacramento, CA, United States",
+   "remote": true,
+   "url": "https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26829",
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-19",
+   "first_seen_at": "2026-12-19T01:21:34+00:00",
+   "years_required": 3,
+   "flags": [
+    "pay not listed"
+   ],
+   "requirements_and_duties": "We are the world’s learning company with more than 24,000 employees operating in 70 countries. We combine world-class educational content and assessment, powered by services and technology, to enable more effective teaching and personalized learning at scale. We believe that wherever learning flourishes so do people. Evaluation Systems of Pearson offers dynamic teacher licensing and performance assessment solutions. Our custom teacher licensure testing programs are 100 percent aligned to state standards. We also provide a wide variety of teacher licensure testing services such as test developm Applicants should also… be a resident of California with eligibility to work in the United States.",
+   "description_chars": 4268
+  },
+  {
+   "id": "3812e677f04f",
+   "org": "Animal and Plant Health Inspection Service",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Supervisory Management Analyst",
+   "location": "Location Negotiable After Selection",
+   "url": "https://www.usajobs.gov:443/job/897265000",
+   "posted": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "first_seen_at": "2026-12-19T01:21:34+00:00",
+   "employment_type": "",
+   "department": "Department of Agriculture",
+   "salary_min": 89508.0,
+   "salary_max": 145468.0,
+   "salary_text": "$89508–$145468 Per Year",
+   "years_required": 1,
+   "flags": [
+    "location outside NYC and DC with no remote statement found; check it"
+   ],
+   "requirements_and_duties": "This position serves as the Supervisory Management Analyst for Veterinary Services (VS), Field Operations (FiOps) within the Administrative Service Center (ASC). The incumbent is responsible for performing a wide variety of comprehensive management and program analyses by developing and coordinating information that serves as the basis for major decisions within the business unit. Work includes oversight of fleet, property, procurement, timekeeping, and travel programs. Qualifications: Applicants must meet all qualifications and eligibility requirements by the closing date of the announcement including time-in-grade restrictions, specialized experience and/or education, as defined below. FOR THE GS-12 LEVEL: Applicants must have one year of specialized experience (equivalent to the GS-11 level) that may have been obtained in the private or public (local, county, state, Federal) sectors which demonstrates: Experience managing administrative and operational programs to support organizational goals and mission requirements.",
+   "description_chars": 2867
+  },
+  {
+   "id": "51a1241434c2",
+   "org": "Centers for Medicare & Medicaid Services",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Provider Enrollment Site Visit Analyst",
+   "location": "Multiple Locations",
+   "url": "https://www.usajobs.gov:443/job/897294300",
+   "posted": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "first_seen_at": "2026-12-19T01:21:34+00:00",
+   "employment_type": "",
+   "department": "Department of Health and Human Services",
+   "salary_min": 68819.0,
+   "salary_max": 114413.0,
+   "salary_text": "$68819–$114413 Per Year",
+   "years_required": 1,
+   "flags": [
+    "Master's named, but the posting also offers an experience route; check"
+   ],
+   "requirements_and_duties": "This position is located in the Department of Health & Human Services (HHS), Centers for Medicare & Medicaid Services (CMS), Center for Program Integrity (CPI), Provider Enrollment & Oversight Group (PEOG). As a Health Insurance Specialist, GS-0107-9/11, you will serve as the focal point for all Medicare provider and supplier enrollment compliance functions, including identifying and reporting provider enrollment related vulnerabilities that may indicate fraud, waste, or abuse. Qualifications: ALL QUALIFICATION REQUIREMENTS MUST BE MET BY THE CLOSING DATE OF THIS ANNOUNCEMENT. Your resume (lim In order to qualify for the GS-09, you must meet the following: You must demonstrate in your resume at least one year (52 weeks) of qualifying specialized experience equivalent to the GS-07 grade level in the Federal government, obtained in either the private or public sector, to include: 1. Therefore, only education in excess of 1 full year of graduate level education may be used to combine education and experience. In order to qualify for the GS-11, you must meet the following: You must demonstrate in your resume at least one year (52 weeks) of qualifying specialized experience equivalent to the GS-09 grade level in the Federal government, obtained in either the private or public sector, to include: 1.Evaluating or developing public service or healthcare policies; 2. Responding to basic written, telephonic, or electronic inquiries regarding public service or health care programs - OR - Substitution of Education for Experience: You may substitute education for specialized experience at the GS-11 level by possessing a Ph.D. or equivalent doctoral degree or 3 full years of progressively higher level graduate education leading to such a degree or equivalent doctoral degree or LL.M., if related to the position being filled. Therefore, only education in excess of a master's degree or its equivalent, or 2 full years of progressively higher-level graduate education leading to such a degree, may be used to combine education and experience.",
+   "description_chars": 4341
+  },
+  {
+   "id": "acff8d941e86",
+   "org": "Instructure",
+   "category": "Discovered",
+   "tier": 3,
+   "source": "edtech.com",
+   "title": "ELA Assessment Item Writer/Editor (CONTRACT)",
+   "location": "Remote",
+   "remote": true,
+   "url": "https://www.edtech.com/jobs/ela-assessment-item-writereditor-contract-57353",
+   "posted": "2026-12-19",
+   "first_seen": "2026-12-19",
+   "first_seen_at": "2026-12-19T01:21:34+00:00",
+   "employment_type": "CONTRACTOR",
+   "flags": [
+    "pay not listed"
+   ],
+   "requirements_and_duties": "At Instructure , we believe in the power of people to grow and succeed throughout their lives. Our goal is to amplify that power by creating intuitive products that simplify learning and personal development, facilitate meaningful relationships, and inspire people to go further in their education and careers. We do this by giving smart, creative, passionate people opportunities to create awesome. And that's where you come in: Role Overview Employment Type: Contract (Variable/Flexible Hours, Project-Based Compensation) Instructure's Assessment Content Team is seeking freelance Assessment Writer s and Editors to support the development of assessment products, including the Mastery View Predictive Assessments, Mastery View College Prep Assessments, and Mastery Item Banks.",
+   "description_chars": 2170
+  },
+  {
+   "id": "3614acb55a79",
+   "org": "Instructure",
+   "category": "Discovered",
+   "tier": 3,
+   "source": "edtech.com",
+   "title": "Social Studies Assessment Item Writer/Editor (CONTRACT)",
+   "location": "Remote",
+   "remote": true,
+   "url": "https://www.edtech.com/jobs/social-studies-assessment-item-writereditor-contract-74953",
+   "posted": "2026-12-19",
+   "first_seen": "2026-12-19",
+   "first_seen_at": "2026-12-19T01:21:34+00:00",
+   "employment_type": "CONTRACTOR",
+   "flags": [
+    "pay not listed"
+   ],
+   "requirements_and_duties": "At Instructure , we believe in the power of people to grow and succeed throughout their lives. Our goal is to amplify that power by creating intuitive products that simplify learning and personal development, facilitate meaningful relationships, and inspire people to go further in their education and careers. We do this by giving smart, creative, passionate people opportunities to create awesome. And that's where you come in: Role Overview Employment Type: Contract (Variable/Flexible Hours, Project-Based Compensation) Instructure's Assessment Content Team is seeking freelance Assessment Writer s and Editors to support the development of assessment products, including the Mastery View Predictive Assessments, Mastery View College Prep Assessments, and Mastery Item Banks.",
+   "description_chars": 2181
+  },
   {
    "id": "670bc6d366b2",
    "org": "Animal and Plant Health Inspection Service",
@@ -239,7 +524,7 @@
    "title": "Research Technician, Center for Lab Medicine",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Technician--Center-for-Lab-Medicine_105217",
-   "posted": "2026-12-17",
+   "posted": "2026-12-18",
    "first_seen": "2026-12-18",
    "first_seen_at": "2026-12-18T01:30:20+00:00",
    "flags": [
@@ -471,7 +756,7 @@
    "tier": 2,
    "source": "greenhouse",
    "title": "Policy Development, Technical AI Governance",
-   "location": "New York City, NY; San Francisco, CA",
+   "location": "New York City, NY; San Francisco, CA; Washington, DC",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499863008",
    "posted": "2026-12-16",
    "first_seen": "2026-12-17",
@@ -481,8 +766,8 @@
    "salary_max": 295000.0,
    "salary_text": "target and annual base salary for the role. Annual Salary: $265,000 — $295,000 USD Logistics Minim",
    "flags": [],
-   "requirements_and_duties": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role Anthropic believes AI capabilities are improving rapidly, and that AI safety policy needs to keep pace. Our Policy Development team translates technical insights into workable new policy ideas for governing frontier AI. As a member of the Policy D Annual Salary: $265,000 — $295,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training, and/or experience Required field of study: A field relevant to the role as demonstrated through coursework, training, or professional experience Minimum years of experience: Years of experience required will correlate with the internal job level requirements for the position Location-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.",
-   "description_chars": 7209
+   "requirements_and_duties": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role Anthropic believes AI capabilities are improving rapidly, and that AI safety policy needs to keep pace. Our Policy Development team within the Public Policy organization translates technical insights into workable new policy ideas for governing fr Annual Salary: $265,000 — $295,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training, and/or experience Required field of study: A field relevant to the role as demonstrated through coursework, training, or professional experience Minimum years of experience: Years of experience required will correlate with the internal job level requirements for the position Location-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.",
+   "description_chars": 7298
   },
   {
    "id": "b2fc2d9a00aa",
@@ -1993,7 +2278,7 @@
    "title": "Research Administrator Professionals",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Administrator-Professionals_105197",
-   "posted": "2026-12-15",
+   "posted": "2026-12-16",
    "first_seen": "2026-12-15",
    "first_seen_at": "2026-12-15T16:02:45+00:00",
    "salary_min": 90000.0,
@@ -2578,355 +2863,6 @@
    ],
    "requirements_and_duties": "This position is in the Excepted Service under Section 704(a)(4)(B) of the Foreign Service Act of 1980 and appointments are made without regard to the requirements of the Competitive Service by laws, Executive order, or OPM regulations. This position is located in the National Foreign Affairs Training Center (NFATC), Office of Leadership and Workforce Training (LWT), Orientation Division (OR). NFATC furnishes training and instruction to personnel of the U.S. Department of State (DOS). Qualifications: Applicants must meet all the required qualification requirements described below by the closing date of this announcement. [If you are qualifying based on education OR if there are mandatory education requirements listed below, you MUST submit a copy of your college transcript with your application. Applicants must meet ONE of the required basic entry qualification requirements described below: BASIC REQUIREMENTS: A. Degree: that included or was supplemented by major study in education or in a subject-matter field appropriate to this position; OR B. Combination of education and experience -- courses equivalent to a major in education, OR in a subject-matter field appropriate to the position, PLUS appropriate experience OR additional course work that provided knowledge comparable to that normally acquired through the successful completion of the 4-year course of study described in A above. Note: All applicants WILL BE required to submit transcripts as verification of educational requirement by the closing date of this announcement. IN ADDITION to meeting one of the basic entry qualifications requirements listed above, you MUST have at least 1 year of specialized experience that has equipped you with the particular knowledge, skills, and abilities to successfully perform the duties of the position. Qualifying experience must demonstrate the following: Experience applying adult education principles and instructional techniques to develop and deliver engaging training. Experience using educational technologies, developing instructional materials, and communicating complex information effectively while incorporating relevant foreign policy priorities. Experience supporting diverse employees, collaborate, with subject-matter experts, and provide effective guidance, leadership, and customer service. There is no substitute of education for specialized experience for the GS-13 position.",
    "description_chars": 3518
-  },
-  {
-   "id": "7f7fd718216e",
-   "org": "American Institutes for Research",
-   "category": "Research & Policy",
-   "tier": 2,
-   "source": "greenhouse",
-   "title": "Senior Mixed-Methods Researcher, Employment and Economic Opportunity Program",
-   "location": "US-Remote",
-   "remote": true,
-   "url": "https://job-boards.greenhouse.io/americaninstitutesforresearch/jobs/5505928008",
-   "posted": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "first_seen_at": "2026-12-11T21:59:45+00:00",
-   "department": "R51 - Employment & Economic Opp",
-   "salary_min": 120000.0,
-   "salary_max": 150000.0,
-   "salary_text": "based in the United States. Anticipated Annual Salary Range $120,000 — $150,000 USD",
-   "years_required": 3,
-   "flags": [],
-   "requirements_and_duties": "AIR is seeking a Senior Mixed-Methods Researcher to join our Employment and Economic Opportunity Program. This position will lead applied research and evaluation studies that integrate qualitative and quantitative methods to address complex policy and practice questions. This role will oversee study design, data collection, and analysis while translating research findings into actionable insights that inform policy, strengthen programs, and improve outcomes. The Senior Mixed-Methods Researcher will support AIR’s research across education and workforce systems, with a particular focus on regist Responsibilities: Serve in senior researcher roles such as principal investigator, project director, or task lead on applied research and evaluation projects. Lead mixed methods study design, ensuring alignment between research questions, qualitative and quantitative methodologies, and analytic plans. Manage day-to-day project operations, including timelines, staffing, budgets, and quality assurance. Lead and oversee qualitative and quantitative data collection efforts, including interviews, focus groups, observations, surveys, and document reviews. Apply subject matter expertise to design research that is responsive to client needs and grounded in real world policy and practice contexts. Oversee the development of data collection instruments such as interview protocols, focus group guides, surveys, and observation tools. Conduct or supervise qualitative and quantitative data analysis using appropriate analytic approaches and software. Translate complex findings into clear, usable products such as reports, briefs, dashboards, and visualizations for diverse audiences. Communicate study progress, findings, and implications effectively to clients, partners, and internal teams. Build collaborative relationships with clients, partners, practitioners, and project teams, including co-designing research studies with practitioners to generate actionable evidence. Contribute to business development by building client relationships, identifying emerging needs and opportunities, and supporting early-stage positioning efforts. Contribute to and lead proposal development efforts, including study design, methods sections, and cost-efficient approaches. Represent AIR at conferences and professional events, and contribute to outreach and promotional activities focused on registered apprenticeship, workforce development, labor market change, and education-to-workforce alignment. Qualifications: Education, Knowledge, and Experience PhD in economics, sociology, psychology, anthropology, public policy, or a related field with 3+ years of relevant experience, or a master’s degree in a related field with 7+ years of relevant experience. Strong understanding of apprenticeship , specifically, and workforce development more generally, including knowledge of : Registered apprenticeship program design and operations. Program accountability systems and data collection practices. Workforce development and education services, including skills training, employer engagement, labor market information, curriculum design, and learner supports. Demonstrated experience designing and leading rigorous mixed methods research and evaluation studies , including experimental and/or quasi-experimental research, in applied settings. Strong understanding of implementation science and applied research frameworks. Experience working in contract research, evaluation, or consulting environments …",
-   "description_chars": 9852
-  },
-  {
-   "id": "8957964edda7",
-   "org": "Anthropic",
-   "category": "AI & Tech",
-   "tier": 2,
-   "source": "greenhouse",
-   "title": "Data Center Electrical Engineer",
-   "location": "Remote-Friendly (Travel Required), United States",
-   "remote": true,
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508491008",
-   "posted": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "first_seen_at": "2026-12-11T21:59:45+00:00",
-   "department": "Compute",
-   "salary_min": 320000.0,
-   "salary_max": 405000.0,
-   "salary_text": "target and annual base salary for the role. Annual Salary: $320,000 — $405,000 USD Logistics Minim",
-   "years_required": 3,
-   "flags": [],
-   "requirements_and_duties": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the team Training and serving frontier AI models takes compute infrastructure at a scale and density that conventional data center designs weren't built for. Anthropic's Data Center team delivers that infrastructure, working with developers, design firms, Work with external engineering and manufacturing teams on a roadmap for prefabricated, modular electrical products that shorten construction and cut onsite labor. Spend time on site through construction, energization and commissioning, seeing how the build differs from the drawings. You may be a good fit if you Have 3+ years of experience designing electrical systems for large data center sites (hyperscale or large colocation campuses, on the order of 100 MW or more) at an owner, colocation provider, developer or MEP consultancy. What you've built matters more to us than how many years it took. Hold a degree in Electrical Engineering or a closely related field. Experience with on-site generation or energy storage integration. A Professional Engineer (PE) license. For sales roles, the range provided is the role’s On Target Earnings (\"OTE\") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role. Annual Salary: $320,000 — $405,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training, and/or experience Required field of study: A field relevant to the role as demonstrated through coursework, training, or professional experience Minimum years of experience: Years of experience required will correlate with the internal job level requirements for the position Location-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.",
-   "description_chars": 11538
-  },
-  {
-   "id": "1c2df02a564e",
-   "org": "Anthropic",
-   "category": "AI & Tech",
-   "tier": 2,
-   "source": "greenhouse",
-   "title": "Data Center Mechanical Engineer",
-   "location": "Remote-Friendly (Travel Required), United States",
-   "remote": true,
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508496008",
-   "posted": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "first_seen_at": "2026-12-11T21:59:45+00:00",
-   "department": "Compute",
-   "salary_min": 320000.0,
-   "salary_max": 405000.0,
-   "salary_text": "target and annual base salary for the role. Annual Salary: $320,000 — $405,000 USD Logistics Minim",
-   "years_required": 3,
-   "flags": [],
-   "requirements_and_duties": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the team Training and serving frontier AI models takes compute infrastructure at a scale and density that conventional data center designs weren't built for. Anthropic's Data Center team delivers that infrastructure, working with developers, design firms, Construction and commissioning Spend time on site seeing how the build differs from the drawings, and solve field issues on the spot with the trades and the general contractor. You may be a good fit if you Have 3+ years of experience designing mechanical systems for large data center sites (hyperscale or large colocation campuses, on the order of 100 MW or more). What you've built matters more to us than how many years it took. Hold a degree in Mechanical Engineering or a closely related field. A Professional Engineer (PE) license. For sales roles, the range provided is the role’s On Target Earnings (\"OTE\") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role. Annual Salary: $320,000 — $405,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training, and/or experience Required field of study: A field relevant to the role as demonstrated through coursework, training, or professional experience Minimum years of experience: Years of experience required will correlate with the internal job level requirements for the position Location-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.",
-   "description_chars": 11665
-  },
-  {
-   "id": "71932c5f251c",
-   "org": "Anthropic",
-   "category": "AI & Tech",
-   "tier": 2,
-   "source": "greenhouse",
-   "title": "Discovery Operations Analyst",
-   "location": "New York City, NY; San Francisco, CA; Washington, DC",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507727008",
-   "posted": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "first_seen_at": "2026-12-11T21:59:45+00:00",
-   "department": "Legal",
-   "salary_min": 140000.0,
-   "salary_max": 180000.0,
-   "salary_text": "target and annual base salary for the role. Annual Salary: $140,000 — $180,000 USD Logistics Minim",
-   "years_required": 2,
-   "flags": [
-    "data-handling bridge trial"
-   ],
-   "requirements_and_duties": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role Anthropic's legal team operates at the frontier of some of the most consequential legal and regulatory questions of our time, from landmark copyright matters to first-of-their-kind AI regulatory frameworks. As we scale, the volume and complexity o Annual Salary: $140,000 — $180,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training, and/or experience Required field of study: A field relevant to the role as demonstrated through coursework, training, or professional experience Minimum years of experience: Years of experience required will correlate with the internal job level requirements for the position Location-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.",
-   "description_chars": 10338
-  },
-  {
-   "id": "5b47eefc09cf",
-   "org": "Brennan Center for Justice",
-   "category": "Research & Policy",
-   "tier": 2,
-   "source": "jazzhr",
-   "title": "Research Associate, Research Department",
-   "location": "New York, NY",
-   "url": "https://brennancenter.applytojob.com/apply/FzYrSGH3hd/Research-Associate-Research-Department",
-   "first_seen": "2026-12-11",
-   "first_seen_at": "2026-12-11T21:59:45+00:00",
-   "salary_min": 65000.0,
-   "salary_max": 70000.0,
-   "salary_text": "ee feedback. The salary range assigned for this position is $65,000 – $70,000. We determine our s",
-   "years_required": 1,
-   "flags": [
-    "pay tops out below $80K: bridge track only"
-   ],
-   "requirements_and_duties": "The Brennan Center for Justice at NYU School of Law is a nonpartisan law and policy institute that seeks to improve the systems of democracy and justice in the United States. We work to hold our political institutions and laws accountable to the twin American ideals of democracy and equal justice for all. The Brennan Center’s work ranges from voting rights to campaign finance reform, from ending mass incarceration to preserving constitutional protections in national security policies. Part think tank, part advocacy group, part cutting-edge communications hub, we start with rigorous research. W Responsibilities: Support research and cross-program research initiatives, including survey research, data visualization, research project management and quality assurance, research ethics review, analysis of big data, and use of computational social science research methods. Conduct background research and developing literature reviews. Collect and clean raw data from a wide variety of sources. Conduct empirical research and data analysis. Draft and edit publications, reports, academic journal articles, and other public communications. Provide administrative support for research, publications, convenings, and other projects. Support smooth and timely execution of deliverables by planning, tracking, prioritizing, and providing progress reports on tasks and projects. Organize internal and external meetings, including calendaring, distributing reference materials, timekeeping, note-taking, and following up with next steps. Provide logistical support for research department operations and events. Help coordinate inter-department initiatives. Take on additional research-related projects and other administrative support and research duties as assigned. Qualifications: Bachelor’s degree or equivalent experience is required. Candidates with a master’s degree are encouraged to apply, though it is not mandatory. 1-2 years of applied data and research experience is strongly preferred. Working knowledge of a command-line statistical analysis program (such as R or Stata) and familiarity with dataset management is required. Exceptional attention to detail and accuracy in all work that could be used or published. Excellent interpersonal skills, including proven ability to work effectively within a team environment, and to work collaboratively with editors, other staff, and outside peer reviewers. Drive and ability to take initiative, anticipate needs and solve problems, and complete tasks and projects with a high degree of focus and independence. Strong ability to manage time and successfully multi-task in a deadline-driven environment. A high degree of professionalism, integrity, discretion, and judgment. A demonstrated commitment to diversity, equity, and inclusion. Contributes to an internal culture that is accessible and rooted in dignity and respect, consistent with the Brennan Center’s core values. Commitment to the mission and values of the Brennan Center. We are committed to considering a wide range of candidates, including those with diverse experiences and backgrounds. Whether you are new to the nonprofit law and policy sector, returning to work after a gap in employment, looking to make a career transition, or seeking to advance your professional path, we welcome your application. If you're uncertain about meeting 100 percent of our qualifications, we encourage you to apply anyway. In your cover letter, please share your interest in the position and …",
-   "description_chars": 7319
-  },
-  {
-   "id": "56ffa6549998",
-   "org": "Memorial Sloan Kettering Cancer Center",
-   "category": "Health",
-   "tier": 2,
-   "source": "workday",
-   "title": "Research Technician, Mouse Genetics Core",
-   "location": "New York, NY",
-   "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Technician--Mouse-Genetics-Core_103637",
-   "posted": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "first_seen_at": "2026-12-11T21:59:45+00:00",
-   "flags": [
-    "pay not listed"
-   ],
-   "requirements_and_duties": "Key Qualifications: Bachelor's degree in life sciences. Strong foundation in biology, laboratory science, or a related field. Interest in scientific research and approaching complex biological problems. Experience with laboratory methods such as cell/tissue culture, molecular biology techniques including plasmid cloning, PCR and nucleic acid analyses, or related assays is valued. Experience in or affinity for working with laboratory mice. Core Skills: Ability to learn and master specialized laboratory techniques, particularly animal-based research and advanced microscopy. Strong attention to detail and ability to accurately document experiments and research data. Data analysis, reporting, and presentation skills, including the ability to communicate findings to the research team. Ability to review and interpret scientific literature to support ongoing research. Strong organizational, teamwork, and communication skills. A proactive, curious, and adaptable mindset with patience and commitment to developing specialized expertise. NYC Schedule: 37.5 hours per week (onsite) Helpful Links : Mouse Genetics Core Facility Compensation Philosophy Benefits Pay Range: $26.77 - $40.05 FSLA Status:",
-   "description_chars": 4436
-  },
-  {
-   "id": "5f0e8ff8bda0",
-   "org": "Northwell Health",
-   "category": "Health",
-   "tier": 2,
-   "source": "oracle",
-   "title": "Epic Applications Analyst - Cadence",
-   "location": "Lake Success, Nassau, United States",
-   "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/205358",
-   "posted": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "first_seen_at": "2026-12-11T21:59:45+00:00",
-   "years_required": 1,
-   "flags": [
-    "pay not listed"
-   ],
-   "requirements_and_duties": "Highly Preferred: Experience with referrals Experience with online scheduling Required: Epic Cadence Certification Job Description Implements, maintains, and supports Epic EHR applications, focusing on specific modules. Independently analyzes and resolves moderately complex issues, leveraging established guidelines and experience to configure and optimize the Epic system. Actively contributes to process design and collaborates with stakeholders to ensure technical solutions meet business needs. Job Responsibility 1.Implements and provides ongoing support for specific Epic IT solutions, ensurin Job Qualification 1.Bachelor's Degree required, or equivalent combination of education and related experience. 2.One to three (1-3) years of relevant experience, required. 3.Epic certification, required.",
-   "description_chars": 2551
-  },
-  {
-   "id": "86250c474e96",
-   "org": "Pearson",
-   "category": "Education",
-   "tier": 2,
-   "source": "oracle",
-   "title": "Associate, Scoring Service - ELAR 7-12, PPR Trade and Industrial Education 6-12, Special Ed EC-12, TX PACT: Speech",
-   "location": "San Antonio, TX, United States",
-   "remote": true,
-   "url": "https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26917",
-   "posted": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "first_seen_at": "2026-12-11T21:59:45+00:00",
-   "years_required": 3,
-   "flags": [
-    "pay not listed"
-   ],
-   "requirements_and_duties": "We are the world’s learning company with more than 24,000 employees operating in 70 countries. We combine world-class educational content and assessment, powered by services and technology, to enable more effective teaching and personalized learning at scale. We believe that wherever learning flourishes so do people. Evaluation Systems of Pearson offers dynamic teacher licensing and performance assessment solutions. Our custom teacher licensure testing programs are 100 percent aligned to state standards. We also provide a wide variety of teacher licensure testing services such as test developm",
-   "description_chars": 4230
-  },
-  {
-   "id": "f0714065a9c8",
-   "org": "Schrödinger",
-   "category": "AI & Tech",
-   "tier": 2,
-   "source": "greenhouse",
-   "title": "Materials Science Machine Learning Scientist",
-   "location": "New York; Portland; San Diego",
-   "url": "https://job-boards.greenhouse.io/schrdinger/jobs/8012015003",
-   "posted": "2026-10-02",
-   "first_seen": "2026-12-11",
-   "first_seen_at": "2026-12-11T21:59:45+00:00",
-   "department": "Materials Science Software",
-   "salary_min": 105000.0,
-   "salary_max": 145000.0,
-   "salary_text": "ech Breakthrough Award winner. Estimated base salary range: $105,000 - $145,000. Actual compensatio",
-   "flags": [],
-   "requirements_and_duties": "Schrödinger seeks a Materials Science Machine Learning Scientist to join us in our mission to transform the discovery of materials and therapeutics. As a Machine Learning (ML) expert in the Materials Science (MS) team, you’ll develop Artificial Intelligence (AI) and ML products to accelerate materials discovery by combining computational chemistry, domain knowledge, and machine learning techniques. You’ll have the opportunity to grow our business in aerospace, consumer goods, electronics, specialty chemicals, and many other industries. Because of this, we’re prepared to offer a competitive salary, equity-based compensation, and a wide range of benefits that include healthcare (with dental and vision), a 401k, pre-tax commuter benefits, a flexible work schedule, mobility and immigration support, and a parental leave program. Estimated base salary range: $105,000 - $145,000. Actual compensation package is dependent on a number of factors, including, for example, experience, education, degrees held, market data, and business needs. If you have any questions regarding the compensation for this role, do not hesitate to reach out to a member of our Strategic Growth team. Sound exciting? Apply today and join us! As an equal opportunity employer, Schrödinger hires outstanding individuals into every position in the company. People who work with us have a high degree of engagement, a commitment to working effectively in teams, and a passion for the company's mission. We place the highest value on creating a safe environment where our employees can grow and contribute, and refuse to discriminate on the basis of race, color, religious belief, sex, age, disability, national origin, alienage or citizenship status, marital status, partnership status, caregiver status, sexual and reproductive health decisions, gender identity or expression, sexual orientation, or any other protected characteristic. To us, \"diversity\" isn't just a buzzword, but an important element of our core principles and key business practices. We believe that diverse companies innovate better and think more creatively than homogenous ones because they take into account a wide range of viewpoints. For us, greater diversity doesn't mean better headlines or public images - it means increased adaptability and profitability.",
-   "description_chars": 3844
-  },
-  {
-   "id": "f25a54775ca5",
-   "org": "The New York Times",
-   "category": "News and media",
-   "tier": 2,
-   "source": "greenhouse",
-   "title": "Lead Engineer, People Data & Insights",
-   "location": "New York, NY",
-   "url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4762655005",
-   "posted": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "first_seen_at": "2026-12-11T21:59:45+00:00",
-   "department": "Talent Management",
-   "salary_min": 160000.0,
-   "salary_max": 185000.0,
-   "salary_text": "rocess. The annual base pay range for this role is between: $160,000 — $185,000 USD Candidate Use o",
-   "years_required": 2,
-   "flags": [],
-   "requirements_and_duties": "The mission of The New York Times is to seek the truth and help people understand the world. That means independent journalism is at the heart of all we do as a company. It’s why we have a world-renowned newsroom that sends journalists to report on the ground from nearly 160 countries. It’s why we focus deeply on how our readers will experience our journalism, from print to audio to a world-class digital and app destination. And it’s why our business strategy centers on making journalism so good that it’s worth paying for. About the Role The New York Times is rebuilding how we use people data. Responsibilities: You will design, build, and maintain the data models and databases that our products run on. You will oversee the transformation layer from source systems into governed, tested, documented models. You will turn metric definitions from the data dictionary into executable logic, so that a definition and the number it produces cannot drift apart. You will demonstrate support and understanding of our value of journalistic independence and a strong commitment to our mission to seek the truth and help people understand the world Basic Qualifications 7+ years of experience in analytics engineering, data engineering, or an equivalent role building production data models. 7+ years of experience with a transformation framework such as dbt, and with version control and code review as part of normal practice. 7+ years of experience handling slowly changing dimensions, dated records, and point-in-time reporting. Preferred Qualifications 2+ years of experience with HR or people data, and with systems such as Workday, Greenhouse, or One Model. 2+ years of experience with AWS data services. 2+ years of experience in an organization with distinct populations operating under different rules, such as union and non-union groups. The annual base pay range for this role is between: $160,000 — $185,000 USD Candidate Use of GenAI Tools: We’re excited to learn more about you and your experience. To keep our hiring process as fair and authentic as possible, we ask that you submit your own work and not use GenAI tools to generate substantive content during the application and interview process. If you’re an engineering candidate, we’ll let you know what specific GenAI tools you are permitted to use for your technical assessment. The New York Times Company is committed to being the world’s best source of independent, reliable and quality journalism. To do so, we embrace a diverse workforce that has a broad range of backgrounds and experiences across our ranks, at all levels of the organization. We encourage people from all backgrounds to apply. We are an Equal Opportunity Employer and do not discriminate on the basis of an individual's sex, age, race, color, creed, national origin, alienage, religion, marital status, pregnancy, sexual orientation or affectional preference, gender identity and expression, disability, genetic trait or predisposition, carrier status, citizenship, veteran or military status and other personal characteristics protected by law. All applications will receive consideration for employment without regard to legally protected characteristics. The U.S. Equal Employment Opportunity Commission (EEOC)’s Know Your Rights Poster is available here . The New York Times Company will provide reasonable accommodations as required by applicable federal, state, and/or local laws. Individuals seeking an accommodation for the application or …",
-   "description_chars": 6682
-  },
-  {
-   "id": "f9b5293f76e2",
-   "org": "Office of the Secretary of the Interior",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Program Analyst (Program Management Improvement)",
-   "location": "Location Negotiable After Selection",
-   "url": "https://www.usajobs.gov:443/job/896397100",
-   "posted": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "first_seen_at": "2026-12-11T21:59:45+00:00",
-   "employment_type": "",
-   "department": "Department of the Interior",
-   "salary_min": 147945.0,
-   "salary_max": 197200.0,
-   "salary_text": "$147945–$197200 Per Year",
-   "years_required": 1,
-   "flags": [
-    "location outside NYC and DC with no remote statement found; check it"
-   ],
-   "requirements_and_duties": "You will serve as a Program Analyst (Program Management Improvement) with Office of the Secretary of Interior. Location negotiable after selection clarification: Selectee will remain in an existing DOI or DOI sponsored duty location. Pay will vary based on the duty location for which selected. First time hires to the Federal government normally start at the step 1 rate. Qualifications: All qualifications must be met by the closing date of this announcement - 12/29/2026-unless otherwise stated in this vacancy announcement. Competitive candidates must also meet Time-in-Grade requirements as defined in 5 CFR 300, Subpart F. For current Federal employees, if hours worked per week are not included on your resume, you must submit a non-award SF-50 as part of your application to be used to validate your work schedule and determine the amount of specialized experience that you will be granted. An award SF-50 will not be acceptable documentation for which to consider your amount of qualifying experience. For periods of time that reflect military service, the DD-214 or Statement of Service is sufficient to meet the work schedule requirement as the service dates will be reflected. For all other applicants who are not current federal employees, your resume must state either \"full-time\" (or \"40 hours a week\") or \"part-time\" with the number of hours worked per week to ensure proper crediting of specialized experience. Minimum Qualification Requirements: To qualify for this position at GS-15 level, you must possess one of the following minimum qualifications by close of the announcement: EXPERIENCE: At least one year of Specialized Experience equivalent to the GS-14 level, or higher. Specialized Experience demonstrates the knowledge, skills and abilities necessary to successfully perform the duties of an Environmental Protection Specialist. Specialized Experience includes experience leading the development or implementation of enterprise-wide portfolio, program, or project management policies, standards, governance practices, or management frameworks; planning or conducting reviews of major programs or portfolios to assess strategic alignment, management effectiveness, performance, risk, resources, cost, schedule, scope, or delivery capability; analyzing complex, cross-organizational program-delivery problems and developing corrective actions, alternatives, or recommendations for senior executives; integrating program-management information with strategic planning, performance measurement, enterprise risk management, evaluation, budget, acquisition, workforce, or other organizational management processes; and communicating authoritative findings and recommendations to senior leaders and coordinating sensitive or complex matters across organizational boundaries or with external stakeholders. Volunteer Experience: Experience refers to paid and unpaid experience, including volunteer work done through National Service programs (e.g., Peace Corps, AmeriCorps) and other organizations (e.g., professional; philanthropic; religious; spiritual; community, student, social). Volunteer work helps build critical competencies, knowledge, and skills and can provide valuable training and experience that translates directly to paid employment. You will receive credit for all qualifying experience, including volunteer experience.",
-   "description_chars": 3357
-  },
-  {
-   "id": "2bcd962bd704",
-   "org": "U. S. Sentencing Commission",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Education and Sentencing Practice Specialist - Open Continuous",
-   "location": "Washington, District of Columbia",
-   "url": "https://www.usajobs.gov:443/job/893488300",
-   "posted": "2026-11-18",
-   "first_seen": "2026-12-11",
-   "first_seen_at": "2026-12-11T21:59:45+00:00",
-   "employment_type": "",
-   "department": "Judicial Branch",
-   "salary_min": 102415.0,
-   "salary_max": 158322.0,
-   "salary_text": "$102415–$158322 Per Year",
-   "years_required": 1,
-   "flags": [
-    "DC area: check in-office days"
-   ],
-   "requirements_and_duties": "The Commission is seeking an Education and Sentencing Practice Specialist who is responsible for developing and delivering training programs for probation officers, prosecutors, defense attorneys and judges on the federal sentencing guidelines and related sentencing issues. Qualifications: MANDATORY QUALIFICATION REQUIREMENTS Applicants must have an undergraduate degree from an accredited university or college in criminal justice or a related field. Applicants must have at least one (1) year of specialized work experience equivalent to the next lower level of the grade for which they are apply For example, to qualify for the JS-12 level, one (1) year of specialized experience must have been at the GS-11 level or equivalent.",
-   "description_chars": 1903
-  },
-  {
-   "id": "304a212c4e61",
-   "org": "U.S. Secret Service",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Investigative Analyst",
-   "location": "Multiple Locations",
-   "url": "https://www.usajobs.gov:443/job/896345900",
-   "posted": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "first_seen_at": "2026-12-11T21:59:45+00:00",
-   "employment_type": "",
-   "department": "Department of Homeland Security",
-   "salary_min": 76463.0,
-   "salary_max": 118204.0,
-   "salary_text": "$76463–$118204 Per Year",
-   "years_required": 1,
-   "flags": [],
-   "requirements_and_duties": "Joining the Secret Service, Office of Field Operations, will allow you to plan, conduct, and coordinate complex analytical assignments and research projects in support of diverse investigations to include financial crimes, cybercrime, and protective intelligence activities. For definitions of terms found in this announcement, please click here. Qualifications: To be considered qualified for this position you must meet the following qualification requirements for the respective grade level in which you are applying. You qualify for the GS-12 level if you possess one year of specialized experience equivalent to the GS-11 level performing duties such as: Researching and analyzing criminal investigative reports. Evaluating information and preparing comprehensive analytical data in support of criminal investigations. Analyzing data from a variety of sources to conduct field and statistical research on potential and past crime targets. You qualify for the GS-13 level if you possess one year of specialized experience equivalent to the GS-12 level performing duties such as: Processing and evaluating analytical assignments and/or researching projects in support of criminal investigations. Analyzing investigative or intelligence information from a variety of sources to conduct research on targets. Identifying statistical and analytical approaches for data retrieval. Time-in-Grade Requirements: Under competitive merit promotion procedures, any individual who is currently holding, or who has held within the previous 52 weeks, a General Schedule position under a non-temporary appointment in the competitive or excepted service, must meet \"time-in-grade\" requirements (have served 52 weeks at the next lower grade of the grade for which you are applying). Time-In-Grade requirements also apply to current competitive service employees applying for a Veterans Employment Opportunities Act of 1998 (VEOA) appointment. The qualification requirements listed above must be met by the closing date of this announcement. If you are currently, or have been within the last 5 years, a political Schedule A, Schedule C, Non-career SES or Presidential Appointee employee in the Executive Branch, you must disclose this information to the Human Resources Office.",
-   "description_chars": 3291
-  },
-  {
-   "id": "4806462cdc77",
-   "org": "Citizenship and Immigration Services",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Supervisory Management and Program Analyst",
-   "location": "Camp Springs, Maryland",
-   "url": "https://www.usajobs.gov:443/job/896161800",
-   "posted": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "first_seen_at": "2026-12-11T11:36:08+00:00",
-   "employment_type": "",
-   "department": "Department of Homeland Security",
-   "salary_min": 169279.0,
-   "salary_max": 197200.0,
-   "salary_text": "$169279–$197200 Per Year",
-   "years_required": 1,
-   "flags": [
-    "location outside NYC and DC with no remote statement found; check it"
-   ],
-   "requirements_and_duties": "Protect your homeland and defend your culture. Join USCIS, America's frontline defense against illegal foreign infiltration and fraud. As a Supervisory Management and Program Analyst, you will manage a wide range of operations research functions that typically extend and apply to an entire organization or major components of an organization. Qualifications: The qualifications for this position must be met by 11:59 PM (Eastern Time) on 12/21/2026. Current Federal employees must have served 52 weeks at the lower grade or equivalent grade band in the Federal service. The Time-in-Grade requirement must be met by 11:59 PM (Eastern Time) on 12/21/2026. GS-15: You qualify at the GS-15 level if you possess one (1) year of specialized experience, which is equivalent to at least the GS-14 level in the federal government, that equipped you with the skills needed to successfully perform the duties of the position. You must have experience performing the MAJORITY of the following duties: Providing advice and consultation on a variety of unique problems that involve applying operational research; Leading teams who apply advanced concepts of operations research, statistics, and computer science involving a variety of complex problems related to program operations; Presenting clear and concise technical briefings to senior-level management, to include analysis, conclusions, alternatives, and recommendations on policies, projects, or studies of national impact; Evaluating the effectiveness and efficiency of major program operations using detailed analysis of statistical data. Please read the following important information to ensure you submit everything we need to consider your application: It is your responsibility to ensure that you submit your responses and appropriate documentation prior to 12/21/2026. You must upload your resume under the \"Resume\" category. Resumes submitted under the \"Other Documents\" category will not be considered. Your most recently submitted resume will be used to determine your qualifications for the position advertised in this announcement. Therefore, your resume must highlight your most relevant, significant experience related to the requirements found in the qualification section of this announcement, as well as any applicable education. Limit your resume to no more than two pages. The USAJOBS database will not allow an applicant to submit an application that includes a resume over two pages. To help ensure your resume remains clear and easy to read, we recommend using margins of at least 0.8 inches and a font size of at least 11 point. Be clear and specific when describing your work history since Human Resources cannot make assumptions regarding your experience. Your application will be rated and ranked based on your responses to the online questions. Please ensure EACH work history includes ALL of the following information: Job Title (include series and grade if Federal Job) Duties (be specific in describing your duties) Employer's name and address Supervisor name and phone number Start and end dates including month, day and year (e.g. June 18 2007 to April 05 2008) Start and end dates for each grade/pay level if you've held a federal position. Full-time or part-time status (include hours worked per week) Salary Determining length of General or Specialized Experience is dependent on the above information and failure to provide the above information may result in a finding of ineligible. Federal Experience: If you are …",
-   "description_chars": 4496
-  },
-  {
-   "id": "4bfe1f2e3c20",
-   "org": "DHS Headquarters",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Program Analyst (Data Analytics)",
-   "location": "Washington, District of Columbia",
-   "url": "https://www.usajobs.gov:443/job/896201300",
-   "posted": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "first_seen_at": "2026-12-11T11:36:08+00:00",
-   "employment_type": "",
-   "department": "Department of Homeland Security",
-   "salary_min": 143913.0,
-   "salary_max": 187093.0,
-   "salary_text": "$143913–$187093 Per Year",
-   "years_required": 1,
-   "flags": [
-    "DC area: check in-office days"
-   ],
-   "requirements_and_duties": "This position is located in the Department of Homeland Security (DHS), Office of Strategy, Policy, and Plans (PLCY), Trade and Economic Security (TES). The primary purpose of this position is to serve as a data scientist to support TES with data driven, analytical solutions and analysis using available research, qualitative/quantitative data and methodologies to mitigate supply chain risks and inform supply chain policy development. Qualifications: Specialized Experience: To qualify for the GS-14 level, you must have at least 1 year of specialized experience equivalent to the GS-13 level in the federal service or obtained in either the public or private sectors performing duties such as: Leading and performing hands-on data analyses using appropriate analytical tools and sound statistical methods and modeling techniques. Collaborating with teams and diverse stakeholders to develop data products and definitions. Working across multiple headquarters offices and components to deliver quantifiable impact. Leading data-wrangling efforts and advising leadership on data-related matters. Implementing data-analysis projects in an agile manner across the full data-management lifecycle, with a focus on study design and stakeholder needs. AND Translating data analyses into clear, meaningful communications for varied audiences. Substitution of education in lieu of specialized experience may not be used for this grade level. All qualifications and eligibility requirements must be met by the closing date of the announcement. Note: Current or former Federal employees MUST submit a copy of their SF-50 Form which shows competitive service appointment (\"position occupied\" block 34 on the SF-50 should show a \"1\"), tenure group (block 24 should show a 1 or 2), grade, and salary. If you are applying for a higher grade, please provide the SF-50 Form which shows the length of time you have been in your current/highest grade (examples of appropriate SF-50s include promotions, With-in Grade/Range Increases, and SF-50s dated a year apart within the same grade/job). If you are currently, or have been within the last 5 years, a political Schedule A, Schedule C, Non-career SES or Presidential Appointee employee in the Executive Branch, you must disclose this information to the Human Resources Office.",
-   "description_chars": 3638
-  },
-  {
-   "id": "761298a64e94",
-   "org": "National Automobile Dealers Association (NADA)",
-   "category": "Discovered",
-   "tier": 3,
-   "source": "edtech.com",
-   "title": "Instructional Designer",
-   "location": "Tysons, VA",
-   "url": "https://www.edtech.com/jobs/instructional-designer-42576",
-   "posted": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "first_seen_at": "2026-12-11T11:36:08+00:00",
-   "employment_type": "FULL_TIME",
-   "salary_min": 90000,
-   "salary_max": 110000,
-   "salary_text": "$90,000–$110,000",
-   "years_required": 3,
-   "flags": [
-    "DC area: check in-office days"
-   ],
-   "requirements_and_duties": "Instructional Designer Full-time Tysons, VA, US Salary Range: $90,000.00 To $110,000.00 Annually Are you a creative and detail-oriented instructional design professional who enjoys transforming complex information into engaging and effective learning experiences? Do you have a passion for adult education, curriculum development, and creating high-quality training materials that make a meaningful impact? If so, the National Automobile Dealers Association (NADA) is looking for an Instructional Designer to join our Program Development team! This position is based at our headquarters in Tysons, VA The Instructional Designer is a full-time position offering a positive and collaborative work environment, competitive salary, and excellent benefits. Qualifications Bachelor's degree in Instructional Design, Education, or a related field preferred. 3-5 years of instructional design experience, including the development of instructor-led, classroom-based, and web-based training programs. Strong organizational and project management skills, with the ability to manage multiple priorities, meet deadlines, and deliver high-quality work.",
-   "description_chars": 4456
   }
  ],
  "teaching_leads": [],
@@ -2939,18 +2875,18 @@
    "url": "https://nychb.teacherssupportnetwork.com/guest/ShowVacancyDetails.do?vacancyId=27507"
   },
   {
+   "org": "NYC Public Schools Central Office",
+   "title": "ERAP Analyst, OSE - 26809",
+   "reason": "advanced degree required",
+   "detail": "PhD",
+   "url": "https://nychb.teacherssupportnetwork.com/guest/ShowVacancyDetails.do?vacancyId=26809"
+  },
+  {
    "org": "Abt Global",
    "title": "Medicaid Data Scientist 4",
    "reason": "advanced degree required",
    "detail": "PhD",
    "url": "https://egpy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/JoinAbt/job/107483"
-  },
-  {
-   "org": "Ad Hoc",
-   "title": "Open Talent Network: Senior AI Platform & Data Engineer",
-   "reason": "5+ years required",
-   "detail": "7 years",
-   "url": "https://jobs.ashbyhq.com/ad-hoc/977a2f21-3456-4a2d-aa41-236ba3088a9a"
   },
   {
    "org": "American Institutes for Research",
@@ -2986,13 +2922,6 @@
    "reason": "advanced degree required",
    "detail": "PhD",
    "url": "https://cuny.jobs/1BDF288BBD814D5DB867C5E4EEEE11F325"
-  },
-  {
-   "org": "CUNY",
-   "title": "CUNY Office Assistant: Level 1- Health Administration Research & Technology (Provisional)",
-   "reason": "pay below the $60K floor",
-   "detail": "tops out at $36,700",
-   "url": "https://cuny.jobs/15F0485487364675AF07121DDBECD0C525"
   },
   {
    "org": "CUNY",
@@ -3214,11 +3143,10 @@
    "url": "https://www.usajobs.gov:443/job/896472700"
   },
   {
-   "org": "Coteach",
-   "title": "Research Scientist, AI Evaluation",
-   "reason": "pay below the $60K floor",
-   "detail": "tops out at $15,000",
-   "url": "https://www.edtech.com/jobs/research-scientist-ai-evaluation-15099"
+   "org": "Architect of the Capitol",
+   "title": "Budget Analyst",
+   "reason": "finance or sales title",
+   "url": "https://www.usajobs.gov:443/job/897352800"
   },
   {
    "org": "Customs and Border Protection",
@@ -3239,11 +3167,10 @@
    "url": "https://www.usajobs.gov:443/job/897171300"
   },
   {
-   "org": "Guidehouse",
-   "title": "Instructional Designer",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://www.edtech.com/jobs/instructional-designer-12269"
+   "org": "Drug Enforcement Administration",
+   "title": "Program Analyst",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/897311200"
   },
   {
    "org": "Judicial Branch Headquarters",
@@ -3310,6 +3237,12 @@
    "url": "https://www.usajobs.gov:443/job/897159000"
   },
   {
+   "org": "Organization of the Joint Chiefs of Staff",
+   "title": "JOINT DOCTRINE ANALYST",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/897240600"
+  },
+  {
    "org": "Securities and Exchange Commission",
    "title": "Financial Markets Research and Data Analyst",
    "reason": "finance or sales title",
@@ -3322,124 +3255,25 @@
    "url": "https://www.usajobs.gov:443/job/897147200"
   },
   {
-   "org": "Brookings Institution",
-   "title": "Senior Policy Associate (Job ID: 2026-4024)",
+   "org": "Ad Hoc",
+   "title": "Open Talent Network: Senior AI Platform & Data Engineer",
    "reason": "5+ years required",
-   "detail": "6 years",
-   "url": "https://careers-brookings.icims.com/jobs/4024/senior-policy-associate-%28job-id%3a-2026-4024%29/job"
+   "detail": "7 years",
+   "url": "https://jobs.ashbyhq.com/ad-hoc/977a2f21-3456-4a2d-aa41-236ba3088a9a"
   },
   {
    "org": "CUNY",
-   "title": "Business Data and Reporting Analyst (Provisional)",
+   "title": "CUNY Office Assistant: Level 1- Health Administration Research & Technology (Provisional)",
    "reason": "pay below the $60K floor",
-   "detail": "tops out at $44,746",
-   "url": "https://cuny.jobs/BDAB855ED0F448F59A370FD6F2B8A33025"
+   "detail": "tops out at $36,700",
+   "url": "https://cuny.jobs/15F0485487364675AF07121DDBECD0C525"
   },
   {
-   "org": "CUNY",
-   "title": "Finance Manager - Accounting and Reporting",
-   "reason": "5+ years required",
-   "detail": "6 years",
-   "url": "https://cuny.jobs/35716C070D97406CA2D0715E4291DF6A25"
-  },
-  {
-   "org": "NYU",
-   "title": "Position Title Senior Research Network Engineer",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://uscareers-nyu.icims.com/jobs/15621/senior-research-network-engineer/job"
-  },
-  {
-   "org": "Air Force Civilian Career Training",
-   "title": "Computer Scientist",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/887073900"
-  },
-  {
-   "org": "Air Force Civilian Career Training",
-   "title": "Management Analyst",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/886732200"
-  },
-  {
-   "org": "Air Force Civilian Career Training",
-   "title": "Management Analyst",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/886753300"
-  },
-  {
-   "org": "Ascend Learning",
-   "title": "Psychometrician",
-   "reason": "advanced degree required",
-   "detail": "PhD",
-   "url": "https://www.edtech.com/jobs/psychometrician-29858"
-  },
-  {
-   "org": "Central Intelligence Agency",
-   "title": "Data Engineer",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/759326100"
-  },
-  {
-   "org": "Defense Logistics Agency",
-   "title": "Strategic Analyst",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/896317400"
-  },
-  {
-   "org": "HQ USAF and Support Elements",
-   "title": "PROGRAM ANALYST",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/895429400"
-  },
-  {
-   "org": "HQDA Field Operating Agencies and Staff Support Agencies",
-   "title": "RESEARCH PSYCHOLOGIST",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/892246300"
-  },
-  {
-   "org": "Military Treatment Facilities under DHA",
-   "title": "Budget Analyst",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/894741700"
-  },
-  {
-   "org": "National Institute of Standards and Technology",
-   "title": "Summer Undergraduate Research Fellowship (SURF) Program - Gaithersburg, MD (STEM and Related Fields)",
-   "reason": "advanced degree required",
-   "detail": "PhD",
-   "url": "https://www.usajobs.gov:443/job/889003500"
-  },
-  {
-   "org": "Naval Systems Management Activity",
-   "title": "OPERATIONS RESEARCH ANALYST",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/896221200"
-  },
-  {
-   "org": "Occupational Safety and Health Administration",
-   "title": "Management Analyst",
-   "reason": "DC-area role that is fully on-site",
-   "url": "https://www.usajobs.gov:443/job/896131400"
-  },
-  {
-   "org": "Office of the Inspector General, USPS",
-   "title": "Student Cooperative for Research and Insights Solution Center",
-   "reason": "DC-area role that is fully on-site",
-   "url": "https://www.usajobs.gov:443/job/896095100"
-  },
-  {
-   "org": "Personnel Readiness Management Agency",
-   "title": "Operations Research Analyst",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/896312400"
-  },
-  {
-   "org": "Personnel Readiness Management Agency",
-   "title": "Operations Research Analyst (Data Scientist)",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/896370600"
+   "org": "Coteach",
+   "title": "Research Scientist, AI Evaluation",
+   "reason": "pay below the $60K floor",
+   "detail": "tops out at $15,000",
+   "url": "https://www.edtech.com/jobs/research-scientist-ai-evaluation-15099"
   }
  ]
 }
