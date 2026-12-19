@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-19T06:28:46+00:00",
- "screened_at": "2026-12-19T06:28:51+00:00",
- "window_start": "2026-12-12T06:28:51+00:00",
+ "generated_at": "2026-12-19T11:01:55+00:00",
+ "screened_at": "2026-12-19T11:02:04+00:00",
+ "window_start": "2026-12-12T11:02:04+00:00",
  "sources_ok": 111,
  "sources_total": 187,
- "candidate_count": 121,
+ "candidate_count": 122,
  "teaching_lead_count": 0,
  "dropped_count": 65,
  "dropped_by_reason": {
@@ -16,6 +16,26 @@
   "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken": 1
  },
  "candidates": [
+  {
+   "id": "ef83d5128ec0",
+   "org": "Cambium Assessment",
+   "category": "Education",
+   "tier": 2,
+   "source": "edtech.com",
+   "title": "Psychometrician",
+   "location": "Remote",
+   "remote": true,
+   "url": "https://www.edtech.com/jobs/psychometrician-34142",
+   "posted": "2026-12-19",
+   "first_seen": "2026-12-19",
+   "first_seen_at": "2026-12-19T10:47:01+00:00",
+   "employment_type": "FULL_TIME",
+   "flags": [
+    "pay not listed"
+   ],
+   "requirements_and_duties": "Job Responsibilities: Pioneers technical operational and research projects. Plans, coordinates, and performs statistical analysis for basic and/or segments of complex project or work assignments. Works autonomously on most phases of statistical and/or psychometric analysis and provides guidance to less experienced psychometricians. Provides guidance and oversight to project staff on technical aspects of their work. Represents organization's position on technical issues to clients, external boards and panels, professional associations, and other agencies. Accountable for basic and complex statistical design and analysis decisions such as variance estimations (weighting), sample design, statistical modeling, and psychometrics. Ensures quality control of deliverables. Designs, develops and documents technical and operational procedures and statistical guidelines for assigned area. Assists with project development and monitors project budgets. Applies advanced knowledge of statistical procedures, psychometric methods and their applications and statistical programming (e.g., R). What we are often looking for: Ph.D. in Statistics, Education Measurement, Psychometrics, Psychological Measurement, or related field Prior experience in the summative, certification, or other high stakes assessment industry is required Increasingly responsible professional experience, including experience with assessment systems, sampling theory and item response theory. To learn more about our organization and the exciting work we do, visit https://www.cambiumassessment.com/ Remote First Work Environment Our Remote First approach gives employees the flexibility and trust they need to effectively balance work with life. If you will be working remotely, either occasionally or on a permanent basis, you must have a reliable internet connection through a cable or fiber-optic broadband service with minimum speeds of 10 Mbps download and 5 Mbps upload. As part of our Remote-First benefits, Cambium offers reimbursement to help cover the cost of setting up your home or remote office.",
+   "description_chars": 3930
+  },
   {
    "id": "a8d52695296d",
    "org": "CUNY Queensborough Community College",
@@ -103,7 +123,7 @@
    "title": "Business Analyst - Development",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Business-Analyst---Development_105239",
-   "posted": "2026-12-19",
+   "posted": "2026-12-18",
    "first_seen": "2026-12-19",
    "first_seen_at": "2026-12-19T01:21:34+00:00",
    "salary_min": 92700.0,
@@ -122,7 +142,7 @@
    "title": "Research Assistant,Advanced Flow Cytometry and Immune Monitoring Solutions Core (CIMS) Facility",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Assistant-Advanced-Flow-Cytometry-and-Immune-Monitoring-Solutions-Core--CIMS--Facility_104375",
-   "posted": "2026-12-19",
+   "posted": "2026-12-18",
    "first_seen": "2026-12-19",
    "first_seen_at": "2026-12-19T01:21:34+00:00",
    "salary_min": 69400.0,
@@ -142,7 +162,7 @@
    "title": "Research Technician, Advanced Cytometry and Immune Monitoring Solutions (CIMS) Core Facility",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Technician--Advanced-Cytometry-and-Immune-Monitoring-Solutions--CIMS--Core-Facility_104374-1",
-   "posted": "2026-12-19",
+   "posted": "2026-12-18",
    "first_seen": "2026-12-19",
    "first_seen_at": "2026-12-19T01:21:34+00:00",
    "flags": [
@@ -544,7 +564,7 @@
    "title": "Research Technician, Center for Lab Medicine",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Technician--Center-for-Lab-Medicine_105217",
-   "posted": "2026-12-18",
+   "posted": "2026-12-17",
    "first_seen": "2026-12-18",
    "first_seen_at": "2026-12-18T01:30:20+00:00",
    "flags": [
@@ -2298,7 +2318,7 @@
    "title": "Research Administrator Professionals",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Administrator-Professionals_105197",
-   "posted": "2026-12-16",
+   "posted": "2026-12-15",
    "first_seen": "2026-12-15",
    "first_seen_at": "2026-12-15T16:02:45+00:00",
    "salary_min": 90000.0,

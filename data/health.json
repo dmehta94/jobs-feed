@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T06:28:46+00:00",
+  "generated_at": "2026-12-19T11:01:55+00:00",
   "sources": [
     {
       "org": "Zearn",
@@ -217,8 +217,8 @@
       "platform": "workday",
       "token": "tntp.wd5.myworkdayjobs.com|tntp|TNTP",
       "found_by": "careers page",
-      "status": "fetch failed: HTTP 429",
-      "total": 0,
+      "status": "ok",
+      "total": 2,
       "relevant": 0
     },
     {
@@ -371,7 +371,7 @@
       "platform": "jibe",
       "token": "https://careers.mheducation.com",
       "found_by": "orgs.csv",
-      "status": "fetch failed: ConnectTimeout: HTTPSConnectionPool(host='careers.mheducation.com', port=443): Max retries exceeded with url: /api/jobs?page=1&limit=100&sortBy=posted_date&descending=true (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.mheducation.com', port=443) at 0x7fa878fad5e0>, 'Connection to careers.mheducation.com timed out. (connect timeout=25)'))",
+      "status": "fetch failed: ConnectTimeout: HTTPSConnectionPool(host='careers.mheducation.com', port=443): Max retries exceeded with url: /api/jobs?page=1&limit=100&sortBy=posted_date&descending=true (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.mheducation.com', port=443) at 0x7f5d3c534800>, 'Connection to careers.mheducation.com timed out. (connect timeout=25)'))",
       "total": 0,
       "relevant": 0,
       "carried_over": 5
@@ -449,9 +449,9 @@
       "tier": 2,
       "platform": "workday",
       "token": "urban.wd115.myworkdayjobs.com|urban|Urban-Careers",
-      "found_by": "careers page",
-      "status": "ok",
-      "total": 6,
+      "found_by": "cached",
+      "status": "fetch failed: HTTP 429",
+      "total": 0,
       "relevant": 0
     },
     {
@@ -1655,7 +1655,7 @@
       "tier": 2,
       "platform": null,
       "token": null,
-      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x7fa878aa8230>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
+      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x7f5d3dfba900>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
       "status": "no supported platform found",
       "total": 0,
       "relevant": 0
@@ -1768,7 +1768,7 @@
       "platform": "workday",
       "token": "osv-edf.wd5.myworkdayjobs.com|osv-edf|EDF_External_Careers",
       "found_by": "careers page",
-      "status": "fetch failed: HTTP 422",
+      "status": "fetch failed: HTTP 429",
       "total": 0,
       "relevant": 0
     },
@@ -2028,7 +2028,7 @@
       "category": "Discovered",
       "status": "ok",
       "total": 120,
-      "relevant": 42
+      "relevant": 43
     },
     {
       "org": "HigherEdJobs",

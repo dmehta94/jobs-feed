@@ -355,6 +355,10 @@
     "platform": "breezy",
     "token": "city-report-inc"
   },
+  "TNTP": {
+    "platform": "workday",
+    "token": "tntp.wd5.myworkdayjobs.com|tntp|TNTP"
+  },
   "Teaching Lab": {
     "platform": "greenhouse",
     "token": "teachinglab"
@@ -394,10 +398,6 @@
   "University of Pennsylvania": {
     "platform": "workday",
     "token": "wd1.myworkdaysite.com|upenn|careers-at-penn"
-  },
-  "Urban Institute": {
-    "platform": "workday",
-    "token": "urban.wd115.myworkdayjobs.com|urban|Urban-Careers"
   },
   "Vanderbilt University": {
     "platform": "oracle",

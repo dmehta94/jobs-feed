@@ -1,8 +1,8 @@
 # What the collected postings ask for
 
-Based on 847 postings with descriptions (collection run 2026-12-19T06:28:46+00:00).
+Based on 848 postings with descriptions (collection run 2026-12-19T11:01:55+00:00).
 
-## All postings (847 postings)
+## All postings (848 postings)
 median experience asked: 2 yrs (63% ask 2 or fewer; 645 state a number); median top of pay range: $117,000 (731 list pay); master's or PhD required: 13% (PhD: 8%)
 
 | Mentioned | Share |
@@ -15,7 +15,7 @@ median experience asked: 2 yrs (63% ask 2 or fewer; 645 state a number); median 
 | Data visualization / dashboards | 20% |
 | Python | 19% |
 | SQL | 17% |
-| Explaining to non-technical audiences | 11% |
+| Explaining to non-technical audiences | 10% |
 | R | 10% |
 | Machine learning | 9% |
 | Survey methods | 9% |
@@ -102,9 +102,9 @@ median experience asked: 2.0 yrs (55% ask 2 or fewer; 84 state a number); median
 | Master's preferred or required | 15% |
 | Machine learning | 12% |
 | Stata | 11% |
-| Explaining to non-technical audiences | 11% |
-| SAS | 11% |
 | SQL | 11% |
+| SAS | 11% |
+| Explaining to non-technical audiences | 11% |
 | Causal inference / quasi-experimental | 8% |
 
 Most postings from: Anthropic (20), Dept Of Health/Mental Hygiene (12), American Institutes for Research (10), Mathematica (9), Office Of The Mayor (6), Memorial Sloan Kettering Cancer Center (3), Police Department (3), Library of Congress (3)
@@ -128,7 +128,7 @@ median experience asked: 2 yrs (59% ask 2 or fewer; 17 state a number); median t
 | Master's preferred or required | 14% |
 | Tableau | 14% |
 | Experiments / RCTs | 14% |
-| Power BI | 11% |
+| Regression | 11% |
 
 Most postings from: ICF (3), Anthropic (3), Pacific Northwest National Laboratory (3), Blue Rose Research (2), Duolingo (2), Headway (2), Mathematica (2), Abt Global (1)
 
@@ -149,8 +149,8 @@ median experience asked: 1 yrs (72% ask 2 or fewer; 25 state a number); median t
 | Causal inference / quasi-experimental | 12% |
 | Python | 12% |
 | Regression | 12% |
-| SQL | 12% |
 | R | 12% |
+| SQL | 12% |
 | Tableau | 6% |
 
 Most postings from: U.S. Coast Guard (8), Dept Of Health/Mental Hygiene (5), Anthropic (5), Curriculum Associates (4), American Institutes for Research (2), Vanderbilt University (2), Office Of Management & Budget (1), Kansas State University (1)
@@ -201,28 +201,28 @@ median experience asked: 3.5 yrs (19% ask 2 or fewer; 16 state a number); median
 
 Most postings from: ICF (5), Dept Of Health/Mental Hygiene (3), Department Of Correction (2), Skylight (1), Ad Hoc (1), Anthropic (1), Department Of Finance (1), Department Of Sanitation (1)
 
-## Assessment & measurement (16 postings)
-median experience asked: 5 yrs (9% ask 2 or fewer; 11 state a number); median top of pay range: $112,970 (10 list pay); master's or PhD required: 25% (PhD: 12%)
+## Assessment & measurement (17 postings)
+median experience asked: 5 yrs (9% ask 2 or fewer; 11 state a number); median top of pay range: $112,970 (10 list pay); master's or PhD required: 24% (PhD: 12%)
 
 | Mentioned | Share |
 |---|---|
 | Writing / reports | 100% |
-| Data visualization / dashboards | 44% |
-| Psychometrics (IRT, validity, reliability) | 38% |
-| K-12 or school experience | 38% |
-| AI / LLM tools | 38% |
-| Explaining to non-technical audiences | 31% |
-| R | 31% |
-| Python | 31% |
-| SAS | 19% |
-| Survey methods | 19% |
-| Qualitative methods | 19% |
+| Psychometrics (IRT, validity, reliability) | 41% |
+| AI / LLM tools | 41% |
+| Data visualization / dashboards | 41% |
+| R | 35% |
+| K-12 or school experience | 35% |
+| Explaining to non-technical audiences | 29% |
+| Python | 29% |
+| Qualitative methods | 24% |
+| SAS | 18% |
+| Survey methods | 18% |
 | Power BI | 12% |
 | Master's preferred or required | 12% |
 | SQL | 12% |
 | Administrative data | 6% |
 
-Most postings from: Pearson (5), Instructure (2), National Defense University (2), The New York Times (2), American Institutes for Research (1), Cambium Assessment (1), Mathematica (1), Ascend Learning (1)
+Most postings from: Pearson (5), Cambium Assessment (2), Instructure (2), National Defense University (2), The New York Times (2), American Institutes for Research (1), Mathematica (1), Ascend Learning (1)
 
 ## Learning science & engineering (6 postings)
 median experience asked: 2.5 yrs (50% ask 2 or fewer; 4 state a number); median top of pay range: $152,500 (6 list pay); master's or PhD required: 0% (PhD: 0%)
@@ -232,15 +232,15 @@ median experience asked: 2.5 yrs (50% ask 2 or fewer; 4 state a number); median 
 | Python | 100% |
 | Machine learning | 83% |
 | AI / LLM tools | 83% |
-| Psychometrics (IRT, validity, reliability) | 67% |
 | Writing / reports | 67% |
+| Psychometrics (IRT, validity, reliability) | 67% |
 | SQL | 33% |
 | Survey methods | 17% |
 | Qualitative methods | 17% |
 | R | 17% |
 | Data visualization / dashboards | 17% |
-| K-12 or school experience | 17% |
 | Git/GitHub | 17% |
+| K-12 or school experience | 17% |
 
 Most postings from: Schrödinger (2), Blue Rose Research (1), McGraw Hill (1), Reuters (1), Savvas Learning Company (1)
 
