@@ -1,21 +1,42 @@
 {
- "generated_at": "2026-12-19T11:01:55+00:00",
- "screened_at": "2026-12-19T11:02:04+00:00",
- "window_start": "2026-12-12T11:02:04+00:00",
- "sources_ok": 111,
+ "generated_at": "2026-12-21T01:32:24+00:00",
+ "screened_at": "2026-12-21T01:32:30+00:00",
+ "window_start": "2026-12-14T01:32:30+00:00",
+ "sources_ok": 108,
  "sources_total": 187,
- "candidate_count": 122,
+ "candidate_count": 120,
  "teaching_lead_count": 0,
- "dropped_count": 65,
+ "dropped_count": 64,
  "dropped_by_reason": {
   "policing, corrections, intelligence, or military employer or role": 20,
   "5+ years required": 18,
   "advanced degree required": 14,
   "finance or sales title": 10,
-  "pay below the $60K floor": 2,
-  "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken": 1
+  "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken": 1,
+  "pay below the $60K floor": 1
  },
  "candidates": [
+  {
+   "id": "ae42653d9613",
+   "org": "Livingston International",
+   "category": "Discovered",
+   "tier": 3,
+   "source": "edtech.com",
+   "title": "Instructional Designer",
+   "location": "Remote",
+   "remote": true,
+   "url": "https://www.edtech.com/jobs/instructional-designer-76742",
+   "posted": "2026-12-20",
+   "first_seen": "2026-12-21",
+   "first_seen_at": "2026-12-21T01:18:21+00:00",
+   "employment_type": "FULL_TIME",
+   "salary_min": 71875,
+   "salary_max": 111000,
+   "salary_text": "$71,875–$111,000",
+   "flags": [],
+   "requirements_and_duties": "Instructional Designer Join Livingston and grow your career in the constantly changing world of international trade. Livingston is a market leader offering customs brokerage, international trade consulting, compliance and freight forwarding services around the world. Livingston has over 3,000 employees at more than 90 key border crossings, sea ports, airports and other strategic locations in North America, Europe and Asia. Our fast-paced and collaborative environment offers you the opportunity to work with leaders in the industry, receive recognition for achievements and develop your expertise WORK EXPERIENCE – MINIMUM REQUIRED No experience required EDUCATION Required: Associates Degree or post-secondary education in Organization Development CERTIFICATIONS DESCRIPTION Previous experience in instructional design preferred. Base salary is one component of our total rewards package which also includes incentive opportunities, benefits, and professional development. Salary ranges are established by location and reflect relevant factors such as skills, experience, and market conditions. The good-faith salary range for this position is $71,875 - 111,000 USD. Job Type: Full Time Location: REMOTE USA",
+   "description_chars": 4955
+  },
   {
    "id": "ef83d5128ec0",
    "org": "Cambium Assessment",
@@ -123,7 +144,7 @@
    "title": "Business Analyst - Development",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Business-Analyst---Development_105239",
-   "posted": "2026-12-18",
+   "posted": "2026-12-19",
    "first_seen": "2026-12-19",
    "first_seen_at": "2026-12-19T01:21:34+00:00",
    "salary_min": 92700.0,
@@ -142,7 +163,7 @@
    "title": "Research Assistant,Advanced Flow Cytometry and Immune Monitoring Solutions Core (CIMS) Facility",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Assistant-Advanced-Flow-Cytometry-and-Immune-Monitoring-Solutions-Core--CIMS--Facility_104375",
-   "posted": "2026-12-18",
+   "posted": "2026-12-19",
    "first_seen": "2026-12-19",
    "first_seen_at": "2026-12-19T01:21:34+00:00",
    "salary_min": 69400.0,
@@ -162,7 +183,7 @@
    "title": "Research Technician, Advanced Cytometry and Immune Monitoring Solutions (CIMS) Core Facility",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Technician--Advanced-Cytometry-and-Immune-Monitoring-Solutions--CIMS--Core-Facility_104374-1",
-   "posted": "2026-12-18",
+   "posted": "2026-12-19",
    "first_seen": "2026-12-19",
    "first_seen_at": "2026-12-19T01:21:34+00:00",
    "flags": [
@@ -564,7 +585,7 @@
    "title": "Research Technician, Center for Lab Medicine",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Technician--Center-for-Lab-Medicine_105217",
-   "posted": "2026-12-17",
+   "posted": "2026-12-18",
    "first_seen": "2026-12-18",
    "first_seen_at": "2026-12-18T01:30:20+00:00",
    "flags": [
@@ -636,27 +657,6 @@
    ],
    "requirements_and_duties": "The Library of Congress shares its vast collections of books, manuscripts, photographs, maps, audiovisual materials, and priceless artifacts to cultivate curiosity and spark imagination. We engage, inspire, and inform Congress and the American people with a universal and enduring source of knowledge and creativity. We seek highly talented professionals to join a vibrant and collaborative community. Your work here will have lasting impact on the Library and its users well into the future. Qualifications: Applicants must have had progressively responsible experience and training sufficient in sc",
    "description_chars": 1036
-  },
-  {
-   "id": "a690e0876c97",
-   "org": "Oregon Health &amp; Science University",
-   "category": "Discovered",
-   "tier": 3,
-   "source": "edtech.com",
-   "title": "Research Data Analyst 2",
-   "location": "Remote",
-   "remote": true,
-   "url": "https://www.edtech.com/jobs/research-data-analyst-2-98477",
-   "posted": "2026-12-18",
-   "first_seen": "2026-12-18",
-   "first_seen_at": "2026-12-18T01:30:20+00:00",
-   "employment_type": "PART_TIME",
-   "years_required": 2,
-   "flags": [
-    "pay not listed"
-   ],
-   "requirements_and_duties": "The Oregon Institute of Occupational Health Sciences is an independent research institute within OHSU that is dedicated to health and safety in the workplace. The Institute receives its base funding from the Oregon Workers' Compensation Fund and leverages this base funding to secure federal government grants in basic, clinical, and applied research. We perform biomedical/occupational research and innovation for a healthy workforce, aimed at promoting health and reducing disease and disability among workers across the nation, particularly in Oregon. This is an hourly, part-time (10-15 hours per This position will work on projects under the direction of Leslie Hammer, Ph.D., and is funded by a grant from the U.S. Master’s degree in a relevant field and 2 years of relevant experience; OR Bachelor’s degree in a relevant field and 4 years of relevant experience. Demonstrated ability to manage competing priorities and deadlines with consistent responsiveness, follow-through, attention to detail, and timely communication. Excellent written and verbal communication skills, including the ability to communicate priorities, deadlines, problems, and required actions clearly and promptly. Ph.D. This is an hourly, part-time (10 - 15 hours per week) position.",
-   "description_chars": 3591
   },
   {
    "id": "ca27611fad3d",
@@ -2318,7 +2318,7 @@
    "title": "Research Administrator Professionals",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Administrator-Professionals_105197",
-   "posted": "2026-12-15",
+   "posted": "2026-12-16",
    "first_seen": "2026-12-15",
    "first_seen_at": "2026-12-15T16:02:45+00:00",
    "salary_min": 90000.0,
@@ -2795,46 +2795,6 @@
    ],
    "requirements_and_duties": "Provide individual guidance as needed, office hours, and group training for faculty, postdoctoral scholars, academic appointees, staff, and administrative support personnel. Minimum Qualifications Education: Minimum requirements include a college or university degree in related field. Work Experience: Minimum requirements include knowledge and skills developed through 2-5 years of work experience in a related job discipline. Certifications: --- Preferred Qualifications Experience: Prior experience working in an academic, government, or laboratory environment. Prior experience or coursework in sponsored programs, export control, research compliance, or federal regulatory frameworks. Technical Skills or Knowledge: Experience working in a research compliance, sponsored programs research administration office, or in an academic environment strongly preferred. Knowledge of Research Security regulations (e.g. NDAA, NSPM-33, Chips and Science Act) and policies, as well as experience with Export Administration Regulations (EAR), International Traffic in Arms Regulations (ITAR) or interpretation of similar regulations. Strong computer skills including word processing, database management and spreadsheet skills (Microsoft Office suite and Adobe suite a must). Ability to develop proficiency and work with various sponsor/third-party electronic systems. Preferred Competencies Independence: Work independently with a high degree of initiative, curiosity and minimal supervision. Communication Skills: Excellent oral and written communication skills with the ability to interact effectively with a diverse range of stakeholders, with faculty and administrative staff at the University, and close collaboration with all staff within the office of University Research Administration. Work on multiple projects simultaneously, set priorities, and meet deadlines. Organizational and Multitasking Skills: Strong organizational skills with the ability to multitask, meet deadlines, and navigate ambiguity in a fast-paced work environment. Interact by phone, email, online meetings or in person with faculty and administrative staff at the University and occasionally with staff of federal government, non-federal sponsors, and other institutions and organizations. Use standard office equipment and troubleshoot IT equipment in a remote/hybrid environment.",
    "description_chars": 10322
-  },
-  {
-   "id": "23fc80b1f858",
-   "org": "Anthropic",
-   "category": "AI & Tech",
-   "tier": 2,
-   "source": "greenhouse",
-   "title": "Policy Design Lead, Health",
-   "location": "New York City, NY; San Francisco, CA; Washington, DC",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506847008",
-   "posted": "2026-12-11",
-   "first_seen": "2026-12-12",
-   "first_seen_at": "2026-12-12T11:52:03+00:00",
-   "department": "Safeguards (Trust & Safety)",
-   "salary_min": 285000.0,
-   "salary_max": 330000.0,
-   "salary_text": "target and annual base salary for the role. Annual Salary: $285,000 — $330,000 USD Logistics Minim",
-   "flags": [],
-   "requirements_and_duties": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role Anthropic's Safeguards organization builds the policies, evaluations, and enforcement systems that govern how Claude behaves and how it can be used. We are hiring a physician with patient safety expertise to own physical health policies. Claude is For sales roles, the range provided is the role’s On Target Earnings (\"OTE\") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role. Annual Salary: $285,000 — $330,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training, and/or experience Required field of study: A field relevant to the role as demonstrated through coursework, training, or professional experience Minimum years of experience: Years of experience required will correlate with the internal job level requirements for the position Location-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.",
-   "description_chars": 8907
-  },
-  {
-   "id": "428cd673139b",
-   "org": "Anthropic",
-   "category": "AI & Tech",
-   "tier": 2,
-   "source": "greenhouse",
-   "title": "Safeguards Enforcement Analyst, Geo Operations",
-   "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506867008",
-   "posted": "2026-12-11",
-   "first_seen": "2026-12-12",
-   "first_seen_at": "2026-12-12T11:52:03+00:00",
-   "department": "Safeguards (Trust & Safety)",
-   "salary_min": 245000.0,
-   "salary_max": 285000.0,
-   "salary_text": "target and annual base salary for the role. Annual Salary: $245,000 — $285,000 USD Logistics Minim",
-   "flags": [],
-   "requirements_and_duties": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role As a Safeguards Enforcement Analyst focused on geo location operations, you'll build and run the enforcement workflows that govern access to our most sensitive capabilities. You'll help vet organizations applying for trusted access programs, monit Annual Salary: $245,000 — $285,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training, and/or experience Required field of study: A field relevant to the role as demonstrated through coursework, training, or professional experience Minimum years of experience: Years of experience required will correlate with the internal job level requirements for the position Location-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.",
-   "description_chars": 7530
   }
  ],
  "teaching_leads": [],
@@ -2975,13 +2935,6 @@
    "url": "https://cityjobs.nyc.gov/jobs?q=782872"
   },
   {
-   "org": "FINRA",
-   "title": "Senior Payroll Analyst",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://finra.wd1.myworkdayjobs.com/FINRA/job/Rockville-MD-Job-Posting/Senior-Payroll-Analyst_R-010476"
-  },
-  {
    "org": "Fire Department",
    "title": "SENIOR PROJECT MANAGER",
    "reason": "advanced degree required",
@@ -3088,19 +3041,6 @@
    "url": "https://cityjobs.nyc.gov/jobs?q=814998"
   },
   {
-   "org": "ProPublica",
-   "title": "Senior Editor, Local Reporting Network",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://job-boards.greenhouse.io/propublica/jobs/4616205006"
-  },
-  {
-   "org": "Reuters",
-   "title": "Accounting Analyst Associate (with Portuguese)",
-   "reason": "finance or sales title",
-   "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Poland-Gdansk/Accounting-Technical-Specialist-with-Portuguese_JREQ203959"
-  },
-  {
    "org": "Skylight",
    "title": "Staff Data Engineer (HHS)",
    "reason": "5+ years required",
@@ -3108,35 +3048,10 @@
    "url": "https://job-boards.greenhouse.io/skylighthq/jobs/4764842005"
   },
   {
-   "org": "Administrative Office of the U.S. Courts",
-   "title": "Public Affairs Specialist (Civics Education Outreach Coordinator)",
-   "reason": "5+ years required",
-   "detail": "6 years",
-   "url": "https://www.usajobs.gov:443/job/893193500"
-  },
-  {
-   "org": "Air Force Civilian Career Training",
-   "title": "General Education and Training Specialist",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/896472700"
-  },
-  {
    "org": "Architect of the Capitol",
    "title": "Budget Analyst",
    "reason": "finance or sales title",
    "url": "https://www.usajobs.gov:443/job/897352800"
-  },
-  {
-   "org": "Customs and Border Protection",
-   "title": "MANAGEMENT AND PROGRAM ANALYST",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/896218900"
-  },
-  {
-   "org": "Defense Information Systems Agency",
-   "title": "Management Analyst",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/896295200"
   },
   {
    "org": "Defense Logistics Agency",
@@ -3168,13 +3083,6 @@
    "title": "Clinical Laboratory Scientist",
    "reason": "policing, corrections, intelligence, or military employer or role",
    "url": "https://www.usajobs.gov:443/job/896960400"
-  },
-  {
-   "org": "National Defense University",
-   "title": "IR ASSESSMENT AND ACCRED ASSOCIATE II",
-   "reason": "advanced degree required",
-   "detail": "Master's",
-   "url": "https://www.usajobs.gov:443/job/896324500"
   },
   {
    "org": "Naval Air Systems Command",
@@ -3257,11 +3165,56 @@
    "url": "https://www.usajobs.gov:443/job/879747100"
   },
   {
-   "org": "CUNY",
-   "title": "CUNY Office Assistant: Level 1- Health Administration Research & Technology (Provisional)",
-   "reason": "pay below the $60K floor",
-   "detail": "tops out at $36,700",
-   "url": "https://cuny.jobs/15F0485487364675AF07121DDBECD0C525"
+   "org": "FINRA",
+   "title": "Senior Payroll Analyst",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://finra.wd1.myworkdayjobs.com/FINRA/job/Rockville-MD-Job-Posting/Senior-Payroll-Analyst_R-010476"
+  },
+  {
+   "org": "ProPublica",
+   "title": "Senior Editor, Local Reporting Network",
+   "reason": "5+ years required",
+   "detail": "5 years",
+   "url": "https://job-boards.greenhouse.io/propublica/jobs/4616205006"
+  },
+  {
+   "org": "Reuters",
+   "title": "Accounting Analyst Associate (with Portuguese)",
+   "reason": "finance or sales title",
+   "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Poland-Gdansk/Accounting-Technical-Specialist-with-Portuguese_JREQ203959"
+  },
+  {
+   "org": "Administrative Office of the U.S. Courts",
+   "title": "Public Affairs Specialist (Civics Education Outreach Coordinator)",
+   "reason": "5+ years required",
+   "detail": "6 years",
+   "url": "https://www.usajobs.gov:443/job/893193500"
+  },
+  {
+   "org": "Air Force Civilian Career Training",
+   "title": "General Education and Training Specialist",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/896472700"
+  },
+  {
+   "org": "Customs and Border Protection",
+   "title": "MANAGEMENT AND PROGRAM ANALYST",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/896218900"
+  },
+  {
+   "org": "Defense Information Systems Agency",
+   "title": "Management Analyst",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/896295200"
+  },
+  {
+   "org": "National Defense University",
+   "title": "IR ASSESSMENT AND ACCRED ASSOCIATE II",
+   "reason": "advanced degree required",
+   "detail": "Master's",
+   "url": "https://www.usajobs.gov:443/job/896324500"
   }
  ]
 }

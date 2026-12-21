@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:01:55+00:00",
+  "generated_at": "2026-12-21T01:32:24+00:00",
   "sources": [
     {
       "org": "Zearn",
@@ -74,9 +74,10 @@
       "platform": "ukgready",
       "token": "secure6.saashr.com|6162152",
       "found_by": "orgs.csv",
-      "status": "ok",
-      "total": 1,
-      "relevant": 1
+      "status": "fetch failed: HTTP 403",
+      "total": 0,
+      "relevant": 0,
+      "carried_over": 1
     },
     {
       "org": "Overdeck Family Foundation",
@@ -216,9 +217,9 @@
       "tier": 2,
       "platform": "workday",
       "token": "tntp.wd5.myworkdayjobs.com|tntp|TNTP",
-      "found_by": "careers page",
-      "status": "ok",
-      "total": 2,
+      "found_by": "cached",
+      "status": "fetch failed: HTTP 429",
+      "total": 0,
       "relevant": 0
     },
     {
@@ -350,7 +351,7 @@
       "token": "renaissancelearning-nam",
       "found_by": "cached",
       "status": "ok",
-      "total": 5,
+      "total": 4,
       "relevant": 0
     },
     {
@@ -371,7 +372,7 @@
       "platform": "jibe",
       "token": "https://careers.mheducation.com",
       "found_by": "orgs.csv",
-      "status": "fetch failed: ConnectTimeout: HTTPSConnectionPool(host='careers.mheducation.com', port=443): Max retries exceeded with url: /api/jobs?page=1&limit=100&sortBy=posted_date&descending=true (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.mheducation.com', port=443) at 0x7f5d3c534800>, 'Connection to careers.mheducation.com timed out. (connect timeout=25)'))",
+      "status": "fetch failed: ConnectTimeout: HTTPSConnectionPool(host='careers.mheducation.com', port=443): Max retries exceeded with url: /api/jobs?page=1&limit=100&sortBy=posted_date&descending=true (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.mheducation.com', port=443) at 0x7f8036e0ddc0>, 'Connection to careers.mheducation.com timed out. (connect timeout=25)'))",
       "total": 0,
       "relevant": 0,
       "carried_over": 5
@@ -384,7 +385,7 @@
       "token": "hccz.fa.em3.oraclecloud.com|CX_2",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 190,
+      "total": 189,
       "relevant": 6
     },
     {
@@ -449,7 +450,7 @@
       "tier": 2,
       "platform": "workday",
       "token": "urban.wd115.myworkdayjobs.com|urban|Urban-Careers",
-      "found_by": "cached",
+      "found_by": "careers page",
       "status": "fetch failed: HTTP 429",
       "total": 0,
       "relevant": 0
@@ -527,8 +528,8 @@
       "platform": "links",
       "token": "https://www.edanalytics.org/careers",
       "found_by": "cached",
-      "status": "ok",
-      "total": 2,
+      "status": "empty: guessed board had no postings",
+      "total": 0,
       "relevant": 0
     },
     {
@@ -559,7 +560,7 @@
       "tier": 2,
       "platform": null,
       "token": null,
-      "found_by": "careers page failed (404 Not Found)",
+      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='ccrc.tc.columbia.edu', port=443): Max retries exceeded with url: /about/jobs.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='ccrc.tc.columbia.edu', port=443) at 0x7f8036e21490>, 'Connection to ccrc.tc.columbia.edu timed out. (connect timeout=25)')))",
       "status": "no supported platform found",
       "total": 0,
       "relevant": 0
@@ -582,7 +583,7 @@
       "platform": "icims",
       "token": "careers-brookings.icims.com",
       "found_by": "orgs.csv",
-      "status": "fetch failed: HTTP 504",
+      "status": "fetch failed: ConnectionError: HTTPSConnectionPool(host='careers-brookings.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host='careers-brookings.icims.com', port=443): Failed to resolve 'careers-brookings.icims.com' ([Errno -2] Name or service not known)\"))",
       "total": 0,
       "relevant": 0,
       "carried_over": 2
@@ -694,7 +695,7 @@
       "token": "codeforamerica",
       "found_by": "cached",
       "status": "ok",
-      "total": 8,
+      "total": 7,
       "relevant": 0
     },
     {
@@ -771,7 +772,7 @@
       "token": "anthropic",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 726,
+      "total": 724,
       "relevant": 86
     },
     {
@@ -877,7 +878,7 @@
       "org": "ISTE+ASCD",
       "category": "Education",
       "tier": 2,
-      "platform": null,
+      "platform": "unsupported:paycom",
       "token": null,
       "found_by": "not found on careers page",
       "status": "no supported platform found",
@@ -1057,7 +1058,7 @@
       "platform": "icims",
       "token": "uscareers-nyu.icims.com",
       "found_by": "orgs.csv",
-      "status": "fetch failed: HTTP 504",
+      "status": "fetch failed: ConnectionError: HTTPSConnectionPool(host='uscareers-nyu.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host='uscareers-nyu.icims.com', port=443): Failed to resolve 'uscareers-nyu.icims.com' ([Errno -2] Name or service not known)\"))",
       "total": 0,
       "relevant": 0,
       "carried_over": 7
@@ -1081,7 +1082,7 @@
       "token": "HarvardUniversity",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 370,
+      "total": 368,
       "relevant": 3
     },
     {
@@ -1092,7 +1093,7 @@
       "token": "careersearch.stanford.edu|stanford",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 242,
+      "total": 247,
       "relevant": 3
     },
     {
@@ -1160,7 +1161,7 @@
       "token": "ecsr.fa.us2.oraclecloud.com|CX_1",
       "found_by": "cached",
       "status": "ok",
-      "total": 131,
+      "total": 130,
       "relevant": 4
     },
     {
@@ -1169,7 +1170,7 @@
       "tier": 2,
       "platform": null,
       "token": null,
-      "found_by": "not found on careers page",
+      "found_by": "careers page failed (HTTP 403)",
       "status": "no supported platform found",
       "total": 0,
       "relevant": 0
@@ -1180,7 +1181,7 @@
       "tier": 2,
       "platform": null,
       "token": null,
-      "found_by": "not found on careers page",
+      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='careers.northwestern.edu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.northwestern.edu', port=443) at 0x7f8036d3c5c0>, 'Connection to careers.northwestern.edu timed out. (connect timeout=25)')))",
       "status": "no supported platform found",
       "total": 0,
       "relevant": 0
@@ -1314,7 +1315,7 @@
       "token": "eppr.fa.us2.oraclecloud.com|CX_2",
       "found_by": "cached",
       "status": "ok",
-      "total": 328,
+      "total": 329,
       "relevant": 16
     },
     {
@@ -1336,7 +1337,7 @@
       "token": "msk.wd108.myworkdayjobs.com|msk|MSKCC_Careers_Primary",
       "found_by": "cached",
       "status": "ok",
-      "total": 131,
+      "total": 124,
       "relevant": 13
     },
     {
@@ -1369,7 +1370,7 @@
       "token": "all",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 1778,
+      "total": 1760,
       "relevant": 19
     },
     {
@@ -1380,8 +1381,8 @@
       "token": "https://cuny.jobs/jobs/feed/rss/",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 375,
-      "relevant": 29
+      "total": 373,
+      "relevant": 28
     },
     {
       "org": "NYN Jobs",
@@ -1402,7 +1403,7 @@
       "token": "jobs.cityandstateny.com",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 16,
+      "total": 13,
       "relevant": 3
     },
     {
@@ -1446,7 +1447,7 @@
       "token": "aclu",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 15,
+      "total": 16,
       "relevant": 1
     },
     {
@@ -1600,7 +1601,7 @@
       "platform": "icims",
       "token": "careers-nrdc.icims.com",
       "found_by": "orgs.csv",
-      "status": "fetch failed: HTTP 504",
+      "status": "fetch failed: ConnectionError: HTTPSConnectionPool(host='careers-nrdc.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host='careers-nrdc.icims.com', port=443): Failed to resolve 'careers-nrdc.icims.com' ([Errno -2] Name or service not known)\"))",
       "total": 0,
       "relevant": 0,
       "carried_over": 2
@@ -1655,7 +1656,7 @@
       "tier": 2,
       "platform": null,
       "token": null,
-      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x7f5d3dfba900>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
+      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x7f80368f9580>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
       "status": "no supported platform found",
       "total": 0,
       "relevant": 0
@@ -1700,7 +1701,7 @@
       "platform": "icims",
       "token": "careers-pnnl.icims.com",
       "found_by": "orgs.csv",
-      "status": "fetch failed: HTTP 504",
+      "status": "fetch failed: ConnectionError: HTTPSConnectionPool(host='careers-pnnl.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host='careers-pnnl.icims.com', port=443): Failed to resolve 'careers-pnnl.icims.com' ([Errno -2] Name or service not known)\"))",
       "total": 0,
       "relevant": 0,
       "carried_over": 5
@@ -1765,10 +1766,10 @@
       "org": "Environmental Defense Fund",
       "category": "Research & Policy",
       "tier": 2,
-      "platform": "workday",
-      "token": "osv-edf.wd5.myworkdayjobs.com|osv-edf|EDF_External_Careers",
-      "found_by": "careers page",
-      "status": "fetch failed: HTTP 429",
+      "platform": null,
+      "token": null,
+      "found_by": "careers page failed (HTTP 405)",
+      "status": "no supported platform found",
       "total": 0,
       "relevant": 0
     },
@@ -2015,7 +2016,7 @@
       "org": "Remotive",
       "category": "Discovered",
       "status": "ok",
-      "total": 24,
+      "total": 26,
       "relevant": 0
     },
     {
@@ -2028,7 +2029,7 @@
       "category": "Discovered",
       "status": "ok",
       "total": 120,
-      "relevant": 43
+      "relevant": 40
     },
     {
       "org": "HigherEdJobs",
