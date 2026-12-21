@@ -1,21 +1,67 @@
 {
- "generated_at": "2026-12-21T01:32:24+00:00",
- "screened_at": "2026-12-21T01:32:30+00:00",
- "window_start": "2026-12-14T01:32:30+00:00",
- "sources_ok": 108,
+ "generated_at": "2026-12-21T06:27:32+00:00",
+ "screened_at": "2026-12-21T06:27:39+00:00",
+ "window_start": "2026-12-14T06:27:39+00:00",
+ "sources_ok": 110,
  "sources_total": 187,
- "candidate_count": 120,
+ "candidate_count": 121,
  "teaching_lead_count": 0,
- "dropped_count": 64,
+ "dropped_count": 69,
  "dropped_by_reason": {
-  "policing, corrections, intelligence, or military employer or role": 20,
-  "5+ years required": 18,
+  "policing, corrections, intelligence, or military employer or role": 24,
+  "5+ years required": 19,
   "advanced degree required": 14,
   "finance or sales title": 10,
   "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken": 1,
   "pay below the $60K floor": 1
  },
  "candidates": [
+  {
+   "id": "1611e9697e22",
+   "org": "DHS Headquarters",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Management and Program Analyst",
+   "location": "Washington, District of Columbia",
+   "url": "https://www.usajobs.gov:443/job/897246100",
+   "posted": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "first_seen_at": "2026-12-21T06:13:34+00:00",
+   "employment_type": "",
+   "department": "Department of Homeland Security",
+   "salary_min": 143913.0,
+   "salary_max": 187093.0,
+   "salary_text": "$143913–$187093 Per Year",
+   "years_required": 1,
+   "flags": [
+    "DC area: check in-office days"
+   ],
+   "requirements_and_duties": "This position is located in the Department of Homeland Security (DHS), Science and Technology Directorate. The primary purpose of this position is to serve as senior Management and Program Analyst responsible for providing expert analytical, evaluative, advisory, and liaison services for major directorate programs and initiatives. The incumbent coordinates cross-cutting Science and Technology program efforts, ensures efficient program oversight and governance. Qualifications: Specialized Experience: You qualify for the GS-14 grade level if you possess one (1) year of specialized experience, equivalent to the GS-13 grade level in the Federal government, performing duties such as: Demonstrating expert-level proficiency in conducting comprehensive program evaluations, studies, and qualitative/quantitative analyses to optimize federal management systems and customer service delivery. Directly monitoring and reviewing Federally Funded Research and Development Center (FFRDC) activities, operations, or associated contracts for performance and contribution to agency objectives. Analyzing federal legislation, executive orders, or audit findings, such as Government Accounting Office (GAO) or inspector general reviews, to develop long-range program projections and resource reallocations. Serving as a primary liaison to de-conflict complex business process or policy issues. Leading cross-functional project teams, establishing strategic collaborative partnerships with academic, private sector, or international organizations, and developing executive-level briefs, presentations, or speech inputs for senior leadership. All qualifications and eligibility requirements must be met by the closing date of the announcement. Note: Current or former Federal employees MUST submit a copy of their SF-50 Form which shows competitive service appointment (\"position occupied\" block 34 on the SF-50 should show a \"1\"), tenure group (block 24 should show a 1 or 2), grade, and salary. If you are applying for a higher grade, please provide the SF-50 Form which shows the length of time you have been in your current/highest grade (examples of appropriate SF-50s include promotions, With-in Grade/Range Increases, and SF-50s dated a year apart within the same grade/job). If you are currently, or have been within the last 5 years, a political Schedule A, Schedule C, Non-career SES or Presidential Appointee employee in the Executive Branch, you must disclose this information to the Human Resources Office.",
+   "description_chars": 4373
+  },
+  {
+   "id": "104b8c307c7c",
+   "org": "Veterans Health Administration",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Supervisory Program Analyst",
+   "location": "Anywhere in the U.S. (remote job)",
+   "url": "https://www.usajobs.gov:443/job/897361300",
+   "posted": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "first_seen_at": "2026-12-21T06:13:34+00:00",
+   "employment_type": "",
+   "department": "Department of Veterans Affairs",
+   "salary_min": 89508.0,
+   "salary_max": 145468.0,
+   "salary_text": "$89508–$145468 Per Year",
+   "years_required": 1,
+   "flags": [],
+   "requirements_and_duties": "The employee will serve as the Supervisory Program Analyst, located in the Clinical Operations Department, Veterans Crisis Line (VCL), Veterans Affair (VA). The VCL is a 24-hour, 7-days-a-week, 365-days-a-year service aimed at connecting callers worldwide to a caring, qualified Veterans Administration employee. The VCL's mission is to provide 24/7, world-class suicide prevention and crisis intervention services to Veterans, Service Members and their family members. Qualifications: To qualify for this position, applicants must meet all requirements by the closing date of this announcement, 12/29/2026. Time-In-Grade Requirement: Applicants who are current Federal employees and have held a GS grade any time in the past 52 weeks must also meet time-in-grade requirements by the closing date of this announcement. For a GS-12 position you must have served 52 weeks at the GS-11 grade level. The grade may have been in any occupation, but must have been held in the Federal service. An SF-50 that shows your time-in-grade eligibility must be submitted with your application materials. If the most recent SF-50 has an effective date within the past year, it may not clearly demonstrate you possess one-year time-in-grade, as required by the announcement. In this instance, you must provide an additional SF-50 that clearly demonstrates one-year time-in-grade. You may qualify based on your experience as described below: Specialized Experience: You must have one year of specialized experience equivalent to at least the next lower grade GS-11 in the normal line of progression for the occupation in the organization. Specialized experience required includes: Managing and monitoring operations in a high-volume, service-delivery or call center environment while providing guidance and direction to program staff, Applying quality assurance techniques and real-time data to identify root causes, re-engineer procedures, and recommend improvements, Prioritizing staff coverage and work assignments in urgent situations without compromising the quality or safety of service, Providing guidance and recommendations to supervisors and staff members pertaining to performance and training needs, Communicating and collaborating with professional and non-professional staff at all levels, including advising management and applying hiring and labor contract procedures. For more information on these qualification standards, please visit the United States Office of Personnel Management's website at https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/.",
+   "description_chars": 2818
+  },
   {
    "id": "ae42653d9613",
    "org": "Livingston International",
@@ -2773,28 +2819,6 @@
    ],
    "requirements_and_duties": "The incumbent serves as the Supervisor Clinical Laboratory Scientist in the Pathology and Laboratory department at the New Jersey VA Medical Center - East Orange. The incumbent provides full oversight and develops and/or recommends new policies and procedures for the laboratory Phlebotomy/ Specimen processing areas and point-of-care testing (waived/non-waived) and Provider Performed Microscopy (PPM) at East Orange, Lyons, and Community Bases Outpatient Clinics (CBOCs). Qualifications: Basic Requirements: A bachelor's degree or higher from an accredited college or university. Certification. (1) Candidates must meet one of the certification options below. (a) Generalist certification as an MLS given by ASCP BOC or AMT. (b) Generalist certification as an MT given by ASCP BOR or AMT. (c) Categorical certification or Specialist certification by ASCP or AMT. NOTE: Categorical and specialist certifications are not acceptable for CLS Generalist positions or lab sections unrelated to the categorical or specialist certification held. If an employee fails to maintain the required certification, management officials, in collaboration with HR Office staff, must immediately remove the employee from duties and responsibilities associated with this occupation. Graduates of foreign baccalaureate degree programs meet the educational requirements if they meet either of the following: (1) Foreign transcripts are evaluated by an acceptable evaluation agency, and the degree is found to be equivalent to a NAACLS-approved U.S. clinical laboratory science degree program. OR (2) The applicant submits a letter from ASCP BOC or AMT stating the individual is eligible to take the certification examination. NOTE: Possession of a certification identified in 4c above automatically determines the foreign education as creditable and no further documentation or proof of equivalency is needed. 1 year of creditable experience equivalent to the next lower grade level is required for all GS-12 assignments. Preferred Experience: 5 years of experience in phlebotomy, specimen collection /processing, staffing, scheduling, administrative as well technical, regulatory compliance, quality management and safety. Good understanding and experience in Ancillary (Point of Care) Testing/ communication skills internal and external services.",
    "description_chars": 5476
-  },
-  {
-   "id": "f764a49389f2",
-   "org": "University of Chicago",
-   "category": "Higher Ed",
-   "tier": 2,
-   "source": "workday",
-   "title": "Research Security Analyst",
-   "location": "",
-   "url": "https://uchicago.wd5.myworkdayjobs.com/External/job/Research-Security-Analyst_JR36003",
-   "posted": "2026-11-25",
-   "first_seen": "2026-12-14",
-   "first_seen_at": "2026-12-14T02:43:28+00:00",
-   "salary_min": 74000.0,
-   "salary_max": 91000.0,
-   "salary_text": "ed No Pay Rate Type Salary ​ FLSA Status Exempt ​ Pay Range $74,000.00 - $91,000.00 The included pay ra",
-   "years_required": 2,
-   "flags": [
-    "worksite not stated"
-   ],
-   "requirements_and_duties": "Provide individual guidance as needed, office hours, and group training for faculty, postdoctoral scholars, academic appointees, staff, and administrative support personnel. Minimum Qualifications Education: Minimum requirements include a college or university degree in related field. Work Experience: Minimum requirements include knowledge and skills developed through 2-5 years of work experience in a related job discipline. Certifications: --- Preferred Qualifications Experience: Prior experience working in an academic, government, or laboratory environment. Prior experience or coursework in sponsored programs, export control, research compliance, or federal regulatory frameworks. Technical Skills or Knowledge: Experience working in a research compliance, sponsored programs research administration office, or in an academic environment strongly preferred. Knowledge of Research Security regulations (e.g. NDAA, NSPM-33, Chips and Science Act) and policies, as well as experience with Export Administration Regulations (EAR), International Traffic in Arms Regulations (ITAR) or interpretation of similar regulations. Strong computer skills including word processing, database management and spreadsheet skills (Microsoft Office suite and Adobe suite a must). Ability to develop proficiency and work with various sponsor/third-party electronic systems. Preferred Competencies Independence: Work independently with a high degree of initiative, curiosity and minimal supervision. Communication Skills: Excellent oral and written communication skills with the ability to interact effectively with a diverse range of stakeholders, with faculty and administrative staff at the University, and close collaboration with all staff within the office of University Research Administration. Work on multiple projects simultaneously, set priorities, and meet deadlines. Organizational and Multitasking Skills: Strong organizational skills with the ability to multitask, meet deadlines, and navigate ambiguity in a fast-paced work environment. Interact by phone, email, online meetings or in person with faculty and administrative staff at the University and occasionally with staff of federal government, non-federal sponsors, and other institutions and organizations. Use standard office equipment and troubleshoot IT equipment in a remote/hybrid environment.",
-   "description_chars": 10322
   }
  ],
  "teaching_leads": [],
@@ -2867,6 +2891,13 @@
    "reason": "5+ years required",
    "detail": "6 years",
    "url": "https://cuny.jobs/1895E003B91143D8AE05BC4F7774AA3225"
+  },
+  {
+   "org": "CUNY Queensborough Community College",
+   "title": "Career and Industry Partnerships Data Manager",
+   "reason": "5+ years required",
+   "detail": "6 years",
+   "url": "https://cuny.jobs/2A0C57B2DB63452EAAE5A260FF7BCAC825"
   },
   {
    "org": "Department Of Correction",
@@ -3054,6 +3085,12 @@
    "url": "https://www.usajobs.gov:443/job/897352800"
   },
   {
+   "org": "Customs and Border Protection",
+   "title": "Management and Program Analyst (Workforce Management)",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/897329700"
+  },
+  {
    "org": "Defense Logistics Agency",
    "title": "Data Scientist (AI)",
    "reason": "policing, corrections, intelligence, or military employer or role",
@@ -3066,10 +3103,22 @@
    "url": "https://www.usajobs.gov:443/job/896819400"
   },
   {
+   "org": "Defense Threat Reduction Agency",
+   "title": "DATA SCIENTIST (ENTERPRISE DATA ARCHITECT)",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/897387100"
+  },
+  {
    "org": "Drug Enforcement Administration",
    "title": "Program Analyst",
    "reason": "policing, corrections, intelligence, or military employer or role",
    "url": "https://www.usajobs.gov:443/job/897311200"
+  },
+  {
+   "org": "Joint Activities",
+   "title": "Management and Program Analyst",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/897257400"
   },
   {
    "org": "Judicial Branch Headquarters",
@@ -3095,6 +3144,12 @@
    "title": "INTERDISCIPLINARY OPERATIONS RESEARCH ANALYST/DATA SCIENTIST",
    "reason": "policing, corrections, intelligence, or military employer or role",
    "url": "https://www.usajobs.gov:443/job/897197500"
+  },
+  {
+   "org": "Naval Systems Management Activity",
+   "title": "INTERDISCIPLINARY INDUSTRIAL ENGINEER/OPERATIONS RESEARCH ANALYST",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/897346200"
   },
   {
    "org": "Office of the Inspector General, USPS",

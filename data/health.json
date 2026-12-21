@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T01:32:24+00:00",
+  "generated_at": "2026-12-21T06:27:32+00:00",
   "sources": [
     {
       "org": "Zearn",
@@ -74,10 +74,9 @@
       "platform": "ukgready",
       "token": "secure6.saashr.com|6162152",
       "found_by": "orgs.csv",
-      "status": "fetch failed: HTTP 403",
-      "total": 0,
-      "relevant": 0,
-      "carried_over": 1
+      "status": "ok",
+      "total": 1,
+      "relevant": 1
     },
     {
       "org": "Overdeck Family Foundation",
@@ -217,7 +216,7 @@
       "tier": 2,
       "platform": "workday",
       "token": "tntp.wd5.myworkdayjobs.com|tntp|TNTP",
-      "found_by": "cached",
+      "found_by": "careers page",
       "status": "fetch failed: HTTP 429",
       "total": 0,
       "relevant": 0
@@ -372,7 +371,7 @@
       "platform": "jibe",
       "token": "https://careers.mheducation.com",
       "found_by": "orgs.csv",
-      "status": "fetch failed: ConnectTimeout: HTTPSConnectionPool(host='careers.mheducation.com', port=443): Max retries exceeded with url: /api/jobs?page=1&limit=100&sortBy=posted_date&descending=true (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.mheducation.com', port=443) at 0x7f8036e0ddc0>, 'Connection to careers.mheducation.com timed out. (connect timeout=25)'))",
+      "status": "fetch failed: ConnectTimeout: HTTPSConnectionPool(host='careers.mheducation.com', port=443): Max retries exceeded with url: /api/jobs?page=1&limit=100&sortBy=posted_date&descending=true (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.mheducation.com', port=443) at 0x7f5fbec8cda0>, 'Connection to careers.mheducation.com timed out. (connect timeout=25)'))",
       "total": 0,
       "relevant": 0,
       "carried_over": 5
@@ -385,7 +384,7 @@
       "token": "hccz.fa.em3.oraclecloud.com|CX_2",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 189,
+      "total": 188,
       "relevant": 6
     },
     {
@@ -507,7 +506,7 @@
       "token": "egpy.fa.us2.oraclecloud.com|JoinAbt",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 13,
+      "total": 14,
       "relevant": 3
     },
     {
@@ -527,9 +526,9 @@
       "tier": 2,
       "platform": "links",
       "token": "https://www.edanalytics.org/careers",
-      "found_by": "cached",
-      "status": "empty: guessed board had no postings",
-      "total": 0,
+      "found_by": "posting links on https://www.edanalytics.org/careers",
+      "status": "ok",
+      "total": 2,
       "relevant": 0
     },
     {
@@ -551,7 +550,7 @@
       "token": "9e2312b5-b5bd-498a-975d-1e1c12aead82|9200770504427_3",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 7,
+      "total": 6,
       "relevant": 0
     },
     {
@@ -560,7 +559,7 @@
       "tier": 2,
       "platform": null,
       "token": null,
-      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='ccrc.tc.columbia.edu', port=443): Max retries exceeded with url: /about/jobs.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='ccrc.tc.columbia.edu', port=443) at 0x7f8036e21490>, 'Connection to ccrc.tc.columbia.edu timed out. (connect timeout=25)')))",
+      "found_by": "careers page failed (404 Not Found)",
       "status": "no supported platform found",
       "total": 0,
       "relevant": 0
@@ -878,7 +877,7 @@
       "org": "ISTE+ASCD",
       "category": "Education",
       "tier": 2,
-      "platform": "unsupported:paycom",
+      "platform": null,
       "token": null,
       "found_by": "not found on careers page",
       "status": "no supported platform found",
@@ -1071,8 +1070,8 @@
       "token": "https://nychb.teacherssupportnetwork.com/guest/ShowVacancies.do?externalOnly=yes",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 90,
-      "relevant": 13
+      "total": 89,
+      "relevant": 12
     },
     {
       "org": "Harvard University",
@@ -1170,7 +1169,7 @@
       "tier": 2,
       "platform": null,
       "token": null,
-      "found_by": "careers page failed (HTTP 403)",
+      "found_by": "not found on careers page",
       "status": "no supported platform found",
       "total": 0,
       "relevant": 0
@@ -1181,7 +1180,7 @@
       "tier": 2,
       "platform": null,
       "token": null,
-      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='careers.northwestern.edu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.northwestern.edu', port=443) at 0x7f8036d3c5c0>, 'Connection to careers.northwestern.edu timed out. (connect timeout=25)')))",
+      "found_by": "not found on careers page",
       "status": "no supported platform found",
       "total": 0,
       "relevant": 0
@@ -1315,7 +1314,7 @@
       "token": "eppr.fa.us2.oraclecloud.com|CX_2",
       "found_by": "cached",
       "status": "ok",
-      "total": 329,
+      "total": 323,
       "relevant": 16
     },
     {
@@ -1337,8 +1336,8 @@
       "token": "msk.wd108.myworkdayjobs.com|msk|MSKCC_Careers_Primary",
       "found_by": "cached",
       "status": "ok",
-      "total": 124,
-      "relevant": 13
+      "total": 119,
+      "relevant": 12
     },
     {
       "org": "Hartford HealthCare",
@@ -1370,7 +1369,7 @@
       "token": "all",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 1760,
+      "total": 1753,
       "relevant": 19
     },
     {
@@ -1381,8 +1380,8 @@
       "token": "https://cuny.jobs/jobs/feed/rss/",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 373,
-      "relevant": 28
+      "total": 368,
+      "relevant": 29
     },
     {
       "org": "NYN Jobs",
@@ -1656,7 +1655,7 @@
       "tier": 2,
       "platform": null,
       "token": null,
-      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x7f80368f9580>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
+      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x7f5fbe979e50>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
       "status": "no supported platform found",
       "total": 0,
       "relevant": 0
@@ -1766,10 +1765,10 @@
       "org": "Environmental Defense Fund",
       "category": "Research & Policy",
       "tier": 2,
-      "platform": null,
-      "token": null,
-      "found_by": "careers page failed (HTTP 405)",
-      "status": "no supported platform found",
+      "platform": "workday",
+      "token": "osv-edf.wd5.myworkdayjobs.com|osv-edf|EDF_External_Careers",
+      "found_by": "careers page",
+      "status": "fetch failed: HTTP 422",
       "total": 0,
       "relevant": 0
     },
@@ -1891,7 +1890,7 @@
       "token": "nationalpublicradioinc",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 16,
+      "total": 17,
       "relevant": 3
     },
     {
@@ -2004,8 +2003,8 @@
     {
       "org": "USAJOBS",
       "status": "ok",
-      "total": 514,
-      "relevant": 115
+      "total": 516,
+      "relevant": 119
     },
     {
       "org": "The Muse",
