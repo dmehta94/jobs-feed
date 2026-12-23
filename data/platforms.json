@@ -123,10 +123,6 @@
     "platform": "greenhouse",
     "token": "datasocietyresearchinstitute"
   },
-  "DataKind": {
-    "platform": "greenhouse",
-    "token": "datakindinc"
-  },
   "Digital Promise": {
     "platform": "rippling",
     "token": "digital-promise"
