@@ -7240,6 +7240,11 @@
     "first_seen_at": "2026-12-05T14:23:16+00:00",
     "last_seen": "2026-12-15"
   },
+  "https://www.edtech.com/jobs/impact-specialist-curriculum-and-instruction-georgianorth-carolina-43563": {
+    "first_seen": "2026-12-23",
+    "first_seen_at": "2026-12-23T12:19:54+00:00",
+    "last_seen": "2026-12-23"
+  },
   "https://www.edtech.com/jobs/impact-specialist-curriculum-and-instruction-michiganmissouri-42312": {
     "first_seen": "2026-12-05",
     "first_seen_at": "2026-12-05T14:23:16+00:00",
@@ -7249,6 +7254,11 @@
     "first_seen": "2026-12-05",
     "first_seen_at": "2026-12-05T14:23:16+00:00",
     "last_seen": "2026-12-19"
+  },
+  "https://www.edtech.com/jobs/impact-specialist-curriculum-and-instruction-new-yorkpennsylvaniamaryland-45311": {
+    "first_seen": "2026-12-23",
+    "first_seen_at": "2026-12-23T12:19:54+00:00",
+    "last_seen": "2026-12-23"
   },
   "https://www.edtech.com/jobs/inside-curriculum-specialist-math-78733": {
     "first_seen": "2026-10-22",
@@ -10129,7 +10139,7 @@
   "https://www.usajobs.gov:443/job/895919700": {
     "first_seen": "2026-12-10",
     "first_seen_at": "2026-12-10T10:27:52+00:00",
-    "last_seen": "2026-12-22"
+    "last_seen": "2026-12-23"
   },
   "https://www.usajobs.gov:443/job/895926300": {
     "first_seen": "2026-12-10",
@@ -10471,6 +10481,11 @@
     "first_seen_at": "2026-12-17T11:41:54+00:00",
     "last_seen": "2026-12-23"
   },
+  "https://www.usajobs.gov:443/job/897040100": {
+    "first_seen": "2026-12-23",
+    "first_seen_at": "2026-12-23T12:19:54+00:00",
+    "last_seen": "2026-12-23"
+  },
   "https://www.usajobs.gov:443/job/897040800": {
     "first_seen": "2026-12-18",
     "first_seen_at": "2026-12-18T06:13:53+00:00",
@@ -10651,9 +10666,19 @@
     "first_seen_at": "2026-12-22T12:42:38+00:00",
     "last_seen": "2026-12-23"
   },
+  "https://www.usajobs.gov:443/job/897594300": {
+    "first_seen": "2026-12-23",
+    "first_seen_at": "2026-12-23T12:19:54+00:00",
+    "last_seen": "2026-12-23"
+  },
   "https://www.usajobs.gov:443/job/897606600": {
     "first_seen": "2026-12-23",
     "first_seen_at": "2026-12-23T02:26:38+00:00",
+    "last_seen": "2026-12-23"
+  },
+  "https://www.usajobs.gov:443/job/897727100": {
+    "first_seen": "2026-12-23",
+    "first_seen_at": "2026-12-23T12:19:54+00:00",
     "last_seen": "2026-12-23"
   },
   "https://www.usajobs.gov:443/job/897727800": {
@@ -10664,6 +10689,26 @@
   "https://www.usajobs.gov:443/job/897731000": {
     "first_seen": "2026-12-23",
     "first_seen_at": "2026-12-23T02:26:38+00:00",
+    "last_seen": "2026-12-23"
+  },
+  "https://www.usajobs.gov:443/job/897732100": {
+    "first_seen": "2026-12-23",
+    "first_seen_at": "2026-12-23T12:19:54+00:00",
+    "last_seen": "2026-12-23"
+  },
+  "https://www.usajobs.gov:443/job/897774700": {
+    "first_seen": "2026-12-23",
+    "first_seen_at": "2026-12-23T12:19:54+00:00",
+    "last_seen": "2026-12-23"
+  },
+  "https://www.usajobs.gov:443/job/897776000": {
+    "first_seen": "2026-12-23",
+    "first_seen_at": "2026-12-23T12:19:54+00:00",
+    "last_seen": "2026-12-23"
+  },
+  "https://www.usajobs.gov:443/job/897779400": {
+    "first_seen": "2026-12-23",
+    "first_seen_at": "2026-12-23T12:19:54+00:00",
     "last_seen": "2026-12-23"
   }
 }

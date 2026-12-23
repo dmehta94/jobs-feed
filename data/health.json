@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T02:40:42+00:00",
+  "generated_at": "2026-12-23T12:34:05+00:00",
   "sources": [
     {
       "org": "Zearn",
@@ -371,7 +371,7 @@
       "platform": "jibe",
       "token": "https://careers.mheducation.com",
       "found_by": "orgs.csv",
-      "status": "fetch failed: ConnectTimeout: HTTPSConnectionPool(host='careers.mheducation.com', port=443): Max retries exceeded with url: /api/jobs?page=1&limit=100&sortBy=posted_date&descending=true (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.mheducation.com', port=443) at 0x7f3e05d36d80>, 'Connection to careers.mheducation.com timed out. (connect timeout=25)'))",
+      "status": "fetch failed: ConnectTimeout: HTTPSConnectionPool(host='careers.mheducation.com', port=443): Max retries exceeded with url: /api/jobs?page=1&limit=100&sortBy=posted_date&descending=true (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.mheducation.com', port=443) at 0x7fe94b62eb70>, 'Connection to careers.mheducation.com timed out. (connect timeout=25)'))",
       "total": 0,
       "relevant": 0,
       "carried_over": 5
@@ -384,7 +384,7 @@
       "token": "hccz.fa.em3.oraclecloud.com|CX_2",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 188,
+      "total": 187,
       "relevant": 6
     },
     {
@@ -506,8 +506,8 @@
       "token": "egpy.fa.us2.oraclecloud.com|JoinAbt",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 17,
-      "relevant": 2
+      "total": 15,
+      "relevant": 1
     },
     {
       "org": "Education Development Center",
@@ -714,7 +714,7 @@
       "tier": 2,
       "platform": "greenhouse",
       "token": "datakindinc",
-      "found_by": "cached",
+      "found_by": "careers page",
       "status": "empty: guessed board had no postings",
       "total": 0,
       "relevant": 0
@@ -771,7 +771,7 @@
       "token": "anthropic",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 736,
+      "total": 737,
       "relevant": 91
     },
     {
@@ -1081,7 +1081,7 @@
       "token": "HarvardUniversity",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 367,
+      "total": 369,
       "relevant": 2
     },
     {
@@ -1092,7 +1092,7 @@
       "token": "careersearch.stanford.edu|stanford",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 246,
+      "total": 245,
       "relevant": 3
     },
     {
@@ -1312,8 +1312,8 @@
       "token": "eppr.fa.us2.oraclecloud.com|CX_2",
       "found_by": "cached",
       "status": "ok",
-      "total": 312,
-      "relevant": 12
+      "total": 313,
+      "relevant": 11
     },
     {
       "org": "NewYork-Presbyterian",
@@ -1334,8 +1334,8 @@
       "token": "msk.wd108.myworkdayjobs.com|msk|MSKCC_Careers_Primary",
       "found_by": "cached",
       "status": "ok",
-      "total": 114,
-      "relevant": 13
+      "total": 110,
+      "relevant": 11
     },
     {
       "org": "Hartford HealthCare",
@@ -1367,7 +1367,7 @@
       "token": "all",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 1857,
+      "total": 1820,
       "relevant": 19
     },
     {
@@ -1379,7 +1379,7 @@
       "found_by": "orgs.csv",
       "status": "ok",
       "total": 376,
-      "relevant": 29
+      "relevant": 28
     },
     {
       "org": "NYN Jobs",
@@ -1653,7 +1653,7 @@
       "tier": 2,
       "platform": null,
       "token": null,
-      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x7f3e0585ac90>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
+      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x7fe94b10c170>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
       "status": "no supported platform found",
       "total": 0,
       "relevant": 0
@@ -2000,8 +2000,8 @@
     {
       "org": "USAJOBS",
       "status": "ok",
-      "total": 513,
-      "relevant": 113
+      "total": 514,
+      "relevant": 111
     },
     {
       "org": "The Muse",
@@ -2025,7 +2025,7 @@
       "category": "Discovered",
       "status": "ok",
       "total": 120,
-      "relevant": 39
+      "relevant": 41
     },
     {
       "org": "HigherEdJobs",
