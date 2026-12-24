@@ -139,6 +139,10 @@
     "platform": "greenhouse",
     "token": "duolingo"
   },
+  "Education Analytics": {
+    "platform": "links",
+    "token": "https://www.edanalytics.org/careers"
+  },
   "Education Northwest": {
     "platform": "trakstar",
     "token": "educationnorthwest"
@@ -146,10 +150,6 @@
   "Education Week (Editorial Projects in Education)": {
     "platform": "paycor",
     "token": "8a7883c691e3132e01921f902a632cb4"
-  },
-  "FINRA": {
-    "platform": "workday",
-    "token": "finra.wd1.myworkdayjobs.com|finra|FINRA"
   },
   "Figma": {
     "platform": "greenhouse",
@@ -255,10 +255,6 @@
     "platform": "jobvite",
     "token": "newyork-public-radio"
   },
-  "NewYork-Presbyterian": {
-    "platform": "workday",
-    "token": "nyp.wd1.myworkdayjobs.com|nyp|nypcareers"
-  },
   "Newsela": {
     "platform": "greenhouse",
     "token": "newsela"
@@ -323,10 +319,6 @@
     "platform": "adp",
     "token": "672697df-5c45-42d2-9198-e958445cada6"
   },
-  "Reuters": {
-    "platform": "workday",
-    "token": "thomsonreuters.wd5.myworkdayjobs.com|thomsonreuters|External_Career_Site"
-  },
   "Robin Hood": {
     "platform": "adp",
     "token": "5690b998-5a2d-4792-b2de-97f5fca569c2"
@@ -358,10 +350,6 @@
   "THE CITY": {
     "platform": "breezy",
     "token": "city-report-inc"
-  },
-  "TNTP": {
-    "platform": "workday",
-    "token": "tntp.wd5.myworkdayjobs.com|tntp|TNTP"
   },
   "Teaching Lab": {
     "platform": "greenhouse",
@@ -402,10 +390,6 @@
   "University of Pennsylvania": {
     "platform": "workday",
     "token": "wd1.myworkdaysite.com|upenn|careers-at-penn"
-  },
-  "Urban Institute": {
-    "platform": "workday",
-    "token": "urban.wd115.myworkdayjobs.com|urban|Urban-Careers"
   },
   "Vanderbilt University": {
     "platform": "oracle",
