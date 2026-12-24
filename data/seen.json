@@ -3636,7 +3636,7 @@
   "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/201793": {
     "first_seen": "2026-12-03",
     "first_seen_at": "2026-12-03T21:35:31+00:00",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-24"
   },
   "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/202063": {
     "first_seen": "2026-11-09",
@@ -3706,7 +3706,7 @@
   },
   "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/204367": {
     "first_seen": "2026-12-24",
-    "first_seen_at": "2026-12-24T02:41:42+00:00",
+    "first_seen_at": "2026-12-24T02:56:15+00:00",
     "last_seen": "2026-12-24"
   },
   "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/204536": {
@@ -3805,7 +3805,7 @@
   },
   "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/207187": {
     "first_seen": "2026-12-24",
-    "first_seen_at": "2026-12-24T02:41:42+00:00",
+    "first_seen_at": "2026-12-24T02:56:15+00:00",
     "last_seen": "2026-12-24"
   },
   "https://finra.wd1.myworkdayjobs.com/FINRA/job/Rockville-MD-Job-Posting/Lead-Analyst--Technology_R-010216": {
@@ -3816,12 +3816,12 @@
   "https://finra.wd1.myworkdayjobs.com/FINRA/job/Rockville-MD-Job-Posting/Senior-Analyst--TS-Market-Operations_R-010072": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T04:17:54+00:00",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-24"
   },
   "https://finra.wd1.myworkdayjobs.com/FINRA/job/Rockville-MD-Job-Posting/Senior-Payroll-Analyst_R-010476": {
     "first_seen": "2026-12-14",
     "first_seen_at": "2026-12-14T22:41:23+00:00",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-24"
   },
   "https://gatesfoundation.wd1.myworkdayjobs.com/Gates/job/Washington-DC/Program-Officer--Development-Policy-and-Finance--12-month-LTE-_B021834-1": {
     "first_seen": "2026-11-09",
@@ -5286,7 +5286,7 @@
   },
   "https://job-boards.greenhouse.io/codeforamerica/jobs/8413080": {
     "first_seen": "2026-12-24",
-    "first_seen_at": "2026-12-24T02:41:42+00:00",
+    "first_seen_at": "2026-12-24T02:56:15+00:00",
     "last_seen": "2026-12-24"
   },
   "https://job-boards.greenhouse.io/codeorg/jobs/4724220005": {
@@ -6371,17 +6371,17 @@
   },
   "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=231327": {
     "first_seen": "2026-12-24",
-    "first_seen_at": "2026-12-24T02:41:42+00:00",
+    "first_seen_at": "2026-12-24T02:56:15+00:00",
     "last_seen": "2026-12-24"
   },
   "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=231328": {
     "first_seen": "2026-12-24",
-    "first_seen_at": "2026-12-24T02:41:42+00:00",
+    "first_seen_at": "2026-12-24T02:56:15+00:00",
     "last_seen": "2026-12-24"
   },
   "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=231362": {
     "first_seen": "2026-12-24",
-    "first_seen_at": "2026-12-24T02:41:42+00:00",
+    "first_seen_at": "2026-12-24T02:56:15+00:00",
     "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Australia-Pyrmont-New-South-Wales/Senior-Specialist-Legal-Editor--Data-Privacy-and-Cybersecurity-_JREQ205071": {
@@ -6389,15 +6389,25 @@
     "first_seen_at": "2026-12-09T02:43:36+00:00",
     "last_seen": "2026-12-14"
   },
+  "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Brazil-So-Paulo-So-Paulo/Accounting-Analyst_JREQ205383": {
+    "first_seen": "2026-12-24",
+    "first_seen_at": "2026-12-24T02:56:15+00:00",
+    "last_seen": "2026-12-24"
+  },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Brazil-So-Paulo-So-Paulo/Marketing-Analyst_JREQ202117": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
     "last_seen": "2026-12-14"
   },
+  "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Brazil-So-Paulo-So-Paulo/Revenue-Operations-Analyst_JREQ206606": {
+    "first_seen": "2026-12-24",
+    "first_seen_at": "2026-12-24T02:56:15+00:00",
+    "last_seen": "2026-12-24"
+  },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Brazil-So-Paulo-So-Paulo/Senior-Tax-Analyst_JREQ205658": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Canada-Toronto-Ontario/AI-Engineering-Lead--Product-Analytics_JREQ201724": {
     "first_seen": "2026-12-09",
@@ -6409,20 +6419,35 @@
     "first_seen_at": "2026-12-09T02:43:36+00:00",
     "last_seen": "2026-12-14"
   },
+  "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Canada-Toronto-Ontario/Research-Engineer-Intern_JREQ207059": {
+    "first_seen": "2026-12-24",
+    "first_seen_at": "2026-12-24T02:56:15+00:00",
+    "last_seen": "2026-12-24"
+  },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Canada-Toronto-Ontario/Senior-Manager--Product-Analytics_JREQ203908": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
     "last_seen": "2026-12-10"
+  },
+  "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Canada-Toronto-Ontario/Senior-UX-Researcher_JREQ206513-1": {
+    "first_seen": "2026-12-24",
+    "first_seen_at": "2026-12-24T02:56:15+00:00",
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Hong-Kong-Hong-Kong/Awards-Researcher--Events_JREQ202493": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
     "last_seen": "2026-12-14"
   },
+  "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/India-Bengaluru-Karnataka/Analyst---Master-Data_JREQ206380": {
+    "first_seen": "2026-12-24",
+    "first_seen_at": "2026-12-24T02:56:15+00:00",
+    "last_seen": "2026-12-24"
+  },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/India-Bengaluru-Karnataka/Lead-Data-Governance---Quality-Analyst_JREQ198991": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/India-Bengaluru-Karnataka/Retention---Renewal-Analytics---CS-Lead_JREQ205273": {
     "first_seen": "2026-12-09",
@@ -6457,17 +6482,22 @@
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/India-Hyderabad-Telangana/Analyst---Global-Trade-Content_JREQ204220-1": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/India-Hyderabad-Telangana/Associate-QA---E-File-Analyst--1120---1065-Tax-Forms-_JREQ206223": {
     "first_seen": "2026-12-14",
     "first_seen_at": "2026-12-14T22:41:23+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
+  },
+  "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/India-Hyderabad-Telangana/Data-Scientist---Machine-Learning---Customer-Analytics_JREQ206627-1": {
+    "first_seen": "2026-12-24",
+    "first_seen_at": "2026-12-24T02:56:15+00:00",
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/India-Hyderabad-Telangana/Manager--Sales-Operations_JREQ205076": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Mexico-Mexico-City/Customer-Success-Manager--Data-Analyst_JREQ205862": {
     "first_seen": "2026-12-09",
@@ -6489,6 +6519,11 @@
     "first_seen_at": "2026-12-09T02:43:36+00:00",
     "last_seen": "2026-12-14"
   },
+  "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Mexico-Mexico-City/Sr--Curriculum-Designer_JREQ205404": {
+    "first_seen": "2026-12-24",
+    "first_seen_at": "2026-12-24T02:56:15+00:00",
+    "last_seen": "2026-12-24"
+  },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Philippines-Manila/Business-Process-Analyst_JREQ204831-1": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
@@ -6497,27 +6532,27 @@
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Philippines-Manila/Security-Operations-Analyst_JREQ205997": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Philippines-Manila/Senior-Incident-Response-Analyst_JREQ205914": {
     "first_seen": "2026-12-14",
     "first_seen_at": "2026-12-14T22:41:23+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Poland-Gdansk/Accounting-Technical-Specialist-with-Portuguese_JREQ203959": {
     "first_seen": "2026-12-14",
     "first_seen_at": "2026-12-14T22:41:23+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Poland-Gdansk/Lead-Data-Governance---Quality-Analyst_JREQ198463": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Poland-Gdansk/Senior-Accounting-Analyst_JREQ205394": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
-    "last_seen": "2026-12-10"
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Switzerland-Zug-Zug/Applied-Research-Intern_JREQ205758": {
     "first_seen": "2026-12-09",
@@ -6527,42 +6562,57 @@
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Switzerland-Zug-Zug/Lead-Applied-Scientist--Document-Understanding_JREQ204643-2": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
+  },
+  "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Switzerland-Zug-Zug/Lead-Incident-Response-Analyst_JREQ205913": {
+    "first_seen": "2026-12-24",
+    "first_seen_at": "2026-12-24T02:56:15+00:00",
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Switzerland-Zug-Zug/Lead-Research-Engineer--Large-Scale-Agentic-RL-Training_JREQ205584": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Switzerland-Zug-Zug/Lead-Research-Engineer--ML-Platform_JREQ205590-1": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Switzerland-Zug-Zug/Lead-Senior-Research-Scientist---Agentic-Reinforcement-Learning_JREQ205591": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
+  },
+  "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Switzerland-Zug-Zug/Research-Engineering-Intern_JREQ206552": {
+    "first_seen": "2026-12-24",
+    "first_seen_at": "2026-12-24T02:56:15+00:00",
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Switzerland-Zug-Zug/Research-Manager_JREQ205583": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Switzerland-Zug-Zug/Senior-Lead-Research-Scientist--Model-Evaluations_JREQ205594": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Switzerland-Zug-Zug/Senior-Research-Engineer--Model-Evaluations_JREQ205587": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-Kingdom-London/Business-Analyst-GTM_JREQ204530": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
     "last_seen": "2026-12-14"
+  },
+  "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-Kingdom-London/Research-Engineering-Intern_JREQ206472": {
+    "first_seen": "2026-12-24",
+    "first_seen_at": "2026-12-24T02:56:15+00:00",
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-Kingdom-London/Research-Intern---Agentic-AI---NLP---ML_JREQ205375": {
     "first_seen": "2026-12-09",
@@ -6582,47 +6632,52 @@
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Brooklyn-New-York/Senior-Machine-Learning-Engineer---NLP-LLM_JREQ204148-2": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Associate-Analyst--Third-Party-Diligence_JREQ205150": {
     "first_seen": "2026-12-14",
     "first_seen_at": "2026-12-14T22:41:23+00:00",
     "last_seen": "2026-12-14"
   },
+  "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Business---Data-Analyst_JREQ206692": {
+    "first_seen": "2026-12-24",
+    "first_seen_at": "2026-12-24T02:56:15+00:00",
+    "last_seen": "2026-12-24"
+  },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Lead-Applied-Scientist_JREQ198519-1": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Lead-Research-Engineer---AI-Evaluation---Benchmarking_JREQ204969-6": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Lead-Research-Engineer_JREQ198566-3": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Lead-Senior-Research-Scientist--Agentic-RL-_JREQ205420": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/List-Analyst---2nd-Shift_JREQ204185": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Manager-of-Research-Engineering--TR-Labs_JREQ202563": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Research-Manager--Frontier-LLM-_JREQ205579-6": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Research-Scientist-Intern_JREQ205119": {
     "first_seen": "2026-12-09",
@@ -6637,22 +6692,22 @@
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Senior-Applied-Scientist_JREQ198518-1": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Senior-Lead-Research-Engineer--Foundation-Models-_JREQ205598": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Senior-Research-Engineer_JREQ198563": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Senior-Specialist-Legal-Editor--Data-Privacy---Cybersecurity_JREQ205691": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Senior-UX-Researcher_JREQ204349-1": {
     "first_seen": "2026-12-09",
@@ -6667,17 +6722,22 @@
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Strategy-and-Growth-Anaylst_JREQ205573": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
+  },
+  "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Frisco-Texas/Application-Analyst_JREQ206544": {
+    "first_seen": "2026-12-24",
+    "first_seen_at": "2026-12-24T02:56:15+00:00",
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Frisco-Texas/Applications-Support-Analyst_JREQ205382": {
     "first_seen": "2026-12-14",
     "first_seen_at": "2026-12-14T22:41:23+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Frisco-Texas/Applications-Support-Analyst_JREQ205393": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Frisco-Texas/Commercial-Analyst_JREQ205437": {
     "first_seen": "2026-12-09",
@@ -6687,32 +6747,37 @@
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Frisco-Texas/Lead-Data-Engineer_JREQ205979": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
+  },
+  "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Frisco-Texas/Senior-Incident-Response-Analyst_JREQ205915": {
+    "first_seen": "2026-12-24",
+    "first_seen_at": "2026-12-24T02:56:15+00:00",
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Houston-Texas/Analyst_JREQ204698": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-McLean-Virginia/Analyst---DMV_JREQ205127-1": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-McLean-Virginia/Analyst---East-Coast_JREQ205121": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-McLean-Virginia/Analyst---Midwest---South_JREQ205122-1": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-McLean-Virginia/Analyst---West-Coast_JREQ205125": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-McLean-Virginia/Analyst_JREQ204419-1": {
     "first_seen": "2026-12-09",
@@ -6722,67 +6787,77 @@
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-McLean-Virginia/Analyst_JREQ206012": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-McLean-Virginia/Data-Engineer_JREQ205310": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-McLean-Virginia/Data-Scientist_JREQ204116": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-McLean-Virginia/Data-Scientist_JREQ205631": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-McLean-Virginia/Generative-AI---Machine-Learning-Engineer_JREQ193871": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
-    "last_seen": "2026-12-10"
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-New-York-New-York/Analyst_JREQ204696": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
+  },
+  "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-New-York-New-York/Customer-Education-Manager_JREQ206602-1": {
+    "first_seen": "2026-12-24",
+    "first_seen_at": "2026-12-24T02:56:15+00:00",
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-New-York-New-York/Distinguished-Engineer--Data---AI-Platform_JREQ205629": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-New-York-New-York/Lead-Applied-Scientist--Document-Understanding_JREQ204608-2": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-New-York-New-York/Lead-Applied-Scientist--Search---Information-Retrieval_JREQ204466-2": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-New-York-New-York/Senior-Data-Platform-Engineer_JREQ203778-2": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-New-York-New-York/Senior-Product-Manager--Noetica-Financial-Services_JREQ201452": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-New-York-New-York/Staff-Data-Platform-Engineer_JREQ203915-7": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-New-York-New-York/Staff-Data-Scientist_JREQ205807-4": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T02:43:36+00:00",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-24"
+  },
+  "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-New-York-New-York/Venture-Analyst--Thomson-Reuters-Ventures_JREQ206520": {
+    "first_seen": "2026-12-24",
+    "first_seen_at": "2026-12-24T02:56:15+00:00",
+    "last_seen": "2026-12-24"
   },
   "https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Evaluation-and-Research-Scientist_JR34533": {
     "first_seen": "2026-10-22",
@@ -7001,7 +7076,7 @@
   },
   "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9e2312b5-b5bd-498a-975d-1e1c12aead82&ccId=9200770504427_3&jobId=9201081191353_3&lang=en_US": {
     "first_seen": "2026-12-24",
-    "first_seen_at": "2026-12-24T02:41:42+00:00",
+    "first_seen_at": "2026-12-24T02:56:15+00:00",
     "last_seen": "2026-12-24"
   },
   "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bfa63131-def5-44e4-b58b-93b120048fdf&ccId=19000101_000001&jobId=9201296636362_1&lang=en_US": {
@@ -10748,52 +10823,52 @@
   },
   "https://www.usajobs.gov:443/job/897800400": {
     "first_seen": "2026-12-24",
-    "first_seen_at": "2026-12-24T02:41:42+00:00",
+    "first_seen_at": "2026-12-24T02:56:15+00:00",
     "last_seen": "2026-12-24"
   },
   "https://www.usajobs.gov:443/job/897802000": {
     "first_seen": "2026-12-24",
-    "first_seen_at": "2026-12-24T02:41:42+00:00",
+    "first_seen_at": "2026-12-24T02:56:15+00:00",
     "last_seen": "2026-12-24"
   },
   "https://www.usajobs.gov:443/job/897804300": {
     "first_seen": "2026-12-24",
-    "first_seen_at": "2026-12-24T02:41:42+00:00",
+    "first_seen_at": "2026-12-24T02:56:15+00:00",
     "last_seen": "2026-12-24"
   },
   "https://www.usajobs.gov:443/job/897804700": {
     "first_seen": "2026-12-24",
-    "first_seen_at": "2026-12-24T02:41:42+00:00",
+    "first_seen_at": "2026-12-24T02:56:15+00:00",
     "last_seen": "2026-12-24"
   },
   "https://www.usajobs.gov:443/job/897806700": {
     "first_seen": "2026-12-24",
-    "first_seen_at": "2026-12-24T02:41:42+00:00",
+    "first_seen_at": "2026-12-24T02:56:15+00:00",
     "last_seen": "2026-12-24"
   },
   "https://www.usajobs.gov:443/job/897821500": {
     "first_seen": "2026-12-24",
-    "first_seen_at": "2026-12-24T02:41:42+00:00",
+    "first_seen_at": "2026-12-24T02:56:15+00:00",
     "last_seen": "2026-12-24"
   },
   "https://www.usajobs.gov:443/job/897826100": {
     "first_seen": "2026-12-24",
-    "first_seen_at": "2026-12-24T02:41:42+00:00",
+    "first_seen_at": "2026-12-24T02:56:15+00:00",
     "last_seen": "2026-12-24"
   },
   "https://www.usajobs.gov:443/job/897848200": {
     "first_seen": "2026-12-24",
-    "first_seen_at": "2026-12-24T02:41:42+00:00",
+    "first_seen_at": "2026-12-24T02:56:15+00:00",
     "last_seen": "2026-12-24"
   },
   "https://www.usajobs.gov:443/job/897863800": {
     "first_seen": "2026-12-24",
-    "first_seen_at": "2026-12-24T02:41:42+00:00",
+    "first_seen_at": "2026-12-24T02:56:15+00:00",
     "last_seen": "2026-12-24"
   },
   "https://www.usajobs.gov:443/job/897888700": {
     "first_seen": "2026-12-24",
-    "first_seen_at": "2026-12-24T02:41:42+00:00",
+    "first_seen_at": "2026-12-24T02:56:15+00:00",
     "last_seen": "2026-12-24"
   }
 }
