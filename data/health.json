@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T12:42:20+00:00",
+  "generated_at": "2026-12-25T02:51:37+00:00",
   "sources": [
     {
       "org": "Zearn",
@@ -216,7 +216,7 @@
       "tier": 2,
       "platform": "workday",
       "token": "tntp.wd5.myworkdayjobs.com|tntp|TNTP",
-      "found_by": "cached",
+      "found_by": "careers page",
       "status": "fetch failed: HTTP 429",
       "total": 0,
       "relevant": 0
@@ -371,10 +371,9 @@
       "platform": "jibe",
       "token": "https://careers.mheducation.com",
       "found_by": "orgs.csv",
-      "status": "fetch failed: ConnectTimeout: HTTPSConnectionPool(host='careers.mheducation.com', port=443): Max retries exceeded with url: /api/jobs?page=1&limit=100&sortBy=posted_date&descending=true (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.mheducation.com', port=443) at 0x7fc35a060da0>, 'Connection to careers.mheducation.com timed out. (connect timeout=25)'))",
+      "status": "fetch failed: ConnectTimeout: HTTPSConnectionPool(host='careers.mheducation.com', port=443): Max retries exceeded with url: /api/jobs?page=1&limit=100&sortBy=posted_date&descending=true (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.mheducation.com', port=443) at 0x7fb66a0780b0>, 'Connection to careers.mheducation.com timed out. (connect timeout=25)'))",
       "total": 0,
-      "relevant": 0,
-      "carried_over": 5
+      "relevant": 0
     },
     {
       "org": "Pearson",
@@ -384,7 +383,7 @@
       "token": "hccz.fa.em3.oraclecloud.com|CX_2",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 189,
+      "total": 188,
       "relevant": 6
     },
     {
@@ -418,7 +417,7 @@
       "token": "mathematica|4",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 29,
+      "total": 30,
       "relevant": 18
     },
     {
@@ -449,9 +448,9 @@
       "tier": 2,
       "platform": "workday",
       "token": "urban.wd115.myworkdayjobs.com|urban|Urban-Careers",
-      "found_by": "cached",
-      "status": "fetch failed: HTTP 429",
-      "total": 0,
+      "found_by": "careers page",
+      "status": "ok",
+      "total": 6,
       "relevant": 0
     },
     {
@@ -506,7 +505,7 @@
       "token": "egpy.fa.us2.oraclecloud.com|JoinAbt",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 18,
+      "total": 19,
       "relevant": 2
     },
     {
@@ -526,7 +525,7 @@
       "tier": 2,
       "platform": "links",
       "token": "https://www.edanalytics.org/careers",
-      "found_by": "posting links on https://www.edanalytics.org/careers",
+      "found_by": "cached",
       "status": "ok",
       "total": 2,
       "relevant": 0
@@ -584,8 +583,7 @@
       "found_by": "orgs.csv",
       "status": "fetch failed: ConnectionError: HTTPSConnectionPool(host='careers-brookings.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host='careers-brookings.icims.com', port=443): Failed to resolve 'careers-brookings.icims.com' ([Errno -2] Name or service not known)\"))",
       "total": 0,
-      "relevant": 0,
-      "carried_over": 2
+      "relevant": 0
     },
     {
       "org": "Robin Hood",
@@ -650,7 +648,7 @@
       "token": "innovatingjustice",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 64,
+      "total": 61,
       "relevant": 1
     },
     {
@@ -1014,8 +1012,7 @@
       "found_by": "linked page https://careers.icf.com/us/en/digital-modernization-jobs",
       "status": "fetch failed: HTTP 429",
       "total": 0,
-      "relevant": 0,
-      "carried_over": 36
+      "relevant": 0
     },
     {
       "org": "Teachers College Columbia",
@@ -1059,8 +1056,7 @@
       "found_by": "orgs.csv",
       "status": "fetch failed: ConnectionError: HTTPSConnectionPool(host='uscareers-nyu.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host='uscareers-nyu.icims.com', port=443): Failed to resolve 'uscareers-nyu.icims.com' ([Errno -2] Name or service not known)\"))",
       "total": 0,
-      "relevant": 0,
-      "carried_over": 7
+      "relevant": 0
     },
     {
       "org": "NYC Public Schools Central Office",
@@ -1081,7 +1077,7 @@
       "token": "HarvardUniversity",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 371,
+      "total": 368,
       "relevant": 2
     },
     {
@@ -1125,7 +1121,7 @@
       "token": "wd1.myworkdaysite.com|upenn|careers-at-penn",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 309,
+      "total": 307,
       "relevant": 2
     },
     {
@@ -1312,7 +1308,7 @@
       "token": "eppr.fa.us2.oraclecloud.com|CX_2",
       "found_by": "cached",
       "status": "ok",
-      "total": 303,
+      "total": 318,
       "relevant": 11
     },
     {
@@ -1321,7 +1317,7 @@
       "tier": 2,
       "platform": "workday",
       "token": "nyp.wd1.myworkdayjobs.com|nyp|nypcareers",
-      "found_by": "cached",
+      "found_by": "linked page https://careers.nyp.org/us/en/search-results",
       "status": "fetch failed: HTTP 429",
       "total": 0,
       "relevant": 0
@@ -1367,8 +1363,8 @@
       "token": "all",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 1821,
-      "relevant": 22
+      "total": 1847,
+      "relevant": 23
     },
     {
       "org": "CUNY (cuny.jobs)",
@@ -1400,7 +1396,7 @@
       "token": "jobs.cityandstateny.com",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 11,
+      "total": 10,
       "relevant": 1
     },
     {
@@ -1600,8 +1596,7 @@
       "found_by": "orgs.csv",
       "status": "fetch failed: ConnectionError: HTTPSConnectionPool(host='careers-nrdc.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host='careers-nrdc.icims.com', port=443): Failed to resolve 'careers-nrdc.icims.com' ([Errno -2] Name or service not known)\"))",
       "total": 0,
-      "relevant": 0,
-      "carried_over": 2
+      "relevant": 0
     },
     {
       "org": "Chapin Hall",
@@ -1653,7 +1648,7 @@
       "tier": 2,
       "platform": null,
       "token": null,
-      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x7fc35998be60>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
+      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x7fb669b52a20>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
       "status": "no supported platform found",
       "total": 0,
       "relevant": 0
@@ -1666,7 +1661,7 @@
       "token": "via",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 187,
+      "total": 191,
       "relevant": 1
     },
     {
@@ -1688,7 +1683,7 @@
       "token": "udacity",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 14,
+      "total": 13,
       "relevant": 1
     },
     {
@@ -1700,8 +1695,7 @@
       "found_by": "orgs.csv",
       "status": "fetch failed: ConnectionError: HTTPSConnectionPool(host='careers-pnnl.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host='careers-pnnl.icims.com', port=443): Failed to resolve 'careers-pnnl.icims.com' ([Errno -2] Name or service not known)\"))",
       "total": 0,
-      "relevant": 0,
-      "carried_over": 5
+      "relevant": 0
     },
     {
       "org": "AE Studio",
@@ -1745,8 +1739,7 @@
       "found_by": "careers page",
       "status": "fetch failed: HTTP 429",
       "total": 0,
-      "relevant": 0,
-      "carried_over": 9
+      "relevant": 0
     },
     {
       "org": "CentralReach",

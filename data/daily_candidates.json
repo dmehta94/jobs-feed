@@ -1,23 +1,41 @@
 {
- "generated_at": "2026-12-24T12:42:20+00:00",
- "screened_at": "2026-12-24T12:42:28+00:00",
- "window_start": "2026-12-17T12:42:28+00:00",
- "sources_ok": 109,
+ "generated_at": "2026-12-25T02:51:37+00:00",
+ "screened_at": "2026-12-25T02:51:44+00:00",
+ "window_start": "2026-12-18T02:51:44+00:00",
+ "sources_ok": 110,
  "sources_total": 187,
- "candidate_count": 108,
+ "candidate_count": 100,
  "teaching_lead_count": 0,
- "dropped_count": 55,
+ "dropped_count": 49,
  "dropped_by_reason": {
-  "policing, corrections, intelligence, or military employer or role": 22,
-  "5+ years required": 14,
-  "advanced degree required": 7,
-  "finance or sales title": 7,
+  "policing, corrections, intelligence, or military employer or role": 20,
+  "5+ years required": 12,
+  "advanced degree required": 6,
+  "finance or sales title": 6,
   "Thomson Reuters role outside Reuters News": 2,
   "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken": 1,
   "pay below the $60K floor": 1,
   "frontier AI or big-tech AI employer": 1
  },
  "candidates": [
+  {
+   "id": "cce2e4247bc0",
+   "org": "Memorial Sloan Kettering Cancer Center",
+   "category": "Health",
+   "tier": 2,
+   "source": "workday",
+   "title": "Research Technician, Biobank and Pathology Core",
+   "location": "New York, NY",
+   "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Technician--Biobank-and-Pathology-Core_105253",
+   "posted": "2026-12-25",
+   "first_seen": "2026-12-25",
+   "first_seen_at": "2026-12-25T02:37:15+00:00",
+   "flags": [
+    "pay not listed"
+   ],
+   "requirements_and_duties": "Our team of biobanking professionals procures surgical and biopsy research samples from over 8,000 patients per year. Key Qualifications: BA/BS in relevant scientific field (biochemistry, molecular biology, premed, pharmacology, anatomy/physiology, or related fields). Prior experience in a biological laboratory environment. Knowledge of anatomy/physiology and experience with medical records is a plus. Core Skills: Ability to work independently and perform repetitive tasks with no loss of accuracy. Attention to detail and strong record-keeping habits. Ability to follow protocols while troubleshooting when needed. Team-oriented approach to supporting postdocs and fellow researchers. Adaptability in a dynamic lab environment. NYC, Zuckerman Research Center Schedule: On-site, 37.5 hours per week; M-F, typically 9 am to 5 pm, with one designated day each week requiring a 1 pm to 9:00 pm. shift. Reporting to Supervisor, Core Facilities. Helpful Links: Compensation Philosophy Benefits Biobank and Pathology Core Pay Range: $26.77 - $40.05 FSLA Status:",
+   "description_chars": 4037
+  },
   {
    "id": "45e7afc8e42a",
    "org": "Code for America",
@@ -1352,7 +1370,7 @@
    "title": "Application Analyst I - Epic Ambulatory",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Application-Analyst-I---Epic-Ambulatory-_105250",
-   "posted": "2026-12-22",
+   "posted": "2026-12-23",
    "first_seen": "2026-12-23",
    "first_seen_at": "2026-12-23T02:26:38+00:00",
    "salary_min": 102800.0,
@@ -1371,7 +1389,7 @@
    "title": "Decision Support Analyst",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Decision-Support-Analyst_104254",
-   "posted": "2026-12-22",
+   "posted": "2026-12-23",
    "first_seen": "2026-12-23",
    "first_seen_at": "2026-12-23T02:26:38+00:00",
    "salary_min": 92700.0,
@@ -1390,7 +1408,7 @@
    "title": "Leader, Clinical Informatics Department of Data Science",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Leader--Clinical-Informatics-for-the-Department-of-Data-Science_105248",
-   "posted": "2026-12-22",
+   "posted": "2026-12-23",
    "first_seen": "2026-12-23",
    "first_seen_at": "2026-12-23T02:26:38+00:00",
    "salary_min": 10000000.0,
@@ -2350,187 +2368,6 @@
    ],
    "requirements_and_duties": "This position serves as the Directives Management Team Lead in the Department of Justice, Executive Records and Information Management (ERIM) office. The Directive Management Team Lead is responsible for the Department's Directives Management Program with additional Records Management duties. The Team Lead reviews and provides comments on submitted internal directives, coordinates Department-wide review and comment periods, and processes policies for leadership approval. Qualifications: To qualify for the position of Management and Program Analyst, at GS-0343-14, you must meet the basic qualification requirements listed below. Specialized Experience: One year of specialized experience equivalent to the GS-13 grade level or equivalent band in the Federal service, which includes: Evaluating records, reports, and/or existing policies, implementing archiving and/or destruction timelines; Managing, maintaining and/or updating a record keeping system; and Developing policies and/or procedures. You MUST meet all qualification requirements, including time-in-grade, by 01/08/2027 of this announcement. Your resume must support your responses to the application questionnaire and the qualification requirements. Failure to do so may result in an ineligible rating. See the Required Documents section for important notes about what must be included in your resume. After you submit this application, you will receive an e-mail informing you that a USA Hire assessment is required of you. You will have 48 hours from the closing date of this announcement 01/08/2027 to complete the assessment as this assessment is part of your application.",
    "description_chars": 1645
-  },
-  {
-   "id": "d2a506cbcc73",
-   "org": "Brennan Center for Justice",
-   "category": "Research & Policy",
-   "tier": 2,
-   "source": "jazzhr",
-   "title": "Research Analyst, Elections and Government Program",
-   "location": "New York, NY",
-   "url": "https://brennancenter.applytojob.com/apply/JEuOUaAzTG/Research-Analyst-Elections-And-Government-Program",
-   "first_seen": "2026-12-18",
-   "first_seen_at": "2026-12-18T01:30:20+00:00",
-   "salary_min": 90000.0,
-   "salary_max": 105000.0,
-   "salary_text": "ee feedback. The salary range assigned for this position is $90,000 - $105,000. We determine our s",
-   "years_required": 4,
-   "flags": [],
-   "requirements_and_duties": "The Brennan Center for Justice at NYU School of Law is a nonpartisan law and policy institute that seeks to improve the systems of democracy and justice in the United States. We work to hold our political institutions and laws accountable to the twin American ideals of democracy and equal justice for all. The Brennan Center’s work ranges from voting rights to campaign finance reform, from ending mass incarceration to preserving constitutional protections in national security policies. Part think tank, part advocacy group, part cutting-edge communications hub, we start with rigorous research. W Position Overview: The Brennan Center’s Elections and Government Program works to reform campaign finance, combat corruption and amplify the voices of everyday people in politics; combat election disinformation and political violence; improve the administration of our elections so that they are free, fair, and secure for all voters; and put forward solutions to ensure that government institutions have the capacity to meet contemporary challenges, among other goals. This work aims to bring the ideal of representative self-government closer to reality by eliminating barriers to full and equal political participation and ensuring that public policy and institutions are effective and reflect the diverse voices and interests that make for a rich democracy. We seek a full-time Research Analyst to lead or support research projects to uncover patterns of government corruption and ethics abuses, document the flow of money in elections, track election-related mis- and disinformation, and explore other topics related to our program’s core areas of focus. This individual will report to a senior leader in the Elections and Government Program, with a dotted line to the Brennan Center’s Director of Research. They will also collaborate with other program staff and colleagues across the organization. Candidates with professional experience in journalism, politics, think tanks, or other related fields are strongly encouraged to apply. Responsibilities: Find, scope, and prioritize data analysis and other empirical research to uncover potential government corruption, track how money shapes the political process, and document patterns of mis- and disinformation, including from AI powered chatbots and on social media; Perform quantitative research, applying best practices for the collection, cleaning, and analysis of empirical data using statistical programs (such as R, Stata, or GIS). Perform qualitative research using a range of tools and methods, including interviews, public records requests, and review of media reports and other secondary sources. Help set an investigative and research agenda in line with the Elections and Government program’s priorities on money in politics, government corruption, ethics, and elections. Draft and edit writeups of research output, including reports, op-eds, academic journal articles, and other public communications as needed. Critically evaluate research and be able to communicate the strengths and weaknesses of research to diverse audiences. Develop and maintain a high level of knowledge about research and scholarship in primary areas of work. Collaborate with colleagues at the Brennan Center, including lawyers and other researchers, in the development and execution of research and advocacy projects. Engage with other researchers and diverse stakeholders to further ambitious research efforts that will help build the case for …",
-   "description_chars": 8000
-  },
-  {
-   "id": "86b86b19ff96",
-   "org": "Digital Promise",
-   "category": "Education",
-   "tier": 2,
-   "source": "rippling",
-   "title": "Learning Analytics Researcher",
-   "location": "Remote (United States)",
-   "remote": true,
-   "url": "https://ats.rippling.com/digital-promise/jobs/e1f7370d-655f-4886-a6fe-1b360de85cd4",
-   "first_seen": "2026-12-18",
-   "first_seen_at": "2026-12-18T01:30:20+00:00",
-   "department": "Center for Learning Sciences",
-   "flags": [
-    "pay not listed"
-   ],
-   "requirements_and_duties": "",
-   "description_chars": 0
-  },
-  {
-   "id": "71e52ad7daa5",
-   "org": "Digital Promise",
-   "category": "Education",
-   "tier": 2,
-   "source": "rippling",
-   "title": "Postsecondary Senior Researcher",
-   "location": "Remote (United States)",
-   "remote": true,
-   "url": "https://ats.rippling.com/digital-promise/jobs/35ad51a8-6af0-486b-89e4-6cc512bdd187",
-   "first_seen": "2026-12-18",
-   "first_seen_at": "2026-12-18T01:30:20+00:00",
-   "department": "Center for Learning Sciences",
-   "flags": [
-    "pay not listed"
-   ],
-   "requirements_and_duties": "",
-   "description_chars": 0
-  },
-  {
-   "id": "3d254aaac657",
-   "org": "Digital Promise",
-   "category": "Education",
-   "tier": 2,
-   "source": "rippling",
-   "title": "Project Manager, Student Impact Operations",
-   "location": "Remote (United States)",
-   "remote": true,
-   "url": "https://ats.rippling.com/digital-promise/jobs/eca3f7aa-ade7-470c-aebb-0270c0e2d832",
-   "first_seen": "2026-12-18",
-   "first_seen_at": "2026-12-18T01:30:20+00:00",
-   "department": "Powerful Learning",
-   "flags": [
-    "pay not listed"
-   ],
-   "requirements_and_duties": "",
-   "description_chars": 0
-  },
-  {
-   "id": "cf5d7b0d3595",
-   "org": "Digital Promise",
-   "category": "Education",
-   "tier": 2,
-   "source": "rippling",
-   "title": "Senior Reading Researcher",
-   "location": "Remote (United States)",
-   "remote": true,
-   "url": "https://ats.rippling.com/digital-promise/jobs/7b78bfa2-4798-4495-a300-0153b0a05ceb",
-   "first_seen": "2026-12-18",
-   "first_seen_at": "2026-12-18T01:30:20+00:00",
-   "department": "Center for Learning Sciences",
-   "flags": [
-    "pay not listed"
-   ],
-   "requirements_and_duties": "",
-   "description_chars": 0
-  },
-  {
-   "id": "6d315ff1050e",
-   "org": "Memorial Sloan Kettering Cancer Center",
-   "category": "Health",
-   "tier": 2,
-   "source": "workday",
-   "title": "Research Technician, Center for Lab Medicine",
-   "location": "New York, NY",
-   "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Technician--Center-for-Lab-Medicine_105217",
-   "posted": "2026-12-17",
-   "first_seen": "2026-12-18",
-   "first_seen_at": "2026-12-18T01:30:20+00:00",
-   "flags": [
-    "pay not listed"
-   ],
-   "requirements_and_duties": "Key Qualifications: Bachelor's degree in Biology, Chemistry, Biochemistry, Molecular Biology, Biomedical Sciences, or a related scientific field. Foundational knowledge of laboratory techniques, scientific principles, and experimental procedures. Basic laboratory experience gained through academic coursework, internships, or research opportunities. Familiarity with standard laboratory equipment, such as microscopes, centrifuges, pipettes, and other research instruments. Ability to follow established laboratory protocols, maintain accurate records, and adhere to safety and compliance requirements. Basic computer proficiency, including Microsoft Office applications and the ability to organize and document experimental data. Core Skills: Communication: Communicate clearly and effectively with laboratory colleagues, researchers, and other team members. Additional Information: Schedule: Monday - Friday, 37.5 hours, between the hours of 10 AM to 6 PM Location: Onsite, 327 East 64th Street, New York, NY 10065 Reports To: Senior Manager, Laboratory Medicine Pay Range: $26.77 - $40.05 FSLA Status:",
-   "description_chars": 6184
-  },
-  {
-   "id": "a643a6c7e248",
-   "org": "Federal Energy Regulatory Commission",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Energy Industry Analyst (Electric)",
-   "location": "Washington, District of Columbia",
-   "url": "https://www.usajobs.gov:443/job/897141800",
-   "posted": "2026-12-17",
-   "first_seen": "2026-12-18",
-   "first_seen_at": "2026-12-18T01:30:20+00:00",
-   "employment_type": "",
-   "department": "Department of Energy",
-   "salary_min": 149913.0,
-   "salary_max": 187093.0,
-   "salary_text": "$149913–$187093 Per Year",
-   "flags": [
-    "DC area: check in-office days"
-   ],
-   "requirements_and_duties": "The Federal Energy Regulatory Commission (FERC) is ranked within the top 5 mid-size agencies as a \"Best Place to Work\" in the Federal government! This Energy Industry Analyst (Electric) position is located in the Office of Energy Market Regulation. For more information visit: Office of Energy Market Regulation (OEMR) Qualifications: You must meet the qualification (experience and/or education) requirements by the closing date of this announcement. Time-in-grade requirements must be met within 30 days of the closing date of this announcement unless you are (1) eligible for a special hiring authority OR (2) reinstatement eligible. To view the eligibility and qualification requirements of a/n Energy Industry Analyst (Electric), GS-1101 -14 please visit: Energy Industry Analyst Series, 1101 You must have one full year of specialized experience at or equivalent to the GS-13 level. Specialized experience is defined as: experience in leading teams and conducting analysis addressing complex issues related to the regulation of the electric energy markets and utility tariffs. This experience should include work on matters involving electric energy and capacity markets, non-RTO bilateral electricity markets, electric power sales or changes to tariffs, generator interconnection proceedings, transmission planning and cost allocation, major Commission rulemakings, qualifying facilities, Electric Reliability Organization rules and budgets and/or electric utilities' transmission and ancillary service rates. Experience refers to paid and unpaid experience, including volunteer work done through National Service programs (e.g., Peace Corps, AmeriCorps) and other organizations (e.g., professional; philanthropic; religious; spiritual; community, student, social). Volunteer work helps build critical competencies, knowledge, and skills, and can provide valuable training and experience that translates directly to paid employment. You will receive credit for all qualifying experience, including any volunteer experience. Please do not cut and paste the position description, specialized experience, or occupational assessment questionnaire from this announcement into your resume, as this will not be considered a demonstration of your qualifications for this position.",
-   "description_chars": 2279
-  },
-  {
-   "id": "1e3b8428dbcd",
-   "org": "Library of Congress",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Supervisory Social Science Analyst",
-   "location": "Washington, District of Columbia",
-   "url": "https://www.usajobs.gov:443/job/897069500",
-   "posted": "2026-12-17",
-   "first_seen": "2026-12-18",
-   "first_seen_at": "2026-12-18T01:30:20+00:00",
-   "employment_type": "Flexitime.",
-   "department": "Legislative Branch",
-   "salary_min": 169279.0,
-   "salary_max": 197200.0,
-   "salary_text": "$169279–$197200 Per Year",
-   "flags": [
-    "DC area: check in-office days"
-   ],
-   "requirements_and_duties": "The Library of Congress shares its vast collections of books, manuscripts, photographs, maps, audiovisual materials, and priceless artifacts to cultivate curiosity and spark imagination. We engage, inspire, and inform Congress and the American people with a universal and enduring source of knowledge and creativity. We seek highly talented professionals to join a vibrant and collaborative community. Your work here will have lasting impact on the Library and its users well into the future. Qualifications: Applicants must have had progressively responsible experience and training sufficient in sc",
-   "description_chars": 1036
-  },
-  {
-   "id": "ca27611fad3d",
-   "org": "Veterans Health Administration",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Program Analyst",
-   "location": "Multiple Locations",
-   "url": "https://www.usajobs.gov:443/job/897049200",
-   "posted": "2026-12-17",
-   "first_seen": "2026-12-18",
-   "first_seen_at": "2026-12-18T01:30:20+00:00",
-   "employment_type": "",
-   "department": "Department of Veterans Affairs",
-   "salary_min": 89508.0,
-   "salary_max": 145468.0,
-   "salary_text": "$89508–$145468 Per Year",
-   "years_required": 1,
-   "flags": [],
-   "requirements_and_duties": "This is a staff position located in the Civilian Health and Medical Program of the Department of Veterans Affairs (CHAMPVA) Program, Veteran and Family Member Programs (VFMP) Directorate of the Department of Veterans Affairs (VA), Veterans Health Administration (VHA), Office of Integrated Veterans Care (IVC), Office of Integrated External Networks (IEN). This position will report to the Supervisory Management and Program Analyst for Knowledge Management and Data Analysis. Qualifications: To qualify for this position, applicants must meet all requirements by the closing date of this announcement, 12/28/2026. Time-In-Grade Requirement: Applicants who are current Federal employees and have held a GS grade any time in the past 52 weeks must also meet time-in-grade requirements by the closing date of this announcement. For a GS-12 position you must have served 52 weeks at the GS-11. The grade may have been in any occupation, but must have been held in the Federal service. An SF-50 that shows your time-in-grade eligibility must be submitted with your application materials. If the most recent SF-50 has an effective date within the past year, it may not clearly demonstrate you possess one-year time-in-grade, as required by the announcement. In this instance, you must provide an additional SF-50 that clearly demonstrates one-year time-in-grade . You may qualify based on your experience as described below: Specialized Experience: You must have one year of specialized experience equivalent to at least the next lower grade GS-11 in the normal line of progression for the occupation in the organization. Examples of specialized experience would typically include, but are not limited to: - Applying quantitative and qualitative analysis techniques to complete program objectives. - Performed preliminary analysis to identify potential issues, trends, or discrepancies, in order to prepare summaries or recommendations for higher-level specialists or supervisors. - Supported project activities by coordinating logistics, monitoring task progress, and drafting routine technical documents, reports. - Applied specialized knowledge of program requirements to complete recurring assignments. - Contributed to process improvement or policy-related tasks by documenting workflow steps, identifying inefficiencies, and drafting initial recommendations for supervisory review. For more information on these qualification standards, please visit the United States Office of Personnel Management's website at https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/.",
-   "description_chars": 2833
   }
  ],
  "teaching_leads": [],
@@ -2543,24 +2380,10 @@
    "url": "https://nychb.teacherssupportnetwork.com/guest/ShowVacancyDetails.do?vacancyId=26809"
   },
   {
-   "org": "Abt Global",
-   "title": "Medicaid Data Scientist 4",
-   "reason": "advanced degree required",
-   "detail": "PhD",
-   "url": "https://egpy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/JoinAbt/job/107483"
-  },
-  {
    "org": "CUNY",
    "title": "Lecturer (Doctoral) in Data Analytics",
    "reason": "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken",
    "url": "https://cuny.jobs/F2490F9702524879A74A6E1E9C09559925"
-  },
-  {
-   "org": "CUNY",
-   "title": "University Manager of Open Education Publishing, Office of Library Services",
-   "reason": "5+ years required",
-   "detail": "6 years",
-   "url": "https://cuny.jobs/1895E003B91143D8AE05BC4F7774AA3225"
   },
   {
    "org": "CUNY Queensborough Community College",
@@ -2656,18 +2479,18 @@
    "url": "https://cityjobs.nyc.gov/jobs?q=816622"
   },
   {
-   "org": "KFF",
-   "title": "Senior Policy Analyst",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://kff.bamboohr.com/careers/122"
-  },
-  {
    "org": "NPR",
    "title": "Senior Editor, Politics & Policy Desk",
    "reason": "5+ years required",
    "detail": "10 years",
    "url": "https://job-boards.greenhouse.io/nationalpublicradioinc/jobs/4764999005"
+  },
+  {
+   "org": "NYS Labor, Department of",
+   "title": "Project Coordinator (Office of Policy Research and Analysis) - NYC",
+   "reason": "5+ years required",
+   "detail": "7 years",
+   "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=231416"
   },
   {
    "org": "Northwell Health",
@@ -2765,12 +2588,6 @@
   },
   {
    "org": "Defense Logistics Agency",
-   "title": "Data Scientist (AI)",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/897171300"
-  },
-  {
-   "org": "Defense Logistics Agency",
    "title": "Management and Program Analyst (Manpower)",
    "reason": "policing, corrections, intelligence, or military employer or role",
    "url": "https://www.usajobs.gov:443/job/897727800"
@@ -2843,30 +2660,10 @@
    "url": "https://www.usajobs.gov:443/job/897346200"
   },
   {
-   "org": "Office of the Inspector General, USPS",
-   "title": "Investigative Analyst 13 - Criminal Intelligence and Prog Coord Division (CIPCD)",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://www.usajobs.gov:443/job/897134300"
-  },
-  {
-   "org": "Office of the Inspector General, USPS",
-   "title": "Investigative Analyst 13 - Criminal Intelligence and Prog Coord Division (CIPCD)",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://www.usajobs.gov:443/job/897159000"
-  },
-  {
    "org": "Organization of the Joint Chiefs of Staff",
    "title": "JOINT DOCTRINE ANALYST",
    "reason": "policing, corrections, intelligence, or military employer or role",
    "url": "https://www.usajobs.gov:443/job/897240600"
-  },
-  {
-   "org": "Securities and Exchange Commission",
-   "title": "Financial Markets Research and Data Analyst",
-   "reason": "finance or sales title",
-   "url": "https://www.usajobs.gov:443/job/897119600"
   },
   {
    "org": "Treasury, Financial Crimes Enforcement Network",
@@ -2875,17 +2672,18 @@
    "url": "https://www.usajobs.gov:443/job/897732100"
   },
   {
-   "org": "U.S. Coast Guard",
-   "title": "Budget Analyst",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/897147200"
-  },
-  {
    "org": "Wilson Language Training",
    "title": "Professional Learning Instructional Designer, Spanish Literacy Curriculum (Contractor Position)",
    "reason": "5+ years required",
    "detail": "5 years",
    "url": "https://www.edtech.com/jobs/professional-learning-instructional-designer-spanish-literacy-curriculum-contractor-position-38036"
+  },
+  {
+   "org": "CUNY",
+   "title": "University Manager of Open Education Publishing, Office of Library Services",
+   "reason": "5+ years required",
+   "detail": "6 years",
+   "url": "https://cuny.jobs/1895E003B91143D8AE05BC4F7774AA3225"
   }
  ]
 }
