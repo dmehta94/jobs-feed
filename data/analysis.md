@@ -1,6 +1,6 @@
 # What the collected postings ask for
 
-Based on 807 postings with descriptions (collection run 2026-12-25T02:51:37+00:00).
+Based on 807 postings with descriptions (collection run 2026-12-25T03:06:23+00:00).
 
 ## All postings (807 postings)
 median experience asked: 2.0 yrs (64% ask 2 or fewer; 582 state a number); median top of pay range: $115,470 (686 list pay); master's or PhD required: 13% (PhD: 8%)
@@ -96,8 +96,8 @@ median experience asked: 2 yrs (51% ask 2 or fewer; 81 state a number); median t
 | AI / LLM tools | 32% |
 | Python | 20% |
 | Data visualization / dashboards | 20% |
-| R | 17% |
 | Excel | 17% |
+| R | 17% |
 | Master's preferred or required | 16% |
 | Survey methods | 15% |
 | Stata | 11% |
@@ -126,9 +126,9 @@ median experience asked: 2 yrs (67% ask 2 or fewer; 27 state a number); median t
 | Regression | 11% |
 | SQL | 11% |
 | Psychometrics (IRT, validity, reliability) | 11% |
-| R | 8% |
-| Master's preferred or required | 8% |
 | SAS | 8% |
+| Master's preferred or required | 8% |
+| R | 8% |
 
 Most postings from: U.S. Coast Guard (8), Curriculum Associates (5), Anthropic (5), Dept Of Health/Mental Hygiene (3), Reuters (3), American Institutes for Research (2), Vanderbilt University (2), NYS Mental Health, Office of (1)
 
@@ -143,8 +143,8 @@ median experience asked: 2.5 yrs (50% ask 2 or fewer; 12 state a number); median
 | AI / LLM tools | 54% |
 | Machine learning | 51% |
 | Data visualization / dashboards | 46% |
-| Qualitative methods | 37% |
 | Explaining to non-technical audiences | 37% |
+| Qualitative methods | 37% |
 | R | 31% |
 | Causal inference / quasi-experimental | 23% |
 | Psychometrics (IRT, validity, reliability) | 20% |
@@ -172,8 +172,8 @@ median experience asked: 3 yrs (27% ask 2 or fewer; 11 state a number); median t
 | R | 16% |
 | Excel | 16% |
 | Power BI | 11% |
-| Machine learning | 11% |
 | Causal inference / quasi-experimental | 11% |
+| Machine learning | 11% |
 | Master's preferred or required | 5% |
 
 Most postings from: Figma (3), Anthropic (2), NPR (2), Consumer Product Safety Commission (1), NYC Public Schools Central Office (1), Department Of Buildings (1), Duolingo (1), Headway (1)
@@ -239,10 +239,10 @@ median experience asked: 3.5 yrs (25% ask 2 or fewer; 4 state a number); median 
 | Survey methods | 17% |
 | AWS | 17% |
 | Explaining to non-technical audiences | 17% |
-| R | 17% |
 | Git/GitHub | 17% |
-| K-12 or school experience | 17% |
 | Data visualization / dashboards | 17% |
+| K-12 or school experience | 17% |
+| R | 17% |
 
 Most postings from: Reuters (2), Schrödinger (2), Blue Rose Research (1), Savvas Learning Company (1)
 
@@ -254,10 +254,10 @@ median experience asked: 2.5 yrs (50% ask 2 or fewer; 4 state a number); median 
 | Writing / reports | 100% |
 | Master's preferred or required | 50% |
 | Survey methods | 50% |
-| SQL | 25% |
 | Qualitative methods | 25% |
 | Data visualization / dashboards | 25% |
 | Tableau | 25% |
+| SQL | 25% |
 | Excel | 25% |
 
 Most postings from: CUNY (2), Centers for Medicare & Medicaid Services (1), Dept Of Design & Construction (1)
