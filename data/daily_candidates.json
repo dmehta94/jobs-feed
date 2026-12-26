@@ -1,23 +1,43 @@
 {
- "generated_at": "2026-12-26T02:37:42+00:00",
- "screened_at": "2026-12-26T02:37:49+00:00",
- "window_start": "2026-12-19T02:37:49+00:00",
- "sources_ok": 111,
+ "generated_at": "2026-12-26T11:56:39+00:00",
+ "screened_at": "2026-12-26T11:56:46+00:00",
+ "window_start": "2026-12-19T11:56:46+00:00",
+ "sources_ok": 109,
  "sources_total": 187,
- "candidate_count": 85,
+ "candidate_count": 84,
  "teaching_lead_count": 0,
- "dropped_count": 45,
+ "dropped_count": 43,
  "dropped_by_reason": {
   "policing, corrections, intelligence, or military employer or role": 18,
   "5+ years required": 11,
-  "finance or sales title": 5,
   "advanced degree required": 5,
+  "finance or sales title": 4,
   "pay below the $60K floor": 2,
   "Thomson Reuters role outside Reuters News": 2,
-  "frontier AI or big-tech AI employer": 1,
-  "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken": 1
+  "frontier AI or big-tech AI employer": 1
  },
  "candidates": [
+  {
+   "id": "c9a280413600",
+   "org": "Public Consulting Group",
+   "category": "Research & Policy",
+   "tier": 2,
+   "source": "workday",
+   "title": "AI Solutions Analyst",
+   "location": "United States (Remote)",
+   "remote": true,
+   "url": "https://pcg.wd1.myworkdayjobs.com/PCG_External_Careers/job/United-States-Remote/AI-Solutions-Analyst_JR102325",
+   "posted": "2026-12-23",
+   "first_seen": "2026-12-26",
+   "first_seen_at": "2026-12-26T11:41:37+00:00",
+   "salary_min": 100000.0,
+   "salary_max": 120000.0,
+   "salary_text": "e following reasonable range of compensation for this role: $100,000-$120,000. In addition, PCG p",
+   "years_required": 4,
+   "flags": [],
+   "requirements_and_duties": "Public Consulting Group LLC (PCG) is a leading public sector solutions implementation and operations improvement firm that partners with health, education, and human services agencies to improve lives. Founded in 1986, PCG employs approximately 2,000 professionals throughout the U.S.—all committed to delivering solutions that change lives for the better. The firm is a member of a family of companies with experience in all 50 states, and clients in three Canadian provinces and Europe. PCG offers clients a multidisciplinary approach to meet challenges, pursue opportunities, and serve constituent As required by applicable law, PCG provides the following reasonable range of compensation for this role: $100,000-$120,000.",
+   "description_chars": 8910
+  },
   {
    "id": "cce2e4247bc0",
    "org": "Memorial Sloan Kettering Cancer Center",
@@ -27,7 +47,7 @@
    "title": "Research Technician, Biobank and Pathology Core",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Technician--Biobank-and-Pathology-Core_105253",
-   "posted": "2026-12-25",
+   "posted": "2026-12-24",
    "first_seen": "2026-12-25",
    "first_seen_at": "2026-12-25T02:52:15+00:00",
    "flags": [
@@ -1370,7 +1390,7 @@
    "title": "Application Analyst I - Epic Ambulatory",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Application-Analyst-I---Epic-Ambulatory-_105250",
-   "posted": "2026-12-23",
+   "posted": "2026-12-22",
    "first_seen": "2026-12-23",
    "first_seen_at": "2026-12-23T02:26:38+00:00",
    "salary_min": 102800.0,
@@ -1389,7 +1409,7 @@
    "title": "Decision Support Analyst",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Decision-Support-Analyst_104254",
-   "posted": "2026-12-23",
+   "posted": "2026-12-22",
    "first_seen": "2026-12-23",
    "first_seen_at": "2026-12-23T02:26:38+00:00",
    "salary_min": 92700.0,
@@ -1408,7 +1428,7 @@
    "title": "Leader, Clinical Informatics Department of Data Science",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Leader--Clinical-Informatics-for-the-Department-of-Data-Science_105248",
-   "posted": "2026-12-23",
+   "posted": "2026-12-22",
    "first_seen": "2026-12-23",
    "first_seen_at": "2026-12-23T02:26:38+00:00",
    "salary_min": 10000000.0,
@@ -2000,45 +2020,6 @@
    "flags": [],
    "requirements_and_duties": "Instructional Designer Join Livingston and grow your career in the constantly changing world of international trade. Livingston is a market leader offering customs brokerage, international trade consulting, compliance and freight forwarding services around the world. Livingston has over 3,000 employees at more than 90 key border crossings, sea ports, airports and other strategic locations in North America, Europe and Asia. Our fast-paced and collaborative environment offers you the opportunity to work with leaders in the industry, receive recognition for achievements and develop your expertise WORK EXPERIENCE – MINIMUM REQUIRED No experience required EDUCATION Required: Associates Degree or post-secondary education in Organization Development CERTIFICATIONS DESCRIPTION Previous experience in instructional design preferred. Base salary is one component of our total rewards package which also includes incentive opportunities, benefits, and professional development. Salary ranges are established by location and reflect relevant factors such as skills, experience, and market conditions. The good-faith salary range for this position is $71,875 - 111,000 USD. Job Type: Full Time Location: REMOTE USA",
    "description_chars": 4955
-  },
-  {
-   "id": "ef83d5128ec0",
-   "org": "Cambium Assessment",
-   "category": "Education",
-   "tier": 2,
-   "source": "edtech.com",
-   "title": "Psychometrician",
-   "location": "Remote",
-   "remote": true,
-   "url": "https://www.edtech.com/jobs/psychometrician-34142",
-   "posted": "2026-12-19",
-   "first_seen": "2026-12-19",
-   "first_seen_at": "2026-12-19T10:47:01+00:00",
-   "employment_type": "FULL_TIME",
-   "flags": [
-    "pay not listed"
-   ],
-   "requirements_and_duties": "Job Responsibilities: Pioneers technical operational and research projects. Plans, coordinates, and performs statistical analysis for basic and/or segments of complex project or work assignments. Works autonomously on most phases of statistical and/or psychometric analysis and provides guidance to less experienced psychometricians. Provides guidance and oversight to project staff on technical aspects of their work. Represents organization's position on technical issues to clients, external boards and panels, professional associations, and other agencies. Accountable for basic and complex statistical design and analysis decisions such as variance estimations (weighting), sample design, statistical modeling, and psychometrics. Ensures quality control of deliverables. Designs, develops and documents technical and operational procedures and statistical guidelines for assigned area. Assists with project development and monitors project budgets. Applies advanced knowledge of statistical procedures, psychometric methods and their applications and statistical programming (e.g., R). What we are often looking for: Ph.D. in Statistics, Education Measurement, Psychometrics, Psychological Measurement, or related field Prior experience in the summative, certification, or other high stakes assessment industry is required Increasingly responsible professional experience, including experience with assessment systems, sampling theory and item response theory. To learn more about our organization and the exciting work we do, visit https://www.cambiumassessment.com/ Remote First Work Environment Our Remote First approach gives employees the flexibility and trust they need to effectively balance work with life. If you will be working remotely, either occasionally or on a permanent basis, you must have a reliable internet connection through a cable or fiber-optic broadband service with minimum speeds of 10 Mbps download and 5 Mbps upload. As part of our Remote-First benefits, Cambium offers reimbursement to help cover the cost of setting up your home or remote office.",
-   "description_chars": 3930
-  },
-  {
-   "id": "a8d52695296d",
-   "org": "CUNY Queensborough Community College",
-   "category": "Higher Ed",
-   "tier": 2,
-   "source": "cuny_rss",
-   "title": "Assistant Professor of Data Science or Computer Science",
-   "location": "Queens, NY",
-   "url": "https://cuny.jobs/4444C8696FBA4BEC9B6505C1C6EDBA6725",
-   "posted": "2026-12-19",
-   "first_seen": "2026-12-19",
-   "first_seen_at": "2026-12-19T06:13:50+00:00",
-   "salary_min": 89777.0,
-   "salary_max": 98231.0,
-   "salary_text": "ation, or grant development. **COMPENSATION** Annual salary $89,777 - $98,231 Salary commensurate",
-   "flags": [],
-   "requirements_and_duties": "Assistant Professor of Data Science or Computer Science **FACULTY VACANCY ANNOUNCEMENT** The Department of Mathematics and Computer Science at Queensborough Community College invites applications for a tenure-track Assistant Professor position in Data Science or Computer Science, beginning in Fall 2027. As a community college within the City University of New York (CUNY) system, Queensborough Community College offers a wide variety of courses for university transfer, general education, career preparation, and academic enrichment. The contractual teaching load is 24 contact hours per academic y Responsibilities include: + Teaches undergraduate courses in data science, computer science, and mathematics and performs related faculty functions. + Develops and employs effective instructional methods and strategies, including, but not limited to, student-centered learning, active learning, writing across the curriculum, learning communities, service learning, project-based learning, and the integration of relevant software, computational tools, and educational technology. + Provides academic support, advisement, and mentoring to students. + Supports the academic success of students from diverse educational, cultural, and socioeconomic backgrounds. + Participates in professional and faculty development opportunities, including workshops and college programs. + Engages in productive scholarship in data science or computer science or related disciplines. + Provides opportunities for students to participate in undergraduate research and applied projects. + Participates in departmental and college-wide committees and other institutional service activities. + Contributes to the development, enhancement, and promotion of the department’s academic programs in collaboration with other faculty members. + Contributes to curriculum development, grant preparation, and other departmental and college initiatives. + Participates in the review, assessment, and continuous improvement of departmental courses and academic programs. + Collaborates with colleagues to support departmental and institutional goals. + Evening or weekend teaching may be required. CUNY is an equal opportunity employer, is committed to increasing the diversity of its workforce and is dedicated to recruiting and retaining professionals who share the College’s commitment to equity. It welcomes nominations of, and applications from members of protected groups including minorities, women, veterans and individuals with disabilities, as well as others who would bring additional perspectives to the university’s mission. Candidates with demonstrated commitment to diversity and inclusiveness through their research, teaching and/or service are also encouraged to apply. One of Queensborough Community College’s greatest strengths, and a necessary element of excellence, is the diversity of our community. We strive to attract and nurture a talented and diverse faculty and staff that proudly reflect the unique character of the local Queens community, the most diverse county in the United States. **QUALIFICATIONS** Ph.D. in Data Science, Computer Science or a closely related field. **PREFERRED QUALIFICATIONS** + Prior college-level teaching experience, preferably in Data Science, Computer Science, or related fields. + Demonstrated knowledge and experience in Data Science, including areas such as machine learning, statistical modeling, data analysis, data visualization, database systems, and programming. …",
-   "description_chars": 6880
   }
  ],
  "teaching_leads": [],
@@ -2155,12 +2136,6 @@
    "title": "Payroll Analyst",
    "reason": "finance or sales title",
    "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/207187"
-  },
-  {
-   "org": "Northwell Health",
-   "title": "Revenue Cycle Data Analyst - Hybrid (Onsite 1-2+ days per week)",
-   "reason": "finance or sales title",
-   "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/204367"
   },
   {
    "org": "Office Of Management & Budget",
@@ -2324,12 +2299,6 @@
    "reason": "5+ years required",
    "detail": "5 years",
    "url": "https://www.edtech.com/jobs/professional-learning-instructional-designer-spanish-literacy-curriculum-contractor-position-38036"
-  },
-  {
-   "org": "CUNY",
-   "title": "Lecturer (Doctoral) in Data Analytics",
-   "reason": "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken",
-   "url": "https://cuny.jobs/F2490F9702524879A74A6E1E9C09559925"
   }
  ]
 }

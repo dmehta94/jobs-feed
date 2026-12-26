@@ -51,10 +51,6 @@
     "platform": "lever",
     "token": "brilliant"
   },
-  "Brown University": {
-    "platform": "workday",
-    "token": "brown.wd5.myworkdayjobs.com|brown|staff-careers-brown"
-  },
   "CUNY (cuny.jobs)": {
     "platform": "cuny_rss",
     "token": "https://cuny.jobs/jobs/feed/rss/"
@@ -203,10 +199,6 @@
     "platform": "ashby",
     "token": "kiddom"
   },
-  "MDRC": {
-    "platform": "ukgready",
-    "token": "secure6.saashr.com|6162152"
-  },
   "Math for America": {
     "platform": "site_links",
     "token": "https://www.mathforamerica.org/careers"
@@ -259,6 +251,10 @@
     "platform": "jobvite",
     "token": "newyork-public-radio"
   },
+  "NewYork-Presbyterian": {
+    "platform": "workday",
+    "token": "nyp.wd1.myworkdayjobs.com|nyp|nypcareers"
+  },
   "Newsela": {
     "platform": "greenhouse",
     "token": "newsela"
@@ -298,6 +294,10 @@
   "Protect Democracy": {
     "platform": "recruitee",
     "token": "protectdemocracy"
+  },
+  "Public Consulting Group": {
+    "platform": "workday",
+    "token": "pcg.wd1.myworkdayjobs.com|pcg|PCG_External_Careers"
   },
   "Recidiviz": {
     "platform": "greenhouse",
@@ -355,10 +355,6 @@
     "platform": "breezy",
     "token": "city-report-inc"
   },
-  "TNTP": {
-    "platform": "workday",
-    "token": "tntp.wd5.myworkdayjobs.com|tntp|TNTP"
-  },
   "Teaching Lab": {
     "platform": "greenhouse",
     "token": "teachinglab"
@@ -378,10 +374,6 @@
   "The New York Times": {
     "platform": "greenhouse",
     "token": "thenewyorktimes"
-  },
-  "The University of Arizona": {
-    "platform": "csod",
-    "token": "arizona|4"
   },
   "TransitCenter": {
     "platform": "site_links",

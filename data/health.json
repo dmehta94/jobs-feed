@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T02:37:42+00:00",
+  "generated_at": "2026-12-26T11:56:39+00:00",
   "sources": [
     {
       "org": "Zearn",
@@ -74,9 +74,10 @@
       "platform": "ukgready",
       "token": "secure6.saashr.com|6162152",
       "found_by": "orgs.csv",
-      "status": "ok",
-      "total": 1,
-      "relevant": 1
+      "status": "fetch failed: HTTP 403",
+      "total": 0,
+      "relevant": 0,
+      "carried_over": 1
     },
     {
       "org": "Overdeck Family Foundation",
@@ -216,9 +217,9 @@
       "tier": 2,
       "platform": "workday",
       "token": "tntp.wd5.myworkdayjobs.com|tntp|TNTP",
-      "found_by": "careers page",
-      "status": "ok",
-      "total": 2,
+      "found_by": "cached",
+      "status": "fetch failed: HTTP 429",
+      "total": 0,
       "relevant": 0
     },
     {
@@ -371,7 +372,7 @@
       "platform": "jibe",
       "token": "https://careers.mheducation.com",
       "found_by": "orgs.csv",
-      "status": "fetch failed: ConnectTimeout: HTTPSConnectionPool(host='careers.mheducation.com', port=443): Max retries exceeded with url: /api/jobs?page=1&limit=100&sortBy=posted_date&descending=true (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.mheducation.com', port=443) at 0x7ff1d5d76330>, 'Connection to careers.mheducation.com timed out. (connect timeout=25)'))",
+      "status": "fetch failed: ConnectTimeout: HTTPSConnectionPool(host='careers.mheducation.com', port=443): Max retries exceeded with url: /api/jobs?page=1&limit=100&sortBy=posted_date&descending=true (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.mheducation.com', port=443) at 0x7f4fe472ac90>, 'Connection to careers.mheducation.com timed out. (connect timeout=25)'))",
       "total": 0,
       "relevant": 0
     },
@@ -1066,7 +1067,7 @@
       "token": "https://nychb.teacherssupportnetwork.com/guest/ShowVacancies.do?externalOnly=yes",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 93,
+      "total": 92,
       "relevant": 10
     },
     {
@@ -1088,7 +1089,7 @@
       "token": "careersearch.stanford.edu|stanford",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 244,
+      "total": 245,
       "relevant": 3
     },
     {
@@ -1097,9 +1098,9 @@
       "tier": 2,
       "platform": "workday",
       "token": "brown.wd5.myworkdayjobs.com|brown|staff-careers-brown",
-      "found_by": "linked page http://www.brown.edu/careers",
-      "status": "ok",
-      "total": 72,
+      "found_by": "cached",
+      "status": "fetch failed: HTTP 429",
+      "total": 0,
       "relevant": 0
     },
     {
@@ -1142,7 +1143,7 @@
       "platform": "workday",
       "token": "uva.wd1.myworkdayjobs.com|uva|uva_pipelines_and_pathways",
       "found_by": "linked page https://jobs.virginia.edu/us/en/pipelines-pathways",
-      "status": "fetch failed: HTTP 429",
+      "status": "empty: guessed board had no postings",
       "total": 0,
       "relevant": 0
     },
@@ -1309,7 +1310,7 @@
       "found_by": "cached",
       "status": "ok",
       "total": 312,
-      "relevant": 11
+      "relevant": 10
     },
     {
       "org": "NewYork-Presbyterian",
@@ -1318,8 +1319,8 @@
       "platform": "workday",
       "token": "nyp.wd1.myworkdayjobs.com|nyp|nypcareers",
       "found_by": "linked page https://careers.nyp.org/us/en/search-results",
-      "status": "fetch failed: HTTP 429",
-      "total": 0,
+      "status": "ok",
+      "total": 105,
       "relevant": 0
     },
     {
@@ -1363,7 +1364,7 @@
       "token": "all",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 1804,
+      "total": 1778,
       "relevant": 22
     },
     {
@@ -1374,7 +1375,7 @@
       "token": "https://cuny.jobs/jobs/feed/rss/",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 370,
+      "total": 366,
       "relevant": 28
     },
     {
@@ -1648,7 +1649,7 @@
       "tier": 2,
       "platform": null,
       "token": null,
-      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x7ff1d5875760>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
+      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x7f4fe43cbef0>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
       "status": "no supported platform found",
       "total": 0,
       "relevant": 0
@@ -1726,9 +1727,10 @@
       "platform": "csod",
       "token": "arizona|4",
       "found_by": "cached",
-      "status": "ok",
-      "total": 365,
-      "relevant": 2
+      "status": "fetch failed: ConnectTimeout: HTTPSConnectionPool(host='us.api.csod.com', port=443): Max retries exceeded with url: /rec-job-search/external/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='us.api.csod.com', port=443) at 0x7f4fe43e2a20>, 'Connection to us.api.csod.com timed out. (connect timeout=25)'))",
+      "total": 0,
+      "relevant": 0,
+      "carried_over": 2
     },
     {
       "org": "Public Consulting Group",
@@ -1737,9 +1739,9 @@
       "platform": "workday",
       "token": "pcg.wd1.myworkdayjobs.com|pcg|PCG_External_Careers",
       "found_by": "careers page",
-      "status": "fetch failed: HTTP 429",
-      "total": 0,
-      "relevant": 0
+      "status": "ok",
+      "total": 51,
+      "relevant": 9
     },
     {
       "org": "CentralReach",
@@ -1994,8 +1996,8 @@
     {
       "org": "USAJOBS",
       "status": "ok",
-      "total": 519,
-      "relevant": 116
+      "total": 518,
+      "relevant": 115
     },
     {
       "org": "The Muse",
@@ -2006,7 +2008,7 @@
       "org": "Remotive",
       "category": "Discovered",
       "status": "ok",
-      "total": 24,
+      "total": 22,
       "relevant": 0
     },
     {
@@ -2019,7 +2021,7 @@
       "category": "Discovered",
       "status": "ok",
       "total": 120,
-      "relevant": 37
+      "relevant": 35
     },
     {
       "org": "HigherEdJobs",
