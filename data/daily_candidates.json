@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-25T12:27:24+00:00",
- "screened_at": "2026-12-25T12:27:31+00:00",
- "window_start": "2026-12-18T12:27:31+00:00",
- "sources_ok": 109,
+ "generated_at": "2026-12-26T02:37:42+00:00",
+ "screened_at": "2026-12-26T02:37:49+00:00",
+ "window_start": "2026-12-19T02:37:49+00:00",
+ "sources_ok": 111,
  "sources_total": 187,
- "candidate_count": 95,
+ "candidate_count": 85,
  "teaching_lead_count": 0,
- "dropped_count": 48,
+ "dropped_count": 45,
  "dropped_by_reason": {
-  "policing, corrections, intelligence, or military employer or role": 20,
+  "policing, corrections, intelligence, or military employer or role": 18,
   "5+ years required": 11,
-  "advanced degree required": 6,
-  "finance or sales title": 6,
+  "finance or sales title": 5,
+  "advanced degree required": 5,
+  "pay below the $60K floor": 2,
   "Thomson Reuters role outside Reuters News": 2,
-  "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken": 1,
-  "pay below the $60K floor": 1,
-  "frontier AI or big-tech AI employer": 1
+  "frontier AI or big-tech AI employer": 1,
+  "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken": 1
  },
  "candidates": [
   {
@@ -27,7 +27,7 @@
    "title": "Research Technician, Biobank and Pathology Core",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Technician--Biobank-and-Pathology-Core_105253",
-   "posted": "2026-12-24",
+   "posted": "2026-12-25",
    "first_seen": "2026-12-25",
    "first_seen_at": "2026-12-25T02:52:15+00:00",
    "flags": [
@@ -1370,7 +1370,7 @@
    "title": "Application Analyst I - Epic Ambulatory",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Application-Analyst-I---Epic-Ambulatory-_105250",
-   "posted": "2026-12-22",
+   "posted": "2026-12-23",
    "first_seen": "2026-12-23",
    "first_seen_at": "2026-12-23T02:26:38+00:00",
    "salary_min": 102800.0,
@@ -1389,7 +1389,7 @@
    "title": "Decision Support Analyst",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Decision-Support-Analyst_104254",
-   "posted": "2026-12-22",
+   "posted": "2026-12-23",
    "first_seen": "2026-12-23",
    "first_seen_at": "2026-12-23T02:26:38+00:00",
    "salary_min": 92700.0,
@@ -1408,7 +1408,7 @@
    "title": "Leader, Clinical Informatics Department of Data Science",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Leader--Clinical-Informatics-for-the-Department-of-Data-Science_105248",
-   "posted": "2026-12-22",
+   "posted": "2026-12-23",
    "first_seen": "2026-12-23",
    "first_seen_at": "2026-12-23T02:26:38+00:00",
    "salary_min": 10000000.0,
@@ -2039,233 +2039,10 @@
    "flags": [],
    "requirements_and_duties": "Assistant Professor of Data Science or Computer Science **FACULTY VACANCY ANNOUNCEMENT** The Department of Mathematics and Computer Science at Queensborough Community College invites applications for a tenure-track Assistant Professor position in Data Science or Computer Science, beginning in Fall 2027. As a community college within the City University of New York (CUNY) system, Queensborough Community College offers a wide variety of courses for university transfer, general education, career preparation, and academic enrichment. The contractual teaching load is 24 contact hours per academic y Responsibilities include: + Teaches undergraduate courses in data science, computer science, and mathematics and performs related faculty functions. + Develops and employs effective instructional methods and strategies, including, but not limited to, student-centered learning, active learning, writing across the curriculum, learning communities, service learning, project-based learning, and the integration of relevant software, computational tools, and educational technology. + Provides academic support, advisement, and mentoring to students. + Supports the academic success of students from diverse educational, cultural, and socioeconomic backgrounds. + Participates in professional and faculty development opportunities, including workshops and college programs. + Engages in productive scholarship in data science or computer science or related disciplines. + Provides opportunities for students to participate in undergraduate research and applied projects. + Participates in departmental and college-wide committees and other institutional service activities. + Contributes to the development, enhancement, and promotion of the department’s academic programs in collaboration with other faculty members. + Contributes to curriculum development, grant preparation, and other departmental and college initiatives. + Participates in the review, assessment, and continuous improvement of departmental courses and academic programs. + Collaborates with colleagues to support departmental and institutional goals. + Evening or weekend teaching may be required. CUNY is an equal opportunity employer, is committed to increasing the diversity of its workforce and is dedicated to recruiting and retaining professionals who share the College’s commitment to equity. It welcomes nominations of, and applications from members of protected groups including minorities, women, veterans and individuals with disabilities, as well as others who would bring additional perspectives to the university’s mission. Candidates with demonstrated commitment to diversity and inclusiveness through their research, teaching and/or service are also encouraged to apply. One of Queensborough Community College’s greatest strengths, and a necessary element of excellence, is the diversity of our community. We strive to attract and nurture a talented and diverse faculty and staff that proudly reflect the unique character of the local Queens community, the most diverse county in the United States. **QUALIFICATIONS** Ph.D. in Data Science, Computer Science or a closely related field. **PREFERRED QUALIFICATIONS** + Prior college-level teaching experience, preferably in Data Science, Computer Science, or related fields. + Demonstrated knowledge and experience in Data Science, including areas such as machine learning, statistical modeling, data analysis, data visualization, database systems, and programming. …",
    "description_chars": 6880
-  },
-  {
-   "id": "4a5eb2ba2ac0",
-   "org": "NYC Public Schools Central Office",
-   "category": "Education",
-   "tier": 1,
-   "source": "links",
-   "title": "Data Analytics Consultant - 27518",
-   "location": "",
-   "url": "https://nychb.teacherssupportnetwork.com/guest/ShowVacancyDetails.do?vacancyId=27518",
-   "first_seen": "2026-12-19",
-   "first_seen_at": "2026-12-19T01:21:34+00:00",
-   "flags": [
-    "pay not listed",
-    "worksite not stated"
-   ],
-   "requirements_and_duties": "Vacancy Details Home | Customer Support Vacancy Details Applicants Please login using your personal email address Are you a recruiter or hiring manager? Please log in with your LAN ID (first part of your email before @schools.nyc.gov) Password: For Candidates Trouble logging in? For Hiring Managers & Recruiters Trouble logging in? Connect with Us Vacancy Details Position Type: Administrative and Central Office Office Title/Functional Title: Data Analytics Consultant - 27518 Civil Service Title: Please Note: This is a temporary, full-time position. Position Summary: The New York City Public Schools (NYCPS) is the largest public school system in the United States. It serves over one million students across more than 1,800 schools in the five boroughs of New York City. The system is responsible for managing public education from pre-kindergarten through 12th grade. Its mission is to provide a high-quality education that prepares every student for success in college, career, and life. The Office of Medicaid Operations (OMO) within the New York City Public Schools (NYCPS) is responsible for managing and overseeing Medicaid reimbursement for eligible special education services. It ensures that the NYCPS complies with federal and state regulations related to Medicaid claiming. The office collaborates closely with schools, providers, and other offices to collect the necessary documentation and data for billing Medicaid. Its goal is to support the city's educational and financial priorities by maximizing Medicaid revenue without compromising service quality or compliance standards. Under the direction of the Director of Medicaid Operations, the Data Analytics Consultant is responsible for analyzing and interpreting complex data to identify trends, generate insights, and support data-driven decision-making across NYCPS. Performs related work. Preferred Undergraduate degree, with major in Computer Science, Computer Engineering, or related fields. Interest in and knowledge about NYC government and policy efforts Salary: $60/Per Hour (Internal candidates who are selected for this position and who currently hold comparable or less senior positions within the DOE will not earn less than their current salary.) Please include a resume and cover letter with your application. * New York City Residency is NOT Required * We encourage all applicants from the New York City tri-state area to apply.",
-   "description_chars": 6204
-  },
-  {
-   "id": "6bc4f3138ec7",
-   "org": "NYC Public Schools Central Office",
-   "category": "Education",
-   "tier": 1,
-   "source": "links",
-   "title": "Operations Coordinator, Core Curriculum, OFDC - 27516",
-   "location": "",
-   "url": "https://nychb.teacherssupportnetwork.com/guest/ShowVacancyDetails.do?vacancyId=27516",
-   "first_seen": "2026-12-19",
-   "first_seen_at": "2026-12-19T01:21:34+00:00",
-   "salary_min": 82000.0,
-   "salary_max": 97203.0,
-   "salary_text": "sly. Fluency in Microsoft Office 365 applications. Salary : $82,000 - $97,203 (Internal candidate",
-   "years_required": 1,
-   "flags": [
-    "worksite not stated"
-   ],
-   "requirements_and_duties": "Vacancy Details Home | Customer Support Vacancy Details Applicants Please login using your personal email address Are you a recruiter or hiring manager? Please log in with your LAN ID (first part of your email before @schools.nyc.gov) Password: For Candidates Trouble logging in? For Hiring Managers & Recruiters Trouble logging in? Connect with Us Vacancy Details Position Type: Administrative and Central Office Office Title/Functional Title: Operations Coordinator, Core Curriculum, OFDC - 27516 Civil Service Title: Position Summary: The New York City Public School (NYCPS) system is the largest in the country, composed of approximately 800,000 students and 75,000+ teachers in nearly 1,600 schools. The Operations Coordinator assists the Senior Director with managing the operations of all departments overseen by the Executive Director, including Core Curriculum, Summer Rising, Service Center, and CI Publishing and will serve as a thought partner and provide critical operational support to the Senior Director, Director of Budget and Analytics, and other team members, as needed. The Operations Coordinator will coordinate logistics for various programs, including expenditure tracking for the Core Curriculum and Summer Rising programs, together serving nearly all K-12 in schools citywide. This position will ensure that all program operations, procurement, and logistics are delivered on time, within budget and with a high level of quality and service in addition to streamlining protocols and procedures across the various workstreams. Performs related work. Perform procurement steps including purchase order creation, increases, and certification. Qualification Requirements: Minimum A baccalaureate degree from an accredited college and two (2) years of experience in community work or community centered activities in an area related to the duties described above; or High school graduation or equivalent and six (6) years of experience in community work or community centered activities in an area related to the duties as described above; or Education and/or experience which is equivalent to “1” or “2” above. However, all candidates must have at least one (1) year of experience as described in “1” above. Preferred Experience in supporting cross functional initiatives in diverse organizational settings. Experience managing vendor relationships to implement high quality programs, products, or services. Familiarity with NYCPS resources and tools including FAMIS. Strong strategic thinking, problem solving and project management skills; strong detail orientation and organizational skills. Ability to balance the big picture with detailed steps to reach the end goal, and balance multiple projects simultaneously under tight deadlines. Ability to communicate effectively and confidently, both spoken and written to internal and external audiences. Excellent interpersonal skills and customer service orientation, including building and cultivating personal relationships and working effectively with diverse groups, including education and non-education personnel internal and external to the NYCPS. Ability to thrive in a team oriented, fast paced environment. Ability to work under pressure and meet frequent and changing deadlines. Ability to learn quickly and continuously. Fluency in Microsoft Office 365 applications. Salary : $82,000 - $97,203 (Internal candidates who are selected for this position and who currently hold comparable or less senior positions within …",
-   "description_chars": 8000
-  },
-  {
-   "id": "b345416705d0",
-   "org": "Duolingo",
-   "category": "Education",
-   "tier": 2,
-   "source": "greenhouse",
-   "title": "Senior AI Research Engineer, Chess",
-   "location": "New York, NY",
-   "url": "https://careers.duolingo.com/jobs/8992840002?gh_jid=8992840002",
-   "posted": "2026-12-18",
-   "first_seen": "2026-12-19",
-   "first_seen_at": "2026-12-19T01:21:34+00:00",
-   "department": "AI + Machine Learning Engineering",
-   "salary_min": 197200.0,
-   "salary_max": 266800.0,
-   "salary_text": "mation related to compensation for this role! Salary Range: $197,200 — $266,800 USD Benefits: Take",
-   "flags": [],
-   "requirements_and_duties": "Duolingo is known for making learning fun - and for a green owl with a mind of his own. About the role Chess has reached millions of daily active learners since its launch two years ago – and we're just getting started! Advanced degree in Computer Science, Engineering, or a related field with a focus on machine learning or artificial intelligence, or equivalent experience. The offered salary is dependent upon several factors, including work experience, skills, and internal peer comparisons. For this role, base salary is supplemented by equity compensation. Salary Range: $197,200 — $266,800 USD Benefits: Take a peek at how we care for our employees' holistic well-being with our benefits here .",
-   "description_chars": 4977
-  },
-  {
-   "id": "b12e7711ba8b",
-   "org": "NPR",
-   "category": "News and media",
-   "tier": 2,
-   "source": "greenhouse",
-   "title": "Senior Manager, Government Affairs and Policy",
-   "location": "Washington, District of Columbia, United States",
-   "url": "https://job-boards.greenhouse.io/nationalpublicradioinc/jobs/4732999005",
-   "posted": "2026-09-25",
-   "first_seen": "2026-12-19",
-   "first_seen_at": "2026-12-19T01:21:34+00:00",
-   "department": "Policy & Representation - NTLAFF",
-   "salary_min": 147000.0,
-   "salary_max": 165000.0,
-   "salary_text": "anticipated U.S.-based salary range for this opportunity is $147,000-$165,000, plus benefits. The",
-   "flags": [],
-   "requirements_and_duties": "OVERVIEW A thriving, mission-driven multimedia organization, NPR produces award-winning news, information, and music programming in partnership with hundreds of independent public radio stations across the nation. The NPR audience values information, creativity, curiosity, and social responsibility – and our employees do too. We are innovators and leaders in diverse fields, from journalism and digital media to IT and development. Every day, our employees and member stations touch the lives of millions worldwide. Across our organization, we’re building a workplace where collaboration is essenti Compensation Salary Range : The anticipated U.S.-based salary range for this opportunity is $147,000-$165,000, plus benefits. The displayed range reflects the minimum and maximum salaries NPR expects to offer new hires for the position across all US locations. Regular, full-time employees scheduled to work 30 hours or more per week are eligible to enroll in NPR’s benefits options. #LI-HYBRID The range displayed reflects the minimum and maximum salaries NPR expects to provide for new hires for the position across all US locations. NPR Pay Range $147,000 — $165,000 USD NPR is an Equal Opportunity Employer .",
-   "description_chars": 7382
-  },
-  {
-   "id": "c218856bf6ab",
-   "org": "NYS Transportation, Department of",
-   "category": "NYS Government",
-   "tier": 2,
-   "source": "statejobsny",
-   "title": "Transportation Analyst/Trainee 1/Trainee 2 (NY HELPS)",
-   "location": "Manhattan, NY",
-   "remote": true,
-   "url": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=231079",
-   "posted": "2026-12-18",
-   "first_seen": "2026-12-19",
-   "first_seen_at": "2026-12-19T01:21:34+00:00",
-   "department": "Transportation, Department of",
-   "salary_min": 56183.0,
-   "salary_max": 88970.0,
-   "salary_text": "Professional, Scientific, and Technical (PEF) Salary Range $56,183 - $88,970 Annually Employment",
-   "years_required": 4,
-   "post_until": "2027-01-04",
-   "flags": [],
-   "requirements_and_duties": "No Telecommuting allowed? Duties of a Transportation Analyst: 1. The qualifications are: Trainee Level 1: Four years of experience directly related to highways or transportation in either planning, engineering management, systems analysis or quantitative analysis of transportation or highway systems, and must have included direct responsibility for the preparation of written materials, such as narrative reports, letters of memoranda documenting the accomplishments, or supervision of such activity. Associate degree may substitute for two years of specialized experience; bachelor's degree may substitute for four years of specialized experience. Trainee Level 2: Five years of experience directly related to highways or transportation in either planning, engineering management, systems analysis or quantitative analysis of transportation or highway systems, and must have included direct responsibility for the preparation of written materials, such as narrative reports, letters of memoranda documenting the accomplishments, or supervision of such activity. Associate degree may substitute for two years of specialized experience; bachelor's degree may substitute for four years of specialized experience; master's degree may substitute for five years of specialized experience. Associate degree may substitute for two years of specialized experience; bachelor's degree may substitute for four years of specialized experience; master's degree may substitute five years of specialized experience; J.D. may substitute for six years of specialized experience. Additional Comments Additional Information Applicants must be currently authorized to work in the United States on a full-time basis. A list of companies that provide these services (fees must be paid to the company you choose) can be found at: http://www.cs.ny.gov/jobseeker/degrees.cfmt The salary range listed reflects the full range for this graded position. For new State employees appointed into graded positions, the annual salary is the hiring rate (beginning of the Salary Range) of the position. For more salary information, please visit https://oer.ny.gov/salary-schedules DOT is an equal opportunity employer. The Department will not sponsor a nonimmigrant for a temporary employment visa (H-1B or similar), OPT STEM, or for permanent residence.",
-   "description_chars": 8840
-  },
-  {
-   "id": "5802ae7097f4",
-   "org": "Pearson",
-   "category": "Education",
-   "tier": 2,
-   "source": "oracle",
-   "title": "Associate, Scoring Service - Art | Chemistry | Dance | Earth Science | Geometry | Home Economics | Music | Physical Education | Agriculture | Multiple Subject Social Science",
-   "location": "Sacramento, CA, United States",
-   "remote": true,
-   "url": "https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26829",
-   "posted": "2026-12-01",
-   "first_seen": "2026-12-19",
-   "first_seen_at": "2026-12-19T01:21:34+00:00",
-   "years_required": 3,
-   "flags": [
-    "pay not listed"
-   ],
-   "requirements_and_duties": "We are the world’s learning company with more than 24,000 employees operating in 70 countries. We combine world-class educational content and assessment, powered by services and technology, to enable more effective teaching and personalized learning at scale. We believe that wherever learning flourishes so do people. Evaluation Systems of Pearson offers dynamic teacher licensing and performance assessment solutions. Our custom teacher licensure testing programs are 100 percent aligned to state standards. We also provide a wide variety of teacher licensure testing services such as test developm Applicants should also… be a resident of California with eligibility to work in the United States.",
-   "description_chars": 4268
-  },
-  {
-   "id": "3812e677f04f",
-   "org": "Animal and Plant Health Inspection Service",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Supervisory Management Analyst",
-   "location": "Location Negotiable After Selection",
-   "url": "https://www.usajobs.gov:443/job/897265000",
-   "posted": "2026-12-18",
-   "first_seen": "2026-12-19",
-   "first_seen_at": "2026-12-19T01:21:34+00:00",
-   "employment_type": "",
-   "department": "Department of Agriculture",
-   "salary_min": 89508.0,
-   "salary_max": 145468.0,
-   "salary_text": "$89508–$145468 Per Year",
-   "years_required": 1,
-   "flags": [
-    "location outside NYC and DC with no remote statement found; check it"
-   ],
-   "requirements_and_duties": "This position serves as the Supervisory Management Analyst for Veterinary Services (VS), Field Operations (FiOps) within the Administrative Service Center (ASC). The incumbent is responsible for performing a wide variety of comprehensive management and program analyses by developing and coordinating information that serves as the basis for major decisions within the business unit. Work includes oversight of fleet, property, procurement, timekeeping, and travel programs. Qualifications: Applicants must meet all qualifications and eligibility requirements by the closing date of the announcement including time-in-grade restrictions, specialized experience and/or education, as defined below. FOR THE GS-12 LEVEL: Applicants must have one year of specialized experience (equivalent to the GS-11 level) that may have been obtained in the private or public (local, county, state, Federal) sectors which demonstrates: Experience managing administrative and operational programs to support organizational goals and mission requirements.",
-   "description_chars": 2867
-  },
-  {
-   "id": "51a1241434c2",
-   "org": "Centers for Medicare & Medicaid Services",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Provider Enrollment Site Visit Analyst",
-   "location": "Multiple Locations",
-   "url": "https://www.usajobs.gov:443/job/897294300",
-   "posted": "2026-12-18",
-   "first_seen": "2026-12-19",
-   "first_seen_at": "2026-12-19T01:21:34+00:00",
-   "employment_type": "",
-   "department": "Department of Health and Human Services",
-   "salary_min": 68819.0,
-   "salary_max": 114413.0,
-   "salary_text": "$68819–$114413 Per Year",
-   "years_required": 1,
-   "flags": [
-    "Master's named, but the posting also offers an experience route; check"
-   ],
-   "requirements_and_duties": "This position is located in the Department of Health & Human Services (HHS), Centers for Medicare & Medicaid Services (CMS), Center for Program Integrity (CPI), Provider Enrollment & Oversight Group (PEOG). As a Health Insurance Specialist, GS-0107-9/11, you will serve as the focal point for all Medicare provider and supplier enrollment compliance functions, including identifying and reporting provider enrollment related vulnerabilities that may indicate fraud, waste, or abuse. Qualifications: ALL QUALIFICATION REQUIREMENTS MUST BE MET BY THE CLOSING DATE OF THIS ANNOUNCEMENT. Your resume (lim In order to qualify for the GS-09, you must meet the following: You must demonstrate in your resume at least one year (52 weeks) of qualifying specialized experience equivalent to the GS-07 grade level in the Federal government, obtained in either the private or public sector, to include: 1. Therefore, only education in excess of 1 full year of graduate level education may be used to combine education and experience. In order to qualify for the GS-11, you must meet the following: You must demonstrate in your resume at least one year (52 weeks) of qualifying specialized experience equivalent to the GS-09 grade level in the Federal government, obtained in either the private or public sector, to include: 1.Evaluating or developing public service or healthcare policies; 2. Responding to basic written, telephonic, or electronic inquiries regarding public service or health care programs - OR - Substitution of Education for Experience: You may substitute education for specialized experience at the GS-11 level by possessing a Ph.D. or equivalent doctoral degree or 3 full years of progressively higher level graduate education leading to such a degree or equivalent doctoral degree or LL.M., if related to the position being filled. Therefore, only education in excess of a master's degree or its equivalent, or 2 full years of progressively higher-level graduate education leading to such a degree, may be used to combine education and experience.",
-   "description_chars": 4341
-  },
-  {
-   "id": "acff8d941e86",
-   "org": "Instructure",
-   "category": "Discovered",
-   "tier": 3,
-   "source": "edtech.com",
-   "title": "ELA Assessment Item Writer/Editor (CONTRACT)",
-   "location": "Remote",
-   "remote": true,
-   "url": "https://www.edtech.com/jobs/ela-assessment-item-writereditor-contract-57353",
-   "posted": "2026-12-19",
-   "first_seen": "2026-12-19",
-   "first_seen_at": "2026-12-19T01:21:34+00:00",
-   "employment_type": "CONTRACTOR",
-   "flags": [
-    "pay not listed"
-   ],
-   "requirements_and_duties": "At Instructure , we believe in the power of people to grow and succeed throughout their lives. Our goal is to amplify that power by creating intuitive products that simplify learning and personal development, facilitate meaningful relationships, and inspire people to go further in their education and careers. We do this by giving smart, creative, passionate people opportunities to create awesome. And that's where you come in: Role Overview Employment Type: Contract (Variable/Flexible Hours, Project-Based Compensation) Instructure's Assessment Content Team is seeking freelance Assessment Writer s and Editors to support the development of assessment products, including the Mastery View Predictive Assessments, Mastery View College Prep Assessments, and Mastery Item Banks.",
-   "description_chars": 2170
-  },
-  {
-   "id": "3614acb55a79",
-   "org": "Instructure",
-   "category": "Discovered",
-   "tier": 3,
-   "source": "edtech.com",
-   "title": "Social Studies Assessment Item Writer/Editor (CONTRACT)",
-   "location": "Remote",
-   "remote": true,
-   "url": "https://www.edtech.com/jobs/social-studies-assessment-item-writereditor-contract-74953",
-   "posted": "2026-12-19",
-   "first_seen": "2026-12-19",
-   "first_seen_at": "2026-12-19T01:21:34+00:00",
-   "employment_type": "CONTRACTOR",
-   "flags": [
-    "pay not listed"
-   ],
-   "requirements_and_duties": "At Instructure , we believe in the power of people to grow and succeed throughout their lives. Our goal is to amplify that power by creating intuitive products that simplify learning and personal development, facilitate meaningful relationships, and inspire people to go further in their education and careers. We do this by giving smart, creative, passionate people opportunities to create awesome. And that's where you come in: Role Overview Employment Type: Contract (Variable/Flexible Hours, Project-Based Compensation) Instructure's Assessment Content Team is seeking freelance Assessment Writer s and Editors to support the development of assessment products, including the Mastery View Predictive Assessments, Mastery View College Prep Assessments, and Mastery Item Banks.",
-   "description_chars": 2181
   }
  ],
  "teaching_leads": [],
  "dropped": [
-  {
-   "org": "NYC Public Schools Central Office",
-   "title": "ERAP Analyst, OSE - 26809",
-   "reason": "advanced degree required",
-   "detail": "PhD",
-   "url": "https://nychb.teacherssupportnetwork.com/guest/ShowVacancyDetails.do?vacancyId=26809"
-  },
-  {
-   "org": "CUNY",
-   "title": "Lecturer (Doctoral) in Data Analytics",
-   "reason": "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken",
-   "url": "https://cuny.jobs/F2490F9702524879A74A6E1E9C09559925"
-  },
   {
    "org": "CUNY Queensborough Community College",
    "title": "Career and Industry Partnerships Data Manager",
@@ -2438,10 +2215,11 @@
    "url": "https://www.edtech.com/jobs/instructional-designer-programmatic-ads-support-products-services-87030"
   },
   {
-   "org": "Architect of the Capitol",
-   "title": "Budget Analyst",
-   "reason": "finance or sales title",
-   "url": "https://www.usajobs.gov:443/job/897352800"
+   "org": "California State University - Long Beach",
+   "title": "Graduation Evaluator",
+   "reason": "pay below the $60K floor",
+   "detail": "tops out at $4,500",
+   "url": "https://www.edtech.com/jobs/graduation-evaluator-52220"
   },
   {
    "org": "Commander, Navy Installations Command",
@@ -2504,12 +2282,6 @@
    "url": "https://www.usajobs.gov:443/job/897413300"
   },
   {
-   "org": "Drug Enforcement Administration",
-   "title": "Program Analyst",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/897311200"
-  },
-  {
    "org": "Joint Activities",
    "title": "Management and Program Analyst",
    "reason": "policing, corrections, intelligence, or military employer or role",
@@ -2541,12 +2313,6 @@
    "url": "https://www.usajobs.gov:443/job/897346200"
   },
   {
-   "org": "Organization of the Joint Chiefs of Staff",
-   "title": "JOINT DOCTRINE ANALYST",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/897240600"
-  },
-  {
    "org": "Treasury, Financial Crimes Enforcement Network",
    "title": "International Financial Intelligence Analyst",
    "reason": "policing, corrections, intelligence, or military employer or role",
@@ -2558,6 +2324,12 @@
    "reason": "5+ years required",
    "detail": "5 years",
    "url": "https://www.edtech.com/jobs/professional-learning-instructional-designer-spanish-literacy-curriculum-contractor-position-38036"
+  },
+  {
+   "org": "CUNY",
+   "title": "Lecturer (Doctoral) in Data Analytics",
+   "reason": "in-person or hybrid worksite in the Bronx, Staten Island, Jersey City, or Hoboken",
+   "url": "https://cuny.jobs/F2490F9702524879A74A6E1E9C09559925"
   }
  ]
 }

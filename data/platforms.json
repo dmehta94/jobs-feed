@@ -51,6 +51,10 @@
     "platform": "lever",
     "token": "brilliant"
   },
+  "Brown University": {
+    "platform": "workday",
+    "token": "brown.wd5.myworkdayjobs.com|brown|staff-careers-brown"
+  },
   "CUNY (cuny.jobs)": {
     "platform": "cuny_rss",
     "token": "https://cuny.jobs/jobs/feed/rss/"
@@ -350,6 +354,10 @@
   "THE CITY": {
     "platform": "breezy",
     "token": "city-report-inc"
+  },
+  "TNTP": {
+    "platform": "workday",
+    "token": "tntp.wd5.myworkdayjobs.com|tntp|TNTP"
   },
   "Teaching Lab": {
     "platform": "greenhouse",
