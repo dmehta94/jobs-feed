@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-28T02:25:57+00:00",
- "screened_at": "2026-12-28T02:26:05+00:00",
- "window_start": "2026-12-21T02:26:05+00:00",
- "sources_ok": 108,
+ "generated_at": "2026-12-28T14:36:43+00:00",
+ "screened_at": "2026-12-28T14:36:49+00:00",
+ "window_start": "2026-12-21T14:36:49+00:00",
+ "sources_ok": 101,
  "sources_total": 187,
- "candidate_count": 85,
+ "candidate_count": 88,
  "teaching_lead_count": 0,
- "dropped_count": 43,
+ "dropped_count": 37,
  "dropped_by_reason": {
-  "policing, corrections, intelligence, or military employer or role": 18,
-  "5+ years required": 11,
+  "policing, corrections, intelligence, or military employer or role": 13,
+  "5+ years required": 10,
   "advanced degree required": 5,
   "finance or sales title": 4,
   "pay below the $60K floor": 2,
@@ -17,6 +17,98 @@
   "frontier AI or big-tech AI employer": 1
  },
  "candidates": [
+  {
+   "id": "37e73976d0ec",
+   "org": "Food and Drug Administration",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Public Health Analyst",
+   "location": "Silver Spring, Maryland",
+   "url": "https://www.usajobs.gov:443/job/897753000",
+   "posted": "2026-12-28",
+   "first_seen": "2026-12-28",
+   "first_seen_at": "2026-12-28T14:18:45+00:00",
+   "employment_type": "",
+   "department": "Department of Health and Human Services",
+   "salary_min": 63795.0,
+   "salary_max": 99404.0,
+   "salary_text": "$63795–$99404 Per Year",
+   "years_required": 1,
+   "flags": [
+    "DC area: check in-office days"
+   ],
+   "requirements_and_duties": "This position is located in the Food and Drug Administration (FDA), Center for Tobacco Products (CTP), Office of Science (OS), Immediate Office (IO). Duty Station and Telework Notice: This is not a fully remote position. The selectee must adhere to the FDA Telework Policy, which requires regular in-person reporting to a designated FDA facility as determined by agency policy. Qualifications: The position of Public Health Analyst falls under the 0685 occupational series. To qualify for this position at grade GS-11/12, you must meet https://help.usajobs.gov/faq/pay/time-in-grade requirements by 11:59 pm EST on 01/11/2027. Basic Education/Experience Requirements: GS-11: Major study -- public health or other field of study with course work directly related to the work of the position to be filled; OR Specialized experience is experience that equipped the applicant with the particular knowledge, skills, and abilities to perform successfully the duties of the position, and that is typically in or related to the work of the position to be filled. The specialized experience must demonstrate one year of full-time work experience , or the equivalent if part-time (for example, an employee working 20 hours per week for a 12-month period should be credited with 6 months of experience) experience may have been obtained in either the federal service or its equivalent with state or local government, the private sector, or nongovernmental organizations. Specialized experience is defined as at least one (1) year of specialized experience equivalent to the GS-09 grade level in Federal service, which includes: Applying knowledge of organizational, operational, and programmatic concepts and practices applied by public, private, or nonprofit agencies and organizations engaged in public health or other health-related activities. Knowledge of the methods, processes, and techniques used to develop and deliver public health or health-related programs in State and local settings. Knowledge of a specialized public health program. Knowledge of, and skill in, the application of administrative or analytical methods and techniques necessary for working within the framework of a public health or related organization and carrying out specific program functions. Skill in oral and written communications, gathering and conveying information, making oral presentations, and preparing reports, correspondence, and other written materials. Examples of qualifying specialized experience include providing advice and assistance to State and local governments, and to various public, nonprofit, and private agencies and organizations on matters relating to the improvement of their public health activities. GS-12: Experience that provided knowledge of organizational, operational, and programmatic concepts and practices applied by public, private, or nonprofit agencies and organizations engaged in public health or other health-related activities. Knowledge of the methods, processes, and techniques used to develop and deliver public health or health-related programs in State and local settings. Knowledge of a specialized public health program. Knowledge of, and skill in, the application of administrative or analytical methods and techniques necessary for working within the framework of a public health or related organization and carrying out specific program functions. Skill in oral and written communications, gathering and conveying information, making oral presentations, and preparing …",
+   "description_chars": 7971
+  },
+  {
+   "id": "03d7088b0a4f",
+   "org": "Internal Revenue Service",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Physical Security Specialist (Policy and Projects)",
+   "location": "Multiple Locations",
+   "url": "https://www.usajobs.gov:443/job/897937400",
+   "posted": "2026-12-28",
+   "first_seen": "2026-12-28",
+   "first_seen_at": "2026-12-28T14:18:45+00:00",
+   "employment_type": "Monday - Friday, Day Shift hours negotiable start time between 6:00am and end time by 6:00pm 40 hrs/week",
+   "department": "Department of the Treasury",
+   "salary_min": 106437.0,
+   "salary_max": 172980.0,
+   "salary_text": "$106437–$172980 Per Year",
+   "years_required": 1,
+   "flags": [],
+   "requirements_and_duties": "WHAT IS FACILITIES MANAGEMENT & SECURITY SERVICES? One year of experience refers to full-time work; part-timework is considered on a prorated basis. To ensure full credit for your work experience, please indicate dates of employment by month/day/year, and indicate number of hours worked per week, on your resume. You must meet the following requirements by the closing date of this announcement. SPECIALIZED EXPERIENCE GS-13: To be eligible for this position, you must have one (1) year of specialized experience at a level of difficulty and responsibility equivalent to the GS-12 grade level in the Federal service. Specialized experience for this position includes: Experience applying physical security regulations, policies, and standards to determine protective requirements for facilities or security program activities. Experience reviewing information on access controls, intrusion detection, video surveillance, protective lighting, or perimeter security to identify deficiencies and recommend changes to security controls. Experience planning and monitoring physical security projects, including tracking work assignments, implementation issues, and completion of project activities. Experience evaluating security findings or conflicting requirements and developing supporting recommendations to address identified risks or compliance issues. Experience preparing physical security reports, guidance, or recommendations explaining findings and proposing safeguards to organizational stakeholders AND You must also meet the following requirement(s): TIME AFTER COMPETITIVE APPOINTMENT (TACA): By the closing date (or if this is an open continuous announcement, by the cut-off date) specified in this job announcement, current civilian employees must have completed at least 90 days of federal civilian service since their latest non-temporary appointment from a competitive referral certificate, known as time after competitive appointment. One year (52 weeks) at the next lower grade level is required to meet the time-in-grade requirements for the grade you are applying for.",
+   "description_chars": 3138
+  },
+  {
+   "id": "e5108395cee6",
+   "org": "National Institute of Standards and Technology",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Applied Statistician, ZP-1529-IV/V",
+   "location": "Multiple Locations",
+   "url": "https://www.usajobs.gov:443/job/896499400",
+   "posted": "2026-12-28",
+   "first_seen": "2026-12-28",
+   "first_seen_at": "2026-12-28T14:18:45+00:00",
+   "employment_type": "",
+   "department": "Department of Commerce",
+   "salary_min": 121785.0,
+   "salary_max": 187093.0,
+   "salary_text": "$121785–$187093 Per Year",
+   "years_required": 1,
+   "flags": [],
+   "requirements_and_duties": "Join NIST as an Applied Statistician to integrate state-of-the-art statistical design and data science into the nation's measurement infrastructure. Collaborate within the Statistical Engineering Division, applying machine learning and advanced modeling to solve complex challenges in AI, semiconductors, materials research, and more. This notice is issued under direct-hire authority to recruit new talent to occupations for which NIST has a severe shortage of candidates. Qualifications: Basic Requirements: A. Degree: that included 24 semester hours of mathematics and statistics, of which at least 12 semester hours were in mathematics and 6 semester hours were in statistics. OR B. Combination of education and experience -- at least 24 semester hours of mathematics and statistics, including at least 12 hours in mathematics and 6 hours in statistics, as shown in A above, plus appropriate experience or additional education. For ZP-IV: In addition to the above basic requirements, applicants must have one year (52 weeks) of specialized experience equivalent to at least the GS-12 level (ZP-III at NIST). Specialized experience is defined as: Experience participating in collaborative physical science, demonstrated through a record of joint publications in peer-reviewed scientific and statistical literature. Experience explaining technical concepts or research findings to peers, stakeholders, or students through presentations, briefings, or instructional assistance. Experience in assisting with developing and publishing original algorithms and stand-alone statistical software tools (e.g., [R/Python/Stan]) that support research by the scientific community. For ZP-V: In addition to the above basic requirements, applicants must have one year (52 weeks) of specialized experience equivalent to at least the GS-14 level (ZP-IV at NIST). Specialized experience is defined as: Experience leading collaborative research in the physical sciences, demonstrated through a strong record of joint publications in peer-reviewed scientific and statistical literature that contribute to the field. Experience in the planning, proposal preparation, and technical management of complex projects, specifically focusing on the application of advanced statistical models to meet organizational goals. Experience providing technical leadership and guidance to researchers or team members, including collaborating on complex statistical, data science, or machine learning projects to advance organizational capabilities. Experience refers to paid and unpaid experience, including volunteer work done through National Service programs (e.g., Peace Corps, AmeriCorps) and other organizations (e.g., professional; philanthropic; religious; spiritual; community, student, social). Volunteer work helps build critical competencies, knowledge, and skills and can provide valuable training and experience that translates directly to paid employment. You will receive credit for all qualifying experience, including volunteer experience. The qualification requirements in this vacancy announcement are based on the U.S. Office of Personnel Management (OPM) Qualification Standards Handbook. If requesting reconsideration of your qualification determination, please refer to the following site: Applicant Reconsideration",
+   "description_chars": 3306
+  },
+  {
+   "id": "26d6268b296e",
+   "org": "Office of Management and Budget",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Statistician",
+   "location": "Washington, District of Columbia",
+   "url": "https://www.usajobs.gov:443/job/897693800",
+   "posted": "2026-12-28",
+   "first_seen": "2026-12-28",
+   "first_seen_at": "2026-12-28T14:18:45+00:00",
+   "employment_type": "",
+   "department": "Executive Office of the President",
+   "salary_min": 121785.0,
+   "salary_max": 197200.0,
+   "salary_text": "$121785–$197200 Per Year",
+   "years_required": 1,
+   "flags": [
+    "DC area: check in-office days"
+   ],
+   "requirements_and_duties": "This position is located in the Office of Management and Budget (OMB), Office of Information and Regulatory Affairs (OIRA), within the Statistical and Science Policy Branch. The incumbent will serve as a Statistician and Statistical Expert, with expertise in economic statistics, survey methods, complex quantitative analysis methods, artificial intelligence, or related fields. Qualifications: ALL QUALIFICATION REQUIREMENTS, INCLUDING EDUCATION, SPECIALIZED EXPERIENCE, CERTIFICATIONS, AND APPLICABLE ELIGIBILITY REQUIREMENTS, MUST BE MET BY THE CLOSING DATE OF THE ANNOUNCEMENT. MINIMUM QUALIFICATION REQUIREMENTS: Applicants must meet the applicable qualification requirements established by the Office of Personnel Management (OPM) for the occupational series and grade level of the position. To be considered qualified, applicants must demonstrate that they possess the required experience, education, or an appropriate combination of education and experience, as applicable to the position. TIME-IN-GRADE REQUIREMENTS (if Applicable): Applicants seeking consideration under applicable merit promotion procedures must meet any applicable time-in-grade or agency-established promotion requirements. When applicable, applicants must provide sufficient documentation to establish that they meet these requirements by the closing date of the announcement. SPECIALIZED EXPERIENCE: Applicants must possess at least one year of specialized experience at a level of difficulty and responsibility equivalent to the next lower grade or comparable pay band, unless otherwise specified by the applicable OPM qualification standard. Specialized experience is experience that has equipped the applicant with the knowledge, skills, and abilities necessary to successfully perform the duties of the position. Experience may have been gained in federal, state, local government, private-sector employment, or other qualifying work environments, as applicable to the position. BASIC REQUIREMENTS: To meet the Individual Occupational Requirements (IOR) for Statistician, 1530, applicants must meet all of the following basic requirements: In order to qualify for the Statistics Series, 1530 applicants must meet the basic requirements and the minimum qualification requirements. Degree: that included 15 semester hours in statistics (or in mathematics and statistics, provided at least 6 semester hours were in statistics), and 9 additional semester hours in one or more of the following: physical or biological sciences, medicine, education, or engineering; or in the social sciences including demography, history, economics, social welfare, geography, international relations, social or cultural anthropology, health sociology, political science, public administration, psychology, etc. Credit toward meeting statistical course requirements should be given for courses in which 50 percent of the course content appears to be statistical methods, e.g., courses that included studies in research methods in psychology or economics such as tests and measurements or business cycles, or courses in methods of processing mass statistical data such as tabulating methods or electronic data processing. -OR- B. Combination of education and experience: courses as shown in A above, plus appropriate experience or additional education. The experience should have included a full range of professional statistical work such as (a) sampling, (b) collecting, computing, and analyzing statistical data, and (c) applying …",
+   "description_chars": 5810
+  },
   {
    "id": "28e3cb2fbc6c",
    "org": "SHRM",
@@ -88,7 +180,7 @@
    "title": "Research Technician, Biobank and Pathology Core",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Technician--Biobank-and-Pathology-Core_105253",
-   "posted": "2026-12-25",
+   "posted": "2026-12-24",
    "first_seen": "2026-12-25",
    "first_seen_at": "2026-12-25T02:52:15+00:00",
    "flags": [
@@ -1431,7 +1523,7 @@
    "title": "Application Analyst I - Epic Ambulatory",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Application-Analyst-I---Epic-Ambulatory-_105250",
-   "posted": "2026-12-23",
+   "posted": "2026-12-22",
    "first_seen": "2026-12-23",
    "first_seen_at": "2026-12-23T02:26:38+00:00",
    "salary_min": 102800.0,
@@ -1450,7 +1542,7 @@
    "title": "Decision Support Analyst",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Decision-Support-Analyst_104254",
-   "posted": "2026-12-23",
+   "posted": "2026-12-22",
    "first_seen": "2026-12-23",
    "first_seen_at": "2026-12-23T02:26:38+00:00",
    "salary_min": 92700.0,
@@ -1469,7 +1561,7 @@
    "title": "Leader, Clinical Informatics Department of Data Science",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Leader--Clinical-Informatics-for-the-Department-of-Data-Science_105248",
-   "posted": "2026-12-23",
+   "posted": "2026-12-22",
    "first_seen": "2026-12-23",
    "first_seen_at": "2026-12-23T02:26:38+00:00",
    "salary_min": 10000000.0,
@@ -2016,30 +2108,6 @@
    "flags": [],
    "requirements_and_duties": "Are you a graduating student or a recent grad? Join our Pathways Recent Graduate Program! This one-year program offers professional and technical training, mentoring and developmental opportunities. Location of position: General Services Administration (GSA), Office of Human Resources Management (OHRM). Duty Locations: Washington, D.C., Atlanta, GA, Chicago, IL, Kansas City, MO, Raleigh, NC, New York, NY, Fort Worth, TX, and Tacoma, WA Qualifications: To evaluate your qualifications, your resume must clearly demonstrate how you meet the specialized experience described below. Your resume must not exceed two pages. To ensure your qualifications can be fully evaluated, we recommend including the following information: Name, address, telephone number, email address; Job Title (if Federal Service, provide series and grade; if not in GS plan, provide GS equivalent grade); Relevant work experience—should include employer name, job title, start and end dates (month/year), the number of hours worked per week and descriptions that explain how you meet the required qualifications in the job announcement. Education, certifications or licensures—If the job announcement requires any education, certifications or licensures, make sure to include the required information and any required documents like transcripts. Your resume should contain enough information to make a valid determination that you fully meet experience requirements for each grade level you are applying to. If you do not provide enough information for us to determine your qualifications, you may be rated ineligible If you have volunteered your service through a National Service program (e.g., Peace Corps, Americorps), we encourage you to apply and include this experience on your resume. The GS-9 salary range starts at $62,729 per year. If you are a new federal employee, your starting salary will likely be set at the Step 1 of the grade for which you are selected. Basic Requirements: Degree: Successful completion of a full 4-year course of study in an accredited college or university leading to a bachelor's or higher degree that included a major field of study in Psychology. In addition to the Basic Requirements listed above, you must have one year of specialized experience equivalent to the GS-07 in the Federal service. Specialized experience is experience that includes assisting with job and/or organizational analyses; supporting or assisting in developing assessment tools, tests, and/or interview questions; performing routine data collection and basic statistical evaluations using psychometric software. OR Education: Master's or equivalent graduate degree in a directly related field or 2 full years of progressively higher-level graduate education leading to such a degree in a directly related field. This position has a positive education requirement: Applicants must submit a copy of their college or university transcript(s) and certificates by the closing date of announcements to verify qualifications. If selected, an official transcript will be required prior to appointment.",
    "description_chars": 3207
-  },
-  {
-   "id": "1611e9697e22",
-   "org": "DHS Headquarters",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Management and Program Analyst",
-   "location": "Washington, District of Columbia",
-   "url": "https://www.usajobs.gov:443/job/897246100",
-   "posted": "2026-12-21",
-   "first_seen": "2026-12-21",
-   "first_seen_at": "2026-12-21T06:13:34+00:00",
-   "employment_type": "",
-   "department": "Department of Homeland Security",
-   "salary_min": 143913.0,
-   "salary_max": 187093.0,
-   "salary_text": "$143913–$187093 Per Year",
-   "years_required": 1,
-   "flags": [
-    "DC area: check in-office days"
-   ],
-   "requirements_and_duties": "This position is located in the Department of Homeland Security (DHS), Science and Technology Directorate. The primary purpose of this position is to serve as senior Management and Program Analyst responsible for providing expert analytical, evaluative, advisory, and liaison services for major directorate programs and initiatives. The incumbent coordinates cross-cutting Science and Technology program efforts, ensures efficient program oversight and governance. Qualifications: Specialized Experience: You qualify for the GS-14 grade level if you possess one (1) year of specialized experience, equivalent to the GS-13 grade level in the Federal government, performing duties such as: Demonstrating expert-level proficiency in conducting comprehensive program evaluations, studies, and qualitative/quantitative analyses to optimize federal management systems and customer service delivery. Directly monitoring and reviewing Federally Funded Research and Development Center (FFRDC) activities, operations, or associated contracts for performance and contribution to agency objectives. Analyzing federal legislation, executive orders, or audit findings, such as Government Accounting Office (GAO) or inspector general reviews, to develop long-range program projections and resource reallocations. Serving as a primary liaison to de-conflict complex business process or policy issues. Leading cross-functional project teams, establishing strategic collaborative partnerships with academic, private sector, or international organizations, and developing executive-level briefs, presentations, or speech inputs for senior leadership. All qualifications and eligibility requirements must be met by the closing date of the announcement. Note: Current or former Federal employees MUST submit a copy of their SF-50 Form which shows competitive service appointment (\"position occupied\" block 34 on the SF-50 should show a \"1\"), tenure group (block 24 should show a 1 or 2), grade, and salary. If you are applying for a higher grade, please provide the SF-50 Form which shows the length of time you have been in your current/highest grade (examples of appropriate SF-50s include promotions, With-in Grade/Range Increases, and SF-50s dated a year apart within the same grade/job). If you are currently, or have been within the last 5 years, a political Schedule A, Schedule C, Non-career SES or Presidential Appointee employee in the Executive Branch, you must disclose this information to the Human Resources Office.",
-   "description_chars": 4373
   }
  ],
  "teaching_leads": [],
@@ -2228,12 +2296,6 @@
    "url": "https://www.usajobs.gov:443/job/897800400"
   },
   {
-   "org": "Defense Logistics Agency",
-   "title": "Management and Program Analyst (Manpower)",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/897727800"
-  },
-  {
    "org": "Defense Security Cooperation Agency",
    "title": "PROGRAM ANALYST",
    "reason": "policing, corrections, intelligence, or military employer or role",
@@ -2288,37 +2350,6 @@
    "reason": "5+ years required",
    "detail": "5 years",
    "url": "https://www.edtech.com/jobs/professional-learning-instructional-designer-spanish-literacy-curriculum-contractor-position-38036"
-  },
-  {
-   "org": "CUNY Queensborough Community College",
-   "title": "Career and Industry Partnerships Data Manager",
-   "reason": "5+ years required",
-   "detail": "6 years",
-   "url": "https://cuny.jobs/2A0C57B2DB63452EAAE5A260FF7BCAC825"
-  },
-  {
-   "org": "Customs and Border Protection",
-   "title": "Management and Program Analyst (Workforce Management)",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/897329700"
-  },
-  {
-   "org": "Defense Threat Reduction Agency",
-   "title": "DATA SCIENTIST (ENTERPRISE DATA ARCHITECT)",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/897387100"
-  },
-  {
-   "org": "Joint Activities",
-   "title": "Management and Program Analyst",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/897257400"
-  },
-  {
-   "org": "Naval Systems Management Activity",
-   "title": "INTERDISCIPLINARY INDUSTRIAL ENGINEER/OPERATIONS RESEARCH ANALYST",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/897346200"
   }
  ]
 }
