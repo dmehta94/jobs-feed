@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-26T11:56:39+00:00",
- "screened_at": "2026-12-26T11:56:46+00:00",
- "window_start": "2026-12-19T11:56:46+00:00",
- "sources_ok": 109,
+ "generated_at": "2026-12-28T02:25:57+00:00",
+ "screened_at": "2026-12-28T02:26:05+00:00",
+ "window_start": "2026-12-21T02:26:05+00:00",
+ "sources_ok": 108,
  "sources_total": 187,
- "candidate_count": 84,
+ "candidate_count": 85,
  "teaching_lead_count": 0,
  "dropped_count": 43,
  "dropped_by_reason": {
@@ -17,6 +17,47 @@
   "frontier AI or big-tech AI employer": 1
  },
  "candidates": [
+  {
+   "id": "28e3cb2fbc6c",
+   "org": "SHRM",
+   "category": "Discovered",
+   "tier": 3,
+   "source": "edtech.com",
+   "title": "Instructional Designer",
+   "location": "Alexandria, VA",
+   "url": "https://www.edtech.com/jobs/instructional-designer-44091",
+   "posted": "2026-12-27",
+   "first_seen": "2026-12-28",
+   "first_seen_at": "2026-12-28T02:11:26+00:00",
+   "employment_type": "FULL_TIME",
+   "salary_min": 70000,
+   "salary_max": 85000,
+   "salary_text": "$70,000–$85,000",
+   "flags": [],
+   "requirements_and_duties": "Instructional Designer Req #1368 1800 Duke St, Alexandria, VA 22314, USA Job Description SHRM is a member-driven catalyst for creating better workplaces where people and businesses thrive together. As the trusted authority on all things work, SHRM is the foremost expert, researcher, advocate, and thought leader on issues and innovations impacting today’s evolving workplaces. With nearly 340,000 members in 180 countries, SHRM touches the lives of more than 362 million workers and their families globally. Summary The Instructional Designer supports the design, development, implementation and con Physical requirements may include: Prolonged periods of sitting at a desk and working on a computer. Frequent use of hands and fingers for typing, handling documents, and using office equipment. Occasional standing, walking, bending, and reaching. Ability to lift and carry up to 30 pounds as needed. Clear verbal and written communication skills for effective interaction with colleagues and stakeholders. Work Environment Hybrid Schedule (3 Days In-Office/2 Days Remote) This position follows a hybrid work schedule, with Tuesday through Thursday in office and Monday and Friday remote. Employees must be available during standard business hours, with core hours beginning between 8:00–9:00 a.m. and concluding between 5:00–6:00 p.m. local time. Travel: Occasional 0-10% #LI The hiring range for this position is $70,000 to $85,000 per year. This range is an estimate, and the actual salary may vary based on the candidate's experience, skills, and qualifications. Job Details Job Family Products, Programs, & Learning Job Function Product Development & Optimization Pay Type Salary",
+   "description_chars": 9441
+  },
+  {
+   "id": "e409b0658d02",
+   "org": "WesBanco",
+   "category": "Discovered",
+   "tier": 3,
+   "source": "edtech.com",
+   "title": "L&D Instructional Design Officer - Learning & Development",
+   "location": "Remote",
+   "remote": true,
+   "url": "https://www.edtech.com/jobs/ld-instructional-design-officer-learning-development-71632",
+   "posted": "2026-12-27",
+   "first_seen": "2026-12-28",
+   "first_seen_at": "2026-12-28T02:11:26+00:00",
+   "employment_type": "FULL_TIME",
+   "years_required": 2,
+   "flags": [
+    "pay not listed"
+   ],
+   "requirements_and_duties": "L&D Instructional Design Officer - Learning & Development Remote - Wheeling WV Remote - Akron OH Remote - Pittsburgh PA Remote - Bowie MD Remote - Fairmont WV Full time Work Hours per Week 37.5 Job Description SUMMARY: Designs, develops, delivers and evaluates high-quality, engaging learning solutions to enhance the knowledge and skills of our employees. Collaborates closely with subject matter experts, facilitators, Learning - Development Consultants, and other stakeholders to design, develop, and maintain training programs that align with WesBanco-s Mission, Vision and Pledge. ESSENTIAL DUTIES AND RESPONSIBILITIES: To perform this job successfully, an individual must be able to perform each essential duty satisfactorily. The requirements listed below are representative of the knowledge, skill, and/or ability required. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions. Uses the operating model and scope document to guide the design, development, implementation and evaluation of learning solutions, including (but not limited to) e-learning modules, instructor-led materials, videos, and job aids, ensuring content is engaging, accurate, and aligned with learning objectives. Apply instructional design methodologies (ADDIE, SAM) and adult learning theory to create engaging and measurable learning experiences. Uses performance objectives and data-driven insights to influence the best learning solution and inform the design and development of training programs. Develops comprehensive storyboards, scripts, training curricula and learning paths to support employee development and compliance with banking regulations. Designs and implements a variety of learning delivery methods, such as e-learning, instructor-led training (ILT), virtual instructor-led training (VILT), and blended learning solutions to accommodate diverse learning styles. Creates assessments and evaluation tools to measure the effectiveness of training programs and deliverables. Analyzes data to make continuous improvements to training content and delivery methods. Leverages learning management systems (LMS) and other technology tools to deliver, track, and manage training programs efficiently. Collaborates with subject matter experts, facilitators, and other internal stakeholders to gather input, review content, and ensure training materials meet the needs of the business line to ultimately best serve the learner. Stays current and proficient in new products and services introduced at the bank, and maintains the ability to convey these in a learnable format. Stays up-to-date with banking regulations and industry trends to ensure that training materials are in compliance and reflect industry best practices. Ensure learning content is inclusive, accessible and aligned with company branding and standards. Manage multiple projects, timelines, and stakeholders simultaneously, while also proactively escalating risks and blockers with leadership. OTHER REQUIREMENTS: Employee needs a willingness to work flexible hours. This position requires a professional image and a positive and enthusiastic attitude about the corporation and its training programs. Employee must be highly organized, a self-starter and self-motivated. Requires knowledge or ability to learn bank products and services. This position requires a high level of interpersonal skills to effectively work closely with supervisors and staff at all levels in banking …",
+   "description_chars": 4936
+  },
   {
    "id": "c9a280413600",
    "org": "Public Consulting Group",
@@ -47,7 +88,7 @@
    "title": "Research Technician, Biobank and Pathology Core",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Technician--Biobank-and-Pathology-Core_105253",
-   "posted": "2026-12-24",
+   "posted": "2026-12-25",
    "first_seen": "2026-12-25",
    "first_seen_at": "2026-12-25T02:52:15+00:00",
    "flags": [
@@ -1390,7 +1431,7 @@
    "title": "Application Analyst I - Epic Ambulatory",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Application-Analyst-I---Epic-Ambulatory-_105250",
-   "posted": "2026-12-22",
+   "posted": "2026-12-23",
    "first_seen": "2026-12-23",
    "first_seen_at": "2026-12-23T02:26:38+00:00",
    "salary_min": 102800.0,
@@ -1409,7 +1450,7 @@
    "title": "Decision Support Analyst",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Decision-Support-Analyst_104254",
-   "posted": "2026-12-22",
+   "posted": "2026-12-23",
    "first_seen": "2026-12-23",
    "first_seen_at": "2026-12-23T02:26:38+00:00",
    "salary_min": 92700.0,
@@ -1428,7 +1469,7 @@
    "title": "Leader, Clinical Informatics Department of Data Science",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Leader--Clinical-Informatics-for-the-Department-of-Data-Science_105248",
-   "posted": "2026-12-22",
+   "posted": "2026-12-23",
    "first_seen": "2026-12-23",
    "first_seen_at": "2026-12-23T02:26:38+00:00",
    "salary_min": 10000000.0,
@@ -1999,38 +2040,10 @@
    ],
    "requirements_and_duties": "This position is located in the Department of Homeland Security (DHS), Science and Technology Directorate. The primary purpose of this position is to serve as senior Management and Program Analyst responsible for providing expert analytical, evaluative, advisory, and liaison services for major directorate programs and initiatives. The incumbent coordinates cross-cutting Science and Technology program efforts, ensures efficient program oversight and governance. Qualifications: Specialized Experience: You qualify for the GS-14 grade level if you possess one (1) year of specialized experience, equivalent to the GS-13 grade level in the Federal government, performing duties such as: Demonstrating expert-level proficiency in conducting comprehensive program evaluations, studies, and qualitative/quantitative analyses to optimize federal management systems and customer service delivery. Directly monitoring and reviewing Federally Funded Research and Development Center (FFRDC) activities, operations, or associated contracts for performance and contribution to agency objectives. Analyzing federal legislation, executive orders, or audit findings, such as Government Accounting Office (GAO) or inspector general reviews, to develop long-range program projections and resource reallocations. Serving as a primary liaison to de-conflict complex business process or policy issues. Leading cross-functional project teams, establishing strategic collaborative partnerships with academic, private sector, or international organizations, and developing executive-level briefs, presentations, or speech inputs for senior leadership. All qualifications and eligibility requirements must be met by the closing date of the announcement. Note: Current or former Federal employees MUST submit a copy of their SF-50 Form which shows competitive service appointment (\"position occupied\" block 34 on the SF-50 should show a \"1\"), tenure group (block 24 should show a 1 or 2), grade, and salary. If you are applying for a higher grade, please provide the SF-50 Form which shows the length of time you have been in your current/highest grade (examples of appropriate SF-50s include promotions, With-in Grade/Range Increases, and SF-50s dated a year apart within the same grade/job). If you are currently, or have been within the last 5 years, a political Schedule A, Schedule C, Non-career SES or Presidential Appointee employee in the Executive Branch, you must disclose this information to the Human Resources Office.",
    "description_chars": 4373
-  },
-  {
-   "id": "ae42653d9613",
-   "org": "Livingston International",
-   "category": "Discovered",
-   "tier": 3,
-   "source": "edtech.com",
-   "title": "Instructional Designer",
-   "location": "Remote",
-   "remote": true,
-   "url": "https://www.edtech.com/jobs/instructional-designer-76742",
-   "posted": "2026-12-20",
-   "first_seen": "2026-12-21",
-   "first_seen_at": "2026-12-21T01:18:21+00:00",
-   "employment_type": "FULL_TIME",
-   "salary_min": 71875,
-   "salary_max": 111000,
-   "salary_text": "$71,875–$111,000",
-   "flags": [],
-   "requirements_and_duties": "Instructional Designer Join Livingston and grow your career in the constantly changing world of international trade. Livingston is a market leader offering customs brokerage, international trade consulting, compliance and freight forwarding services around the world. Livingston has over 3,000 employees at more than 90 key border crossings, sea ports, airports and other strategic locations in North America, Europe and Asia. Our fast-paced and collaborative environment offers you the opportunity to work with leaders in the industry, receive recognition for achievements and develop your expertise WORK EXPERIENCE – MINIMUM REQUIRED No experience required EDUCATION Required: Associates Degree or post-secondary education in Organization Development CERTIFICATIONS DESCRIPTION Previous experience in instructional design preferred. Base salary is one component of our total rewards package which also includes incentive opportunities, benefits, and professional development. Salary ranges are established by location and reflect relevant factors such as skills, experience, and market conditions. The good-faith salary range for this position is $71,875 - 111,000 USD. Job Type: Full Time Location: REMOTE USA",
-   "description_chars": 4955
   }
  ],
  "teaching_leads": [],
  "dropped": [
-  {
-   "org": "CUNY Queensborough Community College",
-   "title": "Career and Industry Partnerships Data Manager",
-   "reason": "5+ years required",
-   "detail": "6 years",
-   "url": "https://cuny.jobs/2A0C57B2DB63452EAAE5A260FF7BCAC825"
-  },
   {
    "org": "Curriculum Associates",
    "title": "Impact Specialist, Curriculum and Instruction - Georgia/North Carolina",
@@ -2204,12 +2217,6 @@
   },
   {
    "org": "Customs and Border Protection",
-   "title": "Management and Program Analyst (Workforce Management)",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/897329700"
-  },
-  {
-   "org": "Customs and Border Protection",
    "title": "Operations Research Analyst",
    "reason": "policing, corrections, intelligence, or military employer or role",
    "url": "https://www.usajobs.gov:443/job/897040100"
@@ -2239,12 +2246,6 @@
    "url": "https://www.usajobs.gov:443/job/897731000"
   },
   {
-   "org": "Defense Threat Reduction Agency",
-   "title": "DATA SCIENTIST (ENTERPRISE DATA ARCHITECT)",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/897387100"
-  },
-  {
    "org": "Department of the Air Force Headquarters",
    "title": "INTERDISC-Computer Engineer/Electronics Engineer/Operations Research Analyst/Computer Scientist",
    "reason": "policing, corrections, intelligence, or military employer or role",
@@ -2255,12 +2256,6 @@
    "title": "Physical Scientist",
    "reason": "policing, corrections, intelligence, or military employer or role",
    "url": "https://www.usajobs.gov:443/job/897413300"
-  },
-  {
-   "org": "Joint Activities",
-   "title": "Management and Program Analyst",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/897257400"
   },
   {
    "org": "Military Treatment Facilities under DHA",
@@ -2282,12 +2277,6 @@
    "url": "https://www.usajobs.gov:443/job/897151100"
   },
   {
-   "org": "Naval Systems Management Activity",
-   "title": "INTERDISCIPLINARY INDUSTRIAL ENGINEER/OPERATIONS RESEARCH ANALYST",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/897346200"
-  },
-  {
    "org": "Treasury, Financial Crimes Enforcement Network",
    "title": "International Financial Intelligence Analyst",
    "reason": "policing, corrections, intelligence, or military employer or role",
@@ -2299,6 +2288,37 @@
    "reason": "5+ years required",
    "detail": "5 years",
    "url": "https://www.edtech.com/jobs/professional-learning-instructional-designer-spanish-literacy-curriculum-contractor-position-38036"
+  },
+  {
+   "org": "CUNY Queensborough Community College",
+   "title": "Career and Industry Partnerships Data Manager",
+   "reason": "5+ years required",
+   "detail": "6 years",
+   "url": "https://cuny.jobs/2A0C57B2DB63452EAAE5A260FF7BCAC825"
+  },
+  {
+   "org": "Customs and Border Protection",
+   "title": "Management and Program Analyst (Workforce Management)",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/897329700"
+  },
+  {
+   "org": "Defense Threat Reduction Agency",
+   "title": "DATA SCIENTIST (ENTERPRISE DATA ARCHITECT)",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/897387100"
+  },
+  {
+   "org": "Joint Activities",
+   "title": "Management and Program Analyst",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/897257400"
+  },
+  {
+   "org": "Naval Systems Management Activity",
+   "title": "INTERDISCIPLINARY INDUSTRIAL ENGINEER/OPERATIONS RESEARCH ANALYST",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/897346200"
   }
  ]
 }
