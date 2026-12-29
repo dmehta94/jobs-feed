@@ -155,10 +155,6 @@
     "platform": "greenhouse",
     "token": "figma"
   },
-  "Gates Foundation": {
-    "platform": "workday",
-    "token": "gatesfoundation.wd1.myworkdayjobs.com|gatesfoundation|Gates"
-  },
   "Great Minds": {
     "platform": "greenhouse",
     "token": "greatminds"
@@ -258,6 +254,10 @@
   "New York Public Radio (WNYC, Gothamist)": {
     "platform": "jobvite",
     "token": "newyork-public-radio"
+  },
+  "NewYork-Presbyterian": {
+    "platform": "workday",
+    "token": "nyp.wd1.myworkdayjobs.com|nyp|nypcareers"
   },
   "Newsela": {
     "platform": "greenhouse",

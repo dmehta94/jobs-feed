@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T02:57:14+00:00",
+  "generated_at": "2026-12-29T13:47:20+00:00",
   "sources": [
     {
       "org": "Zearn",
@@ -161,7 +161,7 @@
       "tier": 2,
       "platform": "workable",
       "token": "panorama-education",
-      "found_by": "matched by name",
+      "found_by": "cached",
       "status": "ok",
       "total": 9,
       "relevant": 0
@@ -216,7 +216,7 @@
       "tier": 2,
       "platform": "workday",
       "token": "tntp.wd5.myworkdayjobs.com|tntp|TNTP",
-      "found_by": "careers page",
+      "found_by": "cached",
       "status": "ok",
       "total": 2,
       "relevant": 0
@@ -227,7 +227,7 @@
       "tier": 2,
       "platform": "workable",
       "token": "stronger-consulting",
-      "found_by": "careers page",
+      "found_by": "cached",
       "status": "ok",
       "total": 5,
       "relevant": 0
@@ -371,7 +371,7 @@
       "platform": "jibe",
       "token": "https://careers.mheducation.com",
       "found_by": "orgs.csv",
-      "status": "fetch failed: ConnectTimeout: HTTPSConnectionPool(host='careers.mheducation.com', port=443): Max retries exceeded with url: /api/jobs?page=1&limit=100&sortBy=posted_date&descending=true (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.mheducation.com', port=443) at 0x7f69768d7500>, 'Connection to careers.mheducation.com timed out. (connect timeout=25)'))",
+      "status": "fetch failed: ConnectTimeout: HTTPSConnectionPool(host='careers.mheducation.com', port=443): Max retries exceeded with url: /api/jobs?page=1&limit=100&sortBy=posted_date&descending=true (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.mheducation.com', port=443) at 0x7f9419f0c380>, 'Connection to careers.mheducation.com timed out. (connect timeout=25)'))",
       "total": 0,
       "relevant": 0
     },
@@ -383,7 +383,7 @@
       "token": "hccz.fa.em3.oraclecloud.com|CX_2",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 189,
+      "total": 190,
       "relevant": 6
     },
     {
@@ -526,7 +526,7 @@
       "tier": 2,
       "platform": "links",
       "token": "https://www.edanalytics.org/careers",
-      "found_by": "posting links on https://www.edanalytics.org/careers",
+      "found_by": "cached",
       "status": "ok",
       "total": 2,
       "relevant": 0
@@ -790,9 +790,9 @@
       "tier": 2,
       "platform": "workday",
       "token": "gatesfoundation.wd1.myworkdayjobs.com|gatesfoundation|Gates",
-      "found_by": "careers page",
-      "status": "ok",
-      "total": 24,
+      "found_by": "cached",
+      "status": "fetch failed: HTTP 429",
+      "total": 0,
       "relevant": 0
     },
     {
@@ -1067,8 +1067,8 @@
       "token": "https://nychb.teacherssupportnetwork.com/guest/ShowVacancies.do?externalOnly=yes",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 96,
-      "relevant": 11
+      "total": 91,
+      "relevant": 9
     },
     {
       "org": "Harvard University",
@@ -1078,7 +1078,7 @@
       "token": "HarvardUniversity",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 372,
+      "total": 375,
       "relevant": 2
     },
     {
@@ -1122,7 +1122,7 @@
       "token": "wd1.myworkdaysite.com|upenn|careers-at-penn",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 307,
+      "total": 306,
       "relevant": 2
     },
     {
@@ -1241,7 +1241,7 @@
       "tier": 2,
       "platform": "workable",
       "token": "open-up-resources",
-      "found_by": "careers page",
+      "found_by": "cached",
       "status": "ok",
       "total": 1,
       "relevant": 0
@@ -1309,8 +1309,8 @@
       "token": "eppr.fa.us2.oraclecloud.com|CX_2",
       "found_by": "cached",
       "status": "ok",
-      "total": 325,
-      "relevant": 10
+      "total": 324,
+      "relevant": 9
     },
     {
       "org": "NewYork-Presbyterian",
@@ -1319,8 +1319,8 @@
       "platform": "workday",
       "token": "nyp.wd1.myworkdayjobs.com|nyp|nypcareers",
       "found_by": "linked page https://careers.nyp.org/us/en/search-results",
-      "status": "fetch failed: HTTP 429",
-      "total": 0,
+      "status": "ok",
+      "total": 106,
       "relevant": 0
     },
     {
@@ -1331,7 +1331,7 @@
       "token": "msk.wd108.myworkdayjobs.com|msk|MSKCC_Careers_Primary",
       "found_by": "cached",
       "status": "ok",
-      "total": 115,
+      "total": 113,
       "relevant": 10
     },
     {
@@ -1364,7 +1364,7 @@
       "token": "all",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 1758,
+      "total": 1730,
       "relevant": 21
     },
     {
@@ -1375,7 +1375,7 @@
       "token": "https://cuny.jobs/jobs/feed/rss/",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 360,
+      "total": 362,
       "relevant": 27
     },
     {
@@ -1649,7 +1649,7 @@
       "tier": 2,
       "platform": null,
       "token": null,
-      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x7f69763c5550>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
+      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x7f94199f80b0>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
       "status": "no supported platform found",
       "total": 0,
       "relevant": 0
@@ -1996,8 +1996,8 @@
     {
       "org": "USAJOBS",
       "status": "ok",
-      "total": 530,
-      "relevant": 119
+      "total": 515,
+      "relevant": 111
     },
     {
       "org": "The Muse",
@@ -2021,7 +2021,7 @@
       "category": "Discovered",
       "status": "ok",
       "total": 120,
-      "relevant": 33
+      "relevant": 32
     },
     {
       "org": "HigherEdJobs",
