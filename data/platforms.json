@@ -255,10 +255,6 @@
     "platform": "jobvite",
     "token": "newyork-public-radio"
   },
-  "NewYork-Presbyterian": {
-    "platform": "workday",
-    "token": "nyp.wd1.myworkdayjobs.com|nyp|nypcareers"
-  },
   "Newsela": {
     "platform": "greenhouse",
     "token": "newsela"
@@ -350,10 +346,6 @@
   "StateJobsNY": {
     "platform": "statejobsny",
     "token": "all"
-  },
-  "TNTP": {
-    "platform": "workday",
-    "token": "tntp.wd5.myworkdayjobs.com|tntp|TNTP"
   },
   "Teaching Lab": {
     "platform": "greenhouse",
