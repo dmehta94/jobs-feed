@@ -1,21 +1,69 @@
 {
- "generated_at": "2026-12-30T03:12:28+00:00",
- "screened_at": "2026-12-30T03:12:37+00:00",
- "window_start": "2026-12-23T03:12:37+00:00",
+ "generated_at": "2026-12-30T13:05:32+00:00",
+ "screened_at": "2026-12-30T13:05:39+00:00",
+ "window_start": "2026-12-23T13:05:39+00:00",
  "sources_ok": 109,
  "sources_total": 187,
- "candidate_count": 54,
+ "candidate_count": 53,
  "teaching_lead_count": 0,
- "dropped_count": 32,
+ "dropped_count": 29,
  "dropped_by_reason": {
-  "policing, corrections, intelligence, or military employer or role": 12,
-  "5+ years required": 8,
+  "policing, corrections, intelligence, or military employer or role": 11,
   "advanced degree required": 7,
+  "5+ years required": 6,
   "finance or sales title": 2,
   "Thomson Reuters role outside Reuters News": 2,
   "pay below the $60K floor": 1
  },
  "candidates": [
+  {
+   "id": "3cc460374dfc",
+   "org": "Smithsonian Institution ",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Program Analyst",
+   "location": "District of Columbia, District of Columbia",
+   "url": "https://www.usajobs.gov:443/job/898194500",
+   "posted": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "first_seen_at": "2026-12-30T12:51:23+00:00",
+   "employment_type": "Full-Time, Permanent",
+   "department": "Other Agencies and Independent Organizations",
+   "salary_min": 102415.0,
+   "salary_max": 133142.0,
+   "salary_text": "$102415–$133142 Per Year",
+   "years_required": 1,
+   "flags": [
+    "DC area: check in-office days"
+   ],
+   "requirements_and_duties": "The Smithsonian Institution is the world's largest museum, education, and research complex, with 21 museums and the National Zoo. This position is located in the Executive Planning Office, Office of the Director, National Museum of the American Indian (NMAI), The NMAI is committed to advancing knowledge and understanding of the historical and contemporary culture and cultural achievements of the Natives of the Western Hemisphere, past, present and future. Qualifications: Experience: You qualify for this position if you have one year of specialized experience equivalent to at least the GS-11 level in the Federal Service. For this position, specialized experience is defined as experience performing research, designing and conducting studies to assess audience feedback and development; preparing analysis and reports to senior staff related to the administration and management of museum programming. Your resume must be no more than two (2) pages and should clearly demonstrate how your experience aligns with the responsibilities and specialized experience required for this position. Do not copy language directly from the vacancy announcement, as you will be deemed ineligible for consideration. Instead, provide detailed, descriptive information about your actual experience. Experience refers to paid and unpaid experience, including volunteer work done through National Service programs (e.g., Peace Corps, AmeriCorps) and other organizations (e.g., professional; philanthropic; religious; spiritual; community, student, social). Volunteer work helps build critical competencies, knowledge, and skills and can provide valuable training and experience that translates directly to paid employment. You will receive credit for all qualifying experience, including volunteer experience. Part-time and/or unpaid experience related to this position will be considered to determine the total number of years and months of experience. Be sure to note the number of paid or unpaid hours worked each week. Time-in-Grade Requirements: Under competitive merit promotion procedures, any individual who is currently holding, or who has held within the previous 52 weeks, a General Schedule position under a non-temporary appointment in the competitive or excepted service, must meet \"time-in-grade\" requirements (have served 52 weeks at the next lower grade of the grade for which you are applying).",
+   "description_chars": 2400
+  },
+  {
+   "id": "c05468b68ac2",
+   "org": "Smithsonian Institution ",
+   "category": "Federal Government",
+   "tier": 3,
+   "source": "usajobs",
+   "title": "Program Analyst",
+   "location": "Washington, District of Columbia",
+   "url": "https://www.usajobs.gov:443/job/898194700",
+   "posted": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "first_seen_at": "2026-12-30T12:51:23+00:00",
+   "employment_type": "Full-Time, Permanent",
+   "department": "Other Agencies and Independent Organizations",
+   "salary_min": 102415.0,
+   "salary_max": 133142.0,
+   "salary_text": "$102415–$133142 Per Year",
+   "years_required": 1,
+   "flags": [
+    "DC area: check in-office days"
+   ],
+   "requirements_and_duties": "The Smithsonian Institution is the world's largest museum, education, and research complex, with 21 museums and the National Zoo. This position is located in the Executive Planning Office, Office of the Director, National Museum of the American Indian (NMAI), The NMAI is committed to advancing knowledge and understanding of the historical and contemporary culture and cultural achievements of the Natives of the Western Hemisphere, past, present and future. Qualifications: Experience: You qualify for this position if you have one year of specialized experience equivalent to at least the GS-11 level in the Federal Service. For this position, specialized experience is defined as experience performing research, designing and conducting studies to assess audience feedback and development; preparing analysis and reports to senior staff related to the administration and management of museum programming.. Your resume must be no more than two (2) pages and should clearly demonstrate how your experience aligns with the responsibilities and specialized experience required for this position. Do not copy language directly from the vacancy announcement, as you will be deemed ineligible for consideration. Instead, provide detailed, descriptive information about your actual experience. Experience refers to paid and unpaid experience, including volunteer work done through National Service programs (e.g., Peace Corps, AmeriCorps) and other organizations (e.g., professional; philanthropic; religious; spiritual; community, student, social). Volunteer work helps build critical competencies, knowledge, and skills and can provide valuable training and experience that translates directly to paid employment. You will receive credit for all qualifying experience, including volunteer experience. Part-time and/or unpaid experience related to this position will be considered to determine the total number of years and months of experience. Be sure to note the number of paid or unpaid hours worked each week. Special Instructions for Foreign Education: If you are qualifying by education and/or you have education completed in a foreign college/university described above, it is your responsibility to provide transcripts and proof of U.S. accreditation for foreign study. For instructions on where to fax these documents, see the \"Required Documents\" section of this announcement.",
+   "description_chars": 2555
+  },
   {
    "id": "791fb051b9ce",
    "org": "Borough President-Brooklyn",
@@ -741,7 +789,7 @@
    "title": "Research Technician, Biobank and Pathology Core",
    "location": "New York, NY",
    "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Technician--Biobank-and-Pathology-Core_105253",
-   "posted": "2026-12-25",
+   "posted": "2026-12-24",
    "first_seen": "2026-12-25",
    "first_seen_at": "2026-12-25T02:52:15+00:00",
    "flags": [
@@ -1184,77 +1232,6 @@
    ],
    "requirements_and_duties": "The incumbent is a qualified and experienced clinical laboratory scientist (CLS) who functions as a team lead of a section or multiple sections of the laboratory. The incumbent has full nonsupervisory responsibility for managing various test systems' technical and administrative requirements at the Pathology and Laboratory Medicine Service (P&LMS). Qualifications: Applicants pending the completion of educational or certification/licensure requirements may be referred and tentatively selected but may not be hired until all requirements are met. Basic Requirements: United States Citizenship: Be a citizen of the United States (U.S.). Non-citizens may be appointed when it is not possible to recruit qualified citizens in accordance with 38 U.S.C. § 7407(a). Education. A bachelor's degree or higher from an accredited college or university. Please reference the education requirements located in that assignment below Certification. Candidates must meet one of the certification options below. Generalist certification as an MLS given by ASCP BOC or AMT. Generalist certification as an MT given by ASCP BOR or AMT. Categorical certification or Specialist certification by ASCP or AMT. Applicant must have one full year credible experience equivalent to the next lower grade level required for all GS-12 assignments. Demonstrated Knowledge, Skills, and Abilities (KSAs): In addition to the experience above, the candidate must demonstrate all the following KSAs: Knowledge of medical technology applicable to a wide range of duties to solve complex problems involving diverse aspects of clinical laboratory practice. Skill to maintain, troubleshoot, and repair laboratory instrumentation. Ability to develop procedures for new tests, and modify existing procedures and methods to resolve problems relative to complex and difficult situations. Ability to manage and coordinate daily work activities and assignments in a section. Ability to provide or coordinate staff development and training. Ability to provide guidance and technical direction to a wide variety of individuals including physicians, nurses, and other clinical staff regarding technical aspects of testing, specimen requirements and results. Physical Requirements: See VA Directive and Handbook 5019, Employee Occupational Health Service for requirements.",
    "description_chars": 4906
-  },
-  {
-   "id": "996d0a0c743b",
-   "org": "Centers for Medicare & Medicaid Services",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Social Science Research Analyst",
-   "location": "Multiple Locations",
-   "url": "https://www.usajobs.gov:443/job/897776000",
-   "posted": "2026-12-23",
-   "first_seen": "2026-12-23",
-   "first_seen_at": "2026-12-23T12:19:54+00:00",
-   "employment_type": "",
-   "department": "Department of Health and Human Services",
-   "salary_min": 51283.0,
-   "salary_max": 100315.0,
-   "salary_text": "$51283–$100315 Per Year",
-   "years_required": 1,
-   "flags": [],
-   "requirements_and_duties": "We are looking to fill Social Science Research Analyst, GS-0101-7/9, positions in the Department of Health & Human Services (HHS), Centers for Medicare & Medicaid Services (CMS). Click on \"Learn more about this agency\" for more details! What is an SSRA? Social Science Research Analysts (SSRAs) perform qualitative and quantitative analysis in social science areas. At CMS, SSRA's focus on human and health research. Qualifications: PROGRAM REQUIREMENTS: You must be ELIGIBLE and QUALIFIED in order to be referred to Hiring Managers. ELIGIBILITY REQUIREMENTS: Am I considered a Recent Graduate? GPA Requirement: You must possess a cumulative GPA of 3.0 on the unweighted 4.0 scale upon completion of your academic degree or certificate program. (GPA 2.95 is rounded to 3.0 and 2.94 is rounded to 2.9.) To be eligible as a Recent Graduate: Individuals who, within the previous 2 years, completed a qualifying associate's, bachelor's, master's, professional, doctorate, vocational, or technical degree or certificate from a qualifying educational institution. Therefore, you must have completed your educational program no earlier than January 4, 2025. Veterans who were precluded from applying due to their military service obligation begin their 2-year eligibility period upon release or discharge from active duty. Veterans' eligibility cannot exceed 6 years from the date they completed their degrees (or certification). Therefore, veterans must have completed their educational program no earlier than January 4, 2021. To verify your eligibility as a Recent Graduate, you must submit the following at the time of application: A copy of your unofficial transcripts from the educational institution you attended attesting to your possession of the required education. Your unofficial transcripts must reflect: (1) your name; (2) overall grade point average (GPA); and (3) Degree Type (e.g., Bachelor's, Master's, etc.) and Degree Major; AND (4) the date your Degree was conferred. Failure to submit proof of degree/certificate completion at the time of application will result in the withdrawal of your application from consideration for this position. To be eligible as a Degree Candidate for Fall 2026: Individuals who are degree candidates for this current semester/term, i.e., Fall 2026, scheduled to complete a qualifying Associate's, Bachelor's, Master's, Doctorate, professional, vocational, or technical degree or certificate program, AND the degree/certificate has not been conferred at the time of application. To verify your eligibility as a Degree Candidate for Fall 2026, you must submit the following at the time of application: A copy of your unofficial transcripts from the educational institution you attended attesting to your education completed to date. Your unofficial transcripts must reflect: (1) your name; (2) overall grade point average (GPA); (3) current enrollment; AND (4) Degree Type (e.g., Bachelor's, Master's, etc.) and Degree Major. If referred and selected, you must submit an additional unofficial transcript that confirms the date your degree was conferred before an Official Offer can be made. Degree must be conferred by January 31, 2027. Failure to submit proof of degree/certificate completion will result in the withdrawal of your application from consideration for this position. Note: For those applying as Degree Candidates for Fall 2026, you will be required to submit an additional transcript that confirms the above major or course requirements and …",
-   "description_chars": 7741
-  },
-  {
-   "id": "363c271adc57",
-   "org": "Federal Aviation Administration",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Supervisory Operations Research Analyst",
-   "location": "Washington, District of Columbia",
-   "url": "https://www.usajobs.gov:443/job/897727100",
-   "posted": "2026-12-23",
-   "first_seen": "2026-12-23",
-   "first_seen_at": "2026-12-23T12:19:54+00:00",
-   "employment_type": "",
-   "department": "Department of Transportation",
-   "salary_min": 150392.0,
-   "salary_max": 228000.0,
-   "salary_text": "$150392–$228000 Per Year",
-   "years_required": 1,
-   "flags": [
-    "DC area: check in-office days"
-   ],
-   "requirements_and_duties": "The incumbent will function as a Supervisory Operations Research Analyst within the Financial Services, Investment Planning and Analysis Division (IP&A), Life Cycle Cost Estimating Division (AFI-200). AFI-200 is responsible for the development and evaluation of life cycle cost estimates that support the business case and develops and evaluates life cycle cost estimates that support business cases. Qualifications: Basic Requirements: Degree: in operations research; or at least 24 semester hours in a combination of operations research, mathematics, probability, statistics, mathematical logic, science, or subject-matter courses requiring substantial competence in college-level mathematics or statistics. At least 3 of the 24 semester hours must have been in calculus. In addition to the above basic requirements, you must demonstrate in your application that you possess at least one year of specialized experience equivalent to FV-J (FG/GS-14) level. Specialized experience is experience that has equipped you with the particular knowledge, skills, and abilities to perform successfully the duties of the position. Specialized Experience includes: experience leading multi-disciplinary analysis teams supporting technical systems, including exposure to cost and benefits analysis across the system lifecycle. Applicants should include examples of Specialized Experience in their work history. Qualifications must be met by the closing date of this vacancy announcement.",
-   "description_chars": 1476
-  },
-  {
-   "id": "66211e4efc1e",
-   "org": "Office of the Secretary of the Interior",
-   "category": "Federal Government",
-   "tier": 3,
-   "source": "usajobs",
-   "title": "Wildland Firefighter (Fire Operations Analyst)",
-   "location": "Location Negotiable After Selection",
-   "url": "https://www.usajobs.gov:443/job/897774700",
-   "posted": "2026-12-23",
-   "first_seen": "2026-12-23",
-   "first_seen_at": "2026-12-23T12:19:54+00:00",
-   "employment_type": "",
-   "department": "Department of the Interior",
-   "salary_min": 83639.0,
-   "salary_max": 126835.0,
-   "salary_text": "$83639–$126835 Per Year",
-   "years_required": 1,
-   "flags": [
-    "data-handling bridge trial",
-    "location outside NYC and DC with no remote statement found; check it"
-   ],
-   "requirements_and_duties": "Incumbent improves wildland fire management operations and program effectiveness by independently analyzing fire incident and program data, synthesizing complex information from operational reviews and field inputs, and producing actionable findings and recommendations that enhance fireline safety, decision-making, and organizational performance. For questions, please contact Travis Touchette at travis.touchette@fire.doi.gov. Please ensure you read the announcement in full prior to applying. Qualifications: All qualifications must be met by the closing date of this announcement - 01/06/2027-unless otherwise stated in this vacancy announcement. Competitive candidates must also meet Time-in-Grade requirements as defined in 5 CFR 300, Subpart F. Credit will be given for all appropriate qualifying experience. For current Federal employees, if hours worked per week are not included on your resume, you must submit a non-award SF-50 for each federal position listed as part of your application to be used to validate your work schedule and determine the amount of qualifying experience that you will be granted. An award SF-50 will not be acceptable documentation for which to consider your amount of qualifying experience. For all other applicants who are not current federal employees, your resume must reflect total number of hours worked (i.e.: work 40+ hours a week, rather than indicating full-time or part-time, hours must be included). If part-time, the hours must be annotated to be able to pro-rate the amount of qualified specialized experience. Failure to adequately provide information needed to determine number of hours worked in each position may result in that time not being credited when evaluating qualifying experience. For periods of time that reflect military service, the DD-214 or Statement of Service is sufficient to meet the full and/or part-time hours requirement as the service dates will be reflected. Examples of specialized experience include: Collecting and analyzing information from wildland fire operations, incident reviews, after action reviews, training evaluations, and program assessments to identify trends, issues, risks, and effective practices. Developing reports, summaries, lessons learned products, and recommendations supporting fire management operations, training, and decision-making. Collaborating with incident personnel, subject matter experts, and program staff to gather information, validate findings, and support operational evaluations. Identifying opportunities to improve training, procedures, and program implementation based on operational data and lessons learned. Supporting the maintenance of data, information, and knowledge management systems used to share and apply lessons learned across fire management programs. If you have never been or are NOT a current federal employee who served in a competitive or excepted appointment, your resume must show that you have at least one year of specialized experience equivalent to the GS/GW-10 level, or higher in the Federal service, or equivalent. Examples of specialized experience include: Collecting, analyzing, and synthesizing information from wildland fire operations, incident reviews, after action reviews, training evaluations, and program assessments to identify trends, operational issues, risks, and effective practices. Developing analytical reports, briefings, lessons learned products, and recommendations supporting fire management operations, training, policy, …",
-   "description_chars": 7460
   }
  ],
  "teaching_leads": [],
@@ -1412,9 +1389,21 @@
   },
   {
    "org": "Military Treatment Facilities under DHA",
+   "title": "Budget Analyst",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/897953700"
+  },
+  {
+   "org": "Military Treatment Facilities under DHA",
    "title": "Supply Systems Analyst",
    "reason": "policing, corrections, intelligence, or military employer or role",
    "url": "https://www.usajobs.gov:443/job/897516300"
+  },
+  {
+   "org": "Non-DOD And Other Support",
+   "title": "OPERATIONS RESEARCH ANALYST",
+   "reason": "policing, corrections, intelligence, or military employer or role",
+   "url": "https://www.usajobs.gov:443/job/898142100"
   },
   {
    "org": "Office of the Director of National Intelligence",
@@ -1434,38 +1423,6 @@
    "reason": "5+ years required",
    "detail": "5 years",
    "url": "https://www.edtech.com/jobs/1099-subject-matter-experts-bachelor-of-science-data-analytics-and-applied-ai-11485"
-  },
-  {
-   "org": "Curriculum Associates",
-   "title": "Impact Specialist, Curriculum and Instruction - Georgia/North Carolina",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://www.edtech.com/jobs/impact-specialist-curriculum-and-instruction-georgianorth-carolina-43563"
-  },
-  {
-   "org": "Curriculum Associates",
-   "title": "Impact Specialist, Curriculum and Instruction - New York/Pennsylvania/Maryland",
-   "reason": "5+ years required",
-   "detail": "5 years",
-   "url": "https://www.edtech.com/jobs/impact-specialist-curriculum-and-instruction-new-yorkpennsylvaniamaryland-45311"
-  },
-  {
-   "org": "Customs and Border Protection",
-   "title": "Operations Research Analyst",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/897040100"
-  },
-  {
-   "org": "Department of the Air Force Headquarters",
-   "title": "INTERDISC-Computer Engineer/Electronics Engineer/Operations Research Analyst/Computer Scientist",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/897779400"
-  },
-  {
-   "org": "Treasury, Financial Crimes Enforcement Network",
-   "title": "International Financial Intelligence Analyst",
-   "reason": "policing, corrections, intelligence, or military employer or role",
-   "url": "https://www.usajobs.gov:443/job/897732100"
   }
  ]
 }
