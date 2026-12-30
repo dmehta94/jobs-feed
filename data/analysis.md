@@ -1,6 +1,6 @@
 # What the collected postings ask for
 
-Based on 784 postings with descriptions (collection run 2026-12-30T02:58:58+00:00).
+Based on 784 postings with descriptions (collection run 2026-12-30T03:12:28+00:00).
 
 ## All postings (784 postings)
 median experience asked: 2.0 yrs (64% ask 2 or fewer; 560 state a number); median top of pay range: $115,000 (665 list pay); master's or PhD required: 14% (PhD: 8%)
@@ -141,8 +141,8 @@ median experience asked: 1.0 yrs (77% ask 2 or fewer; 26 state a number); median
 | AI / LLM tools | 31% |
 | Qualitative methods | 22% |
 | Python | 17% |
-| Data visualization / dashboards | 17% |
 | Excel | 17% |
+| Data visualization / dashboards | 17% |
 | Survey methods | 11% |
 | Causal inference / quasi-experimental | 11% |
 | Regression | 11% |
@@ -150,8 +150,8 @@ median experience asked: 1.0 yrs (77% ask 2 or fewer; 26 state a number); median
 | Master's preferred or required | 11% |
 | Psychometrics (IRT, validity, reliability) | 11% |
 | K-12 or school experience | 8% |
-| R | 8% |
 | SAS | 8% |
+| R | 8% |
 
 Most postings from: U.S. Coast Guard (8), Anthropic (5), Dept Of Health/Mental Hygiene (4), Reuters (3), American Institutes for Research (2), Curriculum Associates (2), Vanderbilt University (2), NYS Mental Health, Office of (1)
 
@@ -171,8 +171,8 @@ median experience asked: 3.0 yrs (43% ask 2 or fewer; 14 state a number); median
 | dbt | 17% |
 | Tableau | 17% |
 | R | 13% |
-| Causal inference / quasi-experimental | 9% |
 | Machine learning | 9% |
+| Causal inference / quasi-experimental | 9% |
 | Survey methods | 4% |
 | Snowflake | 4% |
 
@@ -215,8 +215,8 @@ median experience asked: 4.0 yrs (10% ask 2 or fewer; 10 state a number); median
 | R | 27% |
 | K-12 or school experience | 27% |
 | Survey methods | 20% |
-| Python | 20% |
 | SAS | 20% |
+| Python | 20% |
 | Master's preferred or required | 20% |
 | Power BI | 13% |
 | Administrative data | 7% |
@@ -235,8 +235,8 @@ median experience asked: 4 yrs (0% ask 2 or fewer; 3 state a number); median top
 | Writing / reports | 60% |
 | Psychometrics (IRT, validity, reliability) | 40% |
 | Qualitative methods | 40% |
-| SQL | 20% |
 | Survey methods | 20% |
+| SQL | 20% |
 | Explaining to non-technical audiences | 20% |
 | AWS | 20% |
 
@@ -252,8 +252,8 @@ median experience asked: 4 yrs (33% ask 2 or fewer; 3 state a number); median to
 | Master's preferred or required | 67% |
 | Tableau | 33% |
 | SQL | 33% |
-| Data visualization / dashboards | 33% |
 | Qualitative methods | 33% |
+| Data visualization / dashboards | 33% |
 
 Most postings from: CUNY (2), Centers for Medicare & Medicaid Services (1)
 

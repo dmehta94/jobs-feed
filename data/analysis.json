@@ -190,9 +190,9 @@
         "Power BI": 0,
         "SPSS": 0,
         "Snowflake": 0,
+        "Stata": 0,
         "Causal inference / quasi-experimental": 0,
-        "Administrative data": 0,
-        "Stata": 0
+        "Administrative data": 0
       },
       "years_required": {
         "postings_stating": 161,
@@ -341,8 +341,9 @@
         "Master's preferred or required": 13,
         "dbt": 11,
         "Git/GitHub": 8,
-        "Power BI": 8,
         "Tableau": 8,
+        "Power BI": 8,
+        "BigQuery / GCP": 5,
         "Administrative data": 5,
         "BigQuery / GCP": 5,
         "Excel": 5,
@@ -403,8 +404,8 @@
         "AI / LLM tools": 31,
         "Qualitative methods": 22,
         "Python": 17,
-        "Data visualization / dashboards": 17,
         "Excel": 17,
+        "Data visualization / dashboards": 17,
         "Survey methods": 11,
         "Causal inference / quasi-experimental": 11,
         "Regression": 11,
@@ -412,8 +413,8 @@
         "Master's preferred or required": 11,
         "Psychometrics (IRT, validity, reliability)": 11,
         "K-12 or school experience": 8,
-        "R": 8,
         "SAS": 8,
+        "R": 8,
         "Administrative data": 6,
         "Explaining to non-technical audiences": 6,
         "Experiments / RCTs": 6,
@@ -421,6 +422,7 @@
         "Tableau": 6,
         "Machine learning": 6,
         "SPSS": 3,
+        "Looker": 3,
         "BigQuery / GCP": 3,
         "Git/GitHub": 3,
         "Looker": 3,
@@ -487,8 +489,8 @@
         "dbt": 17,
         "Tableau": 17,
         "R": 13,
-        "Causal inference / quasi-experimental": 9,
         "Machine learning": 9,
+        "Causal inference / quasi-experimental": 9,
         "Survey methods": 4,
         "Snowflake": 4,
         "Git/GitHub": 4,
@@ -626,14 +628,14 @@
         "R": 27,
         "K-12 or school experience": 27,
         "Survey methods": 20,
-        "Python": 20,
         "SAS": 20,
+        "Python": 20,
         "Master's preferred or required": 20,
         "Power BI": 13,
         "Administrative data": 7,
         "Tableau": 7,
-        "SQL": 7,
-        "Snowflake": 7
+        "Snowflake": 7,
+        "SQL": 7
       },
       "years_required": {
         "postings_stating": 10,
@@ -690,8 +692,8 @@
         "Writing / reports": 60,
         "Psychometrics (IRT, validity, reliability)": 40,
         "Qualitative methods": 40,
-        "SQL": 20,
         "Survey methods": 20,
+        "SQL": 20,
         "Explaining to non-technical audiences": 20,
         "AWS": 20
       },
@@ -729,8 +731,8 @@
         "Master's preferred or required": 67,
         "Tableau": 33,
         "SQL": 33,
-        "Data visualization / dashboards": 33,
-        "Qualitative methods": 33
+        "Qualitative methods": 33,
+        "Data visualization / dashboards": 33
       },
       "years_required": {
         "postings_stating": 3,
@@ -755,5 +757,5 @@
       ]
     }
   },
-  "generated_at": "2026-12-30T02:58:58+00:00"
+  "generated_at": "2026-12-30T03:12:28+00:00"
 }
