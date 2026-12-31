@@ -347,10 +347,6 @@
     "platform": "statejobsny",
     "token": "all"
   },
-  "TNTP": {
-    "platform": "workday",
-    "token": "tntp.wd5.myworkdayjobs.com|tntp|TNTP"
-  },
   "Teaching Lab": {
     "platform": "greenhouse",
     "token": "teachinglab"

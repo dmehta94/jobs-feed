@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:05:32+00:00",
+  "generated_at": "2026-12-31T02:58:18+00:00",
   "sources": [
     {
       "org": "Zearn",
@@ -216,9 +216,9 @@
       "tier": 2,
       "platform": "workday",
       "token": "tntp.wd5.myworkdayjobs.com|tntp|TNTP",
-      "found_by": "careers page",
-      "status": "ok",
-      "total": 2,
+      "found_by": "cached",
+      "status": "fetch failed: HTTP 429",
+      "total": 0,
       "relevant": 0
     },
     {
@@ -350,7 +350,7 @@
       "token": "renaissancelearning-nam",
       "found_by": "cached",
       "status": "ok",
-      "total": 3,
+      "total": 4,
       "relevant": 0
     },
     {
@@ -371,7 +371,7 @@
       "platform": "jibe",
       "token": "https://careers.mheducation.com",
       "found_by": "orgs.csv",
-      "status": "fetch failed: ConnectTimeout: HTTPSConnectionPool(host='careers.mheducation.com', port=443): Max retries exceeded with url: /api/jobs?page=1&limit=100&sortBy=posted_date&descending=true (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.mheducation.com', port=443) at 0x7f1413dc3140>, 'Connection to careers.mheducation.com timed out. (connect timeout=25)'))",
+      "status": "fetch failed: ConnectTimeout: HTTPSConnectionPool(host='careers.mheducation.com', port=443): Max retries exceeded with url: /api/jobs?page=1&limit=100&sortBy=posted_date&descending=true (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.mheducation.com', port=443) at 0x7fbbff492750>, 'Connection to careers.mheducation.com timed out. (connect timeout=25)'))",
       "total": 0,
       "relevant": 0
     },
@@ -383,8 +383,8 @@
       "token": "hccz.fa.em3.oraclecloud.com|CX_2",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 189,
-      "relevant": 5
+      "total": 187,
+      "relevant": 6
     },
     {
       "org": "College Board",
@@ -448,7 +448,7 @@
       "tier": 2,
       "platform": "workday",
       "token": "urban.wd115.myworkdayjobs.com|urban|Urban-Careers",
-      "found_by": "cached",
+      "found_by": "careers page",
       "status": "fetch failed: HTTP 429",
       "total": 0,
       "relevant": 0
@@ -472,7 +472,7 @@
       "token": "recruiting2.ultipro.com|WES1032WSTE|e5cebb97-720c-4bb5-8a63-deffd14ff13a",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 8,
+      "total": 9,
       "relevant": 0
     },
     {
@@ -648,7 +648,7 @@
       "token": "innovatingjustice",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 60,
+      "total": 59,
       "relevant": 1
     },
     {
@@ -1066,8 +1066,8 @@
       "token": "https://nychb.teacherssupportnetwork.com/guest/ShowVacancies.do?externalOnly=yes",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 84,
-      "relevant": 7
+      "total": 88,
+      "relevant": 9
     },
     {
       "org": "Harvard University",
@@ -1154,7 +1154,7 @@
       "token": "ecsr.fa.us2.oraclecloud.com|CX_1",
       "found_by": "cached",
       "status": "ok",
-      "total": 130,
+      "total": 129,
       "relevant": 4
     },
     {
@@ -1308,8 +1308,8 @@
       "token": "eppr.fa.us2.oraclecloud.com|CX_2",
       "found_by": "cached",
       "status": "ok",
-      "total": 327,
-      "relevant": 8
+      "total": 322,
+      "relevant": 10
     },
     {
       "org": "NewYork-Presbyterian",
@@ -1331,7 +1331,7 @@
       "found_by": "cached",
       "status": "ok",
       "total": 111,
-      "relevant": 10
+      "relevant": 9
     },
     {
       "org": "Hartford HealthCare",
@@ -1363,7 +1363,7 @@
       "token": "all",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 1764,
+      "total": 1823,
       "relevant": 22
     },
     {
@@ -1374,8 +1374,8 @@
       "token": "https://cuny.jobs/jobs/feed/rss/",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 361,
-      "relevant": 27
+      "total": 297,
+      "relevant": 24
     },
     {
       "org": "NYN Jobs",
@@ -1407,7 +1407,7 @@
       "token": "all",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 8,
+      "total": 5,
       "relevant": 3
     },
     {
@@ -1648,7 +1648,7 @@
       "tier": 2,
       "platform": null,
       "token": null,
-      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x7f14138a3bc0>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
+      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x7fbbff101ee0>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
       "status": "no supported platform found",
       "total": 0,
       "relevant": 0
@@ -1882,7 +1882,7 @@
       "token": "nationalpublicradioinc",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 17,
+      "total": 16,
       "relevant": 4
     },
     {
@@ -1995,8 +1995,8 @@
     {
       "org": "USAJOBS",
       "status": "ok",
-      "total": 510,
-      "relevant": 110
+      "total": 508,
+      "relevant": 112
     },
     {
       "org": "The Muse",
@@ -2020,7 +2020,7 @@
       "category": "Discovered",
       "status": "ok",
       "total": 120,
-      "relevant": 33
+      "relevant": 35
     },
     {
       "org": "HigherEdJobs",
