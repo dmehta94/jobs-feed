@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T02:58:18+00:00",
+  "generated_at": "2026-12-31T03:12:24+00:00",
   "sources": [
     {
       "org": "Zearn",
@@ -371,7 +371,7 @@
       "platform": "jibe",
       "token": "https://careers.mheducation.com",
       "found_by": "orgs.csv",
-      "status": "fetch failed: ConnectTimeout: HTTPSConnectionPool(host='careers.mheducation.com', port=443): Max retries exceeded with url: /api/jobs?page=1&limit=100&sortBy=posted_date&descending=true (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.mheducation.com', port=443) at 0x7fbbff492750>, 'Connection to careers.mheducation.com timed out. (connect timeout=25)'))",
+      "status": "fetch failed: ConnectTimeout: HTTPSConnectionPool(host='careers.mheducation.com', port=443): Max retries exceeded with url: /api/jobs?page=1&limit=100&sortBy=posted_date&descending=true (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.mheducation.com', port=443) at 0x7fb9dc596720>, 'Connection to careers.mheducation.com timed out. (connect timeout=25)'))",
       "total": 0,
       "relevant": 0
     },
@@ -1648,7 +1648,7 @@
       "tier": 2,
       "platform": null,
       "token": null,
-      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x7fbbff101ee0>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
+      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x7fb9dc22e330>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
       "status": "no supported platform found",
       "total": 0,
       "relevant": 0

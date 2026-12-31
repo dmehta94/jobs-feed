@@ -1,6 +1,6 @@
 # What the collected postings ask for
 
-Based on 780 postings with descriptions (collection run 2026-12-31T02:58:18+00:00).
+Based on 780 postings with descriptions (collection run 2026-12-31T03:12:24+00:00).
 
 ## All postings (780 postings)
 median experience asked: 2 yrs (64% ask 2 or fewer; 557 state a number); median top of pay range: $114,849 (663 list pay); master's or PhD required: 14% (PhD: 8%)
@@ -171,8 +171,8 @@ median experience asked: 3.0 yrs (43% ask 2 or fewer; 14 state a number); median
 | dbt | 17% |
 | Tableau | 17% |
 | R | 13% |
-| Causal inference / quasi-experimental | 9% |
 | Machine learning | 9% |
+| Causal inference / quasi-experimental | 9% |
 | Survey methods | 4% |
 | Snowflake | 4% |
 
@@ -217,6 +217,7 @@ median experience asked: 5 yrs (0% ask 2 or fewer; 9 state a number); median top
 | Survey methods | 21% |
 | Python | 21% |
 | SAS | 21% |
+| Master's preferred or required | 14% |
 | Power BI | 14% |
 | Master's preferred or required | 14% |
 | Administrative data | 7% |
@@ -236,9 +237,8 @@ median experience asked: 4 yrs (0% ask 2 or fewer; 3 state a number); median top
 | Psychometrics (IRT, validity, reliability) | 40% |
 | Qualitative methods | 40% |
 | Survey methods | 20% |
-| SQL | 20% |
-| Explaining to non-technical audiences | 20% |
 | AWS | 20% |
+| Explaining to non-technical audiences | 20% |
 
 Most postings from: Reuters (2), Schrödinger (2), Blue Rose Research (1)
 
@@ -250,10 +250,10 @@ median experience asked: 4 yrs (33% ask 2 or fewer; 3 state a number); median to
 | Writing / reports | 100% |
 | Survey methods | 67% |
 | Master's preferred or required | 67% |
-| Qualitative methods | 33% |
-| Data visualization / dashboards | 33% |
 | SQL | 33% |
+| Data visualization / dashboards | 33% |
 | Tableau | 33% |
+| Qualitative methods | 33% |
 
 Most postings from: CUNY (2), Centers for Medicare & Medicaid Services (1)
 
