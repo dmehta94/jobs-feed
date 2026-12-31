@@ -3356,7 +3356,7 @@
   "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Director--Optimization-Analyst_REQ002950": {
     "first_seen": "2026-12-02",
     "first_seen_at": "2026-12-02T06:13:23+00:00",
-    "last_seen": "2026-12-22"
+    "last_seen": "2026-12-31"
   },
   "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Lead-Data-Platform-Engineer_REQ002884": {
     "first_seen": "2026-10-21",
@@ -6076,6 +6076,11 @@
   "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Assistant_104423": {
     "first_seen": "2026-12-05",
     "first_seen_at": "2026-12-05T14:23:16+00:00",
+    "last_seen": "2026-12-31"
+  },
+  "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Biostatistician--Immigrant-Health-and-Cancer-Disparities_103815": {
+    "first_seen": "2026-12-31",
+    "first_seen_at": "2026-12-31T13:07:36+00:00",
     "last_seen": "2026-12-31"
   },
   "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Research-Finance-Manager_104571": {
@@ -11185,6 +11190,21 @@
   "https://www.usajobs.gov:443/job/898260200": {
     "first_seen": "2026-12-31",
     "first_seen_at": "2026-12-31T02:58:54+00:00",
+    "last_seen": "2026-12-31"
+  },
+  "https://www.usajobs.gov:443/job/898287600": {
+    "first_seen": "2026-12-31",
+    "first_seen_at": "2026-12-31T13:07:36+00:00",
+    "last_seen": "2026-12-31"
+  },
+  "https://www.usajobs.gov:443/job/898291500": {
+    "first_seen": "2026-12-31",
+    "first_seen_at": "2026-12-31T13:07:36+00:00",
+    "last_seen": "2026-12-31"
+  },
+  "https://www.usajobs.gov:443/job/898298200": {
+    "first_seen": "2026-12-31",
+    "first_seen_at": "2026-12-31T13:07:36+00:00",
     "last_seen": "2026-12-31"
   }
 }

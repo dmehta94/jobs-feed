@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T03:12:24+00:00",
+  "generated_at": "2026-12-31T13:20:57+00:00",
   "sources": [
     {
       "org": "Zearn",
@@ -216,7 +216,7 @@
       "tier": 2,
       "platform": "workday",
       "token": "tntp.wd5.myworkdayjobs.com|tntp|TNTP",
-      "found_by": "cached",
+      "found_by": "careers page",
       "status": "fetch failed: HTTP 429",
       "total": 0,
       "relevant": 0
@@ -371,7 +371,7 @@
       "platform": "jibe",
       "token": "https://careers.mheducation.com",
       "found_by": "orgs.csv",
-      "status": "fetch failed: ConnectTimeout: HTTPSConnectionPool(host='careers.mheducation.com', port=443): Max retries exceeded with url: /api/jobs?page=1&limit=100&sortBy=posted_date&descending=true (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.mheducation.com', port=443) at 0x7fb9dc596720>, 'Connection to careers.mheducation.com timed out. (connect timeout=25)'))",
+      "status": "fetch failed: ConnectTimeout: HTTPSConnectionPool(host='careers.mheducation.com', port=443): Max retries exceeded with url: /api/jobs?page=1&limit=100&sortBy=posted_date&descending=true (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.mheducation.com', port=443) at 0x7f1bb6584650>, 'Connection to careers.mheducation.com timed out. (connect timeout=25)'))",
       "total": 0,
       "relevant": 0
     },
@@ -383,7 +383,7 @@
       "token": "hccz.fa.em3.oraclecloud.com|CX_2",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 187,
+      "total": 185,
       "relevant": 6
     },
     {
@@ -393,9 +393,9 @@
       "platform": "workday",
       "token": "collegeboard.wd1.myworkdayjobs.com|collegeboard|Careers",
       "found_by": "careers page",
-      "status": "fetch failed: HTTP 429",
-      "total": 0,
-      "relevant": 0
+      "status": "ok",
+      "total": 27,
+      "relevant": 1
     },
     {
       "org": "ETS",
@@ -505,7 +505,7 @@
       "token": "egpy.fa.us2.oraclecloud.com|JoinAbt",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 21,
+      "total": 20,
       "relevant": 3
     },
     {
@@ -1066,7 +1066,7 @@
       "token": "https://nychb.teacherssupportnetwork.com/guest/ShowVacancies.do?externalOnly=yes",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 88,
+      "total": 87,
       "relevant": 9
     },
     {
@@ -1088,7 +1088,7 @@
       "token": "careersearch.stanford.edu|stanford",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 244,
+      "total": 243,
       "relevant": 3
     },
     {
@@ -1308,7 +1308,7 @@
       "token": "eppr.fa.us2.oraclecloud.com|CX_2",
       "found_by": "cached",
       "status": "ok",
-      "total": 322,
+      "total": 320,
       "relevant": 10
     },
     {
@@ -1330,8 +1330,8 @@
       "token": "msk.wd108.myworkdayjobs.com|msk|MSKCC_Careers_Primary",
       "found_by": "cached",
       "status": "ok",
-      "total": 111,
-      "relevant": 9
+      "total": 112,
+      "relevant": 10
     },
     {
       "org": "Hartford HealthCare",
@@ -1363,8 +1363,8 @@
       "token": "all",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 1823,
-      "relevant": 22
+      "total": 1752,
+      "relevant": 21
     },
     {
       "org": "CUNY (cuny.jobs)",
@@ -1374,7 +1374,7 @@
       "token": "https://cuny.jobs/jobs/feed/rss/",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 297,
+      "total": 294,
       "relevant": 24
     },
     {
@@ -1648,7 +1648,7 @@
       "tier": 2,
       "platform": null,
       "token": null,
-      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x7fb9dc22e330>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
+      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x7f1bb6055a60>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
       "status": "no supported platform found",
       "total": 0,
       "relevant": 0
@@ -1995,8 +1995,8 @@
     {
       "org": "USAJOBS",
       "status": "ok",
-      "total": 508,
-      "relevant": 112
+      "total": 497,
+      "relevant": 103
     },
     {
       "org": "The Muse",
@@ -2007,7 +2007,7 @@
       "org": "Remotive",
       "category": "Discovered",
       "status": "ok",
-      "total": 20,
+      "total": 18,
       "relevant": 0
     },
     {
