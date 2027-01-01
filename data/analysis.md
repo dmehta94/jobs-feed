@@ -1,6 +1,6 @@
 # What the collected postings ask for
 
-Based on 725 postings with descriptions (collection run 2027-01-01T02:57:30+00:00).
+Based on 725 postings with descriptions (collection run 2027-01-01T03:11:50+00:00).
 
 ## All postings (725 postings)
 median experience asked: 2.0 yrs (66% ask 2 or fewer; 522 state a number); median top of pay range: $115,000 (623 list pay); master's or PhD required: 14% (PhD: 8%)
@@ -94,6 +94,7 @@ median experience asked: 2.0 yrs (51% ask 2 or fewer; 76 state a number); median
 | Writing / reports | 87% |
 | Qualitative methods | 45% |
 | AI / LLM tools | 32% |
+| Python | 20% |
 | Data visualization / dashboards | 20% |
 | Python | 20% |
 | R | 19% |
@@ -102,6 +103,7 @@ median experience asked: 2.0 yrs (51% ask 2 or fewer; 76 state a number); median
 | Survey methods | 16% |
 | Stata | 12% |
 | Explaining to non-technical audiences | 10% |
+| Machine learning | 10% |
 | SQL | 10% |
 | Machine learning | 10% |
 | Causal inference / quasi-experimental | 9% |
@@ -174,7 +176,7 @@ median experience asked: 3.0 yrs (43% ask 2 or fewer; 14 state a number); median
 | Machine learning | 9% |
 | Causal inference / quasi-experimental | 9% |
 | Survey methods | 5% |
-| Git/GitHub | 5% |
+| Snowflake | 5% |
 
 Most postings from: Public Consulting Group (5), Figma (3), Anthropic (2), NPR (2), Department Of Correction (1), Duolingo (1), Headway (1), Housing Preservation & Dvlpmnt (1)
 
@@ -219,8 +221,8 @@ median experience asked: 3.0 yrs (12% ask 2 or fewer; 8 state a number); median 
 | Master's preferred or required | 15% |
 | Administrative data | 8% |
 | Tableau | 8% |
-| SQL | 8% |
 | Snowflake | 8% |
+| SQL | 8% |
 
 Most postings from: Pearson (2), The New York Times (2), Instructure (2), National Defense University (2), Northwell Health (1), American Institutes for Research (1), Cambium Assessment (1), Mathematica (1)
 
@@ -229,13 +231,13 @@ median experience asked: 3.5 yrs (0% ask 2 or fewer; 2 state a number); median t
 
 | Mentioned | Share |
 |---|---|
-| Machine learning | 100% |
 | Python | 100% |
+| Machine learning | 100% |
 | AI / LLM tools | 67% |
-| SQL | 33% |
-| Survey methods | 33% |
 | Psychometrics (IRT, validity, reliability) | 33% |
 | Writing / reports | 33% |
+| Survey methods | 33% |
+| SQL | 33% |
 
 Most postings from: Schrödinger (2), Blue Rose Research (1)
 
@@ -247,10 +249,10 @@ median experience asked: 4 yrs (33% ask 2 or fewer; 3 state a number); median to
 | Writing / reports | 100% |
 | Survey methods | 67% |
 | Master's preferred or required | 67% |
-| SQL | 33% |
 | Qualitative methods | 33% |
 | Tableau | 33% |
 | Data visualization / dashboards | 33% |
+| SQL | 33% |
 
 Most postings from: CUNY (2), Centers for Medicare & Medicaid Services (1)
 
