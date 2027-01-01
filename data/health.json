@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T13:20:57+00:00",
+  "generated_at": "2027-01-01T02:57:30+00:00",
   "sources": [
     {
       "org": "Zearn",
@@ -350,7 +350,7 @@
       "token": "renaissancelearning-nam",
       "found_by": "cached",
       "status": "ok",
-      "total": 4,
+      "total": 3,
       "relevant": 0
     },
     {
@@ -371,7 +371,7 @@
       "platform": "jibe",
       "token": "https://careers.mheducation.com",
       "found_by": "orgs.csv",
-      "status": "fetch failed: ConnectTimeout: HTTPSConnectionPool(host='careers.mheducation.com', port=443): Max retries exceeded with url: /api/jobs?page=1&limit=100&sortBy=posted_date&descending=true (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.mheducation.com', port=443) at 0x7f1bb6584650>, 'Connection to careers.mheducation.com timed out. (connect timeout=25)'))",
+      "status": "fetch failed: ConnectTimeout: HTTPSConnectionPool(host='careers.mheducation.com', port=443): Max retries exceeded with url: /api/jobs?page=1&limit=100&sortBy=posted_date&descending=true (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.mheducation.com', port=443) at 0x7fe460260800>, 'Connection to careers.mheducation.com timed out. (connect timeout=25)'))",
       "total": 0,
       "relevant": 0
     },
@@ -383,8 +383,8 @@
       "token": "hccz.fa.em3.oraclecloud.com|CX_2",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 185,
-      "relevant": 6
+      "total": 181,
+      "relevant": 4
     },
     {
       "org": "College Board",
@@ -392,10 +392,11 @@
       "tier": 2,
       "platform": "workday",
       "token": "collegeboard.wd1.myworkdayjobs.com|collegeboard|Careers",
-      "found_by": "careers page",
-      "status": "ok",
-      "total": 27,
-      "relevant": 1
+      "found_by": "cached",
+      "status": "fetch failed: HTTP 429",
+      "total": 0,
+      "relevant": 0,
+      "carried_over": 1
     },
     {
       "org": "ETS",
@@ -506,7 +507,7 @@
       "found_by": "orgs.csv",
       "status": "ok",
       "total": 20,
-      "relevant": 3
+      "relevant": 2
     },
     {
       "org": "Education Development Center",
@@ -725,7 +726,7 @@
       "token": "propel",
       "found_by": "cached",
       "status": "ok",
-      "total": 3,
+      "total": 4,
       "relevant": 1
     },
     {
@@ -769,7 +770,7 @@
       "token": "anthropic",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 735,
+      "total": 736,
       "relevant": 90
     },
     {
@@ -875,7 +876,7 @@
       "org": "ISTE+ASCD",
       "category": "Education",
       "tier": 2,
-      "platform": null,
+      "platform": "unsupported:paycom",
       "token": null,
       "found_by": "not found on careers page",
       "status": "no supported platform found",
@@ -1308,8 +1309,8 @@
       "token": "eppr.fa.us2.oraclecloud.com|CX_2",
       "found_by": "cached",
       "status": "ok",
-      "total": 320,
-      "relevant": 10
+      "total": 324,
+      "relevant": 11
     },
     {
       "org": "NewYork-Presbyterian",
@@ -1330,8 +1331,8 @@
       "token": "msk.wd108.myworkdayjobs.com|msk|MSKCC_Careers_Primary",
       "found_by": "cached",
       "status": "ok",
-      "total": 112,
-      "relevant": 10
+      "total": 111,
+      "relevant": 11
     },
     {
       "org": "Hartford HealthCare",
@@ -1363,8 +1364,8 @@
       "token": "all",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 1752,
-      "relevant": 21
+      "total": 1826,
+      "relevant": 24
     },
     {
       "org": "CUNY (cuny.jobs)",
@@ -1374,7 +1375,7 @@
       "token": "https://cuny.jobs/jobs/feed/rss/",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 294,
+      "total": 293,
       "relevant": 24
     },
     {
@@ -1584,8 +1585,7 @@
       "found_by": "orgs.csv",
       "status": "fetch failed: HTTP 429",
       "total": 0,
-      "relevant": 0,
-      "carried_over": 2
+      "relevant": 0
     },
     {
       "org": "Natural Resources Defense Council",
@@ -1648,7 +1648,7 @@
       "tier": 2,
       "platform": null,
       "token": null,
-      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x7f1bb6055a60>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
+      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x7fe45fce6cf0>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
       "status": "no supported platform found",
       "total": 0,
       "relevant": 0
@@ -1757,10 +1757,10 @@
       "org": "Environmental Defense Fund",
       "category": "Research & Policy",
       "tier": 2,
-      "platform": "workday",
-      "token": "osv-edf.wd5.myworkdayjobs.com|osv-edf|EDF_External_Careers",
-      "found_by": "careers page",
-      "status": "fetch failed: HTTP 429",
+      "platform": null,
+      "token": null,
+      "found_by": "careers page failed (HTTP 405)",
+      "status": "no supported platform found",
       "total": 0,
       "relevant": 0
     },
@@ -1838,7 +1838,7 @@
       "token": "thenewyorktimes",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 121,
+      "total": 122,
       "relevant": 10
     },
     {
@@ -1927,8 +1927,7 @@
       "found_by": "orgs.csv",
       "status": "fetch failed: HTTP 429",
       "total": 0,
-      "relevant": 0,
-      "carried_over": 66
+      "relevant": 0
     },
     {
       "org": "Law360",
@@ -1971,7 +1970,7 @@
       "token": "8a7883c691e3132e01921f902a632cb4",
       "found_by": "orgs.csv",
       "status": "ok",
-      "total": 3,
+      "total": 2,
       "relevant": 0
     },
     {
@@ -1995,8 +1994,8 @@
     {
       "org": "USAJOBS",
       "status": "ok",
-      "total": 497,
-      "relevant": 103
+      "total": 498,
+      "relevant": 106
     },
     {
       "org": "The Muse",
