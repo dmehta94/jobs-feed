@@ -4,7 +4,7 @@
     "postings": 707,
     "term_share_pct": {
       "Writing / reports": 78,
-      "Qualitative methods": 38,
+      "Qualitative methods": 39,
       "AI / LLM tools": 29,
       "Excel": 24,
       "Master's preferred or required": 22,
@@ -17,8 +17,8 @@
       "Survey methods": 8,
       "Psychometrics (IRT, validity, reliability)": 6,
       "Power BI": 6,
-      "K-12 or school experience": 6,
       "Tableau": 6,
+      "K-12 or school experience": 6,
       "GIS": 5,
       "Regression": 4,
       "Causal inference / quasi-experimental": 4,
@@ -41,8 +41,8 @@
       "share_0_to_2": 67
     },
     "salary_max": {
-      "postings_stating": 606,
-      "median": 116583.0
+      "postings_stating": 605,
+      "median": 117226.0
     },
     "phd_required_pct": 8,
     "advanced_degree_required_pct": 14,
@@ -83,15 +83,15 @@
   },
   "families": {
     "General data analysis": {
-      "postings": 263,
+      "postings": 264,
       "term_share_pct": {
-        "Writing / reports": 83,
+        "Writing / reports": 82,
         "Qualitative methods": 42,
         "Excel": 36,
         "AI / LLM tools": 26,
         "Master's preferred or required": 24,
-        "SQL": 23,
         "Data visualization / dashboards": 23,
+        "SQL": 23,
         "Python": 20,
         "Explaining to non-technical audiences": 12,
         "Power BI": 10,
@@ -117,8 +117,8 @@
         "BigQuery / GCP": 0
       },
       "years_required": {
-        "postings_stating": 206,
-        "median": 1.0,
+        "postings_stating": 207,
+        "median": 1,
         "share_0_to_2": 71
       },
       "salary_max": {
@@ -163,46 +163,46 @@
       ]
     },
     "Other": {
-      "postings": 200,
+      "postings": 199,
       "term_share_pct": {
-        "Writing / reports": 70,
+        "Writing / reports": 69,
         "Qualitative methods": 34,
         "Master's preferred or required": 28,
         "AI / LLM tools": 24,
-        "Excel": 18,
+        "Excel": 19,
         "Python": 12,
+        "Machine learning": 9,
         "K-12 or school experience": 8,
-        "Machine learning": 8,
         "SQL": 8,
         "GIS": 8,
-        "Psychometrics (IRT, validity, reliability)": 6,
-        "Survey methods": 6,
+        "Psychometrics (IRT, validity, reliability)": 7,
+        "Survey methods": 7,
         "Data visualization / dashboards": 6,
         "R": 5,
-        "Explaining to non-technical audiences": 2,
-        "Tableau": 2,
+        "Explaining to non-technical audiences": 3,
+        "Tableau": 3,
         "Regression": 2,
         "Experiments / RCTs": 2,
         "SAS": 2,
         "Git/GitHub": 1,
-        "Power BI": 0,
-        "SPSS": 0,
-        "Snowflake": 0,
-        "Causal inference / quasi-experimental": 0,
-        "Administrative data": 0,
-        "Stata": 0
+        "Power BI": 1,
+        "SPSS": 1,
+        "Snowflake": 1,
+        "Administrative data": 1,
+        "Stata": 1,
+        "Causal inference / quasi-experimental": 1
       },
       "years_required": {
-        "postings_stating": 156,
-        "median": 2.0,
+        "postings_stating": 155,
+        "median": 2,
         "share_0_to_2": 76
       },
       "salary_max": {
-        "postings_stating": 174,
-        "median": 114036.0
+        "postings_stating": 173,
+        "median": 114090.0
       },
-      "phd_required_pct": 10,
-      "advanced_degree_required_pct": 18,
+      "phd_required_pct": 11,
+      "advanced_degree_required_pct": 19,
       "orgs": [
         [
           "Anthropic",
@@ -341,14 +341,14 @@
         "Psychometrics (IRT, validity, reliability)": 9,
         "Excel": 6,
         "Tableau": 6,
-        "BigQuery / GCP": 6,
         "Administrative data": 6,
+        "BigQuery / GCP": 6,
         "Power BI": 6,
         "GIS": 3,
         "SPSS": 3,
         "SAS": 3,
-        "Stata": 3,
         "Longitudinal / panel data": 3,
+        "Stata": 3,
         "K-12 or school experience": 3,
         "AWS": 3
       },
@@ -465,11 +465,11 @@
           2
         ],
         [
-          "California State University - Long Beach",
+          "Center for Justice Innovation",
           1
         ],
         [
-          "Center for Justice Innovation",
+          "Figma",
           1
         ]
       ]
@@ -488,16 +488,16 @@
         "dbt": 18,
         "Tableau": 18,
         "R": 14,
-        "Causal inference / quasi-experimental": 9,
         "Machine learning": 9,
+        "Causal inference / quasi-experimental": 9,
         "Survey methods": 5,
-        "Snowflake": 5,
         "Git/GitHub": 5,
+        "Snowflake": 5,
         "Power BI": 5,
         "Master's preferred or required": 5,
         "SPSS": 5,
-        "Looker": 5,
-        "AWS": 5
+        "AWS": 5,
+        "Looker": 5
       },
       "years_required": {
         "postings_stating": 14,
@@ -567,8 +567,8 @@
         "BigQuery / GCP": 7,
         "Excel": 7,
         "R": 7,
-        "Snowflake": 7,
         "AWS": 7,
+        "Snowflake": 7,
         "GIS": 7
       },
       "years_required": {
@@ -635,8 +635,8 @@
         "SQL": 8,
         "Python": 8,
         "SAS": 8,
-        "Power BI": 8,
-        "Master's preferred or required": 8
+        "Master's preferred or required": 8,
+        "Power BI": 8
       },
       "years_required": {
         "postings_stating": 9,
@@ -691,9 +691,9 @@
         "Machine learning": 100,
         "AI / LLM tools": 67,
         "Survey methods": 33,
-        "Psychometrics (IRT, validity, reliability)": 33,
         "Writing / reports": 33,
-        "SQL": 33
+        "SQL": 33,
+        "Psychometrics (IRT, validity, reliability)": 33
       },
       "years_required": {
         "postings_stating": 2,
@@ -747,5 +747,5 @@
       ]
     }
   },
-  "generated_at": "2027-01-01T13:54:25+00:00"
+  "generated_at": "2027-01-02T02:56:53+00:00"
 }
