@@ -1,6 +1,6 @@
 # What the collected postings ask for
 
-Based on 707 postings with descriptions (collection run 2027-01-02T02:56:53+00:00).
+Based on 707 postings with descriptions (collection run 2027-01-02T03:16:42+00:00).
 
 ## All postings (707 postings)
 median experience asked: 2 yrs (67% ask 2 or fewer; 511 state a number); median top of pay range: $117,226 (605 list pay); master's or PhD required: 14% (PhD: 8%)
@@ -148,8 +148,8 @@ median experience asked: 1.0 yrs (79% ask 2 or fewer; 24 state a number); median
 | Regression | 12% |
 | Master's preferred or required | 12% |
 | K-12 or school experience | 9% |
-| R | 9% |
 | SAS | 9% |
+| R | 9% |
 | SQL | 9% |
 | Administrative data | 6% |
 
@@ -219,8 +219,8 @@ median experience asked: 3 yrs (22% ask 2 or fewer; 9 state a number); median to
 | Tableau | 8% |
 | Snowflake | 8% |
 | SQL | 8% |
-| Python | 8% |
 | SAS | 8% |
+| Python | 8% |
 
 Most postings from: Pearson (2), The New York Times (2), Instructure (2), Northwell Health (1), Court Services and Offender Supervision Agency for DC Headquarters (1), American Institutes for Research (1), Cambium Assessment (1), Mathematica (1)
 
@@ -229,11 +229,12 @@ median experience asked: 3.5 yrs (0% ask 2 or fewer; 2 state a number); median t
 
 | Mentioned | Share |
 |---|---|
-| Python | 100% |
 | Machine learning | 100% |
+| Python | 100% |
 | AI / LLM tools | 67% |
 | Survey methods | 33% |
 | Writing / reports | 33% |
+| Psychometrics (IRT, validity, reliability) | 33% |
 | SQL | 33% |
 | Psychometrics (IRT, validity, reliability) | 33% |
 

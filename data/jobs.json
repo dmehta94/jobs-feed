@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-02T02:56:53+00:00",
+  "generated_at": "2027-01-02T03:16:42+00:00",
   "first_run": false,
-  "sources_ok": 108,
+  "sources_ok": 101,
   "sources_total": 187,
   "job_count": 713,
   "new_this_week": 66,
@@ -1786,7 +1786,7 @@
       "url": "https://www.edtech.com/jobs/subject-matter-expert-digital-twins-and-industrial-analytics-87178",
       "posted": "2027-01-01",
       "first_seen": "2027-01-02",
-      "first_seen_at": "2027-01-02T02:42:55+00:00",
+      "first_seen_at": "2027-01-02T02:57:44+00:00",
       "new_this_week": true,
       "employment_type": "CONTRACTOR",
       "department": null,
@@ -1871,7 +1871,8 @@
       "years_required": null,
       "advanced_degree_required": null,
       "phd_required": false,
-      "description": "Are you interested in applying data science, artificial intelligence, and modern data practices to improve social policy research and programs? Join MDRC’s mission-driven, multidisciplinary staff and help turn research findings into better public polici..."
+      "description": "Are you interested in applying data science, artificial intelligence, and modern data practices to improve social policy research and programs? Join MDRC’s mission-driven, multidisciplinary staff and help turn research findings into better public polici...",
+      "carried_over": true
     },
     {
       "id": "4a5eb2ba2ac0",

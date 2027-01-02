@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T02:56:53+00:00",
+  "generated_at": "2027-01-02T03:16:42+00:00",
   "sources": [
     {
       "org": "Zearn",
@@ -8,7 +8,7 @@
       "platform": "workable",
       "token": "zearn",
       "found_by": "orgs.csv",
-      "status": "ok",
+      "status": "fetch failed: HTTP 429",
       "total": 0,
       "relevant": 0
     },
@@ -74,9 +74,10 @@
       "platform": "ukgready",
       "token": "secure6.saashr.com|6162152",
       "found_by": "orgs.csv",
-      "status": "ok",
-      "total": 1,
-      "relevant": 1
+      "status": "fetch failed: HTTP 403",
+      "total": 0,
+      "relevant": 0,
+      "carried_over": 1
     },
     {
       "org": "Overdeck Family Foundation",
@@ -162,8 +163,8 @@
       "platform": "workable",
       "token": "panorama-education",
       "found_by": "cached",
-      "status": "ok",
-      "total": 9,
+      "status": "fetch failed: HTTP 429",
+      "total": 0,
       "relevant": 0
     },
     {
@@ -228,8 +229,8 @@
       "platform": "workable",
       "token": "stronger-consulting",
       "found_by": "cached",
-      "status": "ok",
-      "total": 5,
+      "status": "fetch failed: HTTP 429",
+      "total": 0,
       "relevant": 0
     },
     {
@@ -371,7 +372,7 @@
       "platform": "jibe",
       "token": "https://careers.mheducation.com",
       "found_by": "orgs.csv",
-      "status": "fetch failed: ConnectTimeout: HTTPSConnectionPool(host='careers.mheducation.com', port=443): Max retries exceeded with url: /api/jobs?page=1&limit=100&sortBy=posted_date&descending=true (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.mheducation.com', port=443) at 0x7fcec99690d0>, 'Connection to careers.mheducation.com timed out. (connect timeout=25)'))",
+      "status": "fetch failed: ConnectTimeout: HTTPSConnectionPool(host='careers.mheducation.com', port=443): Max retries exceeded with url: /api/jobs?page=1&limit=100&sortBy=posted_date&descending=true (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.mheducation.com', port=443) at 0x7fcb12446600>, 'Connection to careers.mheducation.com timed out. (connect timeout=25)'))",
       "total": 0,
       "relevant": 0
     },
@@ -527,8 +528,8 @@
       "platform": "links",
       "token": "https://www.edanalytics.org/careers",
       "found_by": "cached",
-      "status": "ok",
-      "total": 2,
+      "status": "empty: guessed board had no postings",
+      "total": 0,
       "relevant": 0
     },
     {
@@ -876,7 +877,7 @@
       "org": "ISTE+ASCD",
       "category": "Education",
       "tier": 2,
-      "platform": null,
+      "platform": "unsupported:paycom",
       "token": null,
       "found_by": "not found on careers page",
       "status": "no supported platform found",
@@ -1242,8 +1243,8 @@
       "platform": "workable",
       "token": "open-up-resources",
       "found_by": "cached",
-      "status": "ok",
-      "total": 1,
+      "status": "fetch failed: HTTP 429",
+      "total": 0,
       "relevant": 0
     },
     {
@@ -1484,7 +1485,7 @@
       "platform": "workable",
       "token": "drivendata",
       "found_by": "orgs.csv",
-      "status": "ok",
+      "status": "fetch failed: HTTP 429",
       "total": 0,
       "relevant": 0
     },
@@ -1648,7 +1649,7 @@
       "tier": 2,
       "platform": null,
       "token": null,
-      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x7fcec95edb50>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
+      "found_by": "careers page failed (ConnectTimeout: HTTPSConnectionPool(host='www.17a.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.17a.com', port=443) at 0x7fcb120a6ba0>, 'Connection to www.17a.com timed out. (connect timeout=25)')))",
       "status": "no supported platform found",
       "total": 0,
       "relevant": 0

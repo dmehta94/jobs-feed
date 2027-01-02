@@ -188,8 +188,8 @@
         "Power BI": 1,
         "SPSS": 1,
         "Snowflake": 1,
-        "Administrative data": 1,
         "Stata": 1,
+        "Administrative data": 1,
         "Causal inference / quasi-experimental": 1
       },
       "years_required": {
@@ -346,9 +346,9 @@
         "Power BI": 6,
         "GIS": 3,
         "SPSS": 3,
-        "SAS": 3,
-        "Longitudinal / panel data": 3,
         "Stata": 3,
+        "Longitudinal / panel data": 3,
+        "SAS": 3,
         "K-12 or school experience": 3,
         "AWS": 3
       },
@@ -412,8 +412,8 @@
         "Regression": 12,
         "Master's preferred or required": 12,
         "K-12 or school experience": 9,
-        "R": 9,
         "SAS": 9,
+        "R": 9,
         "SQL": 9,
         "Administrative data": 6,
         "Explaining to non-technical audiences": 6,
@@ -423,8 +423,8 @@
         "Experiments / RCTs": 3,
         "SPSS": 3,
         "Machine learning": 3,
-        "Looker": 3,
         "Git/GitHub": 3,
+        "Looker": 3,
         "BigQuery / GCP": 3,
         "Stata": 3
       },
@@ -633,10 +633,10 @@
         "Tableau": 8,
         "Snowflake": 8,
         "SQL": 8,
-        "Python": 8,
         "SAS": 8,
-        "Master's preferred or required": 8,
-        "Power BI": 8
+        "Python": 8,
+        "Power BI": 8,
+        "Master's preferred or required": 8
       },
       "years_required": {
         "postings_stating": 9,
@@ -687,13 +687,13 @@
     "Learning science & engineering": {
       "postings": 3,
       "term_share_pct": {
-        "Python": 100,
         "Machine learning": 100,
+        "Python": 100,
         "AI / LLM tools": 67,
         "Survey methods": 33,
         "Writing / reports": 33,
-        "SQL": 33,
-        "Psychometrics (IRT, validity, reliability)": 33
+        "Psychometrics (IRT, validity, reliability)": 33,
+        "SQL": 33
       },
       "years_required": {
         "postings_stating": 2,
@@ -747,5 +747,5 @@
       ]
     }
   },
-  "generated_at": "2027-01-02T02:56:53+00:00"
+  "generated_at": "2027-01-02T03:16:42+00:00"
 }
